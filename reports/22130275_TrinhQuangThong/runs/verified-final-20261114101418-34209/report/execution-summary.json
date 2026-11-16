@@ -1,0 +1,35 @@
+{
+  "runId": "final-20261114101418-34209",
+  "startedAt": "2026-11-14T03:14:19.819Z",
+  "finishedAt": "2026-11-14T03:15:06.354Z",
+  "status": "failed",
+  "durationMs": 46706.346,
+  "discovered": 14,
+  "counts": {
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 966,
+      "errors": [
+        "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.boxReview').getByText('Viết đánh giá', { exact: true })\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101418-34209/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101418-34209/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-607d9b0e2752b738bac4b5734de6189a7fc3f551.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101418-34209/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

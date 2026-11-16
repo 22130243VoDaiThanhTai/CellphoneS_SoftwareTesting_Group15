@@ -1,0 +1,11 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--project=account"
+  ],
+  "runId": "asm7-20261106190541-6289",
+  "startedAt": "2026-11-06T12:05:41.581Z",
+  "node": "v24.22.1"
+}

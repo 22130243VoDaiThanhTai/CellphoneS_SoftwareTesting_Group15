@@ -1,0 +1,44 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Kết quả final-20261114101538-35655</title>
+<style>body{font:16px Arial,sans-serif;margin:30px;color:#172033}h1{font-size:26px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #bac7d6;padding:10px;text-align:left;vertical-align:top}th{background:#10274b;color:white}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.failed,.timedOut{color:#a32222;font-weight:bold}.passed{color:#166434}.interrupted,.skipped{color:#735000}a{color:#154f98}</style>
+<h1>Playwright — Báo cáo kết quả cá nhân</h1><p>22130275 · Trịnh Quang Thông · Group15 · final-20261114101538-35655</p>
+<p><b>Passed 0 · Failed/timeout 3 · Skipped 0 · Interrupted 1 · Chưa chạy 7</b></p><p>Bắt đầu UTC: 2026-11-14T03:15:39.603Z. Thời gian runner: 249.31s. Nhận diện: 11; có bản ghi: 4.</p>
+<p>HTML rút gọn tạo từ <a href="execution-summary.json">JSON thực tế của runner</a>, giữ nguyên trạng thái và lỗi. Không phải giao diện HTML mặc định của Playwright. Bản raw có trace được lưu ngoài repo. Không cộng các lượt thành một run hoặc kết quả toàn nhóm.</p>
+<table><thead><tr><th>Project</th><th>Test</th><th>Kết quả</th><th>Giây</th><th>Minh chứng</th></tr></thead><tbody><tr><td>cp</td><td>PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập</td><td class="timedOut">timedOut</td><td>76.13</td><td><a href="../screenshots/cp_PRODUCT_COMPARE_LIST_Add_04_4a775af27e13.png">Ảnh 1</a><details><summary>Lỗi / lý do</summary><pre>Test timeout of 60000ms exceeded.
+Error: expect(locator).toHaveCount(expected) failed
+
+Locator:  locator(&#x27;.modal.is-active&#x27;).filter({ has: getByPlaceholder(&#x27;Nhập tên sản phẩm muốn so sánh&#x27;) }).locator(&#x27;.product-item&#x27;).filter({ has: locator(&#x27;.product-name&#x27;).filter({ hasText: /^iPhone 17 Pro 256GB \| Chính hãng$/ }) })
+Expected: 1
+Received: 0
+Timeout:  8000ms
+
+Call log:
+  - Expect &quot;toHaveCount&quot; locator(&#x27;.modal.is-active&#x27;).filter({ has: getByPlaceholder(&#x27;Nhập tên sản phẩm muốn so sánh&#x27;) }).locator(&#x27;.product-item&#x27;).filter({ has: locator(&#x27;.product-name&#x27;).filter({ hasText: /^iPhone 17 Pro 256GB \| Chính hãng$/ }) }) with timeout 8000ms
+  - waiting for locator(&#x27;.modal.is-active&#x27;).filter({ has: getByPlaceholder(&#x27;Nhập tên sản phẩm muốn so sánh&#x27;) }).locator(&#x27;.product-item&#x27;).filter({ has: locator(&#x27;.product-name&#x27;).filter({ hasText: /^iPhone 17 Pro 256GB \| Chính hãng$/ }) })
+    5 × locator resolved to 0 elements
+      - unexpected value &quot;0&quot;
+    - found getByRole(&#x27;button&#x27;, { name: &#x27;Từ chối&#x27;, exact: true }), intercepting action to run the handler
+    - locator handler has finished, waiting for getByRole(&#x27;button&#x27;, { name: &#x27;Từ chối&#x27;, exact: true }) to be hidden
+    - interception handler has finished, continuing
+    9 × locator resolved to 0 elements
+      - unexpected value &quot;0&quot;
+</pre></details></td></tr><tr><td>cp</td><td>PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay</td><td class="timedOut">timedOut</td><td>62.06</td><td><a href="../screenshots/cp_PRODUCT_COMPARE_LIST_Limit_01_42efb1716988.png">Ảnh 1</a> <a href="../screenshots/cp_PRODUCT_COMPARE_LIST_Limit_01_79719c6b110a.png">Ảnh 2</a><details><summary>Lỗi / lý do</summary><pre>Test timeout of 60000ms exceeded.
+Error: expect(locator).not.toContainText(expected) failed
+
+Locator: locator(&#x27;button.button__change-province&#x27;)
+Expected pattern: not /Đang tải/
+Received string: &quot;    Xem giá tại
+    Đang tải...
+   &quot;
+
+Call log:
+  - Expect &quot;not toContainText&quot; locator(&#x27;button.button__change-province&#x27;) with timeout 30000ms
+  - waiting for locator(&#x27;button.button__change-province&#x27;)
+    58 × locator resolved to &lt;button class=&quot;navbar__item button__change-province&quot;&gt;…&lt;/button&gt;
+       - unexpected value &quot;    Xem giá tại
+    Đang tải...
+   &quot;
+  - Test timeout of 60000ms exceeded.
+</pre></details></td></tr><tr><td>rv</td><td>PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm</td><td class="timedOut">timedOut</td><td>62.77</td><td><a href="../screenshots/rv_PRODUCT_REVIEW_SUMMARY_View_05_1f7e0e916263.png">Ảnh 1</a> <a href="../screenshots/rv_PRODUCT_REVIEW_SUMMARY_View_05_ca760794b85d.png">Ảnh 2</a><details><summary>Lỗi / lý do</summary><pre>Test timeout of 60000ms exceeded.</pre></details></td></tr><tr><td>rv</td><td>PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá</td><td class="interrupted">interrupted</td><td>39.36</td><td><a href="../screenshots/rv_PRODUCT_REVIEW_LIST_Open_01_e8ba83f93e2b.png">Ảnh 1</a><details><summary>Lỗi / lý do</summary><pre>TimeoutError: page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to &quot;https://cellphones.com.vn/iphone-17-256gb.html&quot;, waiting until &quot;domcontentloaded&quot;
+</pre></details></td></tr></tbody></table></html>

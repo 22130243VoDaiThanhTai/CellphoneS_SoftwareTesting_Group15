@@ -1,0 +1,53 @@
+
+Running 14 tests using 1 worker
+
+(node:35635) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   1 [account] › 22130275_TrinhQuangThong.spec.js:282:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (1.0s)
+
+
+  1) [account] › 22130275_TrinhQuangThong.spec.js:282:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+
+    Test was interrupted.
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        288 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+            - unexpected value "hidden"
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       // dùng budget 15s cho bước chuẩn bị cần dữ liệu tải động và thao tác người dùng.
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-f2e92f3d5e5e7b88678c4eb34e35a34abd1b9e74.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 interrupted
+    [account] › 22130275_TrinhQuangThong.spec.js:282:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+  13 did not run

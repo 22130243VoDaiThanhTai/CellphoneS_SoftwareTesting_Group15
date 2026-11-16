@@ -1,0 +1,15 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--project=cp",
+    "--project=rv",
+    "--project=pd",
+    "--grep",
+    "PRODUCT_COMPARE_LIST_(Add_04|Limit_01)|PRODUCT_REVIEW_(SUMMARY_View_05|LIST_Open_01)|PRODUCT_DETAIL_(INFO_Open_01|COLOR_Select_02|GALLERY_(Select_01|Navigate_01|Open_01)|SPECS_Switch_01|COMPAT_View_01)"
+  ],
+  "runId": "final-20261114101538-35655",
+  "startedAt": "2026-11-14T03:15:38.828Z",
+  "node": "v24.22.1"
+}

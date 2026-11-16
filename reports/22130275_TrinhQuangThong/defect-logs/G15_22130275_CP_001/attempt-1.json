@@ -1,0 +1,25 @@
+{
+  "attempt": 1,
+  "startedAt": "2026-11-07T01:16:30.700Z",
+  "browser": "156.0.8078.80",
+  "viewport": "1280x800",
+  "beforeNames": [
+    "iPhone 17 256GB | Chính hãng",
+    "iPhone 17 Pro 256GB | Chính hãng"
+  ],
+  "beforeUrl": "https://cellphones.com.vn/so-sanh/iphone-17-256gb-vs-iphone-17-pro",
+  "afterRemoveNames": [
+    "iPhone 17 256GB | Chính hãng"
+  ],
+  "afterRemoveUrl": "https://cellphones.com.vn/so-sanh/iphone-17-256gb",
+  "returnCounter": "So sánh (2)",
+  "returnTray": "iPhone 17 256GB | Chính hãng\n\niPhone 17 Pro 256GB | Chính hãng\n\nChọn sản phẩm so sánh\n\nĐã chọn 2 sản phẩm\nThu gọn\nSo sánh",
+  "reopenedNames": [
+    "iPhone 17 256GB | Chính hãng",
+    "iPhone 17 Pro 256GB | Chính hãng"
+  ],
+  "reopenedUrl": "https://cellphones.com.vn/so-sanh/iphone-17-256gb-vs-iphone-17-pro",
+  "reproduced": true,
+  "cleanup": "Xóa đúng danh sách so sánh kiểm thử bằng UI, đóng context khách sạch; không thao tác giỏ hàng.",
+  "finishedAt": "2026-11-07T01:16:47.167Z"
+}

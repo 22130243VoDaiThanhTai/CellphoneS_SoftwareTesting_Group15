@@ -1,0 +1,35 @@
+{
+  "runId": "final-20261114101525-35303",
+  "startedAt": "2026-11-14T03:15:26.413Z",
+  "finishedAt": "2026-11-14T03:19:37.460Z",
+  "status": "interrupted",
+  "durationMs": 251233.06699999998,
+  "discovered": 14,
+  "counts": {
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 1
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "interrupted",
+      "retry": 0,
+      "durationMs": 1037,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 240000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    288 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m        - unexpected value \"hidden\"\u001b[22m\n\u001b[2m  - Test ended.\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-f2e92f3d5e5e7b88678c4eb34e35a34abd1b9e74.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

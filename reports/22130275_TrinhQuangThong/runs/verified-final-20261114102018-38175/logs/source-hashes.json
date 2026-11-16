@@ -1,0 +1,13 @@
+{
+  "22130275_TrinhQuangThong.spec.js": "081aafff4d0f3e75bec8d62896bc29a9c34b4c6151a9c203a7277001745f99a9",
+  "playwright.config.js": "89802ccebf99d6604a25b78dcb88efe01b02d10e640a20e2fe923fdf01a71428",
+  "support/fixtures.cjs": "8025304519ef82c84de796863ccc2983e1f6c897d193382309d29316cc8ff4ef",
+  "support/site-guard.cjs": "2a68a6ef06245941ea67c8ff495126326988a0cc36b712b5c82089b788c5b28d",
+  "support/review-form.cjs": "95623b2e08ead8766760b22a16d7a742ac3edd063b0b1c1f1b6d1349573d4fb6",
+  "support/cart-check.cjs": "d20e5aa86e5341760e92643913bb633f5d508fb30f50568492317726333efa95",
+  "support/summary-reporter.cjs": "dc2f4fc9400776570279dc688a06fc595e299b37d123c94e130586405488bce2",
+  "package.json": "d18ff1e62c202365fda2f473cbd058cb4d3b0baf694302461ec5923d401088d2",
+  "package-lock.json": "f05dce330371288399e905151b6eb9c7d3001106c4b66d9762c1c1b57d2c6711",
+  "run-suite.cjs": "6bda44c5526a362a0998b7ae1ff6096c0b4075cee2b6d5987a8694cf66394c76",
+  "../../test-data/22130275_TrinhQuangThong/products.json": "4038a1803864a648c7e586f73a1d875472eb7eb1494aa55cca2d46d48340ae9b"
+}

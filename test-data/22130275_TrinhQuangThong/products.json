@@ -1,0 +1,16 @@
+{
+  "baseUrl": "https://cellphones.com.vn",
+  "product256": "/iphone-17-256gb.html",
+  "product512": "/iphone-17-512gb.html",
+  "colors": [
+    "Xanh Lá Xô Thơm",
+    "Đen",
+    "Trắng",
+    "Xanh Lam Khói",
+    "Tím Oải Hương"
+  ],
+  "compare": "/so-sanh/iphone-17-256gb",
+  "productName": "iPhone 17 256GB | Chính hãng",
+  "compareProductName": "iPhone 17 Pro 256GB | Chính hãng",
+  "otherBrandName": "Samsung Galaxy S26 Ultra 5G 12GB 256GB"
+}

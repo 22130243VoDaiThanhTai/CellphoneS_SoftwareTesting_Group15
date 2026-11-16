@@ -1,0 +1,86 @@
+{
+  "attempt": 5,
+  "browser": "156.0.8078.80",
+  "viewport": "1280x800",
+  "startedAt": "2026-11-07T07:34:47.597Z",
+  "mode": "Defect reproduction; not a product Passed result",
+  "cookieDismissed": true,
+  "green": {
+    "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+    "selected": "Xanh Lá Xô Thơm\n28.490.000₫",
+    "imageAlt": "Xanh Lá Xô Thơm",
+    "price": "28.490.000đ"
+  },
+  "black": {
+    "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112595",
+    "selected": "Đen\n28.690.000₫",
+    "imageAlt": "Đen",
+    "price": "28.690.000đ"
+  },
+  "backSamples": [
+    {
+      "elapsedMs": 107,
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "selected": "Đen\n28.690.000₫",
+      "imageAlt": "Đen",
+      "price": "28.690.000đ"
+    },
+    {
+      "elapsedMs": 396,
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "selected": "Đen\n28.690.000₫",
+      "imageAlt": "Đen",
+      "price": "28.690.000đ"
+    },
+    {
+      "elapsedMs": 930,
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "selected": "Đen\n28.690.000₫",
+      "imageAlt": "Đen",
+      "price": "28.690.000đ"
+    },
+    {
+      "elapsedMs": 1448,
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "selected": "Đen\n28.690.000₫",
+      "imageAlt": "Đen",
+      "price": "28.690.000đ"
+    },
+    {
+      "elapsedMs": 1966,
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "selected": "Đen\n28.690.000₫",
+      "imageAlt": "Đen",
+      "price": "28.690.000đ"
+    },
+    {
+      "elapsedMs": 2491,
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "selected": "Đen\n28.690.000₫",
+      "imageAlt": "Đen",
+      "price": "28.690.000đ"
+    },
+    {
+      "elapsedMs": 3012,
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "selected": "Đen\n28.690.000₫",
+      "imageAlt": "Đen",
+      "price": "28.690.000đ"
+    }
+  ],
+  "afterBack": {
+    "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+    "selected": "Đen\n28.690.000₫",
+    "imageAlt": "Đen",
+    "price": "28.690.000đ"
+  },
+  "afterReload": {
+    "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+    "selected": "Xanh Lá Xô Thơm\n28.490.000₫",
+    "imageAlt": "Video thumbnail",
+    "price": "28.490.000đ"
+  },
+  "reproduced": true,
+  "cleanup": "Đóng context khách; không thao tác giỏ hoặc gửi form.",
+  "finishedAt": "2026-11-07T07:35:04.404Z"
+}

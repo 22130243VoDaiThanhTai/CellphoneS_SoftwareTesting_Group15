@@ -1,0 +1,82 @@
+{
+  "runId": "final-20261114101538-35655",
+  "startedAt": "2026-11-14T03:15:39.603Z",
+  "finishedAt": "2026-11-14T03:19:49.057Z",
+  "status": "interrupted",
+  "durationMs": 249310.896,
+  "discovered": 11,
+  "counts": {
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 3,
+    "interrupted": 1
+  },
+  "records": [
+    {
+      "module": "cp",
+      "project": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập",
+      "status": "timedOut",
+      "retry": 0,
+      "durationMs": 76131,
+      "errors": [
+        "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }).locator('.product-item').filter({ has: locator('.product-name').filter({ hasText: /^iPhone 17 Pro 256GB \\| Chính hãng$/ }) })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }).locator('.product-item').filter({ has: locator('.product-name').filter({ hasText: /^iPhone 17 Pro 256GB \\| Chính hãng$/ }) }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }).locator('.product-item').filter({ has: locator('.product-name').filter({ hasText: /^iPhone 17 Pro 256GB \\| Chính hãng$/ }) })\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\u001b[2m    9 × locator resolved to 0 elements\u001b[22m\n\u001b[2m      - unexpected value \"0\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/attachments/execution-screenshot-abcb57c57f663706e8b562f44c20f0cd99ae52a7.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "project": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay",
+      "status": "timedOut",
+      "retry": 0,
+      "durationMs": 62060,
+      "errors": [
+        "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('button.button__change-province')\nExpected pattern: not \u001b[32m/Đang tải/\u001b[39m\nReceived string: \u001b[31m\"    Xem giá tại\u001b[39m\n\u001b[31m    \u001b[7mĐang tải\u001b[27m...\u001b[39m\n\u001b[31m   \"\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" locator('button.button__change-province') with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for locator('button.button__change-province')\u001b[22m\n\u001b[2m    58 × locator resolved to <button class=\"navbar__item button__change-province\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"    Xem giá tại\u001b[22m\n\u001b[2m    Đang tải...\u001b[22m\n\u001b[2m   \"\u001b[22m\n\u001b[2m  - Test timeout of 60000ms exceeded.\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/attachments/execution-screenshot-4e1c33c3e453a9f5d254c880c016a8928cc88ac2.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "rv",
+      "title": "PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm",
+      "status": "timedOut",
+      "retry": 0,
+      "durationMs": 62772,
+      "errors": [
+        "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/attachments/execution-screenshot-958ec6c38d09e025c9351a565b140e2a32b51fce.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "rv",
+      "title": "PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá",
+      "status": "interrupted",
+      "retry": 0,
+      "durationMs": 39357,
+      "errors": [
+        "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://cellphones.com.vn/iphone-17-256gb.html\", waiting until \"domcontentloaded\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/attachments/execution-screenshot-9fa959c9e8f5a5bf3ef0ec924f5a207213832d7e.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

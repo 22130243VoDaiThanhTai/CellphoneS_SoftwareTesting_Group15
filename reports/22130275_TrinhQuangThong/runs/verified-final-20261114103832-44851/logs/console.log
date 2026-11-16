@@ -1,0 +1,59 @@
+
+Running 1 test using 1 worker
+
+(node:45181) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [pd] › 22130275_TrinhQuangThong.spec.js:219:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Open_01 - Escape đóng ảnh, không tự mở video (24.2s)
+
+
+  1) [pd] › 22130275_TrinhQuangThong.spec.js:219:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Open_01 - Escape đóng ảnh, không tự mở video 
+
+    Error: Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001
+
+    expect(locator).toBeHidden() failed
+
+    Locator:  locator('.teleport-modal-boxProductTvc button[aria-label="close"]')
+    Expected: hidden
+    Received: visible
+    Timeout:  8000ms
+
+    Call log:
+      - Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001 locator('.teleport-modal-boxProductTvc button[aria-label="close"]') with timeout 8000ms
+      - waiting for locator('.teleport-modal-boxProductTvc button[aria-label="close"]')
+        19 × locator resolved to <button aria-label="close" class="modal-close modal__button is-large">X</button>
+           - unexpected value "visible"
+
+
+      232 |     }
+      233 |     try {
+    > 234 |       await expect(close, 'Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001').toBeHidden();
+          |                                                                                                        ^
+      235 |     } finally {
+      236 |       // Dọn hộp video sau khi ghi nhận, không bắt hoặc đổi assertion lỗi thành Passed.
+      237 |       if (await close.isVisible()) await close.click();
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:234:104
+
+    attachment #1: unexpected-video-after-escape (image/png) ───────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/attachments/unexpected-video-after-escape-a39561e1e975115321fe1b55b977ffa016e9276a.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/attachments/execution-screenshot-66f8a008ff028a0bf570d08a7b4ffc421a1bc058.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [pd] › 22130275_TrinhQuangThong.spec.js:219:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Open_01 - Escape đóng ảnh, không tự mở video 

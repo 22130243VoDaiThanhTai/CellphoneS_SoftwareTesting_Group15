@@ -1,0 +1,92 @@
+{
+  "mode": "Playwright assertions in existing in-memory context; not a Playwright Test runner report",
+  "date": "2026-11-06T08:47:21.671Z",
+  "source": "scripts/support/review-form.cjs",
+  "sourceSha256": "95623b2e08ead8766760b22a16d7a742ac3edd063b0b1c1f1b6d1349573d4fb6",
+  "records": [
+    {
+      "id": "PRODUCT_REVIEW_FORM_Open_01",
+      "startedAt": "2026-11-06T08:48:38.555Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:48:41.813Z",
+      "screenshot": "PRODUCT_REVIEW_FORM_Open_01_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_FORM_View_01",
+      "startedAt": "2026-11-06T08:48:43.617Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:48:47.624Z",
+      "screenshot": "PRODUCT_REVIEW_FORM_View_01_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_RATING_Select_01",
+      "startedAt": "2026-11-06T08:48:48.562Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:48:52.561Z",
+      "screenshot": "PRODUCT_REVIEW_RATING_Select_01_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_RATING_Switch_01",
+      "startedAt": "2026-11-06T08:50:10.434Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:50:14.738Z",
+      "screenshot": "PRODUCT_REVIEW_RATING_Switch_01_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_CONTENT_View_01",
+      "startedAt": "2026-11-06T08:50:15.689Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:50:19.207Z",
+      "screenshot": "PRODUCT_REVIEW_CONTENT_View_01_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_CONTENT_Clear_01",
+      "startedAt": "2026-11-06T08:50:20.452Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:50:24.724Z",
+      "screenshot": "PRODUCT_REVIEW_CONTENT_Clear_01_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_ATTACHMENT_View_01",
+      "startedAt": "2026-11-06T08:51:38.252Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:51:42.037Z",
+      "screenshot": "PRODUCT_REVIEW_ATTACHMENT_View_01_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_CONTENT_Input_01",
+      "startedAt": "2026-11-06T08:51:43.234Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:51:47.254Z",
+      "screenshot": "PRODUCT_REVIEW_CONTENT_Input_01_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_CONTENT_Input_02",
+      "startedAt": "2026-11-06T08:51:48.282Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:51:52.415Z",
+      "screenshot": "PRODUCT_REVIEW_CONTENT_Input_02_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_CONTENT_Input_03",
+      "startedAt": "2026-11-06T08:53:19.687Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:53:23.656Z",
+      "screenshot": "PRODUCT_REVIEW_CONTENT_Input_03_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_CONTENT_Input_04",
+      "startedAt": "2026-11-06T08:53:24.739Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:53:28.915Z",
+      "screenshot": "PRODUCT_REVIEW_CONTENT_Input_04_passed.png"
+    },
+    {
+      "id": "PRODUCT_REVIEW_CONTENT_Security_01",
+      "startedAt": "2026-11-06T08:53:29.875Z",
+      "status": "passed",
+      "finishedAt": "2026-11-06T08:53:33.809Z",
+      "screenshot": "PRODUCT_REVIEW_CONTENT_Security_01_passed.png"
+    }
+  ]
+}

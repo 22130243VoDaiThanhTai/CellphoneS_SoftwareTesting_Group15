@@ -1,0 +1,52 @@
+
+Running 1 test using 1 worker
+
+(node:14845) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [pd] › 22130275_TrinhQuangThong.spec.js:204:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next (8.7s)
+
+
+  1) [pd] › 22130275_TrinhQuangThong.spec.js:204:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.gallery-product-detail').locator('.gallery-top #v2Gallery.swiper-slide-active').getByText('Tính năng nổi bật', { exact: true })
+    Expected: visible
+    Error: strict mode violation: locator('.gallery-product-detail').locator('.gallery-top #v2Gallery.swiper-slide-active').getByText('Tính năng nổi bật', { exact: true }) resolved to 2 elements:
+        1) <p class="title desktop">Tính năng nổi bật</p> aka locator('#v2Gallery').getByRole('paragraph')
+        2) <p class="title">Tính năng nổi bật</p> aka getByText('Tính năng nổi bật').nth(1)
+
+    Call log:
+      - Expect "toBeVisible" locator('.gallery-product-detail').locator('.gallery-top #v2Gallery.swiper-slide-active').getByText('Tính năng nổi bật', { exact: true }) with timeout 8000ms
+      - waiting for locator('.gallery-product-detail').locator('.gallery-top #v2Gallery.swiper-slide-active').getByText('Tính năng nổi bật', { exact: true })
+
+
+      212 |     const active = gallery.locator('.gallery-top #v2Gallery.swiper-slide-active');
+      213 |     await expect(active).toBeVisible();
+    > 214 |     await expect(active.getByText('Tính năng nổi bật', { exact: true })).toBeVisible();
+          |                                                                          ^
+      215 |     await expect(active.locator('img')).toBeVisible();
+      216 |     await expect(active.locator('img')).toHaveAttribute('alt', 'iPhone 17 512GB | Chính hãng');
+      217 |     await expect(gallery.locator('.swiper-slide-thumb-active')).toHaveText('Tính năng nổi bật');
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:214:74
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116084817-14615/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116084817-14615/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/attachments/execution-screenshot-e65e7dbbe817ae7864b33dd5d49963e8ec50a572.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116084817-14615/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116084817-14615/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../reports/22130275_TrinhQuangThong/runs/final-20261116084817-14615/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [pd] › 22130275_TrinhQuangThong.spec.js:204:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next 

@@ -4,3 +4,7 @@ playwright-report/
 test-results/
 .DS_Store
 .env
+
+test-scripts/22130275_TrinhQuangThong_TestScripts/node_modules/
+reports/22130275_TrinhQuangThong/runs/final-*/
+reports/22130275_TrinhQuangThong/defect-demo/

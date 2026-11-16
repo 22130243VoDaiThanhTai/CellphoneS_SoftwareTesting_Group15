@@ -1,0 +1,67 @@
+{
+  "attempt": 2,
+  "browser": "156.0.8078.80",
+  "viewport": "1280x800",
+  "startedAt": "2026-11-07T06:44:34.663Z",
+  "mode": "Defect reproduction; not a product Passed result",
+  "slotMarkup": [
+    {
+      "id": "imageNoneProduct1",
+      "tag": "DIV",
+      "tabindex": null,
+      "links": [
+        {
+          "href": null,
+          "tabindex": null,
+          "text": ""
+        },
+        {
+          "href": null,
+          "tabindex": null,
+          "text": "Thêm sản phẩm để so sánh"
+        }
+      ]
+    },
+    {
+      "id": "imageNoneProduct2",
+      "tag": "DIV",
+      "tabindex": null,
+      "links": [
+        {
+          "href": null,
+          "tabindex": null,
+          "text": ""
+        },
+        {
+          "href": null,
+          "tabindex": null,
+          "text": "Thêm sản phẩm để so sánh"
+        }
+      ]
+    }
+  ],
+  "trail": [
+    {
+      "tag": "A",
+      "text": "Mua ngay",
+      "href": "https://cellphones.com.vn/iphone-17-256gb.html",
+      "inSlot": false
+    },
+    {
+      "tag": "A",
+      "text": "Super Retina XDR OLED",
+      "href": "https://cellphones.com.vn/sforum/man-hinh-super-retina-xdr-la-gi",
+      "inSlot": false
+    },
+    {
+      "tag": "A",
+      "text": "5G",
+      "href": "https://cellphones.com.vn/sforum/mang-5g-la-gi",
+      "inSlot": false
+    }
+  ],
+  "mouseOpensSelector": true,
+  "reproduced": true,
+  "cleanup": "Đóng hộp chọn sản phẩm và context khách, không chọn/mua sản phẩm hoặc gửi form.",
+  "finishedAt": "2026-11-07T06:44:39.710Z"
+}

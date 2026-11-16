@@ -16,10 +16,68 @@ Người thực hiện: **Quách Hồng Nhân — 23130216**. Kết quả hiện
 Bản Excel được điền trực tiếp từ file mẫu giảng viên, giữ bố cục Cover, Test case List, TestDesign, 8 cột test case và Test Report; bổ sung Automation Plan và Test Data. Hai case N/A ghi `Skipped` theo mẫu và giải thích trong Note. Có `Group15.txt`; bộ ZIP Classroom chờ ảnh xác nhận push thành công.
 
 
-## Trịnh Quang Thông — 22130275: ASM6, ASM7, ASM8
+## Trịnh Quang Thông — 22130275: Final Project
 
-- [Workbook ba chức năng](testcases/Group15_22130275_TrinhQuangThong.xlsx): PD28, CP25, RV29. Ba validation RV giữ Untested.
-- [Script ASM7 cá nhân](scripts/22130275_TrinhQuangThong_ASM7.spec.js) và [hướng dẫn chạy](scripts/README.md).
-- [Project và báo cáo ASM8 cá nhân](assignment8/README.md): 64 Passed, 0 Failed, 18 Skipped ngày05/11. Chưa phải suite tất cả thành viên.
-- [Bộ nộp ASM7](submission/Assignment7_22130275_TrinhQuangThong/) và [bộ nộp ASM8](submission/Assignment8_22130275_TrinhQuangThong/).
-- [Trạng thái bàn giao ASM6–8](ASM678_22130275_STATUS.md).
+Ba chức năng: Trang chi tiết sản phẩm (PD), So sánh sản phẩm (CP), Đánh giá sản phẩm (RV). Phần dưới chỉ là phạm vi cá nhân; chưa đại diện suite tất cả thành viên.
+
+### Tài liệu và cấu trúc
+
+- `testcases/Group15_22130275_TrinhQuangThong.xlsx`: test design và 82 test case (PD28/CP25/RV29), có Input, Preconditions, Actual Result, Evidence, Automation; nguồn/ngày/run ID ở từng dòng. Thống kê workbook không đại diện một lượt automation chung.
+- `testcases/22130275_TrinhQuangThong_FunctionAnalysis.md`: phân tích nghiệp vụ và ngoại lệ của ba chức năng.
+- `test_plan/22130275_TrinhQuangThong_AutomationPlan.md`: kế hoạch tự động hóa ba chức năng.
+- `test-scripts/22130275_TrinhQuangThong_TestScripts/`: một nguồn script chính, cấu hình và helper cần cho chạy test.
+- `test-data/22130275_TrinhQuangThong/products.json`: URL, tên sản phẩm và màu dùng trong script, không chứa credentials.
+- `reports/22130275_TrinhQuangThong/`: báo cáo kết quả, Defect Analysis, workbook defect và log thật.
+- `screenshots/22130275_TrinhQuangThong/`: ảnh kiểm tra thủ công và ảnh defect được báo cáo.
+
+Các file theo tuần, ZIP đã nộp, slide cá nhân cũ, ghi chú khảo sát, bản sao source và lượt chạy thử đã lưu ngoài repo. Không cần chúng để cài/chạy project cá nhân. Kết quả lịch sử có thể còn ghi tên đường dẫn/run ID cũ; không sửa log để giả thành lượt final.
+
+### Cài và chạy phần cá nhân
+
+Node.js >=20; Google Chrome. Chạy từ thư mục repo:
+
+```bash
+cd test-scripts/22130275_TrinhQuangThong_TestScripts
+npm ci
+npx playwright install chromium
+npm run test:pd
+npm run test:cp
+npm run test:rv
+npm test
+```
+
+Một worker, retries=0; Chrome có giao diện, locale vi-VN; desktop1280×800 mặc định. Case có viewport riêng vẫn giữ yêu cầu trong source.
+
+Nhóm có tài khoản chạy có điều kiện, người dùng tự đăng nhập ở chính cửa sổ runner:
+
+```bash
+ALLOW_REVIEW_SESSION=1 ALLOW_CART=1 npm run test:account
+```
+
+Không lưu mật khẩu/cookie/storageState. Không đặt hàng/thanh toán. Giỏ chỉ bật theo biến môi trường, dừng ở giỏ và dọn đúng sản phẩm đã thêm. URL payload và ba validation RV vẫn skip có lý do. Dừng khi HTTP403/CAPTCHA; không thử vượt chặn. Không coi nhập được textarea là server chấp nhận review.
+
+### Báo cáo và minh chứng
+
+Mỗi lần chạy sinh `reports/22130275_TrinhQuangThong/runs/final-<run-id>/`: `report/index.html`, JSON kết quả và `logs/`. Với HTML gốc do Playwright sinh, dùng `npx playwright show-report <đường-dẫn-report>`; giữ thư mục `data/` đi kèm. Với báo cáo HTML gọn trong `verified-final-*`, mở trực tiếp `report/index.html` bằng trình duyệt; đây không phải định dạng report dùng cho lệnh `show-report`.
+
+Kết quả thực thi và giới hạn: [Test Execution Report](reports/22130275_TrinhQuangThong/TestExecutionReport.md). Baseline công khai ngày14/11:54 Passed,10 Failed/timeout,4 Skipped trên68 khai báo; account và các lượt chạy lại báo riêng. Không cộng Pass giữa các lượt hoặc dùng kết quả cũ để che lỗi mới.
+
+Các báo cáo đã chọn nằm trong `runs/verified-final-*`: HTML gọn sinh từ JSON thực tế, ảnh/log kèm theo. HTML/trace/raw đầy đủ lưu ngoài repo trong kho lưu trữ cá nhân; các path attachment trong JSON gốc là dấu vết lúc chạy. Dùng liên kết ảnh trong HTML gọn hoặc cột Evidence của workbook. Lượt runtime mới `final-*` mặc định được Git bỏ qua để không đưa mọi trace vào repo.
+
+Demo lỗi thư viện ảnh, độc lập với acceptance suite:
+
+```bash
+npm run demo:defect
+```
+
+Lệnh demo dùng assertion xác nhận biểu hiện lỗi đã báo cáo, không có nghĩa chức năng sản phẩm Passed. Script demo riêng chưa chạy lại. Acceptance `PRODUCT_DETAIL_GALLERY_Open_01` ngày14/11 đã Failed: Escape để lại hộp video; có ảnh trước cleanup và báo cáo riêng. Không đổi acceptance sang Pass để phù hợp lỗi.
+
+### Tài liệu online và phần còn lại
+
+- [Bảng defect](https://docs.google.com/spreadsheets/d/1raN93Q8VS51ekrUidXBCDqCdNf7R1-McFFS72GFmVjQ/edit).
+- [Ảnh/log defect trên Drive](https://drive.google.com/drive/folders/1S9sNCrVr3dX9A0dfcvFtcAlZgGb9ik7u). Cần cấp quyền cho nhóm/giảng viên; chưa khẳng định link công khai.
+- Bảng riêng là bản chuẩn bị theo lựa chọn người dùng; final yêu cầu cập nhật trực tiếp tài liệu chung. Chưa có link bảng phân công/tiến độ và Google Slides final chính thức trong phần cá nhân.
+- Root package/config và file thành viên khác giữ nguyên. `npm test` ở thư mục root hiện không phải lệnh chạy toàn nhóm. Chưa tạo entry point full-group khi chưa thống nhất và tích hợp đủ source nhóm.
+- Đã chạy baseline source sau tổ chức, ghi lỗi và giới hạn thật; xem báo cáo để biết các lượt account/rerun. Còn quy tắc tối đa nội dung đánh giá chưa xác minh, các lỗi thực thi cần phân tích, tài liệu online chung và full-group cần nhóm phối hợp. Chưa cập nhật đủ tám nhóm link trong `Group15.txt`, chưa commit/push/PR cho lần tổ chức này.
+
+Ngày16/11/2026 đã kiểm tra lại11 ID từng Failed theo nhóm nhỏ: kết quả mới nhất10 Passed/1 Failed. Next512GB đã sửa kỳ vọng/selector theo DOM Video → Tính năng nổi bật; Escape còn tái hiện lỗi tự mở video và giữ Failed. Workbook đủ82 ID duy nhất, TestDesign phủ đủ82 ID, đường dẫn Evidence đã kiểm tra không thiếu; trạng thái cuối từng dòng80 Passed/1 Failed/1 Untested, gồm cả kết quả lịch sử các case không chạy lại. Case giới hạn nội dung RV còn thiếu đặc tả nên giữ Untested. Reporter có metrics và đã sinh báo cáo mới; JSON/HTML lịch sử giữ nguyên. Run account14 case đang chờ hoàn tất tiền đề form, chưa có kết quả nghiệp vụ mới tại thời điểm ghi. Nhóm hiện chỉ có form mẫu, chưa có bộ tài liệu online chung; không coi link mẫu là tài liệu Final đã hoàn thành.
