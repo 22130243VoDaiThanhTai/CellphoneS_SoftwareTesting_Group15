@@ -45,5 +45,13 @@ Nhóm lỗi chỉ phân loại theo hành vi. CP_002/RV_001 cần nhóm rà comp
 - [59 ảnh/log trên Drive](https://drive.google.com/drive/folders/1S9sNCrVr3dX9A0dfcvFtcAlZgGb9ik7u). Đã đọc lại59 file sau upload; lần kiểm tra quyền gần nhất chỉ owner. Cần cấp quyền nhóm/giảng viên.
 - Giữ đủ lượt lỗi, lượt không tái hiện và tiền đề lỗi trong log; không chỉ chọn ảnh lỗi rồi bỏ đối chứng. Ảnh/log hiện trong repo là phần được dùng để báo cáo, bản thô khảo sát lưu ngoài repo.
 - Có các request gửi QA thật trong giai đoạn tìm lỗi được người dùng cho phép; chưa xác minh đã duyệt công khai hay dọn bản ghi. Không chạy lại gửi tự động trong suite final.
-- Chọn PD_001 làm demo an toàn đầu tiên: chỉ mở ảnh/nhấn Escape/đóng video, không cần login/giỏ. Script demo riêng `defects/reproduce-gallery.cjs` chưa chạy lại. Acceptance `PRODUCT_DETAIL_GALLERY_Open_01` đã tái hiện ngày14/11/2026: Failed vì nút X hộp video vẫn visible sau Escape, rồi cleanup bằng X. [Báo cáo mới](runs/verified-final-20261114103832-44851/report/index.html). Không gọi kết quả này là acceptance Passed.
+- Chọn PD_001 làm demo an toàn đầu tiên: chỉ mở ảnh/nhấn Escape/đóng video, không cần login/giỏ. Đã chạy script `defects/reproduce-gallery.cjs` qua `npm run demo:defect` ngày16/11/2026, kết quả **REPRODUCED**, exit code0; JSON gốc ghi trước mở ảnh không có video, sau Escape có video, rồi cleanup bằng X. [Demo và3 ảnh](runs/verified-demo-gallery-1794800333488/report/index.html), [JSON quan sát](runs/verified-demo-gallery-1794800333488/attempt-gallery-1794800333488.json). Acceptance `PRODUCT_DETAIL_GALLERY_Open_01` vẫn Failed, không đổi thành Passed; demo này không làm tăng số defect.
+
+## Trình bày demo PD_001 khi bảo vệ
+
+1. Giải thích tiền đề: context khách sạch, mở đúng ảnh tĩnh JPG, chưa chọn Video.
+2. Nêu Expected: Escape đóng ảnh và trả về trang; không tự mở video.
+3. Chạy `npm run demo:defect` trong thư mục script cá nhân; chỉ thao tác UI, không cần tài khoản hoặc mua hàng.
+4. Đối chiếu3 ảnh và JSON: trước mở ảnh không có video, sau Escape video xuất hiện; đóng X cleanup.
+5. Giải thích `REPRODUCED` là xác nhận biểu hiện defect, còn acceptance vẫn Failed. Nếu buổi bảo vệ không tái hiện, báo đúng quan sát/lỗi setup và dùng bằng chứng lịch sử để đối chiếu; không sửa assertion để ép tái hiện.
 - Khi bảo vệ: giải thích tiền đề, Expected, Actual, ảnh/log và mức ảnh hưởng; nếu không còn tái hiện phải ghi nhận thay đổi, không tạo bằng chứng giả.

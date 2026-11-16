@@ -1,0 +1,14 @@
+{
+  "command": [
+    "npm",
+    "run",
+    "demo:defect"
+  ],
+  "processExitCode": 0,
+  "source": "test-scripts/22130275_TrinhQuangThong_TestScripts/defects/reproduce-gallery.cjs",
+  "sourceSha256AtCuration": "9cc8549fef2f8890b5be70da5b23ed83e89fe6c23a67dbaeffce04847e407a8d",
+  "observationStartedAt": "2026-11-16T03:38:54.337Z",
+  "observationFinishedAt": "2026-11-16T03:39:03.104Z",
+  "result": "REPRODUCED",
+  "acceptanceInterpretation": "PRODUCT_DETAIL_GALLERY_Open_01 remains Failed; reproduction is not acceptance Passed"
+}

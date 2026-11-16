@@ -520,6 +520,32 @@ async function emptyReviews(page){await expect(cards(page)).toHaveCount(0);await
 
 test.describe('Đánh giá sản phẩm',()=>{
  test.setTimeout(60000);
+ test('PRODUCT_REVIEW_AUTH_Open_01 - khách chưa đăng nhập mở Viết đánh giá',async({page})=>{
+   // Context khách riêng của project rv; không dùng accountPage hoặc phiên người dùng.
+   const response=await page.goto(PDP,{waitUntil:'domcontentloaded'});
+   await assertAvailable(page,response);
+   await waitForRegionalProductData(page);
+   const notice=page.locator('#subscriberEmail button.cancel-button-top');
+   if(await notice.isVisible())await notice.click();
+   const cookie=page.getByRole('button',{name:'Từ chối',exact:true});
+   if(await cookie.isVisible())await cookie.click();
+   await expect(page.getByRole('banner').getByRole('button',{name:'Đăng nhập',exact:true})).toBeVisible();
+   await reviewBox(page).getByText('Viết đánh giá',{exact:true}).click();
+   const login=page.locator('#modalLogin.is-active');
+   try{
+     await expect(login).toBeVisible();
+     await expect(login.getByText('Vui lòng đăng nhập tài khoản Smember để đánh giá.',{exact:true})).toBeVisible();
+     for(const name of ['Đăng ký','Đăng nhập'])
+       await expect(login.getByRole('link',{name,exact:true})).toHaveAttribute('href','https://smember.com.vn/');
+     await expect(page.locator('form.modal-review-content')).toBeHidden();
+     const file=test.info().outputPath('guest-review-login-required.png');
+     await page.screenshot({path:file});
+     await test.info().attach('guest-review-login-required',{path:file,contentType:'image/png'});
+   }finally{
+     if(await login.isVisible())await login.getByRole('button',{name:'close',exact:true}).click();
+   }
+   await expect(login).toBeHidden();
+ });
  test('PRODUCT_REVIEW_SUMMARY_View_01 - tiêu đề khu vực',async({page})=>{const b=await reviews(page);await expect(b.getByRole('heading',{name:'Đánh giá '+IPHONE,exact:true})).toBeVisible();});
  test('PRODUCT_REVIEW_SUMMARY_View_02 - điểm trung bình',async({page})=>{const b=await reviews(page);const score=b.locator('.average-rating');await expect(score).toHaveText(/^\d(?:\.\d+)?$/);const n=Number(await score.innerText());expect(n).toBeGreaterThanOrEqual(0);expect(n).toBeLessThanOrEqual(5);await expect(b.locator('.boxReview-score .rating')).toContainText('/5');});
  test('PRODUCT_REVIEW_SUMMARY_View_03 - tổng lượt hiện tại',async({page})=>{const b=await reviews(page);await expect(b.locator('.boxReview-score__count')).toHaveText(/^\s*\d+ lượt đánh giá\s*$/);});

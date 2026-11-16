@@ -39,7 +39,7 @@ class SummaryReporter {
       '**Phạm vi:** Các project PD/CP/RV của Trịnh Quang Thông được chọn trong lượt này. Không phải kết quả toàn nhóm. Không dùng lượt chạy lịch sử hoặc kiểm tra thủ công thay cho lượt chạy này.', '',
       `Test runner nhận diện: ${this.discovered}; có kết quả: ${this.records.length}. Passed: ${counts.passed}; Failed: ${counts.failed + counts.timedOut}; Skipped: ${counts.skipped}; Interrupted: ${counts.interrupted}.`, '',
       `Đã thực thi (Passed/Failed/timeout): ${executed}; chưa có kết quả: ${notRun}. Tỷ lệ trên case đã thực thi: Passed ${metrics.passedPercent === null ? 'chưa có mẫu số' : metrics.passedPercent + '%'}; Failed ${metrics.failedPercent === null ? 'chưa có mẫu số' : metrics.failedPercent + '%'}. Skipped/Interrupted/chưa chạy không nằm trong mẫu số.`, '',
-      'Suite cá nhân khai báo 28 PD, 25 CP, 29 RV; xem discovered và module thực sự chạy, không cộng kết quả lịch sử. Các test skip phải ghi rõ lý do.', '',
+      'Suite cá nhân khai báo 28 PD, 25 CP, 30 RV; xem discovered và module thực sự chạy, không cộng kết quả lịch sử. Các test skip phải ghi rõ lý do.', '',
       '| Module | Test | Trạng thái | Thời gian (s) |', '|---|---|---|---:|',
       ...this.records.map(r => `| ${r.module} | ${esc(r.title)} | ${r.status} | ${(r.durationMs / 1000).toFixed(2)} |`), '',
       '## Các lỗi quan sát được', '',

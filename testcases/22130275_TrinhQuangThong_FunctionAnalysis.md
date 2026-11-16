@@ -81,11 +81,11 @@ Phạm vi: ba chức năng PD/CP/RV của CellphoneS. Tổng hợp từ workbook
 - RV_003 phải ghi tần suất thực: một lượt lỗi trong hai lượt đối chứng hoàn tất, một lượt khác dừng; không ghi Always.
 - Không lưu mật khẩu/cookie/storageState; không tự vượt đăng nhập, CAPTCHA hoặc HTTP403.
 
-**Độ phủ:** 29 ID PRODUCT_REVIEW_* trong workbook; 14 case công khai, 12 case form có điều kiện và 3 validation còn giới hạn bằng chứng/đặc tả. Đã đối chiếu log ASM9 cho ASCII14 và U+0020×15; chỉ ghi kết quả cho đúng input/ngày có log. Giới hạn tối đa vẫn chưa xác minh; không suy từ1000 ký tự ở ô nhập sang server.
+**Độ phủ:** 30 ID PRODUCT_REVIEW_* trong workbook; 15 case công khai, 12 case form có điều kiện và 3 validation còn giới hạn bằng chứng/đặc tả. Nhánh khách mới `PRODUCT_REVIEW_AUTH_Open_01` kiểm tra bấm Viết đánh giá hiện yêu cầu Smember, form review vẫn ẩn và đóng được popup; hai lượt16/11 Passed. Chỉ kết luận chặn luồng UI, chưa kiểm tra phân quyền API/backend. Đã đối chiếu log ASM9 cho ASCII14 và U+0020×15; giới hạn tối đa vẫn chưa xác minh, không suy từ1000 ký tự ở ô nhập sang server.
 
 ## Traceability và điểm cần hoàn thiện
 
 - Test Scenarios/TestDesign, steps, input đang lồng trong Procedure và Expected nằm trong workbook chính; không tạo một bản test case Markdown trùng lặp.
-- Workbook chính đã có cột riêng Related Function, Preconditions, Test Data / Input, Actual Result, Evidence và Automation. Rà soát ngày16/11/2026: đủ82 ID duy nhất, TestDesign liên kết đủ82 ID, không trống các trường bắt buộc đã kiểm tra; các đường dẫn minh chứng của từng case đều tồn tại trong repo. Đây là kiểm tra hồ sơ, không phải chạy test mới.
+- Workbook chính có cột riêng Related Function, Preconditions, Test Data / Input, Actual Result, Evidence và Automation. Sau bổ sung nhánh khách16/11:83 ID (PD28/CP25/RV30), TestDesign có tiêu chí tương ứng. Case khách có hai lượt Playwright thật; các case khác giữ nguồn/ngày riêng ở Actual/Evidence, không suy83 case thuộc cùng một run.
 - Function Analysis này là bản cá nhân chuẩn bị; cần cập nhật trực tiếp vào tài liệu online chung theo đề final khi nhóm mở giai đoạn đó.
 - Ngày16/11 đã có lượt Playwright runner14 account liên tục đạt14 Passed trên chính tab đã đăng nhập; không chuyển/copy dữ liệu xác thực sang tab mới. Hai thao tác giỏ được hoàn tác bằng giảm đúng một đơn vị và đối chiếu toàn snapshot số lượng/checkbox. Không gửi review hoặc đặt hàng/thanh toán; số Passed của workbook vẫn phân biệt từng nguồn/ngày, không coi82 case là cùng một lượt.

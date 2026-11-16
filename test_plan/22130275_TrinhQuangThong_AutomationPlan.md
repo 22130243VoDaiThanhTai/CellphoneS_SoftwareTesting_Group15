@@ -2,13 +2,13 @@
 
 ## Mục tiêu, phạm vi và công cụ
 
-Tự động hóa các case phù hợp của ba chức năng PD28/CP25/RV29 trên website CellphoneS online. Dùng Playwright Test JavaScript; Chrome có giao diện, vi-VN, 1280×800 mặc định, một worker, retries=0. Không phải kế hoạch chạy đầy đủ mọi thành viên.
+Tự động hóa các case phù hợp của ba chức năng PD28/CP25/RV30 trên website CellphoneS online. Dùng Playwright Test JavaScript; Chrome có giao diện, vi-VN, 1280×800 mặc định, một worker, retries=0. Không phải kế hoạch chạy đầy đủ mọi thành viên.
 
 Nguồn chính: `test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js`. URL/tên/màu tại `test-data/22130275_TrinhQuangThong/products.json`. Dữ liệu case đặc thù vẫn ở cạnh assertion trong spec để truy vết. Không ghi cứng giá, ưu đãi hoặc tổng ảnh.
 
 ## Chọn case và điều kiện
 
-Yes = có implementation đã chuẩn bị; không có nghĩa đã Passed. Có điều kiện = có implementation nhưng cần người dùng đăng nhập thủ công/bật cờ. No = chủ động skip và giữ lý do. 82 khai báo = 64 case công khai + 14 có điều kiện + 4 chủ động skip. Cột cuối bảng là Note workbook trước chuẩn hóa, được giữ để thấy nguồn sai lệch; lựa chọn hiện tại đã đồng bộ vào cột Automation và phần đầu Note. Lý do cũ được gắn nhãn lịch sử.
+Yes = có implementation đã chuẩn bị; không có nghĩa đã Passed. Có điều kiện = có implementation nhưng cần người dùng đăng nhập thủ công/bật cờ. No = chủ động skip và giữ lý do. 83 khai báo = 65 case công khai + 14 có điều kiện + 4 chủ động skip. Cột cuối bảng là Note workbook trước chuẩn hóa, được giữ để thấy nguồn sai lệch; lựa chọn hiện tại đã đồng bộ vào cột Automation và phần đầu Note. Lý do cũ được gắn nhãn lịch sử.
 
 | ID | Automation hiện tại | Điều kiện / lý do | Note workbook lịch sử |
 |---|---|---|---|
@@ -65,6 +65,7 @@ Yes = có implementation đã chuẩn bị; không có nghĩa đã Passed. Có �
 | PRODUCT_COMPARE_PAGE_Open_02 | Yes | Assertion UI/URL/text; giữ tiền đề dữ liệu trong case | Yes |
 | PRODUCT_COMPARE_PAGE_View_01 | Yes | Assertion UI/URL/text; giữ tiền đề dữ liệu trong case | Yes |
 | PRODUCT_COMPARE_PAGE_Responsive_01 | Yes | Assertion UI/URL/text; giữ tiền đề dữ liệu trong case | No |
+| PRODUCT_REVIEW_AUTH_Open_01 | Yes | Context khách sạch; kiểm tra yêu cầu Smember, form hidden, href và đóng popup; không đăng nhập/gửi | Case mới16/11/2026 |
 | PRODUCT_REVIEW_SUMMARY_View_01 | Yes | Assertion UI/URL/text; giữ tiền đề dữ liệu trong case | Yes |
 | PRODUCT_REVIEW_SUMMARY_View_02 | Yes | Assertion UI/URL/text; giữ tiền đề dữ liệu trong case | Yes |
 | PRODUCT_REVIEW_SUMMARY_View_03 | Yes | Assertion UI/URL/text; giữ tiền đề dữ liệu trong case | Yes |
@@ -117,7 +118,7 @@ Yes = có implementation đã chuẩn bị; không có nghĩa đã Passed. Có �
 - [x] Có test case, spec, dữ liệu và helper cho ba chức năng.
 - [x] Có report runner lịch sử và bằng chứng manual/account riêng.
 - [x] Chuẩn hóa một nguồn cá nhân; lưu bản theo tuần ngoài repo.
-- [x] Bổ sung Actual Result/Evidence, tiền đề, input và Automation cho82 ID; đối chiếu kết quả có nguồn theo từng run, giữ lịch sử riêng.
+- [x] Bổ sung Actual Result/Evidence, tiền đề, input và Automation cho83 ID; đối chiếu kết quả có nguồn theo từng run, giữ lịch sử riêng.
 - [x] Rà log ASM9: ASCII14 và U+0020×15 có đối chứng đúng input; giới hạn tối đa vẫn chưa xác minh. Không tự gửi lại.
 - [x] Chạy baseline công khai sau tổ chức:68 khai báo,54 Passed,10 Failed/timeout,4 Skipped; có report/ảnh/log. Account là lượt riêng cần người dùng đăng nhập.
 - [x] Giữ baseline, các lỗi chuẩn bị phiên, lượt ngắt và rerun trong Test Execution Report; không tự kết luận flaky đã xử lý.
@@ -126,12 +127,14 @@ Yes = có implementation đã chuẩn bị; không có nghĩa đã Passed. Có �
 
 ## Đối chiếu Final ngày16/11/2026
 
-Workbook đủ82 ID duy nhất; TestDesign liên kết đủ82 ID; các trường bắt buộc và đường dẫn Evidence đã kiểm tra không bị trống/mất. Đã chạy lại11 ID từng Failed theo nhóm nhỏ: kết quả cuối10 Passed/1 Failed, có các lượt sửa Next/rerun riêng; không cộng thành một run. Trạng thái mới nhất từng dòng80 Passed/1 Failed/1 Untested, gồm các case khác giữ nguồn/ngày lịch sử. TestExecutionReport.md phân biệt baseline14/11, lịch sử lỗi và các lượt16/11.
+Workbook và TestDesign hiện có83 ID sau khi bổ sung AUTH_Open_01; các trường bắt buộc và đường dẫn Evidence đã đối chiếu. Đã chạy lại11 ID từng Failed theo nhóm nhỏ: kết quả cuối10 Passed/1 Failed, có các lượt sửa Next/rerun riêng; không cộng thành một run. AUTH_Open_01 Passed ở2 lượt khách sạch; demo PD_001 REPRODUCED và không đổi acceptance Failed. Trạng thái mới nhất từng dòng81 Passed/1 Failed/1 Untested, gồm các case khác giữ nguồn/ngày lịch sử. TestExecutionReport.md phân biệt baseline14/11, lịch sử lỗi và các lượt16/11.
 
 - [x] Đồng bộ bảng defect cá nhân sang7 cột mẫu cô và liên kết Testcase ID liên quan cho10 defect; không suy mọi Procedure gốc đã chứa đầy đủ bước khảo sát lỗi.
 - [x] Bổ sung cách tính tỷ lệ/thời gian, phân biệt failed với timeout và lỗi chuẩn bị phiên trong báo cáo.
 - [x] Reporter có metrics và đã sinh báo cáo cho các lượt16/11; không sửa JSON/HTML lịch sử thành kết quả mới.
 - [x] Chạy lại11 ID lỗi, sửa Next theo DOM thật, giữ lỗi Escape là Failed; lưu baseline và từng run ID.
+- [x] Chạy demo `npm run demo:defect`: REPRODUCED, có3 ảnh và JSON; đã đóng video sau ghi nhận. Không coi demo là acceptance Passed.
+- [x] Bổ sung AUTH_Open_01 cho khách chưa đăng nhập:2/2 lượt Passed; không kết luận về phân quyền API/backend.
 - [x] Hoàn tất14 account trong run final-20261116093853-22357:14 Passed,55,25s. Nhận đúng target ID tab gốc, không xuất cookie/profile; giỏ được khôi phục, không gửi review/đặt hàng/thanh toán.
 - [ ] Xác minh đặc tả độ dài tối đa RV; hiện giữ Untested thay vì suy giới hạn từ1000 ký tự.
 - [ ] Nhóm tạo tài liệu online chung và cấp quyền; người dùng xác nhận ngày16/11 hiện chỉ có form mẫu, chưa có bộ tài liệu online chung. Link form mẫu không được dùng như link bàn giao.
@@ -140,7 +143,7 @@ Workbook đủ82 ID duy nhất; TestDesign liên kết đủ82 ID; các trườn
 
 ```mermaid
 flowchart LR
- A[Phân tích 3 chức năng] --> B[TestDesign và 82 test case]
+ A[Phân tích 3 chức năng] --> B[TestDesign và 83 test case]
  B --> C[Chọn case và tiền đề]
  C --> D[Chạy PD CP RV hoặc account]
  D --> E[HTML JSON ảnh log theo run]

@@ -2,6 +2,13 @@
 
 Cập nhật ngày **16/11/2026**; có baseline ngày14/11 và kiểm tra lại các case Failed ngày16/11, ba chức năng cá nhân PD/CP/RV trên CellphoneS online. Không phải lượt chạy toàn nhóm. Không cộng các lượt hoặc kết quả thủ công thành một run.
 
+## Bổ sung nhánh khách và chạy demo defect ngày16/11
+
+- **Case mới `PRODUCT_REVIEW_AUTH_Open_01`**: hai lượt khách sạch, chưa đăng nhập, đều Passed. Bấm Viết đánh giá hiện popup Smember với “Vui lòng đăng nhập tài khoản Smember để đánh giá.”; form review vẫn hidden, các href Đăng ký/Đăng nhập là `https://smember.com.vn/`; bấm X đóng popup. Không đăng nhập, không gửi form và không suy kiểm soát API/backend từ luồng UI này.
+- Lượt1 `final-20261116103939-27368`:1 Passed, khoảng10,1s; [HTML](runs/verified-final-20261116103939-27368/report/index.html). Lượt2 `final-20261116104143-28128`:1 Passed, khoảng10,3s; [HTML](runs/verified-final-20261116104143-28128/report/index.html). Ảnh popup chụp trước khi đóng X, mỗi lượt có JSON/ảnh riêng; không cộng thành2 test case khác nhau.
+- **Demo PD_001**: chạy lệnh `npm run demo:defect`, exit code0; quan sát gốc ghi `videoBefore=false`, `videoAfterEscape=true`, `reproduced=true` và đã đóng video bằng X. Có3 ảnh trước mở ảnh/ảnh lớn/sau Escape và [báo cáo demo](runs/verified-demo-gallery-1794800333488/report/index.html). Demo báo **REPRODUCED**, không phải acceptance Passed; `PRODUCT_DETAIL_GALLERY_Open_01` vẫn Failed. Không gửi form hoặc thao tác giỏ trong demo.
+- Workbook tăng từ82 lên**83 case: PD28/CP25/RV30**. Kết quả mới nhất từng ID **81 Passed/1 Failed/1 Untested**; các case không chạy lại giữ nguồn/ngày lịch sử. Chưa có một lượt runner toàn bộ83 case và chưa có full-group suite.
+
 ## Kiểm tra lại 11 case Failed ngày16/11/2026
 
 Đã chạy đủ11 ID từng Failed, theo nhóm nhỏ, không mở URL payload hoặc gửi đánh giá. Kết quả mới nhất của từng ID: **10 Passed, 1 Failed**; không phải một lượt suite82 case. Các bước sửa/rerun của Next có run ID riêng và được giữ nguyên bằng chứng, không xóa hai lượt Failed trước sửa.
@@ -36,7 +43,7 @@ Cập nhật ngày **16/11/2026**; có baseline ngày14/11 và kiểm tra lại 
 - Đóng quảng cáo/cookie trước khi mở form; không giữ handler bấm lớp nằm dưới modal. Chờ nhãn tài khoản tải xong trước thao tác Viết đánh giá. Mỗi case về lại URL và tự chuẩn bị dữ liệu; chỉ dùng chung tiền đề phiên đăng nhập.
 - 12 case form chỉ kiểm tra hiển thị, sao, nhập/xóa nội dung và thuộc tính tùy chọn ảnh. Không bấm GỬI ĐÁNH GIÁ, không upload tệp, không suy validation server từ thao tác nhập. Đã kiểm tra ô nội dung rỗng sau lượt cuối.
 - Hai case giỏ đã đạt các assertion gốc về thông báo/counter hoặc URL, tab Mua ngay và đúng biến thể. Nút `.action .minus button.remove-item` được kiểm tra trên DOM thật là giảm1, không phải xóa cả dòng. Sau mỗi test đối chiếu lại toàn snapshot số lượng/checkbox. Kiểm tra cuối độc lập: vẫn3 dòng sản phẩm ban đầu, tổng4 đơn vị, Tím trở lại2, không còn Đen thêm thử và các checkbox giữ trạng thái ban đầu. Không đặt hàng/checkout/thanh toán.
-- Workbook14 dòng account nay có nguồn runner16/11 thật thay cho bằng chứng helper06/11 làm kết quả mới nhất. Lịch sử vẫn ở Note/report, Result toàn workbook **80 Passed/1 Failed/1 Untested** gồm các case khác không chạy lại; không gọi đây là một run82 case.
+- Workbook14 dòng account có nguồn runner16/11 thật thay cho bằng chứng helper06/11 làm kết quả mới nhất. Lịch sử vẫn ở Note/report; sau bổ sung case khách, Result toàn workbook **81 Passed/1 Failed/1 Untested trên83 case** gồm các case khác không chạy lại; không gọi đây là một run83 case.
 
 #### Các lượt chuẩn bị trước khi sửa (giữ nguyên kết quả gốc)
 
@@ -81,7 +88,7 @@ Nguồn duy nhất của bảng này: `runs/verified-final-20261114094331-17023/
 - Đã thực thi và có kết quả Passed/Failed:64; Passed54/64 = **84,38%**, Failed/timeout10/64 = **15,63%** (làm tròn độc lập).
 - Nếu lấy toàn bộ68 khai báo: Passed **79,41%**, Failed/timeout **14,71%**, Skipped **5,88%**. Không dùng hai mẫu số này thay thế cho nhau.
 - Thời gian toàn baseline: **1.803,17 giây**, khoảng **30 phút03 giây**, lấy từ `durationMs`; không cộng thời gian từng test/rerun để gọi là thời gian baseline.
-- Không phải full suite82 case:14 case account được nhận diện/chạy chuẩn bị ở các lượt riêng, chưa có lượt runner final hoàn tất.
+- Baseline14/11 không phải full suite82 case tại thời điểm đó: không gồm14 account. Account đã có lượt14 Passed riêng ngày16/11; không cộng lượt này vào baseline. Suite hiện có83 case sau khi thêm nhánh khách.
 
 ## Kết quả cuối từng dòng workbook
 
@@ -91,8 +98,8 @@ Workbook là sổ theo dõi kết quả mới nhất có bằng chứng của m�
 |---|---:|---:|---:|---:|
 | Trang chi tiết SP | 27 | 1 | 0 | 28 |
 | So sánh SP | 25 | 0 | 0 | 25 |
-| Đánh giá SP | 28 | 0 | 1 | 29 |
-| Tổng | 80 | 1 | 1 | 82 |
+| Đánh giá SP | 29 | 0 | 1 | 30 |
+| Tổng | 81 | 1 | 1 | 83 |
 
 - Gallery Open: Expected cũ cho phép video ngoài ý muốn sau Escape không còn được dùng làm acceptance. TestDesign/workbook và script đã yêu cầu đóng ảnh mà không tự mở video. Run `final-20261114103832-44851` ngày14/11 Failed: sau Escape nút X hộp video còn visible đến hết assertion8s; đã chụp ảnh trước khi bấm X cleanup. Baseline Passed của assertion cũ không ghi đè trạng thái này.
 - RV ASCII14 `QA TEST 123456` và U+0020×15 có đối chứng QA thật ngày 08/11/2026 trong log ASM9; chỉ kết luận đúng các input đã kiểm tra. Suite không tự gửi lại review.
@@ -141,4 +148,4 @@ Không đặt hàng/thanh toán/giao hàng. Giỏ chỉ chạy khi người dùn
 
 Ngày14/11, người dùng xác nhận Chrome cá nhân đã đăng nhập Smember. Công cụ nhận diện được tab CellphoneS nhưng các API điều khiển tab báo `Cannot read properties of undefined (reading 'timeoutMs')`; chưa thao tác được trên phiên đó. Không xuất cookie/profile hoặc ghi runner Passed cho14 case account. Workbook giữ kết quả helper ngày06/11 có bằng chứng, phân biệt rõ với lần chạy hôm nay. Các lần chuẩn bị phiên thất bại/Interrupted không chứng minh nghiệp vụ giỏ hay form Failed. Hôm nay chưa thêm giỏ, chưa bấm mua, chưa gửi review.
 
-Sau các lượt16/11,14 account đã hoàn tất trên tab gốc;11 ID từng Failed có10 Passed và1 Escape còn Failed. Phần còn lại là theo dõi defect Escape, xác minh đặc tả giới hạn nội dung RV và cập nhật tài liệu online chung theo giai đoạn nhóm. Chưa có full-group suite hoặc kết quả toàn nhóm trong báo cáo này.
+Sau các lượt16/11,14 account đã hoàn tất trên tab gốc;11 ID từng Failed có10 Passed và1 Escape còn Failed; case khách mới Passed ở2 lượt và demo Escape đã REPRODUCED. Phần còn lại là theo dõi defect Escape, xác minh đặc tả giới hạn nội dung RV và cập nhật tài liệu online chung theo giai đoạn nhóm. Chưa có full-group suite hoặc kết quả toàn nhóm trong báo cáo này.
