@@ -23,7 +23,31 @@ Cập nhật ngày **16/11/2026**; có baseline ngày14/11 và kiểm tra lại 
 
 ### Lượt có đăng nhập
 
-Run `final-20261116084857-15160` nhận diện14 case. Người dùng đã báo đăng nhập và runner đã nhận cờ điều phối; tại thời điểm cập nhật phần này chưa có kết quả case trả về. Chưa ghi Passed/Failed nghiệp vụ hoặc thay kết quả lịch sử của14 case. Chờ xác minh form mở đúng trong context runner; không xuất cookie/mật khẩu và không mở thêm phiên đăng nhập thay thế.
+**Đã hoàn tất:** run `final-20261116093853-22357` chạy đủ14 case liên tục trên cùng tab gốc đã đăng nhập, **14 Passed/0 Failed/0 Skipped**, thời gian **55,25s**. Không cộng hai lượt riêng trước đó để tạo số14 của lượt này. [HTML](runs/verified-final-20261116093853-22357/report/index.html), [JSON](runs/verified-final-20261116093853-22357/report/execution-summary.json).
+
+| Run ID | Phạm vi | Passed | Failed | Giây | Bằng chứng |
+|---|---|---:|---:|---:|---|
+| final-20261116093106-20607 | 12 case form, phiên có hiệu lực ở tab gốc nhưng helper mở tab mới | 0 | 12 | 164,77 | [HTML](runs/verified-final-20261116093106-20607/report/index.html) |
+| final-20261116093447-21633 | 12 case form sau sửa dùng chính target ID tab gốc | 12 | 0 | 40,11 | [HTML](runs/verified-final-20261116093447-21633/report/index.html) |
+| final-20261116093707-21976 | Thêm giỏ và Mua ngay, có hoàn tác | 2 | 0 | 23,71 | [HTML](runs/verified-final-20261116093707-21976/report/index.html) |
+| final-20261116093853-22357 | 14 case account liên tục với source cuối | 14 | 0 | 55,25 | [HTML](runs/verified-final-20261116093853-22357/report/index.html) |
+
+- Lỗi12 case ở lượt đầu là lỗi chuẩn bị tab: tab gốc có form mở, còn các tab mới hiện Đăng nhập/Smember. Không kết luận cơ chế lưu xác thực từ biểu hiện này, không đọc/copy cookie, token hay sessionStorage. Fixture đã nhận đúng context và tái sử dụng chính target ID tab gốc; không đóng tab trước khi hoàn thành.
+- Đóng quảng cáo/cookie trước khi mở form; không giữ handler bấm lớp nằm dưới modal. Chờ nhãn tài khoản tải xong trước thao tác Viết đánh giá. Mỗi case về lại URL và tự chuẩn bị dữ liệu; chỉ dùng chung tiền đề phiên đăng nhập.
+- 12 case form chỉ kiểm tra hiển thị, sao, nhập/xóa nội dung và thuộc tính tùy chọn ảnh. Không bấm GỬI ĐÁNH GIÁ, không upload tệp, không suy validation server từ thao tác nhập. Đã kiểm tra ô nội dung rỗng sau lượt cuối.
+- Hai case giỏ đã đạt các assertion gốc về thông báo/counter hoặc URL, tab Mua ngay và đúng biến thể. Nút `.action .minus button.remove-item` được kiểm tra trên DOM thật là giảm1, không phải xóa cả dòng. Sau mỗi test đối chiếu lại toàn snapshot số lượng/checkbox. Kiểm tra cuối độc lập: vẫn3 dòng sản phẩm ban đầu, tổng4 đơn vị, Tím trở lại2, không còn Đen thêm thử và các checkbox giữ trạng thái ban đầu. Không đặt hàng/checkout/thanh toán.
+- Workbook14 dòng account nay có nguồn runner16/11 thật thay cho bằng chứng helper06/11 làm kết quả mới nhất. Lịch sử vẫn ở Note/report, Result toàn workbook **80 Passed/1 Failed/1 Untested** gồm các case khác không chạy lại; không gọi đây là một run82 case.
+
+#### Các lượt chuẩn bị trước khi sửa (giữ nguyên kết quả gốc)
+
+Run `final-20261116084857-15160` nhận diện14 case, kết thúc với1 Failed ở fixture và13 chưa chạy. Người dùng đã đăng nhập đúng: snapshot cuối của chính runner có header tên tài khoản; form review vẫn hidden trong600s sau cookie handler. Đây là lỗi chuẩn bị phiên, chưa tới nghiệp vụ giỏ/form; không dùng kết quả setup này để đổi14 case workbook sang Failed.
+
+Run `final-20261116091132-17712` thử tách2 case giỏ theo phiên khách, kết thúc2 Failed ở bước nhận diện giỏ trống trước khi thêm/bấm mua. UI hiện hiển thị cả câu “Giỏ hàng của bạn đang trống. Hãy chọn thêm sản phẩm để mua sắm nhé”, khác literal cũ. Khảo sát tiếp qua UI ở context khách riêng xác nhận bấm Thêm vào giỏ mở Smember, giỏ vẫn0; chưa có sản phẩm cần hoàn tác trong hai lượt runner này.
+
+- [Báo cáo lỗi fixture14 case](runs/verified-final-20261116084857-15160/report/index.html).
+- [Báo cáo2 case khách dừng ở tiền đề](runs/verified-final-20261116091132-17712/report/index.html).
+- Các sửa lỗi chuẩn bị sau đó đã được kiểm chứng bằng lượt14 Passed ở đầu mục này. Các lượt lỗi setup vẫn giữ nguyên JSON/HTML; không đổi chúng thành Passed hồi tố.
+- Hai case giỏ vẫn cần ALLOW_CART=1 và phiên phù hợp; dùng UI giỏ mới để hoàn tác đúng dữ liệu thử trước khi kết luận đạt. Không đặt hàng/thanh toán.
 
 ## Kết quả runner thực tế ngày 14/11/2026
 
@@ -74,7 +98,7 @@ Workbook là sổ theo dõi kết quả mới nhất có bằng chứng của m�
 - RV ASCII14 `QA TEST 123456` và U+0020×15 có đối chứng QA thật ngày 08/11/2026 trong log ASM9; chỉ kết luận đúng các input đã kiểm tra. Suite không tự gửi lại review.
 - RV CONTENT_Limit_01 vẫn Untested: đã nhập 1000 ký tự nhưng chưa xác minh giới hạn tối đa/quy tắc server; không suy 1000 là giá trị biên hợp lệ. Payload URL PD chủ động skip do lịch sử403, không truy cập lại.
 
-## Phân tích lỗi và mức độ chắc chắn
+## Phân tích lỗi ngày14/11 và mức độ chắc chắn
 
 - CP Add_04/Limit_01 baseline: cookie handler chạy lúc modal đang mở nhưng chưa hiện, sau đó popup không còn. Đã bổ sung theo dõi bước mở table/tray và khôi phục tìm kiếm qua UI. Rerun vẫn chưa thành công (kết quả tìm Pro rỗng/timeout); chưa kết luận sửa xong hay là defect CellphoneS.
 - RV Summary_View_05: vùng Xem giá tại còn Đang tải quá30s, thất bại ở bước chuẩn bị dữ liệu; chưa kiểm chứng assertion điểm trải nghiệm trong lượt lỗi này.
@@ -117,4 +141,4 @@ Không đặt hàng/thanh toán/giao hàng. Giỏ chỉ chạy khi người dùn
 
 Ngày14/11, người dùng xác nhận Chrome cá nhân đã đăng nhập Smember. Công cụ nhận diện được tab CellphoneS nhưng các API điều khiển tab báo `Cannot read properties of undefined (reading 'timeoutMs')`; chưa thao tác được trên phiên đó. Không xuất cookie/profile hoặc ghi runner Passed cho14 case account. Workbook giữ kết quả helper ngày06/11 có bằng chứng, phân biệt rõ với lần chạy hôm nay. Các lần chuẩn bị phiên thất bại/Interrupted không chứng minh nghiệp vụ giỏ hay form Failed. Hôm nay chưa thêm giỏ, chưa bấm mua, chưa gửi review.
 
-Cần phân tích các lỗi còn mở, kiểm tra account khi kết nối đúng phiên được khôi phục, xác minh quy tắc giới hạn nội dung, rồi cập nhật tài liệu online chung theo giai đoạn nhóm. Chưa có full-group suite hoặc kết quả toàn nhóm trong báo cáo này.
+Sau các lượt16/11,14 account đã hoàn tất trên tab gốc;11 ID từng Failed có10 Passed và1 Escape còn Failed. Phần còn lại là theo dõi defect Escape, xác minh đặc tả giới hạn nội dung RV và cập nhật tài liệu online chung theo giai đoạn nhóm. Chưa có full-group suite hoặc kết quả toàn nhóm trong báo cáo này.

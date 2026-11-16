@@ -54,6 +54,18 @@ Nhóm có tài khoản chạy có điều kiện, người dùng tự đăng nh�
 ALLOW_REVIEW_SESSION=1 ALLOW_CART=1 npm run test:account
 ```
 
+Để giữ đúng cửa sổ đăng nhập trong khi xử lý/rerun, dùng hai terminal tại thư mục script cá nhân:
+
+```bash
+# Terminal1: cửa sổ kiểm thử riêng, giữ mở; không phải profile Chrome cá nhân.
+npm run test:session
+# Tự đăng nhập trong cửa sổ đó, mở trang iPhone17 và mở Viết đánh giá (không gửi).
+# Terminal2: chỉ nối browser kiểm thử riêng trên loopback.
+GROUP15_REVIEW_CDP=http://127.0.0.1:9337/ GROUP15_REVIEW_TARGET_ID=ID_TAB_DO_SESSION_HOST_IN_RA ALLOW_REVIEW_SESSION=1 ALLOW_CART=1 npm run test:account
+```
+
+Thay `ID_TAB_DO_SESSION_HOST_IN_RA` bằng target ID không chứa dữ liệu xác thực do Terminal1 in ra; có thể sao chép nguyên lệnh Terminal1 hiển thị. Fixture nhận đúng context và tái sử dụng chính tab gốc, không tạo tab thay thế cho phiên này. Không nối Chrome cá nhân, không xuất cookie/storageState; kết thúc test không đóng cửa sổ do Terminal1 quản lý. Sau khi kiểm tra cleanup giỏ, Ctrl+C Terminal1 để đóng browser. Cách nối tab đã được kiểm chứng bằng run14 account Passed ngày16/11.
+
 Không lưu mật khẩu/cookie/storageState. Không đặt hàng/thanh toán. Giỏ chỉ bật theo biến môi trường, dừng ở giỏ và dọn đúng sản phẩm đã thêm. URL payload và ba validation RV vẫn skip có lý do. Dừng khi HTTP403/CAPTCHA; không thử vượt chặn. Không coi nhập được textarea là server chấp nhận review.
 
 ### Báo cáo và minh chứng
@@ -80,4 +92,4 @@ Lệnh demo dùng assertion xác nhận biểu hiện lỗi đã báo cáo, khô
 - Root package/config và file thành viên khác giữ nguyên. `npm test` ở thư mục root hiện không phải lệnh chạy toàn nhóm. Chưa tạo entry point full-group khi chưa thống nhất và tích hợp đủ source nhóm.
 - Đã chạy baseline source sau tổ chức, ghi lỗi và giới hạn thật; xem báo cáo để biết các lượt account/rerun. Còn quy tắc tối đa nội dung đánh giá chưa xác minh, các lỗi thực thi cần phân tích, tài liệu online chung và full-group cần nhóm phối hợp. Chưa cập nhật đủ tám nhóm link trong `Group15.txt`, chưa commit/push/PR cho lần tổ chức này.
 
-Ngày16/11/2026 đã kiểm tra lại11 ID từng Failed theo nhóm nhỏ: kết quả mới nhất10 Passed/1 Failed. Next512GB đã sửa kỳ vọng/selector theo DOM Video → Tính năng nổi bật; Escape còn tái hiện lỗi tự mở video và giữ Failed. Workbook đủ82 ID duy nhất, TestDesign phủ đủ82 ID, đường dẫn Evidence đã kiểm tra không thiếu; trạng thái cuối từng dòng80 Passed/1 Failed/1 Untested, gồm cả kết quả lịch sử các case không chạy lại. Case giới hạn nội dung RV còn thiếu đặc tả nên giữ Untested. Reporter có metrics và đã sinh báo cáo mới; JSON/HTML lịch sử giữ nguyên. Run account14 case đang chờ hoàn tất tiền đề form, chưa có kết quả nghiệp vụ mới tại thời điểm ghi. Nhóm hiện chỉ có form mẫu, chưa có bộ tài liệu online chung; không coi link mẫu là tài liệu Final đã hoàn thành.
+Ngày16/11/2026 đã kiểm tra lại11 ID từng Failed theo nhóm nhỏ: kết quả mới nhất10 Passed/1 Failed. Next512GB đã sửa kỳ vọng/selector theo DOM Video → Tính năng nổi bật; Escape còn tái hiện lỗi tự mở video và giữ Failed. Run `final-20261116093853-22357` chạy14 account liên tục:14 Passed trong55,25s, không gửi review/đặt hàng/thanh toán và đã khôi phục giỏ. Các lượt lỗi chuẩn bị/tab mới vẫn giữ nguyên, xem TestExecutionReport.md. Workbook đủ82 ID duy nhất, TestDesign phủ đủ82 ID; trạng thái cuối từng dòng80 Passed/1 Failed/1 Untested gồm cả lịch sử các case không chạy lại. Case giới hạn nội dung RV còn thiếu đặc tả nên giữ Untested. Nhóm hiện chỉ có form mẫu, chưa có bộ tài liệu online chung; không coi link mẫu là tài liệu Final đã hoàn thành.

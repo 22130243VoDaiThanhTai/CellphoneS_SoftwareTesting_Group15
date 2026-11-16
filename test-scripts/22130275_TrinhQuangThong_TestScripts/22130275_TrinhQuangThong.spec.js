@@ -293,6 +293,7 @@ test.describe('Trang chi tiết sản phẩm', () => {
   for (const action of ['Add','Buy']) (allowCart ? test : test.skip)(`PRODUCT_DETAIL_ACTION_${action}_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử`, async ({accountPage}) => {
     test.setTimeout(180000); // Đủ budget cho nhiều điều hướng và cleanup; assertion không đổi.
     const {runCartCheck}=require('./support/cart-check.cjs');
+    // UI16/11 mở Smember khi khách bấm thêm; dùng phiên kiểm thử đã đăng nhập.
     await runCartCheck(accountPage,action,async(page,stage)=>{
       const file=test.info().outputPath(`cart-${stage}.png`);
       await page.screenshot({path:file});

@@ -4,10 +4,52 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 
 const {markBlocked,assertAvailable}=require('./site-guard.cjs');
+const sessionPages=new WeakMap();
+
+async function originalReviewPage(context){
+  const saved=sessionPages.get(context);
+  if(saved&&!saved.isClosed())return saved;
+  const target=process.env.GROUP15_REVIEW_TARGET_ID;
+  if(!target)return null;
+  for(const page of context.pages()){
+    const cdp=await context.newCDPSession(page);
+    try{const {targetInfo}=await cdp.send('Target.getTargetInfo');if(targetInfo.targetId===target){sessionPages.set(context,page);return page;}}
+    finally{await cdp.detach();}
+  }
+  return null;
+}
 
 const test = base.test.extend({
   evidenceTarget: async ({page}, use) => { await use({page}); },
-  accountContext: [async ({browser}, use) => {
+  accountContext: [async ({playwright}, use) => {
+    const endpoint=process.env.GROUP15_REVIEW_CDP;
+    if(endpoint){
+      if(!/^[A-Fa-f0-9]{32}$/.test(process.env.GROUP15_REVIEW_TARGET_ID||''))
+        throw new Error('Cần GROUP15_REVIEW_TARGET_ID của đúng tab kiểm thử do session-host in ra');
+      // Chỉ nối cửa sổ kiểm thử riêng đang được operator giữ mở.
+      // Không nhận endpoint máy khác, không đọc/xuất cookie hoặc profile cá nhân.
+      const url=new URL(endpoint);
+      if(url.protocol!=='http:'||url.hostname!=='127.0.0.1'||url.username||url.password||url.search||url.pathname!=='/')
+        throw new Error('GROUP15_REVIEW_CDP phải là http://127.0.0.1:<port>/ của browser kiểm thử riêng');
+      const remote=await playwright.chromium.connectOverCDP(endpoint);
+      const ready=[];
+      for(const context of remote.contexts()){
+        if(process.env.GROUP15_REVIEW_TARGET_ID){
+          if(await originalReviewPage(context))ready.push(context);
+          continue;
+        }
+        for(const page of context.pages()){
+          if(new URL(page.url()).hostname==='cellphones.com.vn'&&await page.locator('form.modal-review-content').isVisible()){
+            ready.push(context);break;
+          }
+        }
+      }
+      base.expect(ready.length,'Phải nhận đúng context/tab kiểm thử đã được operator xác nhận').toBe(1);
+      await use(ready[0]);
+      // Browser/context do operator quản lý: không đóng khi test/fixture kết thúc.
+      return;
+    }
+    const browser=await playwright.chromium.launch({channel:process.env.PW_CHANNEL||'chrome',headless:false,slowMo:500});
     const context = await browser.newContext({baseURL:'https://cellphones.com.vn', viewport:{width:1280,height:800}, locale:'vi-VN'});
     const setup = await context.newPage();
     setup.setDefaultTimeout(15000);
@@ -26,20 +68,23 @@ const test = base.test.extend({
         await base.expect.poll(()=>fs.existsSync(readyFile),{timeout:600000,intervals:[1000]}).toBe(true);
         const response=await setup.goto('/iphone-17-256gb.html',{waitUntil:'domcontentloaded'});
         await assertAvailable(setup,response);
-        await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async b=>{await b.click();});
-        await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'),async b=>{await b.click();});
+        // Đóng popup trước khi mở modal; handler click popup nằm dưới modal gây vòng chờ.
+        await base.expect(setup.locator('button.button__change-province')).not.toContainText(/Đang tải/,{timeout:30000});
+        const notice=setup.locator('#subscriberEmail button.cancel-button-top');
+        if(await notice.isVisible())await notice.click();
+        const cookie=setup.getByRole('button',{name:'Từ chối',exact:true});
+        if(await cookie.isVisible())await cookie.click();
         await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click({timeout:60000});
       }
       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:600000});
-      await setup.close();
+      sessionPages.set(context,setup);
       await use(context);
-    } finally { await context.close(); }
+    } finally { await context.close(); await browser.close(); }
   }, {scope:'worker',timeout:1320000}],
   accountPage: async ({accountContext,evidenceTarget},use) => {
-    const page = await accountContext.newPage();
+    const original=await originalReviewPage(accountContext);
+    const page = original || await accountContext.newPage();
     evidenceTarget.page=page;
-    await page.addLocatorHandler(page.locator('#subscriberEmail button.cancel-button-top'),async button=>{await button.click();});
-    await page.addLocatorHandler(page.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
     try { await use(page); }
     finally {
       // Dọn dữ liệu chưa gửi bằng UI, không bấm Submit và không chọn tệp.
@@ -48,7 +93,8 @@ const test = base.test.extend({
         if (await field.isVisible()) await field.fill('');
       }
       // afterEach đã chụp evidenceTarget trước teardown fixture.
-      await page.close();
+      // Phiên chỉ có hiệu lực trên tab gốc: không mở tab thay thế hoặc sao chép dữ liệu xác thực.
+      if(!original)await page.close();
     }
   },
   group15Guard: [async ({ page, context }, use, testInfo) => {

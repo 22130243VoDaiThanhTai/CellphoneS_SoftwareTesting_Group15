@@ -1,0 +1,57 @@
+{
+  "runId": "final-20261116091132-17712",
+  "startedAt": "2026-11-16T02:11:33.358Z",
+  "finishedAt": "2026-11-16T02:11:55.695Z",
+  "status": "failed",
+  "durationMs": 22544.022999999997,
+  "discovered": 2,
+  "counts": {
+    "passed": 0,
+    "failed": 2,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 2,
+    "notRun": 0,
+    "passedPercent": 0,
+    "failedPercent": 100
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 9846,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-45cc8b8799e2e17537355186c90eb5b1aa17c9d3.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 9770,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-116cc-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-116cc-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-3b03e1738d8daa3be4a167c9693806543ab403cf.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

@@ -51,11 +51,18 @@ cases.PRODUCT_REVIEW_CONTENT_Security_01=async(form,page)=>{
 };
 async function runReviewCheck(page,id){
   if(!Object.hasOwn(cases,id))throw new Error(`Unknown review case: ${id}`);
-  await page.addLocatorHandler(page.locator('#subscriberEmail button.cancel-button-top'),async button=>{await button.click();});
-  await page.addLocatorHandler(page.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
   const response=await page.goto('https://cellphones.com.vn/iphone-17-256gb.html',{waitUntil:'domcontentloaded'});
   await assertAvailable(page,response);
   await expect(page.locator('button.button__change-province')).not.toContainText(/Đang tải/,{timeout:30000});
+  const accountLabel=page.getByRole('banner').locator('button.smember .navbar__item-text');
+  await expect(accountLabel,'Chờ UI tài khoản trên tab gốc').toBeVisible();
+  await expect(accountLabel).toHaveText(/\S+/);
+  await expect(accountLabel,'Không mở form trước khi trạng thái tài khoản tải xong').not.toHaveText('Đăng nhập');
+  // Không để locator handler bấm popup ở dưới form đã mở.
+  const notice=page.locator('#subscriberEmail button.cancel-button-top');
+  if(await notice.isVisible())await notice.click();
+  const cookie=page.getByRole('button',{name:'Từ chối',exact:true});
+  if(await cookie.isVisible())await cookie.click();
   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
   await cases[id](form,page);

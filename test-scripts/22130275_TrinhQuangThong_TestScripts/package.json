@@ -11,6 +11,7 @@
     "test:rv": "node run-suite.cjs --project=rv",
     "test:list": "playwright test --list",
     "test:account": "node run-suite.cjs --project=account --max-failures=1",
+    "test:session": "node support/session-host.cjs",
     "demo:defect": "node defects/reproduce-gallery.cjs"
   },
   "devDependencies": {

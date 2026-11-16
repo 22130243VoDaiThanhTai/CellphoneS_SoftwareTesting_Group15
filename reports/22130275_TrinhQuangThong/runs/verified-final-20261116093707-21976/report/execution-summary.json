@@ -1,0 +1,53 @@
+{
+  "runId": "final-20261116093707-21976",
+  "startedAt": "2026-11-16T02:37:08.473Z",
+  "finishedAt": "2026-11-16T02:37:32.167Z",
+  "status": "passed",
+  "durationMs": 23707.014,
+  "discovered": 2,
+  "counts": {
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 2,
+    "notRun": 0,
+    "passedPercent": 100,
+    "failedPercent": 0
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 11862,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093707-21976/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/cart-added-71ebfe93ecdcb21fadcd49c44296e12508193ea6.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093707-21976/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-c2a9ddb2a65facc99e7c13f5ec5f7c5ce2fce4e0.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10574,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093707-21976/artifacts/22130275_TrinhQuangThong-T-116cc-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/cart-destination-579ced50966728bbd045ad452484df85a0e74115.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093707-21976/artifacts/22130275_TrinhQuangThong-T-116cc-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-0f875b0f8105460a6ae24b2486920dfe75da347c.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

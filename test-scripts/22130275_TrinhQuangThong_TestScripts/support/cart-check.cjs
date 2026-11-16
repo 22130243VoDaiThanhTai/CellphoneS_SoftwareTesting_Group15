@@ -7,7 +7,7 @@ async function cartSnapshot(page){
   const response=await page.goto('https://cellphones.com.vn/cart/',{waitUntil:'domcontentloaded'});
   await assertAvailable(page,response);
   await expect(page.getByText('Giỏ hàng của bạn',{exact:true})).toBeVisible();
-  await expect.poll(async()=>await rows(page).count() || await page.getByText('Giỏ hàng của bạn đang trống.',{exact:true}).isVisible()).toBeTruthy();
+  await expect.poll(async()=>await rows(page).count() || await page.getByText(/^Giỏ hàng của bạn đang trống\.(?:\s*Hãy chọn thêm sản phẩm để mua sắm nhé)?$/).isVisible()).toBeTruthy();
   return rows(page).evaluateAll(xs=>xs.map(e=>({href:e.querySelector('.product-name a').getAttribute('href'),qty:Number(e.querySelector('.action > span:nth-child(2)').textContent.trim()),selected:e.querySelector('input[type=checkbox]').checked})));
 }
 const ordered=items=>[...items].sort((a,b)=>a.href.localeCompare(b.href));
@@ -20,7 +20,8 @@ async function restoreCart(page,before,id){
   expect([originalQty,originalQty+1], 'Không xóa ngoài đúng một đơn vị kiểm thử').toContain(nowQty);
   if(nowQty===originalQty+1){
     const row=targetRow(page,id);
-    await row.locator('button.remove-item').click();
+    // DOM16/11: remove-item nằm trong .action .minus là nút giảm1, không phải xóa cả dòng.
+    await row.locator('.action .minus button.remove-item').click();
     if(originalQty===0)await expect(row).toHaveCount(0);
     else await expect(row.locator('.action > span').nth(1)).toHaveText(String(originalQty));
   }
@@ -39,10 +40,6 @@ async function runCartCheck(page,action,onEvidence=async()=>{}){
   await page.addLocatorHandler(page.getByRole('button',{name:'Từ chối',exact:true}),async b=>{await b.click();});
   const id=action==='Add'?'112601':'112595';
   const before=await cartSnapshot(page);
-  // Chỉ tạo rồi xóa dòng thử mới. Không dùng nút xóa dòng để hoàn tác
-  // số lượng của sản phẩm cá nhân đã có sẵn trong tài khoản.
-  expect(before.some(x=>new URL(x.href).searchParams.get('product_id')===id),
-    'Tiền đề an toàn: biến thể thử chưa có trong giỏ; chưa thêm/bấm mua nếu đã có sẵn').toBe(false);
   const response=await page.goto(`https://cellphones.com.vn/iphone-17-256gb.html?product_id=${id}`,{waitUntil:'domcontentloaded'});
   await assertAvailable(page,response);
   await expect(page.locator('button.button__change-province')).not.toContainText(/Đang tải/,{timeout:30000});
@@ -72,7 +69,14 @@ async function runCartCheck(page,action,onEvidence=async()=>{}){
       await expect(targetRow(page,id)).toContainText('iPhone 17 256GB | Chính hãng-Đen');
       await onEvidence(page,'destination');
     }
-  }finally{await restoreCart(page,before,id);}
+  }finally{
+    try{await restoreCart(page,before,id);}
+    finally{
+      // Tab gốc được dùng tiếp cho review; không để handler bấm quảng cáo dưới form.
+      await page.removeLocatorHandler(page.locator('#subscriberEmail button.cancel-button-top'));
+      await page.removeLocatorHandler(page.getByRole('button',{name:'Từ chối',exact:true}));
+    }
+  }
   return {action,buttonLabel,cleanup:'Đã khôi phục giỏ trước kiểm thử; không đặt hàng/checkout/thanh toán'};
 }
 module.exports={runCartCheck};

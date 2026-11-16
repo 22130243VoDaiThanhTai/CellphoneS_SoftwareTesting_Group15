@@ -121,7 +121,7 @@ Yes = có implementation đã chuẩn bị; không có nghĩa đã Passed. Có �
 - [x] Rà log ASM9: ASCII14 và U+0020×15 có đối chứng đúng input; giới hạn tối đa vẫn chưa xác minh. Không tự gửi lại.
 - [x] Chạy baseline công khai sau tổ chức:68 khai báo,54 Passed,10 Failed/timeout,4 Skipped; có report/ảnh/log. Account là lượt riêng cần người dùng đăng nhập.
 - [x] Giữ baseline, các lỗi chuẩn bị phiên, lượt ngắt và rerun trong Test Execution Report; không tự kết luận flaky đã xử lý.
-- [ ] Hoàn thành account trong đúng cửa sổ runner và phân tích các lỗi còn mở; xem kết quả cập nhật trong TestExecutionReport.md.
+- [x] Kiểm tra lại lỗi công khai và hoàn tất14 account trên đúng tab đăng nhập; run cuối16/11 đạt14 Passed, Escape vẫn Failed. Xem TestExecutionReport.md.
 - [ ] Cập nhật bảng online chung, cấp quyền minh chứng, tích hợp và chạy full-group.
 
 ## Đối chiếu Final ngày16/11/2026
@@ -132,7 +132,7 @@ Workbook đủ82 ID duy nhất; TestDesign liên kết đủ82 ID; các trườn
 - [x] Bổ sung cách tính tỷ lệ/thời gian, phân biệt failed với timeout và lỗi chuẩn bị phiên trong báo cáo.
 - [x] Reporter có metrics và đã sinh báo cáo cho các lượt16/11; không sửa JSON/HTML lịch sử thành kết quả mới.
 - [x] Chạy lại11 ID lỗi, sửa Next theo DOM thật, giữ lỗi Escape là Failed; lưu baseline và từng run ID.
-- [ ] Hoàn tất lượt account trong đúng phiên runner, không xuất cookie/profile.
+- [x] Hoàn tất14 account trong run final-20261116093853-22357:14 Passed,55,25s. Nhận đúng target ID tab gốc, không xuất cookie/profile; giỏ được khôi phục, không gửi review/đặt hàng/thanh toán.
 - [ ] Xác minh đặc tả độ dài tối đa RV; hiện giữ Untested thay vì suy giới hạn từ1000 ký tự.
 - [ ] Nhóm tạo tài liệu online chung và cấp quyền; người dùng xác nhận ngày16/11 hiện chỉ có form mẫu, chưa có bộ tài liệu online chung. Link form mẫu không được dùng như link bàn giao.
 - [ ] Sau khi tài liệu chung có sẵn, trực tiếp cập nhật phần cá nhân, thống nhất tên `Group15_Defects` và quyền giảng viên.

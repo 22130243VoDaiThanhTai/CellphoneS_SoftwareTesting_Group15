@@ -1,0 +1,9 @@
+
+Running 2 tests using 1 worker
+
+(node:22206) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (11.9s)
+  ✓  2 [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (10.6s)
+
+  2 passed (23.7s)
