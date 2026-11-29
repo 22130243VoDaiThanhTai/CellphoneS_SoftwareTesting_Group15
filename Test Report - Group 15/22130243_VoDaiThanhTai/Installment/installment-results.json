@@ -1,0 +1,254 @@
+{
+  "project": "CellphoneS Installment",
+  "site": "https://cellphones.com.vn/iphone-18-pro-max.html",
+  "runAt": "2026-11-29T14:23:55.969Z",
+  "durationMs": 934967,
+  "total": 30,
+  "passed": 30,
+  "failed": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "id": "PAYMENT_INSTALLMENT_View_01",
+      "name": "Kiểm tra hiển thị nút Trả góp trên PDP",
+      "status": "PASS",
+      "durationMs": 9033,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_View_01_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Open_02",
+      "name": "Kiểm tra mở popup Công ty tài chính",
+      "status": "PASS",
+      "durationMs": 12137,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Open_02_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_03",
+      "name": "Kiểm tra tính toán với mức trả trước 30%",
+      "status": "PASS",
+      "durationMs": 12953,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_03_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_04",
+      "name": "Kiểm tra tính toán với mức trả trước 50%",
+      "status": "PASS",
+      "durationMs": 14062,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_04_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_05",
+      "name": "Kiểm tra chọn kỳ hạn vay 6 tháng",
+      "status": "PASS",
+      "durationMs": 17474,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_05_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_06",
+      "name": "Kiểm tra chọn kỳ hạn vay 9 tháng",
+      "status": "PASS",
+      "durationMs": 16054,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_06_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_07",
+      "name": "Kiểm tra chọn kỳ hạn vay 12 tháng",
+      "status": "PASS",
+      "durationMs": 15947,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_07_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Switch_08",
+      "name": "Kiểm tra chuyển đổi Công ty tài chính",
+      "status": "PASS",
+      "durationMs": 16318,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Switch_08_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Open_09",
+      "name": "Kiểm tra hiển thị trang Điền thông tin Đăng ký Trả góp",
+      "status": "PASS",
+      "durationMs": 70735,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Open_09_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Val_10",
+      "name": "Bắt lỗi Form khi để trống vị trí Nhận hàng",
+      "status": "PASS",
+      "durationMs": 43011,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Val_10_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Val_11",
+      "name": "Bắt lỗi khi nhập Email sai định dạng trên form Checkout",
+      "status": "PASS",
+      "durationMs": 42544,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Val_11_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Val_12",
+      "name": "Bắt lỗi khi bỏ trống Email nhận hóa đơn VAT",
+      "status": "PASS",
+      "durationMs": 43641,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Val_12_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Open_13",
+      "name": "Kiểm tra mở popup Trả góp qua thẻ tín dụng",
+      "status": "PASS",
+      "durationMs": 14742,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Open_13_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Sel_14",
+      "name": "Kiểm tra chọn Ngân hàng Vietcombank",
+      "status": "PASS",
+      "durationMs": 15388,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Sel_14_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Sel_15",
+      "name": "Kiểm tra chọn Loại thẻ VISA",
+      "status": "PASS",
+      "durationMs": 16793,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Sel_15_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_16",
+      "name": "Kiểm tra tính phí thẻ kỳ hạn 3 tháng",
+      "status": "PASS",
+      "durationMs": 17878,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_16_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_17",
+      "name": "Kiểm tra tính phí thẻ kỳ hạn 6 tháng",
+      "status": "PASS",
+      "durationMs": 17611,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_17_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Switch_18",
+      "name": "Kiểm tra đổi Ngân hàng (BIDV)",
+      "status": "PASS",
+      "durationMs": 20178,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Switch_18_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Open_19",
+      "name": "Kiểm tra chuyển hướng sang Form Checkout trả góp qua thẻ",
+      "status": "PASS",
+      "durationMs": 23945,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Open_19_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Val_20",
+      "name": "Bắt lỗi Form Checkout khi chưa chọn vị trí nhận hàng (thẻ)",
+      "status": "PASS",
+      "durationMs": 53059,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Val_20_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Action_21",
+      "name": "Kiểm tra tính năng đóng Popup trả góp",
+      "status": "PASS",
+      "durationMs": 12317,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Action_21_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Val_22",
+      "name": "Kiểm tra đổi vị trí nhận hàng (Tỉnh/Thành)",
+      "status": "PASS",
+      "durationMs": 50315,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Val_22_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Val_23",
+      "name": "Bắt lỗi khi chưa chọn Cửa hàng nhận",
+      "status": "PASS",
+      "durationMs": 43664,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Val_23_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Val_24",
+      "name": "Kiểm tra nhập trường Ghi chú (Thông tin bổ sung)",
+      "status": "PASS",
+      "durationMs": 46583,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Val_24_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_25",
+      "name": "Kiểm tra tính toán ở mức trả trước Tối thiểu (0%)",
+      "status": "PASS",
+      "durationMs": 13582,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_25_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_26",
+      "name": "Kiểm tra tính toán ở mức trả trước Tối đa (70% hoặc 80%)",
+      "status": "PASS",
+      "durationMs": 13299,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_26_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_View_27",
+      "name": "Kiểm tra liên kết Điều khoản sử dụng tại trang Checkout",
+      "status": "PASS",
+      "durationMs": 45639,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_View_27_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Sync_28",
+      "name": "Kiểm tra đồng bộ giá khi đổi phiên bản (256GB → 512GB)",
+      "status": "PASS",
+      "durationMs": 29283,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Sync_28_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Calc_29",
+      "name": "Kiểm tra phí thẻ kỳ hạn 12 tháng",
+      "status": "PASS",
+      "durationMs": 18351,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Calc_29_pass.png"
+    },
+    {
+      "id": "PAYMENT_INSTALLMENT_Val_30",
+      "name": "Kiểm tra nút Thay đổi gói trả góp từ Checkout",
+      "status": "PASS",
+      "durationMs": 52695,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Installment/Screenshots/PAYMENT_INSTALLMENT_Val_30_pass.png"
+    }
+  ],
+  "passRate": 100,
+  "executionRate": 100
+}
