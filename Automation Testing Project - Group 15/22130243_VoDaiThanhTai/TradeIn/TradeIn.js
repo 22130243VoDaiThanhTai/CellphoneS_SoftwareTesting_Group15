@@ -426,7 +426,7 @@ async function chooseResult(page, productPattern, required = true) {
         if (!info || !info.text || info.text.length > 220 || info.tag === 'p') continue;
         // Prefer product-title-like nodes, but retain a direct-text fallback.
         const score = (/(line-clamp|font-bold|cursor-pointer)/i.test(info.cls) ? 0 : 10)
-          + Math.min(info.text.length, 200) / 100;
+            + Math.min(info.text.length, 200) / 100;
         candidates.push({ locator: candidate, text: info.text.replace(/\s+/g, ' ').slice(0, 180), score });
       }
       candidates.sort((a, b) => a.score - b.score);
@@ -437,7 +437,7 @@ async function chooseResult(page, productPattern, required = true) {
         // will still be clicked as a fallback; click events bubble to its card.
         let target = candidate;
         const clickableAncestor = candidate.locator(
-          'xpath=ancestor-or-self::*[self::button or @role="button" or @role="option" or contains(concat(" ", normalize-space(@class), " "), " cursor-pointer ")][1]'
+            'xpath=ancestor-or-self::*[self::button or @role="button" or @role="option" or contains(concat(" ", normalize-space(@class), " "), " cursor-pointer ")][1]'
         );
         if (await clickableAncestor.count().catch(() => 0)) {
           const first = clickableAncestor.first();
@@ -563,21 +563,33 @@ async function waitForConditionArea(page) {
 
 async function proceedToUpTradeStep(page) {
   // Sau khi chọn tình trạng ở Bước 2 ("Xác định tình trạng máy"), bấm "Thu cũ và lên đời" để sang Bước 3 ("Chọn máy lên đời")
+  // Dùng DOM click (evaluate) để tránh bị khung chat góc phải dưới che lên nút.
+  const waitForStep3Input = async () => {
+    for (let i = 0; i < 20; i++) {
+      const dlg = await getTopVisibleDialog(page);
+      if (dlg) {
+        const inp = dlg.locator('input[placeholder*="lên đời" i]:visible').first();
+        if (await inp.count().catch(() => 0) && await inp.isVisible().catch(() => false)) return true;
+      }
+      await delay(500);
+    }
+    return false;
+  };
   const topDialog = await getTopVisibleDialog(page);
   if (topDialog) {
     const upTradeBtn = topDialog.getByRole('button', { name: /thu cũ và lên đời/i }).first();
     if (await upTradeBtn.isVisible({ timeout: 3000 }).catch(() => false)) {
       await upTradeBtn.scrollIntoViewIfNeeded().catch(() => {});
-      await upTradeBtn.click({ force: true, timeout: ACTION_TIMEOUT });
-      await delay(1000);
+      await upTradeBtn.evaluate(el => el.click());
+      await waitForStep3Input();
       return true;
     }
   }
   const fallbackBtn = await findClickable(page, /^thu cũ và lên đời$/i);
   if (fallbackBtn) {
     await fallbackBtn.scrollIntoViewIfNeeded().catch(() => {});
-    await fallbackBtn.click({ force: true, timeout: ACTION_TIMEOUT });
-    await delay(1000);
+    await fallbackBtn.evaluate(el => el.click());
+    await waitForStep3Input();
     return true;
   }
   return false;
@@ -606,7 +618,7 @@ async function clickContinueToSummary(page) {
   const continueButton = await findClickable(page, /tiếp tục|xác nhận thông tin|xem lại thông tin|sang bước xác nhận|xác nhận đổi máy|thu cũ và lên đời/i);
   if (!continueButton) {
     const visibleButtons = await page.locator('button:visible, [role="button"]:visible').evaluateAll(els =>
-      els.map(el => (el.innerText || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 15)
+        els.map(el => (el.innerText || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 15)
     ).catch(() => []);
     throw new SkipCase(`Không nhận diện được nút chuyển bước xác nhận. Các nút đang hiển thị: ${visibleButtons.join(' | ') || 'không lấy được nhãn nút'}.`);
   }
@@ -622,7 +634,7 @@ async function clickContinueToSummary(page) {
   }
   const stillVisible = await continueButton.isVisible().catch(() => false);
   const headings = await page.locator('h1, h2, h3, h4, [role="heading"]:visible').evaluateAll(els =>
-    els.map(el => (el.innerText || '').replace(/\s+/g, ' ').trim()).filter(Boolean)
+      els.map(el => (el.innerText || '').replace(/\s+/g, ' ').trim()).filter(Boolean)
   ).catch(() => []);
   const hasSummaryHeading = headings.some(text => /xác nhận thông tin|thông tin xác nhận|kiểm tra thông tin|chi tiết trade.?in|xác nhận thu cũ/i.test(text));
   const transitioned = beforeUrl !== afterUrl || dialogVisible || !stillVisible || hasSummaryHeading;
@@ -670,11 +682,11 @@ function csvEscape(value) {
 
 function htmlEscape(value) {
   return String(value ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
 }
 
 function compactReason(value, maxLength = 88) {
@@ -710,12 +722,12 @@ function writeExecutionReports(summary) {
   const statusLabel = { PASS: 'PASS', FAILED: 'FAIL', SKIPPED: 'SKIP' };
   const tableRows = summary.results.map((item, index) => {
     const screenshotLink = item.screenshot
-      ? `<a href="./${encodeURIComponent(path.basename(item.screenshot))}">Xem ảnh</a>`
-      : '—';
+        ? `<a href="./${encodeURIComponent(path.basename(item.screenshot))}">Xem ảnh</a>`
+        : '—';
     const reason = item.reason ? htmlEscape(compactReason(item.reason, 110)) : '—';
     const details = item.reason && item.reason.length > 110
-      ? `<details><summary>Xem chi tiết lỗi</summary><pre>${htmlEscape(item.reason)}</pre></details>`
-      : '';
+        ? `<details><summary>Xem chi tiết lỗi</summary><pre>${htmlEscape(item.reason)}</pre></details>`
+        : '';
     return `<tr class="${item.status.toLowerCase()}">
       <td>${index + 1}</td>
       <td class="mono">${htmlEscape(item.id)}</td>
@@ -975,7 +987,7 @@ async function main() {
       await searchNewDevice(page, 'iPhone 16');
       await waitForText(page, /iPhone 16/i, 10000);
       const input = (await findInput(page, /Tìm sản phẩm muốn lên đời/i))
-        || (await findInput(page, /Tìm sản phẩm muốn lên đời|nhập tên|tên sản phẩm/i));
+          || (await findInput(page, /Tìm sản phẩm muốn lên đời|nhập tên|tên sản phẩm/i));
       if (!input || (await input.inputValue()).trim() !== 'iPhone 16') throw new Error('Từ khóa sản phẩm lên đời không chính xác.');
     }],
 
@@ -984,7 +996,8 @@ async function main() {
       await chooseCondition(page, 'first');
       await proceedToUpTradeStep(page);
       await searchNewDevice(page, 'Phone Model ABC 9999');
-      const input = await findInput(page, /Tìm sản phẩm muốn lên đời|tìm sản phẩm|nhập tên|tên sản phẩm/i);
+      const input = (await findInput(page, /Tìm sản phẩm muốn lên đời/i))
+          || (await findInput(page, /Tìm sản phẩm muốn lên đời|nhập tên|tên sản phẩm/i));
       if (!input || (await input.inputValue()).trim() !== 'Phone Model ABC 9999') throw new Error('Không nhập được từ khóa sản phẩm mới.');
       const topDialog = await getTopVisibleDialog(page);
       const scope = topDialog || page;
@@ -1074,7 +1087,7 @@ async function main() {
         });
       });
       const editOld = await findClickable(page, /1\.\s*chọn máy thu cũ|quay lại bước 1|chỉnh sửa.*(máy cũ|thiết bị cũ)|thay đổi.*(máy cũ|thiết bị cũ)/i)
-        || await findClickable(page, /chọn sản phẩm khác|quay lại/i);
+          || await findClickable(page, /chọn sản phẩm khác|quay lại/i);
       if (!editOld) throw new SkipCase('Bước xác nhận không có nút sửa thiết bị cũ; cần ghi nhận theo giao diện thực tế.');
       await editOld.scrollIntoViewIfNeeded().catch(() => {});
       await editOld.click({ force: true, timeout: ACTION_TIMEOUT });
@@ -1082,8 +1095,8 @@ async function main() {
       // Kiểm tra trong topDialog xem đã về Bước 1 (có ô "Tìm sản phẩm muốn thu cũ") chưa
       const dlg = await getTopVisibleDialog(page);
       const hasOldInputInDialog = dlg
-        ? await dlg.locator('input[placeholder*="thu cũ" i]:visible').count().catch(() => 0)
-        : 0;
+          ? await dlg.locator('input[placeholder*="thu cũ" i]:visible').count().catch(() => 0)
+          : 0;
       if (!hasOldInputInDialog) {
         const back1 = await findClickable(page, /1\.\s*chọn máy thu cũ|quay lại bước 1|chọn sản phẩm khác/i);
         if (back1) {
@@ -1111,16 +1124,15 @@ async function main() {
       });
 
       const editOld = await findClickable(page, /2\.\s*xác định tình trạng|quay lại bước 2|chỉnh sửa.*tình trạng|thay đổi.*tình trạng/i)
-        || await findClickable(page, /chỉnh sửa.*(máy cũ|thiết bị cũ)|thay đổi.*(máy cũ|thiết bị cũ)|quay lại/i);
+          || await findClickable(page, /chỉnh sửa.*(máy cũ|thiết bị cũ)|thay đổi.*(máy cũ|thiết bị cũ)|quay lại/i);
       if (!editOld) throw new SkipCase('Không có thao tác quay lại phần tình trạng thiết bị ở bước xác nhận.');
       await editOld.scrollIntoViewIfNeeded().catch(() => {});
-      await editOld.click({ force: true, timeout: ACTION_TIMEOUT });
+      await editOld.evaluate(el => el.click());
 
-      // Chờ condition list xuất hiện sau khi wizard quay lại bước 2 (có thể mất vài giây)
+      // Chờ condition list xuất hiện sau khi wizard quay lại bước 2 (tránh click lặp lại khi đang tải)
       let conds = [];
-      for (let attempt = 0; attempt < 8 && conds.length < 2; attempt++) {
-        await delay(1200);
-        // Xóa lại overlay nếu wizard render lại overlay mới
+      for (let attempt = 0; attempt < 10 && conds.length < 2; attempt++) {
+        await delay(1000);
         await page.evaluate(() => {
           document.querySelectorAll('[data-slot="dialog-overlay"]').forEach(el => {
             el.style.pointerEvents = 'none';
@@ -1128,12 +1140,11 @@ async function main() {
           });
         });
         conds = await getConditionOptions(page);
-        if (conds.length < 2) {
-          // Thử click tab/nút bước 2 ("2. Xác định tình trạng máy") nếu wizard vẫn ở bước khác
+        if (conds.length < 2 && (attempt === 2 || attempt === 5)) {
           const back2 = await findClickable(page, /2\.\s*xác định tình trạng|quay lại bước 2|xác định tình trạng máy/i);
           if (back2) {
             await back2.scrollIntoViewIfNeeded().catch(() => {});
-            await back2.click({ force: true, timeout: ACTION_TIMEOUT });
+            await back2.evaluate(el => el.click());
           }
         }
       }
@@ -1160,7 +1171,7 @@ async function main() {
       });
 
       const editNew = await findClickable(page, /3\.\s*chọn máy lên đời|quay lại bước 3|chỉnh sửa.*(sản phẩm|máy mới|lên đời)|thay đổi.*(sản phẩm|máy mới|lên đời)/i)
-        || await findClickable(page, /chọn sản phẩm khác|quay lại/i);
+          || await findClickable(page, /chọn sản phẩm khác|quay lại/i);
       if (!editNew) throw new SkipCase('Bước xác nhận không có thao tác chỉnh sửa sản phẩm lên đời.');
       await editNew.scrollIntoViewIfNeeded().catch(() => {});
       await editNew.click({ force: true, noWaitAfter: true, timeout: ACTION_TIMEOUT });
@@ -1374,24 +1385,24 @@ async function main() {
 
       const state = await scope.evaluate(root => {
         const fields = Array.from(root.querySelectorAll('input, textarea, select'))
-          .filter(el => {
-            const style = getComputedStyle(el);
-            return style.display !== 'none' && style.visibility !== 'hidden' && !el.disabled;
-          })
-          .map(el => ({
-            name: el.name || el.id || el.getAttribute('placeholder') || el.tagName.toLowerCase(),
-            required: !!el.required || el.getAttribute('aria-required') === 'true',
-            valid: typeof el.checkValidity === 'function' ? el.checkValidity() : true,
-            value: el.value || ''
-          }));
+            .filter(el => {
+              const style = getComputedStyle(el);
+              return style.display !== 'none' && style.visibility !== 'hidden' && !el.disabled;
+            })
+            .map(el => ({
+              name: el.name || el.id || el.getAttribute('placeholder') || el.tagName.toLowerCase(),
+              required: !!el.required || el.getAttribute('aria-required') === 'true',
+              valid: typeof el.checkValidity === 'function' ? el.checkValidity() : true,
+              value: el.value || ''
+            }));
         const required = fields.filter(x => x.required);
         const invalidRequired = required.filter(x => !x.valid || !String(x.value).trim());
         const form = root.matches('form') ? root : root.querySelector('form');
         const formValid = form ? form.checkValidity() : null;
         // Kiểm tra dấu * trong label (Vue custom required indicator)
         const labels = Array.from(root.querySelectorAll('label, .label, [class*="label"]'))
-          .filter(el => getComputedStyle(el).display !== 'none')
-          .map(el => el.textContent || '');
+            .filter(el => getComputedStyle(el).display !== 'none')
+            .map(el => el.textContent || '');
         const hasAsteriskRequired = labels.some(text => text.includes('*'));
         return { fields, required, invalidRequired, formValid, hasAsteriskRequired };
       });
