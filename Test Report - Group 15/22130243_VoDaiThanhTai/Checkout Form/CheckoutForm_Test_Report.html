@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CellphoneS Checkout Form & VAT – Test Execution Report</title>
+<style>
+  :root { color-scheme:light; --ink:#172033; --muted:#657087; --line:#e5e9f0; --bg:#f5f7fb; }
+  *{box-sizing:border-box;}
+  body{margin:0;padding:32px;background:var(--bg);color:var(--ink);font:14px/1.5 Arial,sans-serif;}
+  .wrap{max-width:1500px;margin:0 auto;}
+  h1{margin:0 0 6px;font-size:26px;}
+  .sub{margin:0 0 24px;color:var(--muted);}
+  .cards{display:grid;grid-template-columns:repeat(5,minmax(130px,1fr));gap:12px;margin-bottom:22px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;}
+  .card .label{color:var(--muted);font-size:12px;}
+  .card .value{margin-top:4px;font-size:25px;font-weight:700;}
+  .pass-text{color:#16834a;} .fail-text{color:#c33131;} .skip-text{color:#a66a00;}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .panel-head{padding:16px 18px;border-bottom:1px solid var(--line);font-weight:700;}
+  .table-wrap{overflow-x:auto;}
+  table{width:100%;border-collapse:collapse;min-width:980px;}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
+  th{background:#fafbfe;color:#566176;font-size:12px;white-space:nowrap;position:sticky;top:0;}
+  tr:last-child td{border-bottom:0;}
+  tbody tr:hover{background:#fafcff;}
+  td.num{white-space:nowrap;font-variant-numeric:tabular-nums;}
+  td.mono{font-family:Consolas,monospace;font-size:12px;white-space:nowrap;}
+  td.reason{min-width:220px;max-width:420px;overflow-wrap:anywhere;}
+  td.reason details{margin-top:6px;color:#315fb5;font-size:12px;}
+  td.reason summary{cursor:pointer;user-select:none;}
+  td.reason pre{max-width:560px;max-height:240px;overflow:auto;padding:10px;background:#f4f6fa;color:#3f4b5f;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;}
+  .badge{display:inline-block;border-radius:999px;padding:3px 9px;font-size:11px;font-weight:700;}
+  .badge.pass{background:#e7f7ee;color:#16834a;} .badge.failed{background:#fdecec;color:#c33131;}
+  .badge.skipped{background:#fff4db;color:#956000;}
+  a{color:#245ec7;text-decoration:none;} a:hover{text-decoration:underline;}
+  .foot{color:var(--muted);font-size:12px;margin-top:14px;}
+</style>
+</head>
+<body><main class="wrap">
+  <h1>CellphoneS Checkout Form &amp; VAT – Test Execution Report</h1>
+  <p class="sub">Website: <a href="https://cellphones.com.vn/iphone-18-pro-max.html">https://cellphones.com.vn/iphone-18-pro-max.html</a> · Thời điểm chạy: 2026-11-29T14:08:20.202Z · Tổng thời gian: 604.3 giây</p>
+  <section class="cards">
+    <div class="card"><div class="label">Tổng test case</div><div class="value">30</div></div>
+    <div class="card"><div class="label">PASS</div><div class="value pass-text">27</div></div>
+    <div class="card"><div class="label">FAIL</div><div class="value fail-text">0</div></div>
+    <div class="card"><div class="label">SKIP</div><div class="value skip-text">3</div></div>
+    <div class="card"><div class="label">Tỷ lệ PASS (không tính SKIP)</div><div class="value">100.00%</div></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head">Chi tiết kết quả từng test case</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>No.</th><th>Test Case ID</th><th>Test Case</th><th>Status</th><th>Duration</th><th>Reason / Error</th><th>Screenshot</th></tr></thead>
+      <tbody><tr class="pass">
+      <td>1</td><td class="mono">CHECKOUT_PDP_01</td>
+      <td>Thêm sản phẩm từ trang chi tiết bằng nút Mua ngay</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">63.12s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_PDP_01_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>2</td><td class="mono">CHECKOUT_Cart_02</td>
+      <td>Mở Checkout từ giỏ hàng bằng nút Tiến hành đặt hàng</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">28.81s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Cart_02_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>3</td><td class="mono">CHECKOUT_Contact_03</td>
+      <td>Nhập đầy đủ thông tin cơ bản của khách hàng</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">12.02s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Contact_03_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>4</td><td class="mono">CHECKOUT_Validation_04</td>
+      <td>Bỏ trống Họ và tên khi tiếp tục Checkout</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">14.86s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_04_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>5</td><td class="mono">CHECKOUT_Validation_05</td>
+      <td>Nhập Họ và tên chỉ chứa khoảng trắng</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">14.81s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_05_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>6</td><td class="mono">CHECKOUT_Validation_06</td>
+      <td>Bỏ trống Số điện thoại khách hàng</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">15.14s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_06_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>7</td><td class="mono">CHECKOUT_Validation_07</td>
+      <td>Nhập Số điện thoại có chứa ký tự chữ</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">14.86s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_07_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>8</td><td class="mono">CHECKOUT_Validation_08</td>
+      <td>Nhập Số điện thoại hợp lệ và rời focus</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">14.31s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_08_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>9</td><td class="mono">CHECKOUT_Email_09</td>
+      <td>Bỏ trống Email khách hàng</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">14.18s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Email_09_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>10</td><td class="mono">CHECKOUT_Email_10</td>
+      <td>Nhập Email khách hàng sai định dạng</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">13.79s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Email_10_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>11</td><td class="mono">CHECKOUT_Email_11</td>
+      <td>Nhập Email khách hàng hợp lệ</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">15.27s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Email_11_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>12</td><td class="mono">CHECKOUT_Delivery_12</td>
+      <td>Chọn phương thức Giao hàng tận nơi</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">14.80s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Delivery_12_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>13</td><td class="mono">CHECKOUT_Delivery_13</td>
+      <td>Chuyển phương thức nhận hàng sang Nhận tại cửa hàng</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">16.26s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Delivery_13_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="skipped">
+      <td>14</td><td class="mono">CHECKOUT_Store_14</td>
+      <td>Chọn một cửa hàng nhận hàng trong danh sách</td>
+      <td><span class="badge skipped">SKIP</span></td>
+      <td class="num">43.66s</td>
+      <td class="reason"><div>Không tìm thấy danh sách cửa hàng khả dụng để chọn.</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Store_14_skipped.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>15</td><td class="mono">CHECKOUT_Delivery_15</td>
+      <td>Chuyển từ Nhận tại cửa hàng về Giao hàng tận nơi</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">13.96s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Delivery_15_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>16</td><td class="mono">CHECKOUT_Address_16</td>
+      <td>Để trống địa chỉ giao hàng và thử tiếp tục</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">17.80s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Address_16_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>17</td><td class="mono">CHECKOUT_Address_17</td>
+      <td>Nhập địa chỉ giao hàng đầy đủ</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">15.15s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Address_17_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>18</td><td class="mono">CHECKOUT_Address_18</td>
+      <td>Nhập địa chỉ giao hàng có ký tự đặc biệt hợp lệ</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">17.37s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Address_18_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>19</td><td class="mono">CHECKOUT_Note_19</td>
+      <td>Nhập ghi chú giao hàng thông thường</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">12.53s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Note_19_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>20</td><td class="mono">CHECKOUT_Note_20</td>
+      <td>Nhập ghi chú giao hàng dài (&gt;500 ký tự)</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">12.89s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Note_20_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>21</td><td class="mono">CHECKOUT_VAT_21</td>
+      <td>Bật yêu cầu xuất hóa đơn công ty</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">14.85s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_21_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="skipped">
+      <td>22</td><td class="mono">CHECKOUT_VAT_22</td>
+      <td>Nhập Email nhận hóa đơn VAT sai định dạng</td>
+      <td><span class="badge skipped">SKIP</span></td>
+      <td class="num">14.26s</td>
+      <td class="reason"><div>Không phân biệt được ô Email nhận hóa đơn VAT riêng trên form hiện tại.</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_22_skipped.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>23</td><td class="mono">CHECKOUT_VAT_23</td>
+      <td>Bỏ trống Tên công ty khi yêu cầu hóa đơn</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">17.75s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_23_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>24</td><td class="mono">CHECKOUT_VAT_24</td>
+      <td>Bỏ trống Địa chỉ công ty khi yêu cầu hóa đơn</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">16.32s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_24_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>25</td><td class="mono">CHECKOUT_VAT_25</td>
+      <td>Nhập Mã số thuế chứa ký tự chữ</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">15.99s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_25_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>26</td><td class="mono">CHECKOUT_VAT_26</td>
+      <td>Nhập đầy đủ thông tin công ty để xuất hóa đơn</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">13.53s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_26_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>27</td><td class="mono">CHECKOUT_VAT_27</td>
+      <td>Tắt yêu cầu xuất hóa đơn sau khi đã nhập thông tin công ty</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">15.99s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_27_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>28</td><td class="mono">CHECKOUT_VAT_28</td>
+      <td>Bật lại yêu cầu xuất hóa đơn sau khi đã tắt</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">16.68s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_28_pass.png">Xem ảnh</a></td>
+    </tr>
+<tr class="skipped">
+      <td>29</td><td class="mono">CHECKOUT_Captcha_29</td>
+      <td>Thử tiếp tục khi chưa hoàn thành xác minh CAPTCHA</td>
+      <td><span class="badge skipped">SKIP</span></td>
+      <td class="num">16.18s</td>
+      <td class="reason"><div>CAPTCHA không xuất hiện trong phiên Checkout hiện tại (không áp dụng cho phiên này).</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Captcha_29_skipped.png">Xem ảnh</a></td>
+    </tr>
+<tr class="pass">
+      <td>30</td><td class="mono">CHECKOUT_Submit_30</td>
+      <td>Hoàn tất form Checkout hợp lệ và chuyển sang bước chọn thanh toán</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td class="num">43.43s</td>
+      <td class="reason"><div>—</div></td>
+      <td><a href="../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Submit_30_pass.png">Xem ảnh</a></td>
+    </tr></tbody>
+    </table></div>
+  </section>
+  <p class="foot">Tỷ lệ PASS = PASS / (Tổng − SKIP). Video toàn bộ phiên được lưu trong thư mục <code>videos/</code>.</p>
+</main></body></html>
