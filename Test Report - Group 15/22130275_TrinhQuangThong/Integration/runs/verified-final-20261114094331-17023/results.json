@@ -1,0 +1,3482 @@
+{
+  "config": {
+    "argv": [
+      "/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/node_modules/@playwright/test/cli.js",
+      "test",
+      "--project=cp",
+      "--project=rv",
+      "--project=pd"
+    ],
+    "configFile": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/playwright.config.js",
+    "rootDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "cp",
+        "name": "cp",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "rv",
+        "name": "rv",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "pd",
+        "name": "pd",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "account",
+        "name": "account",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "cp",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "snapshotDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": "22130275_TrinhQuangThong.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": false,
+          "launchOptions": {
+            "slowMo": 500
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "cp"
+      },
+      {
+        "grep": {},
+        "grepInvert": {},
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "rv",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "snapshotDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": "22130275_TrinhQuangThong.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": false,
+          "launchOptions": {
+            "slowMo": 500
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "rv"
+      },
+      {
+        "grep": {},
+        "grepInvert": {},
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "pd",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "snapshotDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": "22130275_TrinhQuangThong.spec.js",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": false,
+          "launchOptions": {
+            "slowMo": 500
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "pd"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/results.json"
+        }
+      ],
+      [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/summary-reporter.cjs",
+        {
+          "reportDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/report",
+          "runId": "final-20261114094331-17023"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "22130275_TrinhQuangThong.spec.js",
+      "file": "22130275_TrinhQuangThong.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "So sánh sản phẩm",
+          "file": "22130275_TrinhQuangThong.spec.js",
+          "line": 424,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_COMPARE_PAGE_Open_01 - mở bảng một sản phẩm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 21884,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:43:33.371Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-d82c3-n-01---mở-bảng-một-sản-phẩm-cp/attachments/execution-screenshot-4bb158881bf9c52c36513af536b071fcf9acd043.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-e94369066449004885c2",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 426,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Add_01 - thêm từ PDP",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 35307,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:44:03.941Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "compare-tray-before-cleanup",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-9d673-E-LIST-Add-01---thêm-từ-PDP-cp/attachments/compare-tray-before-cleanup-26499bccba1123ab9aeab18aa6fde49ae470a27a.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-9d673-E-LIST-Add-01---thêm-từ-PDP-cp/attachments/execution-screenshot-ed0690d2b99d2ed2a326dfb0b52cd7e2f613e0e5.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-802e61d417051f85825b",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 428,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Open_01 - mở hộp tìm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19179,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:44:39.268Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-8f331-SEARCH-Open-01---mở-hộp-tìm-cp/attachments/execution-screenshot-4a5622cdade9915b700391e16ab4b10e7c2e134a.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-75d8c32378ae68cd4ae9",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 429,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Search_01 - tìm iPhone 17",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23819,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:44:58.471Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-7f816-H-Search-01---tìm-iPhone-17-cp/attachments/execution-screenshot-ae393c2bbabdd9267c06ece17ab6fda6b7656fe4.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-82c9ace8d9ae08dac32e",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 430,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Add_02 - thêm cùng hãng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 25958,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:45:22.311Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-41ca0-IST-Add-02---thêm-cùng-hãng-cp/attachments/execution-screenshot-66d3f88f51c19b65354e04e9e61cea821736b28c.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-93098321045fac9c862e",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 431,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Add_03 - thêm khác hãng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 30143,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:45:48.288Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-e22c1-IST-Add-03---thêm-khác-hãng-cp/attachments/execution-screenshot-acd562ba34a580d5d801a2421cfc7052b1930d83.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-4865133c5395339e5ed1",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 432,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 34607,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') })\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') })\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') })\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') })\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\n    at search (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:404:23)\n    at add (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:413:3)\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:433:95",
+                        "location": {
+                          "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                          "column": 23,
+                          "line": 404
+                        },
+                        "snippet": "  402 |   await page.getByText('Thêm sản phẩm để so sánh', { exact: true }).first().click();\n  403 |   const modal = searchModal(page);\n> 404 |   await expect(modal).toBeVisible();\n      |                       ^\n  405 |   await expect(modal.getByText('Tìm sản phẩm để so sánh', { exact: true })).toBeVisible();\n  406 |   if (query) await modal.getByPlaceholder('Nhập tên sản phẩm muốn so sánh').fill(query);\n  407 |   return modal;"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "column": 23,
+                            "line": 404
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') })\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') })\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\n\n  402 |   await page.getByText('Thêm sản phẩm để so sánh', { exact: true }).first().click();\n  403 |   const modal = searchModal(page);\n> 404 |   await expect(modal).toBeVisible();\n      |                       ^\n  405 |   await expect(modal.getByText('Tìm sản phẩm để so sánh', { exact: true })).toBeVisible();\n  406 |   if (query) await modal.getByPlaceholder('Nhập tên sản phẩm muốn so sánh').fill(query);\n  407 |   return modal;\n    at search (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:404:23)\n    at add (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:413:3)\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:433:95"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:46:18.457Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/attachments/execution-screenshot-513e5865fa294b1586eeade3c84777257253ac4e.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "column": 23,
+                        "line": 404
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-9b24056e7faa74e581a0",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 433,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 39878,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.popup-select-product.show #select-product-to-compare')\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.popup-select-product.show #select-product-to-compare') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.popup-select-product.show #select-product-to-compare')\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.popup-select-product.show #select-product-to-compare')\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.popup-select-product.show #select-product-to-compare') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.popup-select-product.show #select-product-to-compare')\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\n    at addToTray (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:460:23)\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:434:114",
+                        "location": {
+                          "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                          "column": 23,
+                          "line": 460
+                        },
+                        "snippet": "  458 |   await tray(page).getByText('Chọn sản phẩm so sánh', { exact: true }).first().click();\n  459 |   const popup = page.locator('.popup-select-product.show #select-product-to-compare');\n> 460 |   await expect(popup).toBeVisible();\n      |                       ^\n  461 |   await popup.getByPlaceholder('Tìm sản phẩm muốn so sánh', { exact: true }).fill(name.replace(' | Chính hãng', ''));\n  462 |   const result = popup.locator('.product-item').filter({ has: page.locator('.product-name', { hasText: name }) });\n  463 |   await expect(result).toHaveCount(1);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "column": 23,
+                            "line": 460
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.popup-select-product.show #select-product-to-compare')\nExpected: visible\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.popup-select-product.show #select-product-to-compare') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.popup-select-product.show #select-product-to-compare')\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\n\n  458 |   await tray(page).getByText('Chọn sản phẩm so sánh', { exact: true }).first().click();\n  459 |   const popup = page.locator('.popup-select-product.show #select-product-to-compare');\n> 460 |   await expect(popup).toBeVisible();\n      |                       ^\n  461 |   await popup.getByPlaceholder('Tìm sản phẩm muốn so sánh', { exact: true }).fill(name.replace(' | Chính hãng', ''));\n  462 |   const result = popup.locator('.product-item').filter({ has: page.locator('.product-name', { hasText: name }) });\n  463 |   await expect(result).toHaveCount(1);\n    at addToTray (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:460:23)\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:434:114"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:46:54.888Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/attachments/execution-screenshot-2373f04dfa07a9d10b733bda317d5aff53c48662.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "column": 23,
+                        "line": 460
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-04a7d46af718a357769e",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 434,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Duplicate_01 - thêm lại cùng PDP",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 33625,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:47:37.722Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "compare-tray-before-cleanup",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-9355c-cate-01---thêm-lại-cùng-PDP-cp/attachments/compare-tray-before-cleanup-69f3ae4091722a2b4c530730080115ba381990ee.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-9355c-cate-01---thêm-lại-cùng-PDP-cp/attachments/execution-screenshot-3396948bdccfeb2cf1a8e2843bd2f8ad388ab69a.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-f37e602307b2d62e536a",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 435,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Remove_01 - bỏ cột thứ hai",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29438,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:48:12.112Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-cc7a8--Remove-01---bỏ-cột-thứ-hai-cp/attachments/execution-screenshot-849a55f5fce7fbc6283efe217e566bf6a430c722.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-64cf15ebf3679fd7bc2b",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 436,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Remove_02 - bỏ cột cuối",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22948,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:48:41.579Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-9b6fe-IST-Remove-02---bỏ-cột-cuối-cp/attachments/execution-screenshot-02a6cd25a438d9d8a6d2b5355ff9874766a8ab36.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-691d181e0c1ffc55eba6",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 437,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Replace_01 - thêm lại ô đã bỏ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27272,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:49:04.552Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-b9a95-place-01---thêm-lại-ô-đã-bỏ-cp/attachments/execution-screenshot-c9b71d1007cd7239f2ff21411f8fe6c394ce9e2b.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-ec095faab7a86e15619d",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 438,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SPECS_View_01 - tên hàng cơ bản",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13992,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:49:31.854Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-7b0db-S-View-01---tên-hàng-cơ-bản-cp/attachments/execution-screenshot-6643c6c7933391f06a653f0ab7bfc0a4b62a700d.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b0ed80232339c5b45072",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 439,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SPECS_View_02 - dung lượng 256 GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16814,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:49:45.893Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-e7489-View-02---dung-lượng-256-GB-cp/attachments/execution-screenshot-7d005ce0679b58f669fdfe258bf8d0205d48aaec.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-ce8877c24b6de51f4371",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 440,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SPECS_View_03 - giá trị cùng hàng Chipset",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19338,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:50:02.733Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-0f6ee---giá-trị-cùng-hàng-Chipset-cp/attachments/execution-screenshot-64f91612edd93441becb1c93455463df2b28899f.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-88a443cde881b5524ed9",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 441,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SPECS_Open_01 - mở cấu hình chi tiết",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15174,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:50:22.091Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-c880a-n-01---mở-cấu-hình-chi-tiết-cp/attachments/execution-screenshot-a8e711e822dfb96f3b5f20fbbed23613fe5cd46e.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-d8c9efe91be8e8740625",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 442,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Search_02 - từ khóa không tồn tại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13877,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:50:37.286Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-4c8a5--02---từ-khóa-không-tồn-tại-cp/attachments/execution-screenshot-87899fcea411af8fe5bedfb1b5eadcd68309ac91.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-e893dc13faaf6785b0bd",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 443,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Clear_01 - xóa từ khóa",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19355,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:50:51.184Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-b6798-ARCH-Clear-01---xóa-từ-khóa-cp/attachments/execution-screenshot-544829aadcf9a4b680cad6b3b96f20e3ebfeb2ea.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-44206ed4bc626932ef9c",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 444,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Input_01 - ba dấu cách",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 21032,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:51:10.566Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-67f4e-ARCH-Input-01---ba-dấu-cách-cp/attachments/execution-screenshot-fd3e9830b474a6bdf33d4359d4bce0a827a00f9d.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-e88552fcc54370165812",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 445,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Input_02 - ký tự đặc biệt",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14135,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:51:31.627Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-1f949-H-Input-02---ký-tự-đặc-biệt-cp/attachments/execution-screenshot-2eddc694b69bf91be68c750aaf6566f866766d5e.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-827db102d9d6335dd43c",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 446,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Input_03 - tiếng Việt có dấu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27376,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:51:45.795Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-4e5f1-nput-03---tiếng-Việt-có-dấu-cp/attachments/execution-screenshot-ebf3164b44d4461ea1f68bce540d9e3aabe861f0.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-704c59ee90f14b203337",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 447,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_PAGE_Reload_01 - reload theo URL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16756,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:52:13.194Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-d2629-Reload-01---reload-theo-URL-cp/attachments/execution-screenshot-99472362426be0abbd582f73f54736d677693b28.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-20d1167af5687c457007",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 448,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_PAGE_Open_02 - tab mới từ URL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14445,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:52:29.971Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "compare-direct-tab",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-96fea-GE-Open-02---tab-mới-từ-URL-cp/attachments/compare-direct-tab-6ed648a60083db0bb07944a611cb3788bcf149cd.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-96fea-GE-Open-02---tab-mới-từ-URL-cp/attachments/execution-screenshot-dc72912d69deda16f92472d8548f3c4bb53c6cb8.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-cd13dbc7480484ccb54d",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 449,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_PAGE_View_01 - chỉ kiểm tra href Mua ngay",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18700,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:52:44.433Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-fb3b0--chỉ-kiểm-tra-href-Mua-ngay-cp/attachments/execution-screenshot-aa16f94f44744ba0aef417e3da1df19b22a9ca49.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-56c7c6046581d69120b8",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 450,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_PAGE_Responsive_01 - viewport 390x844",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "scope",
+                      "description": "Kiểm tra geometry/phần tử; vẫn cần xem ảnh để đánh giá khả năng đọc toàn bố cục."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16842,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:53:03.152Z",
+                      "annotations": [
+                        {
+                          "type": "scope",
+                          "description": "Kiểm tra geometry/phần tử; vẫn cần xem ảnh để đánh giá khả năng đọc toàn bố cục."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-S-77ce1-nsive-01---viewport-390x844-cp/attachments/execution-screenshot-f03f5e1aadc7a16959ff08e13b11fb9d8248f10b.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-2706f48939c610a8c468",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 451,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Đánh giá sản phẩm",
+          "file": "22130275_TrinhQuangThong.spec.js",
+          "line": 484,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_01 - tiêu đề khu vực",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 34982,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:53:21.099Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-059da-Y-View-01---tiêu-đề-khu-vực-rv/attachments/execution-screenshot-8263a91417d8dfb8b920d93de75457ea8e59a99d.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-da6bc8722905934c9eeb",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 486,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_02 - điểm trung bình",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 34665,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:53:56.764Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-51fb0-Y-View-02---điểm-trung-bình-rv/attachments/execution-screenshot-ccc92f5d1b53bd18e7397ece33e538e0fdf27245.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-1abab7aad5a61870c485",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 487,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_03 - tổng lượt hiện tại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29202,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:54:31.459Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-10f85-iew-03---tổng-lượt-hiện-tại-rv/attachments/execution-screenshot-0d3fc4ee2ebbe4442f1f1258e9b01aefb7c561d9.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-2d53738a25adb8529c49",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 488,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_04 - phân bố năm sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 36619,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:55:00.682Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-238fc-Y-View-04---phân-bố-năm-sao-rv/attachments/execution-screenshot-f2126a5f699e00e38f015dd69ab4effd05b083f9.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-7c23668ae837bffcb7a9",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 489,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 46105,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('button.button__change-province')\nExpected pattern: not \u001b[32m/Đang tải/\u001b[39m\nReceived string: \u001b[31m\"    Xem giá tại\u001b[39m\n\u001b[31m    \u001b[7mĐang tải\u001b[27m...\u001b[39m\n\u001b[31m   \"\u001b[39m\nTimeout: 30000ms\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" locator('button.button__change-province') with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for locator('button.button__change-province')\u001b[22m\n\u001b[2m    58 × locator resolved to <button class=\"navbar__item button__change-province\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"    Xem giá tại\u001b[22m\n\u001b[2m    Đang tải...\u001b[22m\n\u001b[2m   \"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('button.button__change-province')\nExpected pattern: not \u001b[32m/Đang tải/\u001b[39m\nReceived string: \u001b[31m\"    Xem giá tại\u001b[39m\n\u001b[31m    \u001b[7mĐang tải\u001b[27m...\u001b[39m\n\u001b[31m   \"\u001b[39m\nTimeout: 30000ms\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" locator('button.button__change-province') with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for locator('button.button__change-province')\u001b[22m\n\u001b[2m    58 × locator resolved to <button class=\"navbar__item button__change-province\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"    Xem giá tại\u001b[22m\n\u001b[2m    Đang tải...\u001b[22m\n\u001b[2m   \"\u001b[22m\n\n    at open (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:395:28)\n    at reviews (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:479:30)\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:490:83",
+                        "location": {
+                          "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                          "column": 28,
+                          "line": 395
+                        },
+                        "snippet": "  393 |   const region = page.locator('button.button__change-province');\n  394 |   await expect(region).toBeVisible();\n> 395 |   await expect(region).not.toContainText(/Đang tải/, { timeout: 30000 });\n      |                            ^\n  396 | }\n  397 | const title = page => page.locator('h1.box-compare__title');\n  398 | const columns = page => page.locator('.product-info--items > .product-info--item').filter({ has: page.locator('.product-name') });"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "column": 28,
+                            "line": 395
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('button.button__change-province')\nExpected pattern: not \u001b[32m/Đang tải/\u001b[39m\nReceived string: \u001b[31m\"    Xem giá tại\u001b[39m\n\u001b[31m    \u001b[7mĐang tải\u001b[27m...\u001b[39m\n\u001b[31m   \"\u001b[39m\nTimeout: 30000ms\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" locator('button.button__change-province') with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for locator('button.button__change-province')\u001b[22m\n\u001b[2m    58 × locator resolved to <button class=\"navbar__item button__change-province\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"    Xem giá tại\u001b[22m\n\u001b[2m    Đang tải...\u001b[22m\n\u001b[2m   \"\u001b[22m\n\n\n  393 |   const region = page.locator('button.button__change-province');\n  394 |   await expect(region).toBeVisible();\n> 395 |   await expect(region).not.toContainText(/Đang tải/, { timeout: 30000 });\n      |                            ^\n  396 | }\n  397 | const title = page => page.locator('h1.box-compare__title');\n  398 | const columns = page => page.locator('.product-info--items > .product-info--item').filter({ has: page.locator('.product-name') });\n    at open (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:395:28)\n    at reviews (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:479:30)\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:490:83"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:55:37.321Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/attachments/execution-screenshot-576cd82c295fb64414d721307732a1c12dddba5b.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "column": 28,
+                        "line": 395
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-a2310791058da4913534",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 490,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_01 - lọc 5 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 42685,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:56:24.980Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-f0635-ILTER-Select-01---lọc-5-sao-rv/attachments/execution-screenshot-28151467c2aee45658cdbc50a58bb6db9ae7131e.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-241c4ed124984507cb89",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 491,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_02 - nhánh rỗng 4 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 58555,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:57:08.261Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-84d26-elect-02---nhánh-rỗng-4-sao-rv/attachments/execution-screenshot-b88076957b391eba8d96b20633449407958db71d.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b18faaf03d80e835e174",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 492,
+              "column": 57
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_03 - nhánh rỗng 3 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 36740,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:58:06.847Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-8bce1-elect-03---nhánh-rỗng-3-sao-rv/attachments/execution-screenshot-31395ba1b075c438e14a7cf24eee3bbd5e68ad52.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-25adfe031322bb6d66bb",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 492,
+              "column": 57
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_04 - nhánh rỗng 2 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27064,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:58:43.617Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-b4ba8-elect-04---nhánh-rỗng-2-sao-rv/attachments/execution-screenshot-b7bafb36e1a2e21cdcb868076920b16a785800f7.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-f029cf2509bd91d79845",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 492,
+              "column": 57
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_05 - nhánh rỗng 1 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28406,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:59:10.697Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-57f7a-elect-05---nhánh-rỗng-1-sao-rv/attachments/execution-screenshot-0dccbf9455a0041dda4b862c804ad80fb0a47447.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-405d30f482985645e6fb",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 492,
+              "column": 57
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Clear_01 - Tất cả sau 4 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 39593,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T02:59:39.121Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-72c81-Clear-01---Tất-cả-sau-4-sao-rv/attachments/execution-screenshot-02109f9dd4580bb4ba5b31a75fd3c84c1a6451a9.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-cbcbaf6dbaf262bb5d0d",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 493,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_06 - Có hình ảnh nhánh rỗng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 32489,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:00:18.734Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-0187f-06---Có-hình-ảnh-nhánh-rỗng-rv/attachments/execution-screenshot-9142de1f9f8ebf2fc4f2e5e0dc10cc110c579501.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-91e7646bafffd65316c2",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 494,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_07 - Đã mua hàng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 36552,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:00:51.243Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-45e7a-TER-Select-07---Đã-mua-hàng-rv/attachments/execution-screenshot-a9f7fbcb003bb05579a4ebced9f0064af9239843.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-a98d6c13c0621bebe93c",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 495,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 69007,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:01:27.816Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/test-failed-1.png"
+                        },
+                        {
+                          "name": "review-full",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/attachments/review-full-7bb6abdfaf3f165eb550bc5ca69fe1481ac75d9d.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/attachments/execution-screenshot-00175b05df92b27196996830d355717abfe313ba.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-41b5ab4844487b5bae1f",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 496,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Validate_01 - Nội dung ngắn hơn hướng dẫn tối thiểu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip-reason",
+                      "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "line": 503,
+                        "column": 7
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "line": 503,
+                        "column": 7
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:02:38.254Z",
+                      "annotations": [
+                        {
+                          "type": "skip-reason",
+                          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "line": 503,
+                            "column": 7
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "line": 503,
+                            "column": 7
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-7ae521a0fdaf760a8705",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 503,
+              "column": 7
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Limit_01 - Nhập nội dung dài 1000 ký tự",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip-reason",
+                      "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "line": 504,
+                        "column": 7
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "line": 504,
+                        "column": 7
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:02:38.254Z",
+                      "annotations": [
+                        {
+                          "type": "skip-reason",
+                          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "line": 504,
+                            "column": 7
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "line": 504,
+                            "column": 7
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-062dcf11984b1acce3d5",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 504,
+              "column": 7
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Validate_02 - Nội dung chỉ có 15 dấu cách",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip-reason",
+                      "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "line": 505,
+                        "column": 7
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "line": 505,
+                        "column": 7
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:02:38.254Z",
+                      "annotations": [
+                        {
+                          "type": "skip-reason",
+                          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "line": 505,
+                            "column": 7
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "line": 505,
+                            "column": 7
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-355ae625e8654533ed9b",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 505,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Trang chi tiết sản phẩm",
+          "file": "22130275_TrinhQuangThong.spec.js",
+          "line": 81,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_DETAIL_INFO_Open_01 - mở URL sản phẩm cố định",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30806,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "column": 31,
+                            "line": 22
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://cellphones.com.vn/iphone-17-256gb.html\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n  20 |   await page.addLocatorHandler(page.getByRole('button', {name:'Từ chối',exact:true}), async button => { await button.click(); });\n  21 |   await page.addLocatorHandler(page.locator('#subscriberEmail button.cancel-button-top'), async button => { await button.click(); });\n> 22 |   const response = await page.goto(path, { waitUntil: 'domcontentloaded' });\n     |                               ^\n  23 |   if (response && response.status() === 403) {\n  24 |     markBlocked();\n  25 |     throw new Error(`Website trả HTTP 403 khi mở ${path}; dừng test theo ràng buộc.`);\n    at openProduct (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:22:31)\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:83:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:02:39.012Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-92f0d-1---mở-URL-sản-phẩm-cố-định-pd/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-92f0d-1---mở-URL-sản-phẩm-cố-định-pd/attachments/execution-screenshot-d6231155eba05417ca1f2378b014c7827350029e.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-92f0d-1---mở-URL-sản-phẩm-cố-định-pd/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-92f0d-1---mở-URL-sản-phẩm-cố-định-pd/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-e173d9229681f62ded77",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_View_01 - hiển thị tên, giá, ảnh và thông số",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20859,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:03:11.310Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-6e82f-thị-tên-giá-ảnh-và-thông-số-pd/attachments/execution-screenshot-f8a85bae93c928fe658c65850827e85147a6e0bc.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-3a917e3bbc9379e48ec6",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 87,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_View_02 - giá bán và giá gốc đang hiển thị",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "price-observation",
+                      "description": "Đã so sánh 1 phần tử giá gốc > giá bán"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27648,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:03:32.643Z",
+                      "annotations": [
+                        {
+                          "type": "price-observation",
+                          "description": "Đã so sánh 1 phần tử giá gốc > giá bán"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-7ee91-án-và-giá-gốc-đang-hiển-thị-pd/attachments/execution-screenshot-db6107c20ee3a1e4059f054f75ab575e40b21908.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-21fd3a982bc0a7c2510a",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_View_03 - không có nhãn phần trăm giảm cạnh giá",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14070,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:04:00.311Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-94e88-hãn-phần-trăm-giảm-cạnh-giá-pd/attachments/execution-screenshot-6e3a39007f86a7549b47d59a2ef409a4e93285e9.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-69200989154cff658da9",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 117,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Select_01 - chọn 256GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10161,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:04:14.404Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-43c85-IANT-Select-01---chọn-256GB-pd/attachments/execution-screenshot-4a7313c2580d9672a4753c46f8be62ad0c0b4e66.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b9fb5e8b939d2a3ebbf0",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 126,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Select_02 - chọn 512GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11998,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:04:24.587Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-b5cda-IANT-Select-02---chọn-512GB-pd/attachments/execution-screenshot-e707aa2c83f55dfa9cfebe96371f0f4accb242c2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-d774a1ee0a0450b779a6",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 134,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Switch_01 - chuyển 512GB rồi về 256GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16774,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:04:36.602Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-6e694---chuyển-512GB-rồi-về-256GB-pd/attachments/execution-screenshot-5ba6bff5c3489180e896c0d9dbaeeb7203873d7b.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-f4e2e040552f7bcf046d",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 142,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Open_01 - mở trực tiếp URL 512GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15927,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:04:53.395Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-d4a6e-01---mở-trực-tiếp-URL-512GB-pd/attachments/execution-screenshot-b796cb00b5e50978638da3c0d3bff921fbd3b6d3.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-1c197001940c802b97cf",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 152,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COLOR_Select_01 - chọn lần lượt các màu đang hiển thị",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29475,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:05:09.098Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-b0d9b--lượt-các-màu-đang-hiển-thị-pd/attachments/execution-screenshot-bf3af8ce86fc26807a01c2d43077708a4062eb22.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b209bd17001fa32c0d99",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 158,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COLOR_Select_02 - chọn Xanh Lá Xô Thơm và kiểm tra ảnh",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 48921,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img')\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img')\u001b[22m\n\u001b[2m    - locator resolved to <img alt=\"Xanh Lá Xô Thơm\" title=\"Xanh Lá Xô Thơm\" src=\"https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg\"/>\u001b[22m\n\u001b[2m    - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img')\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img')\u001b[22m\n\u001b[2m    - locator resolved to <img alt=\"Xanh Lá Xô Thơm\" title=\"Xanh Lá Xô Thơm\" src=\"https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg\"/>\u001b[22m\n\u001b[2m    - unexpected value \"hidden\"\u001b[22m\n\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:170:25",
+                        "location": {
+                          "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                          "column": 25,
+                          "line": 170
+                        },
+                        "snippet": "  168 |     await expect(page).toHaveURL(/product_id=112602/);\n  169 |     const image = page.locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img');\n> 170 |     await expect(image).toBeVisible({ timeout: 15_000 });\n      |                         ^\n  171 |     await expect(image).toHaveAttribute('alt', 'Xanh Lá Xô Thơm');\n  172 |     await expect(image).toHaveAttribute('src', /sage/);\n  173 |   });"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "column": 25,
+                            "line": 170
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img')\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img')\u001b[22m\n\u001b[2m    - locator resolved to <img alt=\"Xanh Lá Xô Thơm\" title=\"Xanh Lá Xô Thơm\" src=\"https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg\"/>\u001b[22m\n\u001b[2m    - unexpected value \"hidden\"\u001b[22m\n\n\n  168 |     await expect(page).toHaveURL(/product_id=112602/);\n  169 |     const image = page.locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img');\n> 170 |     await expect(image).toBeVisible({ timeout: 15_000 });\n      |                         ^\n  171 |     await expect(image).toHaveAttribute('alt', 'Xanh Lá Xô Thơm');\n  172 |     await expect(image).toHaveAttribute('src', /sage/);\n  173 |   });\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:170:25"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:05:38.599Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-82ec0--Lá-Xô-Thơm-và-kiểm-tra-ảnh-pd/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-82ec0--Lá-Xô-Thơm-và-kiểm-tra-ảnh-pd/attachments/execution-screenshot-723f86219741e562aad53d1c8b1cdd5b7aa5537f.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-82ec0--Lá-Xô-Thơm-và-kiểm-tra-ảnh-pd/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-82ec0--Lá-Xô-Thơm-và-kiểm-tra-ảnh-pd/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "column": 25,
+                        "line": 170
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-6b2b9ccc1a5953fd6116",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 163,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Switch_02 - giữ màu Tím khi đổi sang 512GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23253,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:06:29.403Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-70bd6--màu-Tím-khi-đổi-sang-512GB-pd/attachments/execution-screenshot-30e412dd78786344507bae07d48caa024ea75609.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-ac53bfc9ef9f69fd252e",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 175,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_GALLERY_Select_01 - chọn ảnh thu nhỏ",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 23026,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#spotlight .spl-pane').nth(1).locator('img')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#spotlight .spl-pane').nth(1).locator('img') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('#spotlight .spl-pane').nth(1).locator('img')\u001b[22m\n\u001b[2m    18 × locator resolved to <img src=\"https://cdn2.cellphones.com.vn/x/media/catalog/product/i/p/iphone-17-256gb.jpg\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#spotlight .spl-pane').nth(1).locator('img')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#spotlight .spl-pane').nth(1).locator('img') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('#spotlight .spl-pane').nth(1).locator('img')\u001b[22m\n\u001b[2m    18 × locator resolved to <img src=\"https://cdn2.cellphones.com.vn/x/media/catalog/product/i/p/iphone-17-256gb.jpg\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:200:57",
+                        "location": {
+                          "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                          "column": 57,
+                          "line": 200
+                        },
+                        "snippet": "  198 |     await expect(panes).toHaveCount(total);\n  199 |     await expect(panes.nth(current - 1).locator('img')).toHaveAttribute('src', imageUrl);\n> 200 |     await expect(panes.nth(current - 1).locator('img')).toBeVisible();\n      |                                                         ^\n  201 |     await expect(page.locator('#spotlight .spl-title')).toHaveText(imageTitle);\n  202 |   });\n  203 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "column": 57,
+                            "line": 200
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#spotlight .spl-pane').nth(1).locator('img')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('#spotlight .spl-pane').nth(1).locator('img') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('#spotlight .spl-pane').nth(1).locator('img')\u001b[22m\n\u001b[2m    18 × locator resolved to <img src=\"https://cdn2.cellphones.com.vn/x/media/catalog/product/i/p/iphone-17-256gb.jpg\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n  198 |     await expect(panes).toHaveCount(total);\n  199 |     await expect(panes.nth(current - 1).locator('img')).toHaveAttribute('src', imageUrl);\n> 200 |     await expect(panes.nth(current - 1).locator('img')).toBeVisible();\n      |                                                         ^\n  201 |     await expect(page.locator('#spotlight .spl-title')).toHaveText(imageTitle);\n  202 |   });\n  203 |\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:200:57"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:06:53.236Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-84510-elect-01---chọn-ảnh-thu-nhỏ-pd/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-84510-elect-01---chọn-ảnh-thu-nhỏ-pd/attachments/execution-screenshot-9fe5f4aec26eff6971e1157b33961d34eb09f9fe.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-84510-elect-01---chọn-ảnh-thu-nhỏ-pd/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-84510-elect-01---chọn-ảnh-thu-nhỏ-pd/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "column": 57,
+                        "line": 200
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-3a08075fedaf3c52dd46",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 183,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 35344,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "column": 31,
+                            "line": 22
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://cellphones.com.vn/iphone-17-512gb.html\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n  20 |   await page.addLocatorHandler(page.getByRole('button', {name:'Từ chối',exact:true}), async button => { await button.click(); });\n  21 |   await page.addLocatorHandler(page.locator('#subscriberEmail button.cancel-button-top'), async button => { await button.click(); });\n> 22 |   const response = await page.goto(path, { waitUntil: 'domcontentloaded' });\n     |                               ^\n  23 |   if (response && response.status() === 403) {\n  24 |     markBlocked();\n  25 |     throw new Error(`Website trả HTTP 403 khi mở ${path}; dừng test theo ràng buộc.`);\n    at openProduct (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:22:31)\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:205:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:07:17.681Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/attachments/execution-screenshot-edf7cc2471a96f4df31c21633f0fae45e618b205.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-72c45b2cfc8eaea759d2",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 204,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_GALLERY_Navigate_02 - Previous tại slide đầu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 25884,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:07:54.637Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-9d50b-02---Previous-tại-slide-đầu-pd/attachments/execution-screenshot-70c43929e52fc44d1f3a83dd12720110a727a283.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-582acba61c2d5da528a5",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 212,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_GALLERY_Open_01 - mở ảnh lớn, Escape và đóng hộp thoại video",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19769,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:08:21.068Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-80cf7-ape-và-đóng-hộp-thoại-video-pd/attachments/execution-screenshot-fce3ddd0655deb7c0720abbad5edb7a658c9a16d.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-5fbf7e93e425939c55fc",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 219,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_View_04 - hiển thị khối Khuyến mãi đi kèm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 45501,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:08:40.858Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-a84d1--thị-khối-Khuyến-mãi-đi-kèm-pd/attachments/execution-screenshot-0fccff68ee0a4728288616aed7567a6e1a53b70c.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-966bc244147657e8cafe",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 232,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_Open_02 - mở phần mô tả sản phẩm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 45308,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:09:26.380Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-3f86b-02---mở-phần-mô-tả-sản-phẩm-pd/attachments/execution-screenshot-6a2c49b7c18fe97259b7e403b8eab8aef3e77497.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-52109386235e4ed2ee12",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 241,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_SPECS_View_01 - hiển thị các hàng thông số",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28532,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:10:11.708Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-01a85--hiển-thị-các-hàng-thông-số-pd/attachments/execution-screenshot-1b68d9e93cdb40ecc49bc6329be0c85f337bcde0.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-908391ed98a222f0e422",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 247,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_SPECS_Open_01 - mở bảng thông số mở rộng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 24718,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:10:40.254Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-e10e1----mở-bảng-thông-số-mở-rộng-pd/attachments/execution-screenshot-5369a1647b4e36af049021668dd55964ed8c9428.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-57bd5d19fadf6cd2784a",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 254,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_SPECS_Switch_01 - chuyển nhóm Màn hình",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 37913,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:11:04.993Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-b22e2-h-01---chuyển-nhóm-Màn-hình-pd/attachments/execution-screenshot-e72dc2b170c2d36236e91e545f6526cdacbdaf71.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-b22e2-h-01---chuyển-nhóm-Màn-hình-pd/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-b22e2-h-01---chuyển-nhóm-Màn-hình-pd/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-16a3056931130dd3ccfe",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 263,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COLOR_Switch_01 - đổi giữa hai màu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 31275,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:11:44.321Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-868c9-witch-01---đổi-giữa-hai-màu-pd/attachments/execution-screenshot-7f95b188abe1e2e83cdceab4da6f054808f67be5.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-d4c9e1b42cf47a138f0a",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 283,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_ERROR_Open_01 - URL không tồn tại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13168,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:12:16.225Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-432a0-Open-01---URL-không-tồn-tại-pd/attachments/execution-screenshot-1d65ab402aa160b9a64dff86be9ad1a3b16ab812.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b7f1468a3eb864c326ef",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 291,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_ERROR_Security_01 - URL chứa payload script",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                        "line": 299,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:12:29.415Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "line": 299,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-f42d993526c36d93f626",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 299,
+              "column": 8
+            },
+            {
+              "title": "PRODUCT_DETAIL_COMPAT_Reload_01 - tải lại vẫn giữ màu và URL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14948,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:12:29.415Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-cd7b8--tải-lại-vẫn-giữ-màu-và-URL-pd/attachments/execution-screenshot-2fd71d179858ab0f85b4110ae38df155f5e996f3.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-e51a845ef25c2653e4cf",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 303,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COMPAT_Navigate_01 - Back rồi Forward",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18857,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:12:44.391Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-91ba8-igate-01---Back-rồi-Forward-pd/attachments/execution-screenshot-f89ea4747680accefa17c0512eeeecdf99a48070.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-47321ff82ec58e695538",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 313,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COMPAT_View_01 - hiển thị ở viewport 390x844",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 31446,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js",
+                            "column": 21,
+                            "line": 336
+                          },
+                          "message": "Error: locator.scrollIntoViewIfNeeded: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.box-product-promotion')\u001b[22m\n\n\n  334 |     await expect(page.getByText('Màu sắc', { exact: true }).first()).toBeVisible();\n  335 |     for (const element of [page.getByRole('link', {name: /^256GB/}), colorOption(page, 'Đen'), page.locator('.swiper-slide-active img').first(), page.locator('.box-product-promotion')]) {\n> 336 |       await element.scrollIntoViewIfNeeded();\n      |                     ^\n  337 |       const box = await element.boundingBox();\n  338 |       expect(box).not.toBeNull();\n  339 |       expect(box.x).toBeGreaterThanOrEqual(0);\n    at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:336:21"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:13:03.286Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-488b4-hiển-thị-ở-viewport-390x844-pd/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-488b4-hiển-thị-ở-viewport-390x844-pd/attachments/execution-screenshot-279d78e19e09ab4884ddb99c7422582c387b7ef1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-488b4-hiển-thị-ở-viewport-390x844-pd/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114094331-17023/artifacts/22130275_TrinhQuangThong-T-488b4-hiển-thị-ở-viewport-390x844-pd/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-cdcefdf956db2f41ebec",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 329,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-14T02:43:32.679Z",
+    "duration": 1803165.69,
+    "expected": 54,
+    "skipped": 4,
+    "unexpected": 10,
+    "flaky": 0
+  }
+}

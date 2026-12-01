@@ -1,0 +1,179 @@
+
+Running 11 tests using 1 worker
+
+(node:35987) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 [cp] › 22130275_TrinhQuangThong.spec.js:454:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập (1.3m)
+(node:36690) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   2 [cp] › 22130275_TrinhQuangThong.spec.js:455:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay (1.0m)
+(node:37059) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   3 [rv] › 22130275_TrinhQuangThong.spec.js:515:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm (1.0m)
+(node:37759) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   4 [rv] › 22130275_TrinhQuangThong.spec.js:521:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá (39.4s)
+
+
+  1) [cp] › 22130275_TrinhQuangThong.spec.js:454:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }).locator('.product-item').filter({ has: locator('.product-name').filter({ hasText: /^iPhone 17 Pro 256GB \| Chính hãng$/ }) })
+    Expected: 1
+    Received: 0
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }).locator('.product-item').filter({ has: locator('.product-name').filter({ hasText: /^iPhone 17 Pro 256GB \| Chính hãng$/ }) }) with timeout 8000ms
+      - waiting for locator('.modal.is-active').filter({ has: getByPlaceholder('Nhập tên sản phẩm muốn so sánh') }).locator('.product-item').filter({ has: locator('.product-name').filter({ hasText: /^iPhone 17 Pro 256GB \| Chính hãng$/ }) })
+        5 × locator resolved to 0 elements
+          - unexpected value "0"
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        - interception handler has finished, continuing
+        9 × locator resolved to 0 elements
+          - unexpected value "0"
+
+
+      434 |   await search(page, name.replace(' | Chính hãng', ''));
+      435 |   const result = productResult(page, name);
+    > 436 |   await expect(result).toHaveCount(1);
+          |                        ^
+      437 |   await result.getByText('+ Chọn để so sánh', { exact: true }).click();
+      438 |   await expect(searchModal(page)).toBeHidden();
+      439 |   await expect(title(page)).toContainText(name);
+        at add (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:436:24)
+        at two (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:441:46)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:454:78
+
+    attachment #1: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/attachments/execution-screenshot-abcb57c57f663706e8b562f44c20f0cd99ae52a7.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [cp] › 22130275_TrinhQuangThong.spec.js:455:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: expect(locator).not.toContainText(expected) failed
+
+    Locator: locator('button.button__change-province')
+    Expected pattern: not /Đang tải/
+    Received string: "    Xem giá tại
+        Đang tải...
+       "
+
+    Call log:
+      - Expect "not toContainText" locator('button.button__change-province') with timeout 30000ms
+      - waiting for locator('button.button__change-province')
+        58 × locator resolved to <button class="navbar__item button__change-province">…</button>
+           - unexpected value "    Xem giá tại
+        Đang tải...
+       "
+      - Test timeout of 60000ms exceeded.
+
+
+      410 |   const region = page.locator('button.button__change-province');
+      411 |   await expect(region).toBeVisible();
+    > 412 |   await expect(region).not.toContainText(/Đang tải/, { timeout: 30000 });
+          |                            ^
+      413 | }
+      414 | const title = page => page.locator('h1.box-compare__title');
+      415 | const columns = page => page.locator('.product-info--items > .product-info--item').filter({ has: page.locator('.product-name') });
+        at open (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:412:28)
+        at openTray (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:477:31)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:455:92
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/attachments/execution-screenshot-4e1c33c3e453a9f5d254c880c016a8928cc88ac2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [rv] › 22130275_TrinhQuangThong.spec.js:515:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm 
+
+    Test timeout of 60000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/attachments/execution-screenshot-958ec6c38d09e025c9351a565b140e2a32b51fce.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [rv] › 22130275_TrinhQuangThong.spec.js:521:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá 
+
+    Test was interrupted.
+
+    TimeoutError: page.goto: Timeout 30000ms exceeded.
+    Call log:
+      - navigating to "https://cellphones.com.vn/iphone-17-256gb.html", waiting until "domcontentloaded"
+
+
+      406 |     await page.locator('.modal-card').filter({has:page.getByText('THÔNG BÁO',{exact:true})}).getByRole('button', {name:'close', exact:true}).click();
+      407 |   });
+    > 408 |   const response = await page.goto(url, { waitUntil: 'domcontentloaded' });
+          |                               ^
+      409 |   await assertAvailable(page, response);
+      410 |   const region = page.locator('button.button__change-province');
+      411 |   await expect(region).toBeVisible();
+        at open (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:408:31)
+        at reviews (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:504:30)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:521:83
+
+    attachment #1: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/attachments/execution-screenshot-9fa959c9e8f5a5bf3ef0ec924f5a207213832d7e.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../reports/22130275_TrinhQuangThong/runs/final-20261114101538-35655/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [cp] › 22130275_TrinhQuangThong.spec.js:454:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập 
+    [cp] › 22130275_TrinhQuangThong.spec.js:455:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay 
+    [rv] › 22130275_TrinhQuangThong.spec.js:515:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm 
+  1 interrupted
+    [rv] › 22130275_TrinhQuangThong.spec.js:521:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá 
+  7 did not run

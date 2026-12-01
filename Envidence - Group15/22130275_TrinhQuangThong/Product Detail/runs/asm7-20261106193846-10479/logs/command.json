@@ -1,0 +1,13 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--project=pd",
+    "--grep",
+    "PRODUCT_DETAIL_COMPAT_Navigate_01"
+  ],
+  "runId": "asm7-20261106193846-10479",
+  "startedAt": "2026-11-06T12:38:46.738Z",
+  "node": "v24.22.1"
+}

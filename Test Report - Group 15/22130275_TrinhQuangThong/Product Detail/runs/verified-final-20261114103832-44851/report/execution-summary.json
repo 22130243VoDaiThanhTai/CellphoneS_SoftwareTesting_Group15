@@ -1,0 +1,35 @@
+{
+  "runId": "final-20261114103832-44851",
+  "startedAt": "2026-11-14T03:38:33.430Z",
+  "finishedAt": "2026-11-14T03:38:59.669Z",
+  "status": "failed",
+  "durationMs": 26367.268,
+  "discovered": 1,
+  "counts": {
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Open_01 - Escape đóng ảnh, không tự mở video",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 24226,
+      "errors": [
+        "Error: Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.teleport-modal-boxProductTvc button[aria-label=\"close\"]')\nExpected: hidden\nReceived: visible\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001 locator('.teleport-modal-boxProductTvc button[aria-label=\"close\"]') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.teleport-modal-boxProductTvc button[aria-label=\"close\"]')\u001b[22m\n\u001b[2m    19 × locator resolved to <button aria-label=\"close\" class=\"modal-close modal__button is-large\">X</button>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/attachments/unexpected-video-after-escape-a39561e1e975115321fe1b55b977ffa016e9276a.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103832-44851/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/attachments/execution-screenshot-66f8a008ff028a0bf570d08a7b4ffc421a1bc058.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

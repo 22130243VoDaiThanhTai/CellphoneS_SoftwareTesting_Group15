@@ -1,0 +1,549 @@
+{
+  "config": {
+    "argv": [
+      "/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/node_modules/@playwright/test/cli.js",
+      "test",
+      "--project=account",
+      "--max-failures=1"
+    ],
+    "configFile": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/playwright.config.js",
+    "rootDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 1,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "cp",
+        "name": "cp",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "rv",
+        "name": "rv",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "pd",
+        "name": "pd",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "account",
+        "name": "account",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "account",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "snapshotDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": "22130275_TrinhQuangThong.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": false,
+          "launchOptions": {
+            "slowMo": 500
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "account"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/results.json"
+        }
+      ],
+      [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/summary-reporter.cjs",
+        {
+          "reportDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/report",
+          "runId": "final-20261114103331-44021"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "22130275_TrinhQuangThong.spec.js",
+      "file": "22130275_TrinhQuangThong.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Trang chi tiết sản phẩm",
+          "file": "22130275_TrinhQuangThong.spec.js",
+          "line": 81,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1279,
+                      "error": {
+                        "message": "TimeoutError: locator.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Đăng nhập', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"login-btn\" href=\"https://smember.com.vn/\">↵        Đăng nhập↵      </a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    18 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\u001b[2m    17 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+                        "stack": "TimeoutError: locator.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Đăng nhập', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"login-btn\" href=\"https://smember.com.vn/\">↵        Đăng nhập↵      </a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    18 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\u001b[2m    17 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs:24:67)",
+                        "location": {
+                          "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs",
+                          "column": 67,
+                          "line": 24
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/fixtures.cjs:24\n\n  22 |       // Nút header chỉ mở menu. Link Đăng nhập bên trong mới mở form tài khoản.\n  23 |       // Hai điều khiển này đã được kiểm tra trên DOM thật, không dùng URL suy đoán.\n> 24 |       await setup.getByRole('link',{name:'Đăng nhập',exact:true}).click({noWaitAfter:true,timeout:20000});\n     |                                                                   ^\n  25 |       await setup.removeLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}));\n  26 |       await setup.removeLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'));\n  27 |       const loginPage=context.pages().at(-1);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs",
+                            "column": 67,
+                            "line": 24
+                          },
+                          "message": "TimeoutError: locator.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Đăng nhập', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"login-btn\" href=\"https://smember.com.vn/\">↵        Đăng nhập↵      </a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    18 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\u001b[2m    17 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n   at support/fixtures.cjs:24\n\n  22 |       // Nút header chỉ mở menu. Link Đăng nhập bên trong mới mở form tài khoản.\n  23 |       // Hai điều khiển này đã được kiểm tra trên DOM thật, không dùng URL suy đoán.\n> 24 |       await setup.getByRole('link',{name:'Đăng nhập',exact:true}).click({noWaitAfter:true,timeout:20000});\n     |                                                                   ^\n  25 |       await setup.removeLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}));\n  26 |       await setup.removeLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'));\n  27 |       const loginPage=context.pages().at(-1);\n    at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs:24:67)"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:33:32.322Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-a304d046fa64184b1104a005b7b4581797e3a346.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs",
+                        "column": 67,
+                        "line": 24
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-c982728a47f64973b1e6",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 282,
+              "column": 68
+            },
+            {
+              "title": "PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-8400306ced97bfb72d46",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 282,
+              "column": 68
+            }
+          ]
+        },
+        {
+          "title": "Đánh giá sản phẩm",
+          "file": "22130275_TrinhQuangThong.spec.js",
+          "line": 509,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-07e9fa797e10b52a5cb4",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-c4e06c06cde885bebded",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-01193dfe3048edd27da5",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-f913f41ce8a9285df501",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b19d477ca314da0c2ec7",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-e14450e777c33d0bc61b",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-a38320cb5871d5619396",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-3ccd4d71f5820419c5b5",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-d598f9e12b8438289696",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b547d1f1ffff9d5485aa",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-57100023685726ef15ad",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-45c6fca7e7d41704d007",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "message": "\u001b[31mTesting stopped early after 1 maximum allowed failures.\u001b[39m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-11-14T03:33:31.784Z",
+    "duration": 45476.609,
+    "expected": 0,
+    "skipped": 13,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

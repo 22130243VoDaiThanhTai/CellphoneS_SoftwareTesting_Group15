@@ -1,0 +1,35 @@
+{
+  "runId": "final-20261114103331-44021",
+  "startedAt": "2026-11-14T03:33:31.915Z",
+  "finishedAt": "2026-11-14T03:34:17.300Z",
+  "status": "failed",
+  "durationMs": 45476.609,
+  "discovered": 14,
+  "counts": {
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 1279,
+      "errors": [
+        "TimeoutError: locator.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Đăng nhập', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"login-btn\" href=\"https://smember.com.vn/\">↵        Đăng nhập↵      </a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    18 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\u001b[2m    17 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-a304d046fa64184b1104a005b7b4581797e3a346.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114103331-44021/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

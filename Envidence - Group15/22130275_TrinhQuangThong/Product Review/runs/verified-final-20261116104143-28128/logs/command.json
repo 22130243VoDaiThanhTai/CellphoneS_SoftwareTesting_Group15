@@ -1,0 +1,13 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--project=rv",
+    "--grep",
+    "PRODUCT_REVIEW_AUTH_Open_01"
+  ],
+  "runId": "final-20261116104143-28128",
+  "startedAt": "2026-11-16T03:41:43.143Z",
+  "node": "v24.15.0"
+}

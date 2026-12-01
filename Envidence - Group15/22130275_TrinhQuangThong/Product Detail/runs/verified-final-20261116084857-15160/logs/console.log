@@ -1,0 +1,61 @@
+
+Running 14 tests using 1 worker
+
+(node:15390) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ĐÃ MỞ TRANG SMEMBER: người dùng tự nhập tài khoản; không đọc nội dung các ô, không lưu cookie/mật khẩu.
+Sau đăng nhập, báo operator để tiếp tục. Không gửi form.
+  ✘   1 [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (580ms)
+Testing stopped early after 1 maximum allowed failures.
+
+
+  1) [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  600000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 600000ms
+      - waiting for locator('form.modal-review-content')
+        2 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+          - unexpected value "hidden"
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        - interception handler has finished, continuing
+        1022 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+             - unexpected value "hidden"
+
+
+       at support/fixtures.cjs:33
+
+      31 |         await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click({timeout:60000});
+      32 |       }
+    > 33 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:600000});
+         |                                                                     ^
+      34 |       await setup.close();
+      35 |       await use(context);
+      36 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs:33:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116084857-15160/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116084857-15160/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-3658013fef3f552169a034356d141f1d86eef2fa.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116084857-15160/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116084857-15160/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/error-context.md
+
+  1 failed
+    [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+  13 did not run
+  1 error was not a part of any test, see above for details

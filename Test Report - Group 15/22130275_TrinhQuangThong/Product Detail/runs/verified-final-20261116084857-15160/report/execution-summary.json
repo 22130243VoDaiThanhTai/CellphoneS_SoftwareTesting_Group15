@@ -1,0 +1,42 @@
+{
+  "runId": "final-20261116084857-15160",
+  "startedAt": "2026-11-16T01:48:58.223Z",
+  "finishedAt": "2026-11-16T02:04:10.007Z",
+  "status": "failed",
+  "durationMs": 911770.8489999999,
+  "discovered": 14,
+  "counts": {
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 1,
+    "notRun": 13,
+    "passedPercent": 0,
+    "failedPercent": 100
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 580,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  600000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 600000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    2 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m      - unexpected value \"hidden\"\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\u001b[2m    1022 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m         - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084857-15160/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084857-15160/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-3658013fef3f552169a034356d141f1d86eef2fa.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084857-15160/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

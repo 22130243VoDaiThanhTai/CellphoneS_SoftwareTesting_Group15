@@ -1,0 +1,80 @@
+{
+  "runId": "final-20261116084346-11951",
+  "startedAt": "2026-11-16T01:43:47.077Z",
+  "finishedAt": "2026-11-16T01:44:51.019Z",
+  "status": "failed",
+  "durationMs": 64024.166000000005,
+  "discovered": 4,
+  "counts": {
+    "passed": 3,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 4,
+    "notRun": 0,
+    "passedPercent": 75,
+    "failedPercent": 25
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_INFO_Open_01 - mở URL sản phẩm cố định",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14221,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084346-11951/artifacts/22130275_TrinhQuangThong-T-92f0d-1---mở-URL-sản-phẩm-cố-định-pd/attachments/execution-screenshot-d088d8d680722550b6ecbf6d9c43fdc3abc0f9cc.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 26699,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.swiper-slide-active a.spotlight img')\nExpected: \u001b[32m\"iPhone 17 512GB | Chính hãng - 1\"\u001b[39m\nTimeout: 8000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('.swiper-slide-active a.spotlight img') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.swiper-slide-active a.spotlight img')\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084346-11951/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084346-11951/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/attachments/execution-screenshot-f437e6a01f15130797c7735e921b14d6b4174de2.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_SPECS_Switch_01 - chuyển nhóm Màn hình",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 9190,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084346-11951/artifacts/22130275_TrinhQuangThong-T-b22e2-h-01---chuyển-nhóm-Màn-hình-pd/attachments/execution-screenshot-7f7659f8353f0675cb074b884db70c62b4b32505.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_COMPAT_View_01 - hiển thị ở viewport 390x844",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 8122,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084346-11951/artifacts/22130275_TrinhQuangThong-T-488b4-hiển-thị-ở-viewport-390x844-pd/attachments/execution-screenshot-fb489cd034dc6726572095f1e4b4a4c2e830f174.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

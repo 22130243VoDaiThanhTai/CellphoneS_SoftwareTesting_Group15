@@ -1,0 +1,26 @@
+{
+  "attempt": 4,
+  "startedAt": "2026-11-08T08:30:45.548Z",
+  "mode": "Authenticated UI reproduction; user authorized real QA review submission",
+  "responses": [
+    {
+      "http": 200,
+      "isError": false,
+      "message": "OK"
+    }
+  ],
+  "hint": "Xin mời chia sẻ một số cảm nhận về sản phẩm (nhập tối thiểu 15 kí tự)",
+  "experienceGroups": [],
+  "control": "QA TEST 123456",
+  "controlFormVisible": true,
+  "controlCreateRequests": 0,
+  "input": "QA TEST 42345😊",
+  "utf16Length": 15,
+  "codePointLength": 14,
+  "graphemeLength": 14,
+  "formClosed": true,
+  "remainingTextLength": 0,
+  "reproduced": true,
+  "limits": "API chấp nhận và form đóng; chưa xác minh review xuất bản công khai. Không khẳng định xóa bản ghi QA; không tải tệp hoặc lưu thông tin xác thực.",
+  "finishedAt": "2026-11-08T08:30:50.769Z"
+}

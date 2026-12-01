@@ -1,0 +1,41 @@
+{
+  "runId": "final-20261116084817-14615",
+  "startedAt": "2026-11-16T01:48:18.280Z",
+  "finishedAt": "2026-11-16T01:48:29.500Z",
+  "status": "failed",
+  "durationMs": 11323.952,
+  "discovered": 1,
+  "counts": {
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 1,
+    "notRun": 0,
+    "passedPercent": 0,
+    "failedPercent": 100
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 8732,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.gallery-product-detail').locator('.gallery-top #v2Gallery.swiper-slide-active').getByText('Tính năng nổi bật', { exact: true })\nExpected: visible\nError: strict mode violation: locator('.gallery-product-detail').locator('.gallery-top #v2Gallery.swiper-slide-active').getByText('Tính năng nổi bật', { exact: true }) resolved to 2 elements:\n    1) <p class=\"title desktop\">Tính năng nổi bật</p> aka locator('#v2Gallery').getByRole('paragraph')\n    2) <p class=\"title\">Tính năng nổi bật</p> aka getByText('Tính năng nổi bật').nth(1)\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gallery-product-detail').locator('.gallery-top #v2Gallery.swiper-slide-active').getByText('Tính năng nổi bật', { exact: true }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gallery-product-detail').locator('.gallery-top #v2Gallery.swiper-slide-active').getByText('Tính năng nổi bật', { exact: true })\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084817-14615/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084817-14615/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/attachments/execution-screenshot-e65e7dbbe817ae7864b33dd5d49963e8ec50a572.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

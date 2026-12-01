@@ -1,0 +1,12 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--project=account",
+    "--max-failures=1"
+  ],
+  "runId": "final-20261114103331-44021",
+  "startedAt": "2026-11-14T03:33:31.041Z",
+  "node": "v24.22.1"
+}

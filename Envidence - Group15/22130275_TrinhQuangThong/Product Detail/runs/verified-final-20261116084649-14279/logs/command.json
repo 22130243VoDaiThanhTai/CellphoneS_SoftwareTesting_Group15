@@ -1,0 +1,13 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--project=pd",
+    "--grep",
+    "PRODUCT_DETAIL_(COLOR_Select_02|GALLERY_Select_01|GALLERY_Open_01)"
+  ],
+  "runId": "final-20261116084649-14279",
+  "startedAt": "2026-11-16T01:46:49.289Z",
+  "node": "v24.15.0"
+}

@@ -1,0 +1,1326 @@
+
+Running 14 tests using 1 worker
+
+(node:6522) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   1 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:272:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (2.5s)
+(node:6640) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   2 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:272:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (1.1s)
+(node:6735) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   3 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi (1.5s)
+(node:6819) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   4 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi (1.4s)
+(node:6903) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   5 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi (1.3s)
+(node:6982) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   6 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi (1.2s)
+(node:7067) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   7 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi (1.2s)
+(node:7148) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   8 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi (1.2s)
+(node:7229) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘   9 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi (1.3s)
+(node:7313) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘  10 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi (1.1s)
+(node:7396) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘  11 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi (1.1s)
+(node:7482) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘  12 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi (1.4s)
+(node:7633) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘  13 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi (1.2s)
+(node:7717) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.
+  ✘  14 [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi (1.4s)
+
+
+  1) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:272:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('#subscriberEmail button.cancel-button-top')
+        - locator resolved to <button data-v-51b745ac="" class="cancel-button-top">…</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        27 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:17
+
+      15 |       const response = await setup.goto('/iphone-17-256gb.html', {waitUntil:'domcontentloaded'});
+      16 |       await assertAvailable(setup,response);
+    > 17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+         |                                                                                                                             ^
+      18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:17:125)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        39 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+        - found locator('#subscriberEmail button.cancel-button-top'), intercepting action to run the handler
+        - locator handler has finished, waiting for locator('#subscriberEmail button.cancel-button-top') to be hidden
+        8 × locator resolved to visible <button data-v-51b745ac="" class="cancel-button-top">…</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-1bc71-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-1bc71-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-1bc71-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-5589e417fa4d6626b7943512a9869ffd4f892ffc.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-1bc71-n-tác-đúng-dữ-liệu-kiểm-thử-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-1bc71-n-tác-đúng-dữ-liệu-kiểm-thử-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-1bc71-n-tác-đúng-dữ-liệu-kiểm-thử-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:272:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        25 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        9 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0de0d-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0de0d-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0de0d-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-a5e3649886f97f889ff89947a7e567d02776534c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0de0d-n-tác-đúng-dữ-liệu-kiểm-thử-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0de0d-n-tác-đúng-dữ-liệu-kiểm-thử-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0de0d-n-tác-đúng-dữ-liệu-kiểm-thử-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        10 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-7420f-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-7420f-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-7420f-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-ebfda21e0fe9c1d4a121222ec15a0e92d794d9fb.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-7420f-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-7420f-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-7420f-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        10 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-11bca-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-11bca-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-11bca-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-76b7a0c260e0157c5c94bcbca9bdfa92383acc98.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-11bca-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-11bca-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-11bca-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        10 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-c2018-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-c2018-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-c2018-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-167bb5429f8680381acaa1768c6d3b6c90b9c336.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-c2018-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-c2018-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-c2018-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        25 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        9 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-b6807-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-b6807-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-b6807-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-bcdbd91e39c22319e16146a25c9009a23a2591e6.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-b6807-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-b6807-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-b6807-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        25 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        10 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-52a13-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-52a13-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-52a13-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-d53c82b7a171327e3a3809489f8272abd0313f64.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-52a13-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-52a13-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-52a13-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        10 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-5cbdb-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-5cbdb-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-5cbdb-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-8495c1e1748455f054d14a57a6ccbfa8ba83f5d3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-5cbdb-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-5cbdb-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-5cbdb-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        9 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-35cc1-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-35cc1-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-35cc1-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-3b1c3d6666fb6205444cc99011a67dcebc5ea578.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-35cc1-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-35cc1-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-35cc1-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        10 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0a5dd-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0a5dd-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0a5dd-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-2cda035053820e0e0dadab8703d901c2ae1badc0.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0a5dd-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0a5dd-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-0a5dd-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        9 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-598e3-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-598e3-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-598e3-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-4e74ae884e8c82bc5397cc39a3be66dd0d6bd1d8.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-598e3-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-598e3-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-598e3-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('#subscriberEmail button.cancel-button-top')
+        - locator resolved to <button data-v-51b745ac="" class="cancel-button-top">…</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        27 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:17
+
+      15 |       const response = await setup.goto('/iphone-17-256gb.html', {waitUntil:'domcontentloaded'});
+      16 |       await assertAvailable(setup,response);
+    > 17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+         |                                                                                                                             ^
+      18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:17:125)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        40 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+        - found locator('#subscriberEmail button.cancel-button-top'), intercepting action to run the handler
+        - locator handler has finished, waiting for locator('#subscriberEmail button.cancel-button-top') to be hidden
+        8 × locator resolved to visible <button data-v-51b745ac="" class="cancel-button-top">…</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-65418-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-65418-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-65418-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-87c50e885c3482c41b317926fb2d234ef6c0d838.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-65418-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-65418-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-65418-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        10 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-f2fcf-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-f2fcf-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-f2fcf-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-f646ef14c0f698f9b2c9e0e3dfc6ebb7a78242c2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-f2fcf-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-f2fcf-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-f2fcf-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Từ chối', exact: true })
+        - locator resolved to <button class="btn btn-outline">Từ chối</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        26 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div class="modal-background"></div> from <div id="cpsHeaderOutLine" data-fetch-key="Header:0">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+       at support/fixtures.cjs:18
+
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+    > 18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+         |                                                                                                                       ^
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+      21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+        at Object.handler (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:18:119)
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('form.modal-review-content')
+    Expected: visible
+    Error: Test ended.
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 240000ms
+      - waiting for locator('form.modal-review-content')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        9 × locator resolved to visible <button class="btn btn-outline">Từ chối</button>
+      - Test ended.
+
+
+       at support/fixtures.cjs:21
+
+      19 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+      20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');
+    > 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});
+         |                                                                     ^
+      22 |       await setup.close();
+      23 |       await use(context);
+      24 |     } finally { await context.close(); }
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/fixtures.cjs:21:69)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-db593-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-db593-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-db593-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-2e777c84876ac38e1e63e20fafb5054234f26f89.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-db593-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-db593-form-đã-đăng-nhập-không-gửi-account/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106190541-6289/artifacts/22130275_TrinhQuangThong_A-db593-form-đã-đăng-nhập-không-gửi-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14 failed
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:272:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:272:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong_ASM7.spec.js:499:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi 

@@ -1,0 +1,654 @@
+
+Running 12 tests using 1 worker
+
+(node:20840) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi (12.8s)
+(node:20869) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   2 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi (12.1s)
+(node:20898) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   3 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi (11.9s)
+(node:20921) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   4 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi (12.2s)
+(node:21179) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   5 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi (12.3s)
+(node:21200) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   6 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi (12.1s)
+(node:21228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   7 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi (12.0s)
+(node:21248) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   8 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi (14.2s)
+(node:21268) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   9 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi (11.7s)
+(node:21526) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  10 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi (11.9s)
+(node:21547) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  11 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi (12.0s)
+(node:21573) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  12 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi (12.6s)
+
+
+  1) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-010e21e1a35e7f4431d4680ccd0c66f4c008056c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  2) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-a8a67724b9506ac13ab298bb52fc461a821c8a0e.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  3) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-4fe8cf8a044927814e754c71582c5c9e70ed498e.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  4) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-4184181074c56693cfdfddef546c8a8e001094a4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  5) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-95a61b5b0a38fc186597424673cb8531e803d94a.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  6) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        17 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-5211c4ed402c5dec1f78bff805fa6afac55cf5d2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  7) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-d791b880d27ce599f0cb55b21117713b09946587.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  8) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-c16ccf6d204dd1e755d4200d4a78d335ecb8a98d.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  9) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-2e442b04f8a8cd439d22537348863559dc501147.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  10) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-7ed1f06031fcb264ae198e3ab095c8581a26b1d2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  11) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-dc02411098dcf04dcb98fe7a3874f1cdeaf7ca45.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  12) [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('form.modal-review-content')
+    Expected: visible
+    Received: hidden
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('form.modal-review-content') with timeout 8000ms
+      - waiting for locator('form.modal-review-content')
+        16 × locator resolved to <form enctype="multipart/form-data" class="modal-review-content p-4">…</form>
+           - unexpected value "hidden"
+
+
+       at support/review-form.cjs:63
+
+      61 |   if(await cookie.isVisible())await cookie.click();
+      62 |   await page.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+    > 63 |   const form=page.locator('form.modal-review-content');await expect(form).toBeVisible();
+         |                                                                           ^
+      64 |   await cases[id](form,page);
+      65 | }
+      66 | module.exports={runReviewCheck,reviewCaseIds:Object.keys(cases)};
+        at runReviewCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/review-form.cjs:63:75)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:538:4
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-aba3b6a5705399b3390fd59bfca1028fd1a840f1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/error-context.md
+
+  12 failed
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi 
+    [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi 

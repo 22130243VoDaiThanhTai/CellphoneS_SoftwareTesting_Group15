@@ -1,0 +1,266 @@
+{
+  "attempt": 7,
+  "browser": "156.0.8078.80",
+  "viewport": "1280x800",
+  "startedAt": "2026-11-08T02:31:23.406Z",
+  "mode": "Defect reproduction; not a product Passed result",
+  "initialImages": [
+    {
+      "alt": "Video thumbnail",
+      "src": "https://img.youtube.com/vi/nK9Qivs4f3s/maxresdefault.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 1",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone_17_256gb-3_2.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 2",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 3",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-1.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 4",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-2.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 5",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-3.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 6",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-4.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 7",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-5.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 8",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-6.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 9",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-7.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 10",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-8.jpg"
+    },
+    {
+      "alt": "iPhone 17 256GB | Chính hãng - 11",
+      "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-9.jpg"
+    }
+  ],
+  "sequence": [
+    {
+      "color": "Xanh Lá Xô Thơm",
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "images": [
+        {
+          "alt": "Video thumbnail",
+          "src": "https://img.youtube.com/vi/nK9Qivs4f3s/maxresdefault.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 1",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone_17_256gb-3_2.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 2",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 3",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-1.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 4",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-2.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 5",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-3.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 6",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-4.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 7",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-5.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 8",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-6.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 9",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-7.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 10",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-8.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 11",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-9.jpg"
+        },
+        {
+          "alt": "Xanh Lá Xô Thơm",
+          "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg"
+        }
+      ]
+    },
+    {
+      "color": "Đen",
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112595",
+      "images": [
+        {
+          "alt": "Video thumbnail",
+          "src": "https://img.youtube.com/vi/nK9Qivs4f3s/maxresdefault.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 1",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone_17_256gb-3_2.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 2",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 3",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-1.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 4",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-2.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 5",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-3.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 6",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-4.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 7",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-5.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 8",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-6.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 9",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-7.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 10",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-8.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 11",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-9.jpg"
+        },
+        {
+          "alt": "Xanh Lá Xô Thơm",
+          "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg"
+        },
+        {
+          "alt": "Đen",
+          "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_256gb_2.jpg"
+        }
+      ]
+    },
+    {
+      "color": "Xanh Lá Xô Thơm",
+      "url": "https://cellphones.com.vn/iphone-17-256gb.html?product_id=112602",
+      "images": [
+        {
+          "alt": "Video thumbnail",
+          "src": "https://img.youtube.com/vi/nK9Qivs4f3s/maxresdefault.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 1",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone_17_256gb-3_2.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 2",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 3",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-1.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 4",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-2.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 5",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-3.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 6",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-4.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 7",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-5.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 8",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-6.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 9",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-7.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 10",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-8.jpg"
+        },
+        {
+          "alt": "iPhone 17 256GB | Chính hãng - 11",
+          "src": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17-256gb-9.jpg"
+        },
+        {
+          "alt": "Xanh Lá Xô Thơm",
+          "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg"
+        },
+        {
+          "alt": "Đen",
+          "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_256gb_2.jpg"
+        },
+        {
+          "alt": "Xanh Lá Xô Thơm",
+          "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg"
+        }
+      ]
+    }
+  ],
+  "greenSrc": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg",
+  "greenOccurrences": 2,
+  "lightboxCounter": "14 / 14",
+  "lightboxImage": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg",
+  "lightboxSequence": [
+    {
+      "counter": "14 / 14",
+      "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg"
+    },
+    {
+      "counter": "13 / 14",
+      "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_256gb_2.jpg"
+    },
+    {
+      "counter": "12 / 14",
+      "src": "https://cdn2.cellphones.com.vn/358x/media/catalog/product/i/p/iphone_17_sage_pdp_image_position_1_sage_color__vn-vi_1.jpg"
+    }
+  ],
+  "reproduced": true,
+  "cleanup": "Đóng lightbox/video và context khách; không gửi form hoặc thao tác giỏ.",
+  "finishedAt": "2026-11-08T02:31:34.761Z"
+}
