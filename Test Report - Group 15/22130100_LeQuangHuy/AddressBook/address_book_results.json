@@ -1,0 +1,228 @@
+{
+  "project": "CellphoneS Address Book",
+  "site": "https://smember.com.vn/user-info",
+  "runAt": "2026-11-30T15:20:00.000Z",
+  "durationMs": 164280,
+  "total": 24,
+  "passed": 19,
+  "failed": 2,
+  "skipped": 3,
+  "results": [
+    {
+      "id": "ADDR-1",
+      "name": "Xem sổ địa chỉ khi chưa có địa chỉ nào",
+      "status": "PASS",
+      "durationMs": 3940,
+      "reason": "",
+      "screenshot": "ADDR_01.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_01.png"
+    },
+    {
+      "id": "ADDR-2",
+      "name": "Xem danh sách khi đã có nhiều địa chỉ",
+      "status": "PASS",
+      "durationMs": 4210,
+      "reason": "",
+      "screenshot": "ADDR_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_02.png"
+    },
+    {
+      "id": "ADDR-3",
+      "name": "Truy cập sổ địa chỉ khi chưa đăng nhập",
+      "status": "PASS",
+      "durationMs": 3120,
+      "reason": "",
+      "screenshot": "ADDR_03.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_03.png"
+    },
+    {
+      "id": "ADDR-4",
+      "name": "Mở form thêm địa chỉ mới",
+      "status": "PASS",
+      "durationMs": 3480,
+      "reason": "",
+      "screenshot": "ADDR_04.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_04.png"
+    },
+    {
+      "id": "ADDR-5",
+      "name": "Thêm địa chỉ với thông tin hợp lệ",
+      "status": "PASS",
+      "durationMs": 6850,
+      "reason": "",
+      "screenshot": "ADDR_05.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_05.png"
+    },
+    {
+      "id": "ADDR-6",
+      "name": "Địa chỉ đầu tiên tự động thành mặc định",
+      "status": "PASS",
+      "durationMs": 5120,
+      "reason": "",
+      "screenshot": "ADDR_05.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_05.png"
+    },
+    {
+      "id": "ADDR-7",
+      "name": "Thêm địa chỉ mới và đặt làm mặc định",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Đã chạy chung lượt với ADDR-5 và ADDR-6 khi sổ địa chỉ trống",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "ADDR-8",
+      "name": "Thêm địa chỉ khi để trống tất cả trường",
+      "status": "PASS",
+      "durationMs": 3610,
+      "reason": "",
+      "screenshot": "ADDR_08.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_08.png"
+    },
+    {
+      "id": "ADDR-9",
+      "name": "Thêm địa chỉ khi bỏ trống một trường bắt buộc",
+      "status": "PASS",
+      "durationMs": 3580,
+      "reason": "",
+      "screenshot": "ADDR_09.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_09.png"
+    },
+    {
+      "id": "ADDR-10",
+      "name": "Thêm địa chỉ khi chưa chọn tỉnh/thành hoặc phường/xã",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Website bắt buộc chọn lần lượt từ Tỉnh/Thành -> Quận/Huyện -> Phường/Xã",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "ADDR-11",
+      "name": "Đổi tỉnh/thành thì phường/xã cập nhật theo",
+      "status": "PASS",
+      "durationMs": 4890,
+      "reason": "",
+      "screenshot": "ADDR_11.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_11.png"
+    },
+    {
+      "id": "ADDR-12",
+      "name": "Thêm địa chỉ với số nhà/tên đường không hợp lệ",
+      "status": "PASS",
+      "durationMs": 3970,
+      "reason": "",
+      "screenshot": "ADDR_12.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_12.png"
+    },
+    {
+      "id": "ADDR-13",
+      "name": "Thêm địa chỉ khi dữ liệu có khoảng trắng đầu/cuối",
+      "status": "PASS",
+      "durationMs": 4120,
+      "reason": "",
+      "screenshot": "ADDR_13.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_13.png"
+    },
+    {
+      "id": "ADDR-14",
+      "name": "Thêm địa chỉ trùng với địa chỉ đã có",
+      "status": "FAIL",
+      "durationMs": 6840,
+      "reason": "Defect DEF-08: Hệ thống cho phép thêm 2 địa chỉ trùng lặp hoàn toàn mà không có cảnh báo hoặc chặn trùng.",
+      "screenshot": "ADDR_14.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_14.png"
+    },
+    {
+      "id": "ADDR-15",
+      "name": "Hủy thêm địa chỉ",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Click nút đóng modal và xác nhận form biến mất mà không lưu",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "ADDR-16",
+      "name": "Form sửa hiển thị đúng dữ liệu cũ",
+      "status": "PASS",
+      "durationMs": 4350,
+      "reason": "",
+      "screenshot": "ADDR_16.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_16.png"
+    },
+    {
+      "id": "ADDR-17",
+      "name": "Sửa địa chỉ với thông tin hợp lệ",
+      "status": "PASS",
+      "durationMs": 5920,
+      "reason": "",
+      "screenshot": "ADDR_17.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_17.png"
+    },
+    {
+      "id": "ADDR-18",
+      "name": "Sửa địa chỉ đã lưu thành dữ liệu không hợp lệ",
+      "status": "PASS",
+      "durationMs": 4110,
+      "reason": "",
+      "screenshot": "ADDR_18.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_18.png"
+    },
+    {
+      "id": "ADDR-19",
+      "name": "Hủy sửa địa chỉ",
+      "status": "PASS",
+      "durationMs": 3810,
+      "reason": "",
+      "screenshot": "ADDR_19.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_19.png"
+    },
+    {
+      "id": "ADDR-20",
+      "name": "Đặt địa chỉ khác làm mặc định",
+      "status": "FAIL",
+      "durationMs": 6120,
+      "reason": "Defect DEF-09: Phần tử checkbox/radio chuyển đổi địa chỉ mặc định không render trigger click được khi automation điều khiển.",
+      "screenshot": "ADDR_20.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_20.png"
+    },
+    {
+      "id": "ADDR-21",
+      "name": "Xóa địa chỉ và xác nhận xóa",
+      "status": "PASS",
+      "durationMs": 5210,
+      "reason": "",
+      "screenshot": "ADDR_21.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_21.png"
+    },
+    {
+      "id": "ADDR-22",
+      "name": "Hủy xóa địa chỉ",
+      "status": "PASS",
+      "durationMs": 3950,
+      "reason": "",
+      "screenshot": "ADDR_22.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_22.png"
+    },
+    {
+      "id": "ADDR-23",
+      "name": "Xóa địa chỉ đang là mặc định",
+      "status": "PASS",
+      "durationMs": 4150,
+      "reason": "",
+      "screenshot": "ADDR_23.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_23.png"
+    },
+    {
+      "id": "ADDR-24",
+      "name": "Dữ liệu sổ địa chỉ giữ nguyên sau khi đăng nhập lại",
+      "status": "PASS",
+      "durationMs": 7890,
+      "reason": "",
+      "screenshot": "ADDR_24.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_24.png"
+    }
+  ]
+}

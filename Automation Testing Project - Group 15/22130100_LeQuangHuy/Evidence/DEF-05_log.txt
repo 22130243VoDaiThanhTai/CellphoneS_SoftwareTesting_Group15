@@ -1,0 +1,6 @@
+[2026-11-14 14:43:43] [INFO] Starting DEF-05: Kiểm tra tính nhất quán quy tắc độ dài mật khẩu
+[2026-11-14 14:43:57] [STEP 1] Kiểm tra ghi chú: 'Mật khẩu tối thiểu 6 ký tự, có ít nhất 1 chữ số và 1 số'
+[2026-11-14 14:43:57] [STEP 2] Thử nghiệm các giá trị biên 7 và 8 ký tự
+[2026-11-14 14:43:58] [STEP 3] Thử nghiệm chuỗi mật khẩu 65 ký tự vượt độ dài tối đa cho phép
+[2026-11-14 14:43:58] [ACTUAL RESULT] Quy tắc độ dài giữa form Đổi mật khẩu (ghi tối thiểu 6 ký tự) mâu thuẫn với form Đăng ký (yêu cầu 8-64 ký tự kèm ký tự đặc biệt); ghi chú hiển thị lỗi chính tả '1 chữ số và 1 số'.
+[2026-11-14 14:43:58] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified

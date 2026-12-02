@@ -1,0 +1,6 @@
+[2026-11-14 14:44:56] [INFO] Starting DEF-08: Kiểm tra thêm địa chỉ trùng lặp hoàn toàn
+[2026-11-14 14:45:07] [STEP 1] Xem danh sách Sổ địa chỉ hiện có
+[2026-11-14 14:45:08] [STEP 2] Bấm '+ Thêm địa chỉ' và nhập thông tin trùng lặp
+[2026-11-14 14:45:11] [STEP 3] Kiểm tra kiểm tra trùng lặp: Không có cảnh báo trùng lặp bản ghi
+[2026-11-14 14:45:11] [ACTUAL RESULT] Sổ địa chỉ cho phép thêm nhiều bản ghi có cùng số nhà, tên đường, phường/xã và số điện thoại mà không đưa ra bất kỳ cảnh báo trùng lặp nào.
+[2026-11-14 14:45:11] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified

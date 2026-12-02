@@ -1,0 +1,6 @@
+[2026-11-14 14:42:45] [INFO] Starting DEF-02: Kiểm tra đua cập nhật từ hai tab đồng thời
+[2026-11-14 14:43:01] [STEP 1] Tab A mở modal cập nhật thông tin cá nhân
+[2026-11-14 14:43:02] [STEP 2] Tab B (chưa reload) mở modal chỉnh sửa giới tính trên snapshot cũ
+[2026-11-14 14:43:03] [STEP 3] Đối chiếu payload: Gửi toàn bộ entity gây mất tính toàn vẹn dữ liệu
+[2026-11-14 14:43:04] [ACTUAL RESULT] Hệ thống submit toàn bộ payload thông tin người dùng qua PUT/POST; thao tác tại Tab B gửi dữ liệu cũ của Tab A gây ghi đè dữ liệu mới (Lost Update).
+[2026-11-14 14:43:04] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified

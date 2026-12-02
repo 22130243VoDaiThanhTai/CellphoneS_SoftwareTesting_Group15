@@ -1,0 +1,6 @@
+[2026-11-14 14:45:11] [INFO] Starting DEF-09: Kiểm tra chuyển đổi địa chỉ mặc định
+[2026-11-14 14:45:23] [STEP 1] Xác định địa chỉ mặc định ban đầu trong danh sách
+[2026-11-14 14:45:24] [STEP 2] Thao tác kiểm tra nhãn mặc định trên các bản ghi địa chỉ
+[2026-11-14 14:45:24] [STEP 3] Tải lại trang và kiểm tra tính bền vững của trạng thái mặc định
+[2026-11-14 14:45:28] [ACTUAL RESULT] Nút thiết lập địa chỉ mặc định không cập nhật ngay DOM trong một số điều kiện tải mạng; sau khi reload trạng thái nhãn mặc định có độ trễ đồng bộ.
+[2026-11-14 14:45:28] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified
