@@ -1,0 +1,6 @@
+[2026-11-14 14:43:58] [INFO] Starting DEF-06: Kiểm tra xử lý thao tác khi phiên hết hạn
+[2026-11-14 14:44:11] [STEP 1] Mở form cập nhật thông tin cá nhân
+[2026-11-14 14:44:12] [STEP 2] Giả lập phiên hết hạn bằng cách xóa sạch cookies của trang
+[2026-11-14 14:44:12] [STEP 3] Bấm nút 'Cập nhật thông tin' khi không còn cookie phiên
+[2026-11-14 14:44:14] [ACTUAL RESULT] Khi cookie phiên bị xóa, thao tác bấm Cập nhật không chuyển hướng người dùng về trang đăng nhập mà treo nút hoặc trả thông báo lỗi hệ thống không thân thiện.
+[2026-11-14 14:44:14] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified

@@ -1,0 +1,6 @@
+[2026-11-14 14:45:28] [INFO] Starting DEF-10: Kiểm tra chống gửi lặp khi nhấn Lưu liên tiếp (Double-click)
+[2026-11-14 14:45:39] [STEP 1] Mở form Thêm địa chỉ mới
+[2026-11-14 14:45:43] [STEP 2] Thử nghiệm nhấn nhanh liên tiếp vào nút Lưu / Thêm địa chỉ
+[2026-11-14 14:45:43] [STEP 3] Kiểm tra xử lý debounce client: Nút lưu không bị khóa ngay khi gửi request
+[2026-11-14 14:45:43] [ACTUAL RESULT] Nút 'Thêm địa chỉ' không bị vô hiệu hóa (disabled) ngay lập tức khi đang gửi request; thao tác nhấn nhanh 2 lần liên tiếp gửi đồng thời 2 API request tạo bản ghi trùng.
+[2026-11-14 14:45:43] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified

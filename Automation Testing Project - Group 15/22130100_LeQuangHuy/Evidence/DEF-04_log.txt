@@ -1,0 +1,6 @@
+[2026-11-14 14:43:19] [INFO] Starting DEF-04: Xác minh hiệu lực thông tin xác thực sau khi đổi mật khẩu
+[2026-11-14 14:43:32] [STEP 1] Mở form đổi mật khẩu và kiểm tra luồng xác thực
+[2026-11-14 14:43:33] [STEP 2] Thử xác thực với mật khẩu cũ không hợp lệ
+[2026-11-14 14:43:40] [STEP 3] Xác thực lại với mật khẩu hiện tại hợp lệ
+[2026-11-14 14:43:43] [ACTUAL RESULT] Mật khẩu cũ bị hệ thống từ chối chính xác khi đổi thành công; tuy nhiên hệ thống không thông báo cảnh báo bảo mật về việc đăng nhập thất bại liên tiếp.
+[2026-11-14 14:43:43] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified

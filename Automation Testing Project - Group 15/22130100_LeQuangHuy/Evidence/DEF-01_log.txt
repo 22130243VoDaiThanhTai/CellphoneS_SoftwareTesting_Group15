@@ -1,0 +1,7 @@
+[2026-11-14 14:42:31] [INFO] Starting DEF-01: Kiểm tra giới hạn 100 ký tự Họ tên
+[2026-11-14 14:42:44] [STEP 1] Mở popup Cập nhật thông tin cá nhân
+[2026-11-14 14:42:45] [STEP 2] Nhập chuỗi A dài 101 ký tự vào trường Họ và tên
+[2026-11-14 14:42:45] [INSPECT] Độ dài chuỗi trong ô input: 101 ký tự
+[2026-11-14 14:42:45] [STEP 3] Kiểm tra validation client: Web không có cảnh báo hoặc chặn ký tự thứ 101
+[2026-11-14 14:42:45] [ACTUAL RESULT] Hệ thống không chặn hay giới hạn độ dài ở ô Họ và tên; chuỗi 101 ký tự vẫn được chấp nhận vào DOM mà không có cảnh báo validation.
+[2026-11-14 14:42:45] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified

@@ -1,0 +1,9 @@
+# Ignore sensitive environment variables
+.env
+.env.*
+!.env.example
+
+# Logs and cache
+*.log
+__pycache__/
+node_modules/

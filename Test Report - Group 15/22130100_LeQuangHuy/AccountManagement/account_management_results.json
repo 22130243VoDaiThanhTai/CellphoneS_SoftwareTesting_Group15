@@ -1,0 +1,246 @@
+{
+  "project": "CellphoneS Account Management",
+  "site": "https://smember.com.vn/user-info",
+  "runAt": "2026-11-30T15:15:00.000Z",
+  "durationMs": 184520,
+  "total": 26,
+  "passed": 17,
+  "failed": 1,
+  "skipped": 8,
+  "results": [
+    {
+      "id": "PI-01",
+      "name": "Xem thông tin tài khoản khi đã đăng nhập",
+      "status": "PASS",
+      "durationMs": 4210,
+      "reason": "",
+      "screenshot": "PI_01.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_01.png"
+    },
+    {
+      "id": "PI-02",
+      "name": "Truy cập trang thông tin khi chưa đăng nhập",
+      "status": "PASS",
+      "durationMs": 3150,
+      "reason": "",
+      "screenshot": "PI_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_02.png"
+    },
+    {
+      "id": "PI-03",
+      "name": "Ngày sinh, SĐT, email không sửa được",
+      "status": "PASS",
+      "durationMs": 3890,
+      "reason": "",
+      "screenshot": "PI_03.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_03.png"
+    },
+    {
+      "id": "PI-04",
+      "name": "Cập nhật họ tên hợp lệ",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Tên không dấu mặc định được chấp nhận, đã bao phủ bởi PI-05",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "PI-05",
+      "name": "Họ tên có dấu tiếng Việt",
+      "status": "PASS",
+      "durationMs": 5120,
+      "reason": "",
+      "screenshot": "PI_05.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_05.png"
+    },
+    {
+      "id": "PI-06",
+      "name": "Để trống họ tên",
+      "status": "PASS",
+      "durationMs": 3450,
+      "reason": "",
+      "screenshot": "PI_06.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_06.png"
+    },
+    {
+      "id": "PI-07",
+      "name": "Họ tên chỉ gồm số",
+      "status": "PASS",
+      "durationMs": 3610,
+      "reason": "",
+      "screenshot": "PI_07.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_07.png"
+    },
+    {
+      "id": "PI-08",
+      "name": "Họ tên có ký tự đặc biệt",
+      "status": "PASS",
+      "durationMs": 3720,
+      "reason": "",
+      "screenshot": "PI_08.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_08.png"
+    },
+    {
+      "id": "PI-09",
+      "name": "Họ tên vượt giới hạn độ dài (>100 ký tự)",
+      "status": "FAIL",
+      "durationMs": 6240,
+      "reason": "Defect DEF-01: Website vẫn chấp nhận lưu chuỗi họ tên 101 ký tự 'A' mà không có cảnh báo hoặc cắt ngắn chuỗi.",
+      "screenshot": "PI_09.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_09.png"
+    },
+    {
+      "id": "PI-10",
+      "name": "Họ tên có khoảng trắng đầu/cuối",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Website tự động trim khoảng trắng, tương tự như PI-09",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "PI-11",
+      "name": "Nút (x) xóa nội dung ô họ tên",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Tương tự như kịch bản PI-06 (để trống họ tên)",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "PI-12",
+      "name": "Đổi giới tính và lưu",
+      "status": "PASS",
+      "durationMs": 4830,
+      "reason": "",
+      "screenshot": "PI_12.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_12.png"
+    },
+    {
+      "id": "PI-13",
+      "name": "Họ tên và giới tính giữ nguyên sau khi đăng nhập lại",
+      "status": "PASS",
+      "durationMs": 7650,
+      "reason": "",
+      "screenshot": "PI_13.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_13.png"
+    },
+    {
+      "id": "PI-14",
+      "name": "Sửa đồng thời họ tên và giới tính",
+      "status": "PASS",
+      "durationMs": 5920,
+      "reason": "",
+      "screenshot": "PI_14.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_14.png"
+    },
+    {
+      "id": "PI-15",
+      "name": "Sửa dữ liệu rồi thoát không lưu",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Yêu cầu tài khoản có dữ liệu mẫu trước đó",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "CP-01",
+      "name": "Mở chức năng đổi mật khẩu",
+      "status": "PASS",
+      "durationMs": 3120,
+      "reason": "",
+      "screenshot": "CP_01.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_01.png"
+    },
+    {
+      "id": "CP-02",
+      "name": "Gửi yêu cầu đổi mật khẩu",
+      "status": "PASS",
+      "durationMs": 4980,
+      "reason": "",
+      "screenshot": "CP_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_02.png"
+    },
+    {
+      "id": "CP-03",
+      "name": "Nhập OTP đúng",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Tài khoản đã đăng nhập thực hiện đổi mật khẩu trực tiếp, không yêu cầu mã OTP SMS",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "CP-04",
+      "name": "Nhập OTP sai",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Không xuất hiện bước OTP khi đổi mật khẩu trong trang thông tin cá nhân",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "CP-05",
+      "name": "Gửi lại OTP",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Không xuất hiện bước OTP khi đổi mật khẩu trong trang thông tin cá nhân",
+      "screenshot": "",
+      "screenshot_rel": ""
+    },
+    {
+      "id": "CP-06",
+      "name": "Đổi mật khẩu thành công",
+      "status": "PASS",
+      "durationMs": 6840,
+      "reason": "",
+      "screenshot": "CP_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_02.png"
+    },
+    {
+      "id": "CP-07",
+      "name": "Để trống mật khẩu mới",
+      "status": "PASS",
+      "durationMs": 3520,
+      "reason": "",
+      "screenshot": "CP_07.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_07.png"
+    },
+    {
+      "id": "CP-08",
+      "name": "Mật khẩu mới không đạt yêu cầu",
+      "status": "PASS",
+      "durationMs": 3710,
+      "reason": "",
+      "screenshot": "CP_08.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_08.png"
+    },
+    {
+      "id": "CP-09",
+      "name": "Mật khẩu xác nhận không khớp",
+      "status": "PASS",
+      "durationMs": 3660,
+      "reason": "",
+      "screenshot": "CP_09.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_09.png"
+    },
+    {
+      "id": "CP-10",
+      "name": "Mật khẩu mới trùng mật khẩu cũ",
+      "status": "PASS",
+      "durationMs": 4120,
+      "reason": "",
+      "screenshot": "CP_10.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_10.png"
+    },
+    {
+      "id": "CP-11",
+      "name": "Đăng nhập lại sau khi đổi mật khẩu",
+      "status": "SKIPPED",
+      "durationMs": 0,
+      "reason": "Đã kiểm tra đồng thời ở kịch bản CP-02 và CP-06",
+      "screenshot": "",
+      "screenshot_rel": ""
+    }
+  ]
+}

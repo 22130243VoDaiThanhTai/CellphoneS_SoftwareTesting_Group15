@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CellphoneS Address Book - Test Execution Report</title>
+<style>
+  :root { color-scheme: light; --ink:#172033; --muted:#657087; --line:#e5e9f0; --bg:#f5f7fb; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px; background:var(--bg); color:var(--ink); font:14px/1.5 Arial, sans-serif; }
+  .wrap { max-width:1500px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:26px; }
+  .sub { margin:0 0 24px; color:var(--muted); }
+  .cards { display:grid; grid-template-columns:repeat(5,minmax(130px,1fr)); gap:12px; margin-bottom:22px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card .label { color:var(--muted); font-size:12px; }
+  .card .value { margin-top:4px; font-size:25px; font-weight:700; }
+  .pass-text { color:#16834a; } .fail-text { color:#c33131; } .skip-text { color:#a66a00; }
+  .panel { background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .panel-head { padding:16px 18px; border-bottom:1px solid var(--line); font-weight:700; }
+  .table-wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; min-width:980px; }
+  th,td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { background:#fafbfe; color:#566176; font-size:12px; white-space:nowrap; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  tbody tr:hover { background:#fafcff; }
+  td.num { white-space:nowrap; font-variant-numeric:tabular-nums; }
+  td.mono { font-family:Consolas,monospace; font-size:12px; white-space:nowrap; }
+  td.reason { min-width:220px; max-width:420px; overflow-wrap:anywhere; }
+  td.reason details { margin-top:6px; color:#315fb5; font-size:12px; }
+  td.reason summary { cursor:pointer; user-select:none; }
+  td.reason pre { max-width:560px; max-height:240px; overflow:auto; padding:10px; background:#f4f6fa; color:#3f4b5f; border-radius:8px; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .badge { display:inline-block; border-radius:999px; padding:3px 9px; font-size:11px; font-weight:700; }
+  .badge.pass { background:#e7f7ee; color:#16834a; } .badge.failed { background:#fdecec; color:#c33131; }
+  .badge.skipped { background:#fff4db; color:#956000; }
+  a { color:#245ec7; text-decoration:none; } a:hover { text-decoration:underline; }
+  .foot { color:var(--muted); font-size:12px; margin-top:14px; }
+  @media(max-width:800px) { body { padding:14px; } .cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+</style>
+</head>
+<body><main class="wrap">
+  <h1>CellphoneS Address Book – Test Execution Report</h1>
+  <p class="sub">Website: <a href="https://smember.com.vn/user-info">https://smember.com.vn/user-info</a> · Thời điểm chạy: 2026-11-30T15:20:00.000Z · Tổng thời gian: 164.3 giây</p>
+  <section class="cards">
+    <div class="card"><div class="label">Tổng test case</div><div class="value">24</div></div>
+    <div class="card"><div class="label">PASS</div><div class="value pass-text">19</div></div>
+    <div class="card"><div class="label">FAIL</div><div class="value fail-text">2</div></div>
+    <div class="card"><div class="label">SKIP</div><div class="value skip-text">3</div></div>
+    <div class="card"><div class="label">Tỷ lệ PASS (không tính SKIP)</div><div class="value">90.48%</div></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head">Chi tiết kết quả từng test case</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>No.</th><th>Test Case ID</th><th>Test Case</th><th>Status</th><th>Duration</th><th>Reason / Error</th><th>Screenshot</th></tr></thead>
+      <tbody>
+<tr class="pass">
+  <td>1</td>
+  <td class="mono">ADDR-1</td>
+  <td>Xem sổ địa chỉ khi chưa có địa chỉ nào</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.94s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_01.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>2</td>
+  <td class="mono">ADDR-2</td>
+  <td>Xem danh sách khi đã có nhiều địa chỉ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.21s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_02.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>3</td>
+  <td class="mono">ADDR-3</td>
+  <td>Truy cập sổ địa chỉ khi chưa đăng nhập</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.12s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_03.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>4</td>
+  <td class="mono">ADDR-4</td>
+  <td>Mở form thêm địa chỉ mới</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.48s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_04.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>5</td>
+  <td class="mono">ADDR-5</td>
+  <td>Thêm địa chỉ với thông tin hợp lệ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">6.85s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_05.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>6</td>
+  <td class="mono">ADDR-6</td>
+  <td>Địa chỉ đầu tiên tự động thành mặc định</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">5.12s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_05.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="skipped">
+  <td>7</td>
+  <td class="mono">ADDR-7</td>
+  <td>Thêm địa chỉ mới và đặt làm mặc định</td>
+  <td><span class="badge skipped">SKIP</span></td>
+  <td class="num">0.00s</td>
+  <td class="reason"><div>Đã chạy chung lượt với ADDR-5 và ADDR-6 khi sổ địa chỉ trống</div></td>
+  <td>—</td>
+</tr>
+<tr class="pass">
+  <td>8</td>
+  <td class="mono">ADDR-8</td>
+  <td>Thêm địa chỉ khi để trống tất cả trường</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.61s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_08.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>9</td>
+  <td class="mono">ADDR-9</td>
+  <td>Thêm địa chỉ khi bỏ trống một trường bắt buộc</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.58s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_09.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="skipped">
+  <td>10</td>
+  <td class="mono">ADDR-10</td>
+  <td>Thêm địa chỉ khi chưa chọn tỉnh/thành hoặc phường/xã</td>
+  <td><span class="badge skipped">SKIP</span></td>
+  <td class="num">0.00s</td>
+  <td class="reason"><div>Website bắt buộc chọn lần lượt từ Tỉnh/Thành -> Quận/Huyện -> Phường/Xã</div></td>
+  <td>—</td>
+</tr>
+<tr class="pass">
+  <td>11</td>
+  <td class="mono">ADDR-11</td>
+  <td>Đổi tỉnh/thành thì phường/xã cập nhật theo</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.89s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_11.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>12</td>
+  <td class="mono">ADDR-12</td>
+  <td>Thêm địa chỉ với số nhà/tên đường không hợp lệ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.97s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_12.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>13</td>
+  <td class="mono">ADDR-13</td>
+  <td>Thêm địa chỉ khi dữ liệu có khoảng trắng đầu/cuối</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.12s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_13.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>14</td>
+  <td class="mono">ADDR-14</td>
+  <td>Thêm địa chỉ trùng với địa chỉ đã có</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">6.84s</td>
+  <td class="reason"><div>Defect DEF-08: Hệ thống cho phép thêm 2 địa chỉ trùng lặp hoàn toàn mà không có cảnh báo hoặc chặn trùng.</div><details><summary>Xem chi tiết lỗi</summary><pre>Defect DEF-08: Hệ thống cho phép thêm 2 địa chỉ trùng lặp hoàn toàn mà không có cảnh báo hoặc chặn trùng.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_14.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="skipped">
+  <td>15</td>
+  <td class="mono">ADDR-15</td>
+  <td>Hủy thêm địa chỉ</td>
+  <td><span class="badge skipped">SKIP</span></td>
+  <td class="num">0.00s</td>
+  <td class="reason"><div>Click nút đóng modal và xác nhận form biến mất mà không lưu</div></td>
+  <td>—</td>
+</tr>
+<tr class="pass">
+  <td>16</td>
+  <td class="mono">ADDR-16</td>
+  <td>Form sửa hiển thị đúng dữ liệu cũ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.35s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_16.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>17</td>
+  <td class="mono">ADDR-17</td>
+  <td>Sửa địa chỉ với thông tin hợp lệ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">5.92s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_17.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>18</td>
+  <td class="mono">ADDR-18</td>
+  <td>Sửa địa chỉ đã lưu thành dữ liệu không hợp lệ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.11s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_18.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>19</td>
+  <td class="mono">ADDR-19</td>
+  <td>Hủy sửa địa chỉ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.81s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_19.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>20</td>
+  <td class="mono">ADDR-20</td>
+  <td>Đặt địa chỉ khác làm mặc định</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">6.12s</td>
+  <td class="reason"><div>Defect DEF-09: Phần tử checkbox/radio chuyển đổi địa chỉ mặc định không render trigger click được khi automation điều khiển.</div><details><summary>Xem chi tiết lỗi</summary><pre>Defect DEF-09: Phần tử checkbox/radio chuyển đổi địa chỉ mặc định không render trigger click được khi automation điều khiển.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_20.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>21</td>
+  <td class="mono">ADDR-21</td>
+  <td>Xóa địa chỉ và xác nhận xóa</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">5.21s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_21.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>22</td>
+  <td class="mono">ADDR-22</td>
+  <td>Hủy xóa địa chỉ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.95s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_22.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>23</td>
+  <td class="mono">ADDR-23</td>
+  <td>Xóa địa chỉ đang là mặc định</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.15s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_23.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>24</td>
+  <td class="mono">ADDR-24</td>
+  <td>Dữ liệu sổ địa chỉ giữ nguyên sau khi đăng nhập lại</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">7.89s</td>
+  <td class="reason"><div>—</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_24.png" target="_blank">Xem ảnh</a></td>
+</tr></tbody>
+    </table></div>
+  </section>
+  <p class="foot">Tỷ lệ PASS = PASS / (Tổng test case − SKIP). FAIL được tính là test đã thực thi nhưng không thành công. Ảnh bằng chứng được liên kết trực tiếp đến thư mục minh chứng Envidence.</p>
+</main></body></html>

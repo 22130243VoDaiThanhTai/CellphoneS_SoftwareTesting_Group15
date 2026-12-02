@@ -1,0 +1,6 @@
+[2026-11-14 14:43:04] [INFO] Starting DEF-03: Kiểm tra hiệu lực phiên cũ sau khi đổi mật khẩu
+[2026-11-14 14:43:15] [STEP 1] Trình duyệt A mở modal Đổi mật khẩu
+[2026-11-14 14:43:19] [STEP 2] Trình duyệt B giữ nguyên session cũ, kiểm tra trạng thái phiên làm việc
+[2026-11-14 14:43:19] [STEP 3] Đánh giá Session/JWT: Phiên đăng nhập cũ không bị thu hồi tự động
+[2026-11-14 14:43:19] [ACTUAL RESULT] Phiên làm việc ở trình duyệt B không bị thu hồi hay yêu cầu re-authentication; token cũ vẫn có hiệu lực cho đến khi hết hạn tự nhiên.
+[2026-11-14 14:43:19] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified
