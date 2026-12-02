@@ -1,0 +1,1052 @@
+{
+  "runId": "final-20261202225613-13186",
+  "startedAt": "2026-12-02T15:56:14.823Z",
+  "finishedAt": "2026-12-02T16:03:32.879Z",
+  "status": "failed",
+  "durationMs": 437545.621,
+  "discovered": 71,
+  "counts": {
+    "passed": 53,
+    "failed": 15,
+    "skipped": 3,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 68,
+    "notRun": 0,
+    "passedPercent": 77.94,
+    "failedPercent": 22.06
+  },
+  "records": [
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-001 PC-002 PC-023: trang và trạng thái rỗng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 6575,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--6fa7e-23-trang-và-trạng-thái-rỗng-pc/attachments/execution-screenshot-57f6fb16f94a285c0c4713451d127e8083eb440d.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-003: từ danh mục máy tính tới Build PC",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12348,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--790e5-h-mục-máy-tính-tới-Build-PC-pc/attachments/execution-screenshot-c076addf8127fdf440e35863a5c7fb0c6087a581.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-004 PC-005: mở và đóng CPU không chọn",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 11015,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--1aa28-5-mở-và-đóng-CPU-không-chọn-pc/attachments/execution-screenshot-51d2994ab352b55cdb91f6ccf7811bf5551acd30.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-006 PC-019: chọn CPU và tổng một linh kiện",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10949,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--a7f36-n-CPU-và-tổng-một-linh-kiện-pc/attachments/execution-screenshot-0ede99a070189f24f4b0094aabd9680de16e7771.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-007..014: chọn đủ tám nhóm cốt lõi",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 26760,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--d8868-14-chọn-đủ-tám-nhóm-cốt-lõi-pc/attachments/execution-screenshot-ee62f91047e12470c360d15be8523785a4ba5824.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-015 PC-021: thay CPU và tính chênh lệch",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12170,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--01e61-thay-CPU-và-tính-chênh-lệch-pc/attachments/execution-screenshot-268e12ad7c70fac2c83ebcc39480d854f334d716.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-016 PC-017 PC-022: thay/xóa RAM giữ SSD",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12528,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--e1e16-PC-022-thay-xóa-RAM-giữ-SSD-pc/attachments/execution-screenshot-960f4255e5d852c905047ec229e570e02f79e469.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-018 PC-020: ba linh kiện, cộng giá và reset",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 6764,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--862ec-linh-kiện-cộng-giá-và-reset-pc/attachments/execution-screenshot-ec3268b9ca88e52044d123864e1301cda90cfe59.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-025: tìm chính xác tên CPU trong popup trả về sản phẩm khớp ở kết quả đầu",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 14576,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.product-info').filter({ has: locator('.button__select') }).first().getByRole('heading', { level: 3 })\nExpected substring: \u001b[32m\"CPU Intel Core i\u001b[7m5\u001b[27m 1\u001b[7m2400F\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"CPU Intel Core i\u001b[7m9\u001b[27m 1\u001b[7m4900KF (Tray)\u001b[27m\"\u001b[39m\nTimeout: 8000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.product-info').filter({ has: locator('.button__select') }).first().getByRole('heading', { level: 3 }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.product-info').filter({ has: locator('.button__select') }).first().getByRole('heading', { level: 3 })\u001b[22m\n\u001b[2m    19 × locator resolved to <h3>CPU Intel Core i9 14900KF (Tray)</h3>\u001b[22m\n\u001b[2m       - unexpected value \"CPU Intel Core i9 14900KF (Tray)\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--95efc-sản-phẩm-khớp-ở-kết-quả-đầu-pc/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--95efc-sản-phẩm-khớp-ở-kết-quả-đầu-pc/attachments/execution-screenshot-28f4068aa3d6826a9a2c0b0f96f65f030be17de2.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-026: tìm chuỗi không khớp hiển thị trạng thái rỗng và xóa từ khóa khôi phục danh sách",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 7748,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--4c3a6-từ-khóa-khôi-phục-danh-sách-pc/attachments/execution-screenshot-31cccac1d5696c2476bcfdccd1c6f51abf661981.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-029: bấm Tải file cấu hình mở trang xem/xuất cấu hình",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14812,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--8cf70--mở-trang-xem-xuất-cấu-hình-pc/attachments/execution-screenshot-7cb5df5dac8e67c9db5e820e58bcc7fa094eafcb.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-030: nhấp đúp không thêm CPU trùng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 2574,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--4e74f-ấp-đúp-không-thêm-CPU-trùng-pc/attachments/execution-screenshot-f684ac32de500096100e622f485087a8f4a07cea.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-031: tăng/giảm số lượng và hủy xóa tại 1",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 6463,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--14148-m-số-lượng-và-hủy-xóa-tại-1-pc/attachments/execution-screenshot-3ecfef85231bc029d27ff0dd8c152c512b52a342.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-032: tải lại trang (F5) vẫn giữ cấu hình đã chọn từ localStorage",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4195,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--3f0ca-ình-đã-chọn-từ-localStorage-pc/attachments/execution-screenshot-3844eeeaa12a588f97ddf68ae710f11ca58518c2.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-033: đồng bộ trạng thái cấu hình khi mở hai tab và Reset ở tab A",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 13603,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.build-component-complete')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  4000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.build-component-complete') with timeout 4000ms\u001b[22m\n\u001b[2m  - waiting for locator('.build-component-complete')\u001b[22m\n\u001b[2m    11 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--7e4e3-mở-hai-tab-và-Reset-ở-tab-A-pc/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--7e4e3-mở-hai-tab-và-Reset-ở-tab-A-pc/attachments/execution-screenshot-61ca31a4b5fd93f7c4b84149d76d261eac2ff226.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-034: nhấn phím Escape đóng popup chọn linh kiện",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 7950,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('textbox', { name: 'Bạn cần tìm gì?', exact: true })\nExpected: hidden\nReceived: visible\nTimeout:  4000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" getByRole('textbox', { name: 'Bạn cần tìm gì?', exact: true }) with timeout 4000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Bạn cần tìm gì?', exact: true })\u001b[22m\n\u001b[2m    7 × locator resolved to <input data-v-30f1c22b=\"\" class=\"search-input\" placeholder=\"Bạn cần tìm gì?\"/>\u001b[22m\n\u001b[2m      - unexpected value \"visible\"\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\u001b[2m    4 × locator resolved to <input data-v-30f1c22b=\"\" class=\"search-input\" placeholder=\"Bạn cần tìm gì?\"/>\u001b[22m\n\u001b[2m      - unexpected value \"visible\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--39d76-e-đóng-popup-chọn-linh-kiện-pc/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--39d76-e-đóng-popup-chọn-linh-kiện-pc/attachments/execution-screenshot-99a7f5dbb57951dbc47c3b182fa4f8d16852c8a7.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-035: tìm kiếm chỉ chứa khoảng trắng trong popup vẫn giữ danh sách sản phẩm",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 5166,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--9a08d--vẫn-giữ-danh-sách-sản-phẩm-pc/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--9a08d--vẫn-giữ-danh-sách-sản-phẩm-pc/attachments/execution-screenshot-35b8b0712fe7be3e7123c8da6394d3884d5b1284.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-036: giao diện Build PC trên màn hình mobile 390x844 không tràn ngang",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 3129,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--b16c9-le-390x844-không-tràn-ngang-pc/attachments/execution-screenshot-f2d0dcfdfad4e4893cbc66cd45612c37e003a73d.png"
+      ]
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-024: hành vi với sản phẩm hết hàng",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip-reason",
+          "description": "Catalog hiện tại không có SKU hết hàng khả dụng để kiểm chứng trên môi trường online.",
+          "location": {
+            "file": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs",
+            "line": 234,
+            "column": 8
+          }
+        },
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs",
+            "line": 234,
+            "column": 8
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-027: lưu cấu hình đã chọn vào tài khoản",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip-reason",
+          "description": "UI Build PC hiện hành không có chức năng Lưu cấu hình vào tài khoản.",
+          "location": {
+            "file": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs",
+            "line": 244,
+            "column": 8
+          }
+        },
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs",
+            "line": 244,
+            "column": 8
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-028: mở lại cấu hình đã lưu",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip-reason",
+          "description": "Phụ thuộc PC-027; UI Build PC hiện hành chưa hỗ trợ quản lý cấu hình đã lưu.",
+          "location": {
+            "file": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs",
+            "line": 254,
+            "column": 8
+          }
+        },
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs",
+            "line": 254,
+            "column": 8
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-001: trang chủ có logo và danh sách bài viết",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 864,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-e6531--logo-và-danh-sách-bài-viết-sf/attachments/execution-screenshot-9a95ec59126a818434f2135491d8361b790dc4b5.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-002: tìm iPhone bằng Enter và kiểm tra kết quả liên quan",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1875,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c2700--kiểm-tra-kết-quả-liên-quan-sf/attachments/execution-screenshot-2f1df4373e4382442d6cf7157912fcc6e3bdf6fe.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-003: từ khóa không tồn tại hiển thị trạng thái rỗng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1017,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-52520-ại-hiển-thị-trạng-thái-rỗng-sf/attachments/execution-screenshot-d0a0a05e60e05d6d3bf4d930d79c735604651db0.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-004: mở bài từ kết quả tìm kiếm và đối chiếu tiêu đề, nội dung",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 2171,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-5985a--đối-chiếu-tiêu-đề-nội-dung-sf/attachments/execution-screenshot-78e5fb4a7d152accb586341a9b6fb54b7e52056d.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-005: điều hướng danh mục Đánh giá",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1026,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-666e7-iều-hướng-danh-mục-Đánh-giá-sf/attachments/execution-screenshot-92994626ecea6ce2270fdaaaf15527dfcab7ee4a.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-006: logo đưa từ kết quả tìm kiếm về trang chủ Sforum",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1812,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-d31db-ìm-kiếm-về-trang-chủ-Sforum-sf/attachments/execution-screenshot-c9dfae8b150f925c5c8658c031062ef23eab4438.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-007: mở trực tiếp bài viết từ trang chủ Sforum",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1903,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-138f3-ài-viết-từ-trang-chủ-Sforum-sf/attachments/execution-screenshot-8741b4ce221afc9834ae36e8b066fd9d33900f8d.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-008: điều hướng danh mục Thủ thuật",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1562,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-06fe4-ều-hướng-danh-mục-Thủ-thuật-sf/attachments/execution-screenshot-bed527659dad9c6f3273699215046c21722d0a62.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-009: bấm Xem thêm tại trang tìm kiếm tải thêm bài viết không trùng lặp",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 2863,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-ef86f-êm-bài-viết-không-trùng-lặp-sf/attachments/execution-screenshot-62451097a87143d93943e19f475f92006d2d1f89.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-010: tìm kiếm tiếng Việt có dấu và không dấu đều trả về bài viết",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 2665,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c888b-ông-dấu-đều-trả-về-bài-viết-sf/attachments/execution-screenshot-3370203d72ab5de99b114326b92d4588bd5ec8f4.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-011: tìm kiếm không phân biệt chữ hoa và chữ thường",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1030,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-d7158--biệt-chữ-hoa-và-chữ-thường-sf/attachments/execution-screenshot-f8a9bc4917915837c09aa80b151784841af3f756.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-012: nhấn Enter khi ô tìm kiếm trống giữ nguyên trang chủ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1711,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-0c9ab--trống-giữ-nguyên-trang-chủ-sf/attachments/execution-screenshot-59d810d6ef4ed25714c32a88f944b3d4a7af8c44.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-013: nhập chuỗi chỉ chứa khoảng trắng và nhấn Enter không điều hướng lỗi",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1522,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-011e0--Enter-không-điều-hướng-lỗi-sf/attachments/execution-screenshot-1652483d83dc4a17bf556976e263cf94cda8958c.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-014: tìm kiếm từ khóa kỹ thuật chứa ký tự đặc biệt (C#, C++) giữ nguyên từ khóa",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 6101,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('h1')\nExpected substring: \u001b[32m\"C++\"\u001b[39m\nReceived string:    \u001b[31m\"Bạn đang tìm kiếm: C\"\u001b[39m\nTimeout: 4000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('h1') with timeout 4000ms\u001b[22m\n\u001b[2m  - waiting for locator('h1')\u001b[22m\n\u001b[2m    12 × locator resolved to <h1 class=\"my-[20px] text-lg font-[500] w600:text-xl\">…</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Bạn đang tìm kiếm: C\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-ac58b-biệt-C-C-giữ-nguyên-từ-khóa-sf/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-ac58b-biệt-C-C-giữ-nguyên-từ-khóa-sf/attachments/execution-screenshot-069f5458c325c97186db9a793395d35bcfef07be.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-015: nhập thẻ HTML <b>test</b> vào tìm kiếm không render thẻ HTML (an toàn XSS)",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 733,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-5b777-ender-thẻ-HTML-an-toàn-XSS--sf/attachments/execution-screenshot-f894caa84e3b70d5b372e204cd5122f926e4c176.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-016: từ khóa biên tối thiểu 1 ký tự (\"a\") hoạt động không lỗi",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 696,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-99037-ký-tự-a-hoạt-động-không-lỗi-sf/attachments/execution-screenshot-f1e7b417c1f20fa2fdc7b58b885e4466c3e17078.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-017: từ khóa biên vượt dài 300 ký tự vẫn hiển thị tiêu đề và thông báo kết quả rõ ràng",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 4942,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('h1').first()\nExpected pattern: \u001b[32m/Bạn đang tìm kiếm/i\u001b[39m\nTimeout: 4000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('h1').first() with timeout 4000ms\u001b[22m\n\u001b[2m  - waiting for locator('h1').first()\u001b[22m\n"
+      ],
+      "annotations": [
+        {
+          "type": "allow-boundary-403",
+          "description": "Kiểm chứng biên 300 ký tự của Sforum search.",
+          "location": {
+            "file": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Sforum/Sforum.spec.cjs",
+            "line": 160,
+            "column": 3
+          }
+        }
+      ],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-a4e33-à-thông-báo-kết-quả-rõ-ràng-sf/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-a4e33-à-thông-báo-kết-quả-rõ-ràng-sf/attachments/execution-screenshot-3c4697d3267a5c03cf0db9de71e92d7996bb89e4.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-018: mở URL bài viết không tồn tại trả về HTTP 404 và trang thông báo rõ ràng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 889,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-4cb40--và-trang-thông-báo-rõ-ràng-sf/attachments/execution-screenshot-0adb5fcff21c43b7ae67333fb297e993632e3855.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-019: truy cập trực tiếp /sforum/search không có tham số trả trang không lỗi server",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 690,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-87d50--trả-trang-không-lỗi-server-sf/attachments/execution-screenshot-620e84b5396e687dace77e684ad9bd175e8b6bef.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-020: truy cập /sforum/search?tim_kiem= rỗng phải hiển thị hướng dẫn nhập từ khóa hoặc không hiện tiêu đề cụt",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 2651,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-25faa-hoặc-không-hiện-tiêu-đề-cụt-sf/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-25faa-hoặc-không-hiện-tiêu-đề-cụt-sf/attachments/execution-screenshot-4ccc9c9cafb4b6a6d9359c6b89f5d8e70790045b.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-021: tải lại trang (F5) tại trang kết quả tìm kiếm vẫn giữ từ khóa và danh sách",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 2073,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-106a5-ẫn-giữ-từ-khóa-và-danh-sách-sf/attachments/execution-screenshot-aa29deffe8d18dae138964ae768a42abbd501f39.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-022: điều hướng Back và Forward giữa chi tiết bài viết và kết quả tìm kiếm",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 8989,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/sforum\\/search\\?tim_kiem=/i\u001b[39m\nReceived string:  \u001b[31m\"https://cellphones.com.vn/sforum\"\u001b[39m\nTimeout: 8000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 8000ms\u001b[22m\n\u001b[2m    19 × locator resolved to <html lang=\"vi\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://cellphones.com.vn/sforum\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/attachments/execution-screenshot-50919ca0ec373f1d64f85287f51e8b7328b4d4b6.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-023: mở hai tab Sforum độc lập tìm kiếm từ khóa khác nhau không xung đột",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4253,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-51f3a-óa-khác-nhau-không-xung-đột-sf/attachments/execution-screenshot-bea263448e0801bc77289bb1f9b16216ac6381d2.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-024: mở Chủ đề hot #Black Friday hiển thị danh sách bài viết tương ứng",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 5280,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByText('Không có bài viết nào.', { exact: true })\nExpected: hidden\nReceived: visible\nTimeout:  4000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" getByText('Không có bài viết nào.', { exact: true }) with timeout 4000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Không có bài viết nào.', { exact: true })\u001b[22m\n\u001b[2m    12 × locator resolved to <span class=\"text-sm font-[500] text-textGray w600:text-base\">Không có bài viết nào.</span>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c0401-anh-sách-bài-viết-tương-ứng-sf/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c0401-anh-sách-bài-viết-tương-ứng-sf/attachments/execution-screenshot-46c007fe1e7bb66f58165ff4c949b3c9077b5bfb.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-025: giao diện Sforum trên màn hình mobile 390x844 không tràn ngang",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1395,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-88151-le-390x844-không-tràn-ngang-sf/attachments/execution-screenshot-3bc4357c3bd630637ad43913efbf26742bbbf795.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-001: mở trang và đối chiếu số cửa hàng hiển thị",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 2880,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-dce26--chiếu-số-cửa-hàng-hiển-thị-st/attachments/execution-screenshot-a8fcce4b13fd6e4fa1a6c1551b21fdd1db68ba41.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-002: lọc Hồ Chí Minh chỉ hiển thị địa chỉ cùng tỉnh",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4930,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-dd82e--hiển-thị-địa-chỉ-cùng-tỉnh-st/attachments/execution-screenshot-662595dd257459c4a439948a24fbf625e50b62af.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-003: lọc Hồ Chí Minh + Quận 1 và đối chiếu địa chỉ",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 14310,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/attachments/execution-screenshot-a69374261bad44ea33ea4a34cf4871012f85598b.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-004: đổi tỉnh sang Hà Nội và reset quận về mặc định",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4789,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6e0ba-i-và-reset-quận-về-mặc-định-st/attachments/execution-screenshot-5d5c0fc5e9ddc40ed0198c4ab26632bb93079d00.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-005: cửa hàng bán lẻ đầu tiên có địa chỉ, giờ mở cửa và số điện thoại tel: hợp lệ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 5200,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-5b14a-và-số-điện-thoại-tel-hợp-lệ-st/attachments/execution-screenshot-f73bcc784742c43be712f8674a28620f150259d0.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-006: liên kết chỉ đường có đích Google Maps hợp lệ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4133,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-509fa--có-đích-Google-Maps-hợp-lệ-st/attachments/execution-screenshot-f25c5257d2f01485350577aff4a0f8f9a3073ee8.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-007: lọc tỉnh miền Trung (Đà Nẵng) hiển thị đúng số lượng và địa chỉ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4588,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-d87d6-hị-đúng-số-lượng-và-địa-chỉ-st/attachments/execution-screenshot-a9dc8e9266dda932692a96b26dedf562892e6be2.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-008: lọc tỉnh miền Tây (Cần Thơ) hiển thị cửa hàng thuộc Cần Thơ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4482,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-0e5b2--thị-cửa-hàng-thuộc-Cần-Thơ-st/attachments/execution-screenshot-fb38fbcbe3d88b64e649dfbd1eeacabab7a8fe13.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-009: vùng bản đồ Map4D hiển thị nội dung bản đồ và không treo spinner",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 3996,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-31941-ản-đồ-và-không-treo-spinner-st/attachments/execution-screenshot-7c202d89b0167e8f082d93e8dc3e15e779b4fa81.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-010: mọi cửa hàng hiển thị khu vực Hà Nội đều có đủ liên kết SĐT tel: và Google Maps",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 4787,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 12\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"addr\": \"CellphoneS Kho tổng Hà Nội\",\u001b[39m\n\u001b[31m+     \"map\": \"\",\u001b[39m\n\u001b[31m+     \"tel\": \"\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"addr\": \"CellphoneS Kho giao hàng Online\",\u001b[39m\n\u001b[31m+     \"map\": \"\",\u001b[39m\n\u001b[31m+     \"tel\": \"\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-0b2cb--kết-SĐT-tel-và-Google-Maps-st/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-0b2cb--kết-SĐT-tel-và-Google-Maps-st/attachments/execution-screenshot-f104a22713e000e7dfd14b575f45e7e2b80d9a53.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-011: không có bản ghi địa chỉ cửa hàng trùng lặp hoàn toàn trong Hồ Chí Minh",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4662,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-80fb3-hoàn-toàn-trong-Hồ-Chí-Minh-st/attachments/execution-screenshot-51129b8819dfb976a614ffefd0ad78b70b0a552e.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-012: chọn lại mặc định \"Chọn tỉnh/thành phố\" khôi phục danh sách toàn quốc",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 27574,
+      "errors": [
+        "TimeoutError: locator.selectOption: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('select.button__search-province')\u001b[22m\n\u001b[2m    - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n\u001b[2m    - locator resolved to <select id=\"boxSearchProvince\" class=\"button__search-province\">…</select>\u001b[22m\n\u001b[2m  - attempting select option action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and enabled\u001b[22m\n\u001b[2m      - option being selected is not enabled\u001b[22m\n\u001b[2m    - retrying select option action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and enabled\u001b[22m\n\u001b[2m      - option being selected is not enabled\u001b[22m\n\u001b[2m    - retrying select option action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    38 × waiting for element to be visible and enabled\u001b[22m\n\u001b[2m       - option being selected is not enabled\u001b[22m\n\u001b[2m     - retrying select option action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bb12d-ôi-phục-danh-sách-toàn-quốc-st/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bb12d-ôi-phục-danh-sách-toàn-quốc-st/attachments/execution-screenshot-dc1149977f768e467d655e7ae9e89010981eddc2.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-013: danh sách tỉnh có đầy đủ dữ liệu (>50 tỉnh/thành) và dropdown quận cập nhật theo tỉnh",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 3998,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-f2964-own-quận-cập-nhật-theo-tỉnh-st/attachments/execution-screenshot-a1e396e3bdd62001bb8a17a51d6521fa61596221.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-014: nhập từ khóa không tồn tại vào ô tìm kiếm cửa hàng phải lọc rỗng danh sách",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 5863,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m51\u001b[39m\nReceived:   \u001b[31m51\u001b[39m"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-a4065-àng-phải-lọc-rỗng-danh-sách-st/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-a4065-àng-phải-lọc-rỗng-danh-sách-st/attachments/execution-screenshot-aea47dc1e634e599c282234c782723e43269582c.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-015: nhập chuỗi chứa thẻ HTML <b>test</b> vào ô tìm kiếm cửa hàng không render HTML",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4441,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-dd7ef--cửa-hàng-không-render-HTML-st/attachments/execution-screenshot-7db1ae7072a1d628a1b5ebc61e66418b7a1d1390.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-016: nhập chuỗi khoảng trắng vào ô tìm kiếm không gây treo hoặc lộ lỗi backend",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4195,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6034f-ây-treo-hoặc-lộ-lỗi-backend-st/attachments/execution-screenshot-158469b60d09b19e894b2f5e7f705847e41e9c5a.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-017: nhập ký tự đặc biệt vào ô tìm kiếm không gây crash giao diện",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4972,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-3a6a1-m-không-gây-crash-giao-diện-st/attachments/execution-screenshot-61207940b8682b655662e4cb0575471a35b60aa3.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-018: nhập từ khóa biên tối thiểu (1 ký tự) và dài (255 ký tự) không gây lỗi HTTP 500/trắng trang",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 6230,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-9bba6-ây-lỗi-HTTP-500-trắng-trang-st/attachments/execution-screenshot-1efbeca8a0ead108d541208d3fde0c3c824e776a.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-019: toàn bộ liên kết số điện thoại tel: hiển thị trên Hồ Chí Minh có định dạng hợp lệ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4274,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-36804-hí-Minh-có-định-dạng-hợp-lệ-st/attachments/execution-screenshot-1e8094970bd3b0bad6e4ae807245942faf2051d3.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-020: tải lại trang (F5) sau khi chọn Hồ Chí Minh - Quận 1 vẫn giữ bộ lọc khu vực",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 9863,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m5\u001b[39m\nReceived: \u001b[31m186\u001b[39m"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-f4ad8-ận-1-vẫn-giữ-bộ-lọc-khu-vực-st/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-f4ad8-ận-1-vẫn-giữ-bộ-lọc-khu-vực-st/attachments/execution-screenshot-aaee40f8cbc80a39bc544a51a0b9bbcc40bfcfc6.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-021: điều hướng sang trang chủ rồi Back về Hệ thống cửa hàng vẫn hoạt động bình thường",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 6849,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-05e2c-g-vẫn-hoạt-động-bình-thường-st/attachments/execution-screenshot-2f3597543252a3926ee72baca54f9c5e45a2bf62.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-022: đổi nhanh liên tiếp 3 tỉnh (Hồ Chí Minh -> Hà Nội -> Đà Nẵng) hiển thị đúng tỉnh cuối",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 5464,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-93e4b-ẵng-hiển-thị-đúng-tỉnh-cuối-st/attachments/execution-screenshot-1c52d02382c0a6006fc2029d4e287547dddcd4f5.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-023: mở hai tab Hệ thống cửa hàng lọc hai tỉnh khác nhau độc lập không xung đột",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 8591,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-db629-nhau-độc-lập-không-xung-đột-st/attachments/execution-screenshot-334c52e83c3d388000eb9434812e79ad472fcf44.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-024: tải trang Hệ thống cửa hàng không phát sinh lỗi runtime JavaScript chưa bắt",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 8986,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Uncaught TypeError: Cannot read properties of null (reading 'clientWidth')\",\u001b[39m\n\u001b[31m+ ]\u001b[39m"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/test-failed-1.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/attachments/execution-screenshot-a45fe0e365e8f0070de892f33e015391db3f6666.png",
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/test-failed-2.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-025: giao diện Hệ thống cửa hàng trên màn hình mobile 390x844 không tràn ngang",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 8806,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-e619b-le-390x844-không-tràn-ngang-st/attachments/execution-screenshot-6d5b67efc03cff206bfe70befc9866e2ac91b55f.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: Build PC (pc), Sforum (sf), Store Locator (st) — 23130216 Quách Hồng Nhân."
+}

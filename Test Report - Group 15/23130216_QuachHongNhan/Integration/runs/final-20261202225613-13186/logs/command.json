@@ -1,0 +1,10 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test"
+  ],
+  "runId": "final-20261202225613-13186",
+  "startedAt": "2026-12-02T15:56:13.056Z",
+  "node": "v22.23.5"
+}

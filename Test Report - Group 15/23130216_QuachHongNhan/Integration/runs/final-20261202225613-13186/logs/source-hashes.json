@@ -1,0 +1,13 @@
+{
+  "Build PC/BuildPC.spec.mjs": "72ba179300a44b036fc2b3d92f48e73563a6c379712b941057a18ad53aa0e471",
+  "Sforum/Sforum.spec.cjs": "13c1444fddd1cce9fd562181551ac66a685da7926851fd7125438377d168f55f",
+  "Store Locator/StoreLocator.spec.cjs": "bb731020c011ea3f314016c024dde8cfd1b1dfbfab37939265c86bba3dc3818a",
+  "pages/build-pc.mjs": "b481f367894b4d9988f45c6a6e62a7cfe5b8d6918bc39edd99921b295f4c4b92",
+  "support/fixtures.cjs": "d6f33199f3cdd7d66fdbb2f3f6620018a874f6d54d899cb8e9feb6079d0a6891",
+  "support/site-guard.cjs": "4e720d8988cdc45f1da25719d3da3a2b8ee2db4337a87972ce47de817ab14756",
+  "support/summary-reporter.cjs": "442609fade75f81abf30a665a57931aea759fbe4d59b584685ae45f7769fbdea",
+  "test-data/data.json": "8209f92d5603313aeae5b9bd49dd3f03789e4a0abc38bee160e6cab8c5e6c186",
+  "playwright.config.js": "33d7a22908f708406c9f51771c96f66e7c7d7a7c2d0327d1a024457ca80280cb",
+  "package.json": "c459e55b1db1ec6a058e945fb86d47d08c5214737530a47fc9e4075a73ad2353",
+  "run-suite.cjs": "33a8d5aaae12eb6722af1f96e36ff883b5d6f7a82872805c5f0de131d0101bef"
+}

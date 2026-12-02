@@ -1,0 +1,712 @@
+
+Running 71 tests using 1 worker
+
+  ✓   1 [pc] › Build PC/BuildPC.spec.mjs:10:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-001 PC-002 PC-023: trang và trạng thái rỗng (6.6s)
+  ✓   2 [pc] › Build PC/BuildPC.spec.mjs:14:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-003: từ danh mục máy tính tới Build PC (12.3s)
+  ✓   3 [pc] › Build PC/BuildPC.spec.mjs:21:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-004 PC-005: mở và đóng CPU không chọn (11.0s)
+  ✓   4 [pc] › Build PC/BuildPC.spec.mjs:29:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-006 PC-019: chọn CPU và tổng một linh kiện (10.9s)
+  ✓   5 [pc] › Build PC/BuildPC.spec.mjs:36:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-007..014: chọn đủ tám nhóm cốt lõi (26.8s)
+  ✓   6 [pc] › Build PC/BuildPC.spec.mjs:63:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-015 PC-021: thay CPU và tính chênh lệch (12.2s)
+  ✓   7 [pc] › Build PC/BuildPC.spec.mjs:74:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-016 PC-017 PC-022: thay/xóa RAM giữ SSD (12.5s)
+  ✓   8 [pc] › Build PC/BuildPC.spec.mjs:88:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-018 PC-020: ba linh kiện, cộng giá và reset (6.8s)
+  ✘   9 [pc] › Build PC/BuildPC.spec.mjs:97:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-025: tìm chính xác tên CPU trong popup trả về sản phẩm khớp ở kết quả đầu (14.6s)
+  ✓  10 [pc] › Build PC/BuildPC.spec.mjs:113:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-026: tìm chuỗi không khớp hiển thị trạng thái rỗng và xóa từ khóa khôi phục danh sách (7.7s)
+  ✓  11 [pc] › Build PC/BuildPC.spec.mjs:136:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-029: bấm Tải file cấu hình mở trang xem/xuất cấu hình (14.8s)
+  ✓  12 [pc] › Build PC/BuildPC.spec.mjs:149:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-030: nhấp đúp không thêm CPU trùng (2.6s)
+  ✓  13 [pc] › Build PC/BuildPC.spec.mjs:157:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-031: tăng/giảm số lượng và hủy xóa tại 1 (6.5s)
+  ✓  14 [pc] › Build PC/BuildPC.spec.mjs:172:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-032: tải lại trang (F5) vẫn giữ cấu hình đã chọn từ localStorage (4.2s)
+  ✘  15 [pc] › Build PC/BuildPC.spec.mjs:182:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-033: đồng bộ trạng thái cấu hình khi mở hai tab và Reset ở tab A (13.6s)
+  ✘  16 [pc] › Build PC/BuildPC.spec.mjs:202:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-034: nhấn phím Escape đóng popup chọn linh kiện (8.0s)
+  ✘  17 [pc] › Build PC/BuildPC.spec.mjs:210:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-035: tìm kiếm chỉ chứa khoảng trắng trong popup vẫn giữ danh sách sản phẩm (5.2s)
+  ✓  18 [pc] › Build PC/BuildPC.spec.mjs:218:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-036: giao diện Build PC trên màn hình mobile 390x844 không tràn ngang (3.1s)
+  -  19 [pc] › Build PC/BuildPC.spec.mjs:234:8 › Build PC — Xây dựng và quản lý cấu hình PC › PC-024: hành vi với sản phẩm hết hàng
+  -  20 [pc] › Build PC/BuildPC.spec.mjs:244:8 › Build PC — Xây dựng và quản lý cấu hình PC › PC-027: lưu cấu hình đã chọn vào tài khoản
+  -  21 [pc] › Build PC/BuildPC.spec.mjs:254:8 › Build PC — Xây dựng và quản lý cấu hình PC › PC-028: mở lại cấu hình đã lưu
+  ✓  22 [sf] › Sforum/Sforum.spec.cjs:22:3 › Sforum — Trang tin tức công nghệ › SF-001: trang chủ có logo và danh sách bài viết (864ms)
+  ✓  23 [sf] › Sforum/Sforum.spec.cjs:28:3 › Sforum — Trang tin tức công nghệ › SF-002: tìm iPhone bằng Enter và kiểm tra kết quả liên quan (1.9s)
+  ✓  24 [sf] › Sforum/Sforum.spec.cjs:37:3 › Sforum — Trang tin tức công nghệ › SF-003: từ khóa không tồn tại hiển thị trạng thái rỗng (1.0s)
+  ✓  25 [sf] › Sforum/Sforum.spec.cjs:42:3 › Sforum — Trang tin tức công nghệ › SF-004: mở bài từ kết quả tìm kiếm và đối chiếu tiêu đề, nội dung (2.2s)
+  ✓  26 [sf] › Sforum/Sforum.spec.cjs:54:3 › Sforum — Trang tin tức công nghệ › SF-005: điều hướng danh mục Đánh giá (1.0s)
+  ✓  27 [sf] › Sforum/Sforum.spec.cjs:64:3 › Sforum — Trang tin tức công nghệ › SF-006: logo đưa từ kết quả tìm kiếm về trang chủ Sforum (1.8s)
+  ✓  28 [sf] › Sforum/Sforum.spec.cjs:71:3 › Sforum — Trang tin tức công nghệ › SF-007: mở trực tiếp bài viết từ trang chủ Sforum (1.9s)
+  ✓  29 [sf] › Sforum/Sforum.spec.cjs:84:3 › Sforum — Trang tin tức công nghệ › SF-008: điều hướng danh mục Thủ thuật (1.6s)
+  ✓  30 [sf] › Sforum/Sforum.spec.cjs:94:3 › Sforum — Trang tin tức công nghệ › SF-009: bấm Xem thêm tại trang tìm kiếm tải thêm bài viết không trùng lặp (2.9s)
+  ✓  31 [sf] › Sforum/Sforum.spec.cjs:106:3 › Sforum — Trang tin tức công nghệ › SF-010: tìm kiếm tiếng Việt có dấu và không dấu đều trả về bài viết (2.7s)
+  ✓  32 [sf] › Sforum/Sforum.spec.cjs:118:3 › Sforum — Trang tin tức công nghệ › SF-011: tìm kiếm không phân biệt chữ hoa và chữ thường (1.0s)
+  ✓  33 [sf] › Sforum/Sforum.spec.cjs:124:3 › Sforum — Trang tin tức công nghệ › SF-012: nhấn Enter khi ô tìm kiếm trống giữ nguyên trang chủ (1.7s)
+  ✓  34 [sf] › Sforum/Sforum.spec.cjs:132:3 › Sforum — Trang tin tức công nghệ › SF-013: nhập chuỗi chỉ chứa khoảng trắng và nhấn Enter không điều hướng lỗi (1.5s)
+  ✘  35 [sf] › Sforum/Sforum.spec.cjs:140:3 › Sforum — Trang tin tức công nghệ › SF-014: tìm kiếm từ khóa kỹ thuật chứa ký tự đặc biệt (C#, C++) giữ nguyên từ khóa (6.1s)
+  ✓  36 [sf] › Sforum/Sforum.spec.cjs:145:3 › Sforum — Trang tin tức công nghệ › SF-015: nhập thẻ HTML <b>test</b> vào tìm kiếm không render thẻ HTML (an toàn XSS) (733ms)
+  ✓  37 [sf] › Sforum/Sforum.spec.cjs:153:3 › Sforum — Trang tin tức công nghệ › SF-016: từ khóa biên tối thiểu 1 ký tự ("a") hoạt động không lỗi (696ms)
+  ✘  38 [sf] › Sforum/Sforum.spec.cjs:160:3 › Sforum — Trang tin tức công nghệ › SF-017: từ khóa biên vượt dài 300 ký tự vẫn hiển thị tiêu đề và thông báo kết quả rõ ràng (4.9s)
+  ✓  39 [sf] › Sforum/Sforum.spec.cjs:169:3 › Sforum — Trang tin tức công nghệ › SF-018: mở URL bài viết không tồn tại trả về HTTP 404 và trang thông báo rõ ràng (889ms)
+  ✓  40 [sf] › Sforum/Sforum.spec.cjs:175:3 › Sforum — Trang tin tức công nghệ › SF-019: truy cập trực tiếp /sforum/search không có tham số trả trang không lỗi server (690ms)
+  ✘  41 [sf] › Sforum/Sforum.spec.cjs:182:3 › Sforum — Trang tin tức công nghệ › SF-020: truy cập /sforum/search?tim_kiem= rỗng phải hiển thị hướng dẫn nhập từ khóa hoặc không hiện tiêu đề cụt (2.7s)
+  ✓  42 [sf] › Sforum/Sforum.spec.cjs:192:3 › Sforum — Trang tin tức công nghệ › SF-021: tải lại trang (F5) tại trang kết quả tìm kiếm vẫn giữ từ khóa và danh sách (2.1s)
+  ✘  43 [sf] › Sforum/Sforum.spec.cjs:201:3 › Sforum — Trang tin tức công nghệ › SF-022: điều hướng Back và Forward giữa chi tiết bài viết và kết quả tìm kiếm (9.0s)
+  ✓  44 [sf] › Sforum/Sforum.spec.cjs:214:3 › Sforum — Trang tin tức công nghệ › SF-023: mở hai tab Sforum độc lập tìm kiếm từ khóa khác nhau không xung đột (4.3s)
+  ✘  45 [sf] › Sforum/Sforum.spec.cjs:228:3 › Sforum — Trang tin tức công nghệ › SF-024: mở Chủ đề hot #Black Friday hiển thị danh sách bài viết tương ứng (5.3s)
+  ✓  46 [sf] › Sforum/Sforum.spec.cjs:237:3 › Sforum — Trang tin tức công nghệ › SF-025: giao diện Sforum trên màn hình mobile 390x844 không tràn ngang (1.4s)
+  ✓  47 [st] › Store Locator/StoreLocator.spec.cjs:23:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-001: mở trang và đối chiếu số cửa hàng hiển thị (2.9s)
+  ✓  48 [st] › Store Locator/StoreLocator.spec.cjs:29:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-002: lọc Hồ Chí Minh chỉ hiển thị địa chỉ cùng tỉnh (4.9s)
+  ✘  49 [st] › Store Locator/StoreLocator.spec.cjs:41:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-003: lọc Hồ Chí Minh + Quận 1 và đối chiếu địa chỉ (14.3s)
+  ✓  50 [st] › Store Locator/StoreLocator.spec.cjs:54:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-004: đổi tỉnh sang Hà Nội và reset quận về mặc định (4.8s)
+  ✓  51 [st] › Store Locator/StoreLocator.spec.cjs:70:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-005: cửa hàng bán lẻ đầu tiên có địa chỉ, giờ mở cửa và số điện thoại tel: hợp lệ (5.2s)
+  ✓  52 [st] › Store Locator/StoreLocator.spec.cjs:80:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-006: liên kết chỉ đường có đích Google Maps hợp lệ (4.1s)
+  ✓  53 [st] › Store Locator/StoreLocator.spec.cjs:90:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-007: lọc tỉnh miền Trung (Đà Nẵng) hiển thị đúng số lượng và địa chỉ (4.6s)
+  ✓  54 [st] › Store Locator/StoreLocator.spec.cjs:98:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-008: lọc tỉnh miền Tây (Cần Thơ) hiển thị cửa hàng thuộc Cần Thơ (4.5s)
+  ✓  55 [st] › Store Locator/StoreLocator.spec.cjs:106:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-009: vùng bản đồ Map4D hiển thị nội dung bản đồ và không treo spinner (4.0s)
+  ✘  56 [st] › Store Locator/StoreLocator.spec.cjs:124:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-010: mọi cửa hàng hiển thị khu vực Hà Nội đều có đủ liên kết SĐT tel: và Google Maps (4.8s)
+  ✓  57 [st] › Store Locator/StoreLocator.spec.cjs:139:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-011: không có bản ghi địa chỉ cửa hàng trùng lặp hoàn toàn trong Hồ Chí Minh (4.7s)
+  ✘  58 [st] › Store Locator/StoreLocator.spec.cjs:146:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-012: chọn lại mặc định "Chọn tỉnh/thành phố" khôi phục danh sách toàn quốc (27.6s)
+  ✓  59 [st] › Store Locator/StoreLocator.spec.cjs:154:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-013: danh sách tỉnh có đầy đủ dữ liệu (>50 tỉnh/thành) và dropdown quận cập nhật theo tỉnh (4.0s)
+  ✘  60 [st] › Store Locator/StoreLocator.spec.cjs:165:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-014: nhập từ khóa không tồn tại vào ô tìm kiếm cửa hàng phải lọc rỗng danh sách (5.9s)
+  ✓  61 [st] › Store Locator/StoreLocator.spec.cjs:174:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-015: nhập chuỗi chứa thẻ HTML <b>test</b> vào ô tìm kiếm cửa hàng không render HTML (4.4s)
+  ✓  62 [st] › Store Locator/StoreLocator.spec.cjs:184:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-016: nhập chuỗi khoảng trắng vào ô tìm kiếm không gây treo hoặc lộ lỗi backend (4.2s)
+  ✓  63 [st] › Store Locator/StoreLocator.spec.cjs:193:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-017: nhập ký tự đặc biệt vào ô tìm kiếm không gây crash giao diện (5.0s)
+  ✓  64 [st] › Store Locator/StoreLocator.spec.cjs:200:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-018: nhập từ khóa biên tối thiểu (1 ký tự) và dài (255 ký tự) không gây lỗi HTTP 500/trắng trang (6.2s)
+  ✓  65 [st] › Store Locator/StoreLocator.spec.cjs:210:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-019: toàn bộ liên kết số điện thoại tel: hiển thị trên Hồ Chí Minh có định dạng hợp lệ (4.3s)
+  ✘  66 [st] › Store Locator/StoreLocator.spec.cjs:218:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-020: tải lại trang (F5) sau khi chọn Hồ Chí Minh - Quận 1 vẫn giữ bộ lọc khu vực (9.9s)
+  ✓  67 [st] › Store Locator/StoreLocator.spec.cjs:230:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-021: điều hướng sang trang chủ rồi Back về Hệ thống cửa hàng vẫn hoạt động bình thường (6.8s)
+  ✓  68 [st] › Store Locator/StoreLocator.spec.cjs:237:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-022: đổi nhanh liên tiếp 3 tỉnh (Hồ Chí Minh -> Hà Nội -> Đà Nẵng) hiển thị đúng tỉnh cuối (5.5s)
+  ✓  69 [st] › Store Locator/StoreLocator.spec.cjs:251:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-023: mở hai tab Hệ thống cửa hàng lọc hai tỉnh khác nhau độc lập không xung đột (8.6s)
+  ✘  70 [st] › Store Locator/StoreLocator.spec.cjs:265:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-024: tải trang Hệ thống cửa hàng không phát sinh lỗi runtime JavaScript chưa bắt (9.0s)
+  ✓  71 [st] › Store Locator/StoreLocator.spec.cjs:280:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-025: giao diện Hệ thống cửa hàng trên màn hình mobile 390x844 không tràn ngang (8.8s)
+
+
+  1) [pc] › Build PC/BuildPC.spec.mjs:97:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-025: tìm chính xác tên CPU trong popup trả về sản phẩm khớp ở kết quả đầu 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.product-info').filter({ has: locator('.button__select') }).first().getByRole('heading', { level: 3 })
+    Expected substring: "CPU Intel Core i5 12400F"
+    Received string:    "CPU Intel Core i9 14900KF (Tray)"
+    Timeout: 8000ms
+
+    Call log:
+      - Expect "toContainText" locator('.product-info').filter({ has: locator('.button__select') }).first().getByRole('heading', { level: 3 }) with timeout 8000ms
+      - waiting for locator('.product-info').filter({ has: locator('.button__select') }).first().getByRole('heading', { level: 3 })
+        19 × locator resolved to <h3>CPU Intel Core i9 14900KF (Tray)</h3>
+           - unexpected value "CPU Intel Core i9 14900KF (Tray)"
+
+
+      108 |     expect(res.status()).toBe(200);
+      109 |     await res.finished();
+    > 110 |     await expect(pc.cards.first().getByRole('heading', { level: 3 })).toContainText(name);
+          |                                                                       ^
+      111 |   });
+      112 |
+      113 |   test('PC-026: tìm chuỗi không khớp hiển thị trạng thái rỗng và xóa từ khóa khôi phục danh sách', async ({ page }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs:110:71
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--95efc-sản-phẩm-khớp-ở-kết-quả-đầu-pc/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--95efc-sản-phẩm-khớp-ở-kết-quả-đầu-pc/attachments/execution-screenshot-28f4068aa3d6826a9a2c0b0f96f65f030be17de2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--95efc-sản-phẩm-khớp-ở-kết-quả-đầu-pc/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--95efc-sản-phẩm-khớp-ở-kết-quả-đầu-pc/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--95efc-sản-phẩm-khớp-ở-kết-quả-đầu-pc/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [pc] › Build PC/BuildPC.spec.mjs:182:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-033: đồng bộ trạng thái cấu hình khi mở hai tab và Reset ở tab A 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.build-component-complete')
+    Expected: 0
+    Received: 1
+    Timeout:  4000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('.build-component-complete') with timeout 4000ms
+      - waiting for locator('.build-component-complete')
+        11 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      193 |       await pcA.reset();
+      194 |       await pageB.bringToFront();
+    > 195 |       await expect(pcB.selected).toHaveCount(0, { timeout: 4000 });
+          |                                  ^
+      196 |     } finally {
+      197 |       await pageB.close();
+      198 |     }
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs:195:34
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--7e4e3-mở-hai-tab-và-Reset-ở-tab-A-pc/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--7e4e3-mở-hai-tab-và-Reset-ở-tab-A-pc/attachments/execution-screenshot-61ca31a4b5fd93f7c4b84149d76d261eac2ff226.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--7e4e3-mở-hai-tab-và-Reset-ở-tab-A-pc/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--7e4e3-mở-hai-tab-và-Reset-ở-tab-A-pc/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--7e4e3-mở-hai-tab-và-Reset-ở-tab-A-pc/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [pc] › Build PC/BuildPC.spec.mjs:202:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-034: nhấn phím Escape đóng popup chọn linh kiện 
+
+    Error: expect(locator).toBeHidden() failed
+
+    Locator:  getByRole('textbox', { name: 'Bạn cần tìm gì?', exact: true })
+    Expected: hidden
+    Received: visible
+    Timeout:  4000ms
+
+    Call log:
+      - Expect "toBeHidden" getByRole('textbox', { name: 'Bạn cần tìm gì?', exact: true }) with timeout 4000ms
+      - waiting for getByRole('textbox', { name: 'Bạn cần tìm gì?', exact: true })
+        7 × locator resolved to <input data-v-30f1c22b="" class="search-input" placeholder="Bạn cần tìm gì?"/>
+          - unexpected value "visible"
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        - interception handler has finished, continuing
+        4 × locator resolved to <input data-v-30f1c22b="" class="search-input" placeholder="Bạn cần tìm gì?"/>
+          - unexpected value "visible"
+
+
+      204 |     await pc.openGroup('CPU');
+      205 |     await page.keyboard.press('Escape');
+    > 206 |     await expect(pc.search).toBeHidden({ timeout: 4000 });
+          |                             ^
+      207 |   });
+      208 |
+      209 |   // Acceptance giữ đúng Expected: khớp Defect G15_23130216_PC_004 (nhập khoảng trắng làm rỗng danh sách CPU).
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs:206:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--39d76-e-đóng-popup-chọn-linh-kiện-pc/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--39d76-e-đóng-popup-chọn-linh-kiện-pc/attachments/execution-screenshot-99a7f5dbb57951dbc47c3b182fa4f8d16852c8a7.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--39d76-e-đóng-popup-chọn-linh-kiện-pc/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--39d76-e-đóng-popup-chọn-linh-kiện-pc/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--39d76-e-đóng-popup-chọn-linh-kiện-pc/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [pc] › Build PC/BuildPC.spec.mjs:210:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-035: tìm kiếm chỉ chứa khoảng trắng trong popup vẫn giữ danh sách sản phẩm 
+
+    Error: expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+      213 |     await pc.search.fill('     ');
+      214 |     await page.waitForTimeout(1800);
+    > 215 |     expect(await pc.cards.count()).toBeGreaterThan(0);
+          |                                    ^
+      216 |   });
+      217 |
+      218 |   test('PC-036: giao diện Build PC trên màn hình mobile 390x844 không tràn ngang', async ({ browser }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs:215:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--9a08d--vẫn-giữ-danh-sách-sản-phẩm-pc/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--9a08d--vẫn-giữ-danh-sách-sản-phẩm-pc/attachments/execution-screenshot-35b8b0712fe7be3e7123c8da6394d3884d5b1284.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--9a08d--vẫn-giữ-danh-sách-sản-phẩm-pc/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--9a08d--vẫn-giữ-danh-sách-sản-phẩm-pc/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Build PC-BuildPC-Build-PC--9a08d--vẫn-giữ-danh-sách-sản-phẩm-pc/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [sf] › Sforum/Sforum.spec.cjs:140:3 › Sforum — Trang tin tức công nghệ › SF-014: tìm kiếm từ khóa kỹ thuật chứa ký tự đặc biệt (C#, C++) giữ nguyên từ khóa 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('h1')
+    Expected substring: "C++"
+    Received string:    "Bạn đang tìm kiếm: C"
+    Timeout: 4000ms
+
+    Call log:
+      - Expect "toContainText" locator('h1') with timeout 4000ms
+      - waiting for locator('h1')
+        12 × locator resolved to <h1 class="my-[20px] text-lg font-[500] w600:text-xl">…</h1>
+           - unexpected value "Bạn đang tìm kiếm: C"
+
+
+      140 |   test('SF-014: tìm kiếm từ khóa kỹ thuật chứa ký tự đặc biệt (C#, C++) giữ nguyên từ khóa', async ({ page }) => {
+      141 |     await find(page, 'C++');
+    > 142 |     await expect(page.locator('h1')).toContainText('C++', { timeout: 4000 });
+          |                                      ^
+      143 |   });
+      144 |
+      145 |   test('SF-015: nhập thẻ HTML <b>test</b> vào tìm kiếm không render thẻ HTML (an toàn XSS)', async ({ page }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Sforum/Sforum.spec.cjs:142:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-ac58b-biệt-C-C-giữ-nguyên-từ-khóa-sf/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-ac58b-biệt-C-C-giữ-nguyên-từ-khóa-sf/attachments/execution-screenshot-069f5458c325c97186db9a793395d35bcfef07be.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-ac58b-biệt-C-C-giữ-nguyên-từ-khóa-sf/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-ac58b-biệt-C-C-giữ-nguyên-từ-khóa-sf/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-ac58b-biệt-C-C-giữ-nguyên-từ-khóa-sf/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [sf] › Sforum/Sforum.spec.cjs:160:3 › Sforum — Trang tin tức công nghệ › SF-017: từ khóa biên vượt dài 300 ký tự vẫn hiển thị tiêu đề và thông báo kết quả rõ ràng 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('h1').first()
+    Expected pattern: /Bạn đang tìm kiếm/i
+    Timeout: 4000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toContainText" locator('h1').first() with timeout 4000ms
+      - waiting for locator('h1').first()
+
+
+      163 |     async ({ page }) => {
+      164 |       await find(page, 'a'.repeat(300));
+    > 165 |       await expect(page.locator('h1').first()).toContainText(/Bạn đang tìm kiếm/i, { timeout: 4000 });
+          |                                                ^
+      166 |     }
+      167 |   );
+      168 |
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Sforum/Sforum.spec.cjs:165:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-a4e33-à-thông-báo-kết-quả-rõ-ràng-sf/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-a4e33-à-thông-báo-kết-quả-rõ-ràng-sf/attachments/execution-screenshot-3c4697d3267a5c03cf0db9de71e92d7996bb89e4.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-a4e33-à-thông-báo-kết-quả-rõ-ràng-sf/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-a4e33-à-thông-báo-kết-quả-rõ-ràng-sf/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-a4e33-à-thông-báo-kết-quả-rõ-ràng-sf/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [sf] › Sforum/Sforum.spec.cjs:182:3 › Sforum — Trang tin tức công nghệ › SF-020: truy cập /sforum/search?tim_kiem= rỗng phải hiển thị hướng dẫn nhập từ khóa hoặc không hiện tiêu đề cụt 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      187 |     const articleCount = await page.locator('main h3').count();
+      188 |     const promptCount = await page.getByText(/Không tìm thấy|Vui lòng nhập|nhập từ khóa/i).count();
+    > 189 |     expect(h1 === 'Bạn đang tìm kiếm:' && articleCount === 0 && promptCount === 0).toBe(false);
+          |                                                                                    ^
+      190 |   });
+      191 |
+      192 |   test('SF-021: tải lại trang (F5) tại trang kết quả tìm kiếm vẫn giữ từ khóa và danh sách', async ({ page }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Sforum/Sforum.spec.cjs:189:84
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-25faa-hoặc-không-hiện-tiêu-đề-cụt-sf/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-25faa-hoặc-không-hiện-tiêu-đề-cụt-sf/attachments/execution-screenshot-4ccc9c9cafb4b6a6d9359c6b89f5d8e70790045b.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-25faa-hoặc-không-hiện-tiêu-đề-cụt-sf/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-25faa-hoặc-không-hiện-tiêu-đề-cụt-sf/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-25faa-hoặc-không-hiện-tiêu-đề-cụt-sf/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [sf] › Sforum/Sforum.spec.cjs:201:3 › Sforum — Trang tin tức công nghệ › SF-022: điều hướng Back và Forward giữa chi tiết bài viết và kết quả tìm kiếm 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/sforum\/search\?tim_kiem=/i
+    Received string:  "https://cellphones.com.vn/sforum"
+    Timeout: 8000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 8000ms
+        19 × locator resolved to <html lang="vi">…</html>
+           - unexpected value "https://cellphones.com.vn/sforum"
+
+
+      14 |   await search(page).fill(term);
+      15 |   await search(page).press('Enter');
+    > 16 |   await expect(page).toHaveURL(/\/sforum\/search\?tim_kiem=/i);
+         |                      ^
+      17 | }
+      18 |
+      19 | test.describe('Sforum — Trang tin tức công nghệ', () => {
+        at find (/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Sforum/Sforum.spec.cjs:16:22)
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Sforum/Sforum.spec.cjs:202:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/attachments/execution-screenshot-50919ca0ec373f1d64f85287f51e8b7328b4d4b6.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [sf] › Sforum/Sforum.spec.cjs:228:3 › Sforum — Trang tin tức công nghệ › SF-024: mở Chủ đề hot #Black Friday hiển thị danh sách bài viết tương ứng 
+
+    Error: expect(locator).toBeHidden() failed
+
+    Locator:  getByText('Không có bài viết nào.', { exact: true })
+    Expected: hidden
+    Received: visible
+    Timeout:  4000ms
+
+    Call log:
+      - Expect "toBeHidden" getByText('Không có bài viết nào.', { exact: true }) with timeout 4000ms
+      - waiting for getByText('Không có bài viết nào.', { exact: true })
+        12 × locator resolved to <span class="text-sm font-[500] text-textGray w600:text-base">Không có bài viết nào.</span>
+           - unexpected value "visible"
+
+
+      232 |     await expect(page).toHaveURL(/\/sforum\/tag\/black-friday/i);
+      233 |     await expect(page.getByRole('heading', { name: /Bài viết về/i })).toBeVisible();
+    > 234 |     await expect(page.getByText('Không có bài viết nào.', { exact: true })).toBeHidden({ timeout: 4000 });
+          |                                                                             ^
+      235 |   });
+      236 |
+      237 |   test('SF-025: giao diện Sforum trên màn hình mobile 390x844 không tràn ngang', async ({ browser }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Sforum/Sforum.spec.cjs:234:77
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c0401-anh-sách-bài-viết-tương-ứng-sf/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c0401-anh-sách-bài-viết-tương-ứng-sf/attachments/execution-screenshot-46c007fe1e7bb66f58165ff4c949b3c9077b5bfb.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c0401-anh-sách-bài-viết-tương-ứng-sf/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c0401-anh-sách-bài-viết-tương-ứng-sf/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Sforum-Sforum-Sforum-—-Tra-c0401-anh-sách-bài-viết-tương-ứng-sf/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [st] › Store Locator/StoreLocator.spec.cjs:41:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-003: lọc Hồ Chí Minh + Quận 1 và đối chiếu địa chỉ 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+    Call Log:
+    - Timeout 8000ms exceeded while waiting on the predicate
+
+      49 |         return x.length > 0 && x.every(t => /Q\.?\s*1(?:,|\s)|Quận 1(?:,|\s)/i.test(t));
+      50 |       })
+    > 51 |       .toBe(true);
+         |        ^
+      52 |   });
+      53 |
+      54 |   test('ST-004: đổi tỉnh sang Hà Nội và reset quận về mặc định', async ({ page }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Store Locator/StoreLocator.spec.cjs:51:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/attachments/execution-screenshot-a69374261bad44ea33ea4a34cf4871012f85598b.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [st] › Store Locator/StoreLocator.spec.cjs:124:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-010: mọi cửa hàng hiển thị khu vực Hà Nội đều có đủ liên kết SĐT tel: và Google Maps 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 12
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "addr": "CellphoneS Kho tổng Hà Nội",
+    +     "map": "",
+    +     "tel": "",
+    +   },
+    +   Object {
+    +     "addr": "CellphoneS Kho giao hàng Online",
+    +     "map": "",
+    +     "tel": "",
+    +   },
+    + ]
+
+      134 |         .filter(x => !x.tel || !x.map)
+      135 |     );
+    > 136 |     expect(missing).toEqual([]);
+          |                     ^
+      137 |   });
+      138 |
+      139 |   test('ST-011: không có bản ghi địa chỉ cửa hàng trùng lặp hoàn toàn trong Hồ Chí Minh', async ({ page }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Store Locator/StoreLocator.spec.cjs:136:21
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-0b2cb--kết-SĐT-tel-và-Google-Maps-st/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-0b2cb--kết-SĐT-tel-và-Google-Maps-st/attachments/execution-screenshot-f104a22713e000e7dfd14b575f45e7e2b80d9a53.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-0b2cb--kết-SĐT-tel-và-Google-Maps-st/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-0b2cb--kết-SĐT-tel-và-Google-Maps-st/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-0b2cb--kết-SĐT-tel-và-Google-Maps-st/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [st] › Store Locator/StoreLocator.spec.cjs:146:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-012: chọn lại mặc định "Chọn tỉnh/thành phố" khôi phục danh sách toàn quốc 
+
+    TimeoutError: locator.selectOption: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('select.button__search-province')
+        - found getByRole('button', { name: 'Từ chối', exact: true }), intercepting action to run the handler
+        - locator handler has finished, waiting for getByRole('button', { name: 'Từ chối', exact: true }) to be hidden
+        - interception handler has finished, continuing
+        - locator resolved to <select id="boxSearchProvince" class="button__search-province">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - option being selected is not enabled
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - option being selected is not enabled
+        - retrying select option action
+          - waiting 100ms
+        38 × waiting for element to be visible and enabled
+           - option being selected is not enabled
+         - retrying select option action
+           - waiting 500ms
+
+
+      148 |     await selectProvince(page, 'Đà Nẵng');
+      149 |     await expect.poll(() => cards(page).count()).toBeLessThan(initialCount);
+    > 150 |     await provSelect(page).selectOption({ index: 0 });
+          |                            ^
+      151 |     await expect.poll(() => cards(page).count()).toBe(initialCount);
+      152 |   });
+      153 |
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Store Locator/StoreLocator.spec.cjs:150:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bb12d-ôi-phục-danh-sách-toàn-quốc-st/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bb12d-ôi-phục-danh-sách-toàn-quốc-st/attachments/execution-screenshot-dc1149977f768e467d655e7ae9e89010981eddc2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bb12d-ôi-phục-danh-sách-toàn-quốc-st/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bb12d-ôi-phục-danh-sách-toàn-quốc-st/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bb12d-ôi-phục-danh-sách-toàn-quốc-st/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [st] › Store Locator/StoreLocator.spec.cjs:165:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-014: nhập từ khóa không tồn tại vào ô tìm kiếm cửa hàng phải lọc rỗng danh sách 
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 51
+    Received:   51
+
+      169 |     await searchInput(page).press('Enter');
+      170 |     await page.waitForTimeout(1500);
+    > 171 |     expect(await cards(page).count()).toBeLessThan(before);
+          |                                       ^
+      172 |   });
+      173 |
+      174 |   test('ST-015: nhập chuỗi chứa thẻ HTML <b>test</b> vào ô tìm kiếm cửa hàng không render HTML', async ({ page }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Store Locator/StoreLocator.spec.cjs:171:39
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-a4065-àng-phải-lọc-rỗng-danh-sách-st/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-a4065-àng-phải-lọc-rỗng-danh-sách-st/attachments/execution-screenshot-aea47dc1e634e599c282234c782723e43269582c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-a4065-àng-phải-lọc-rỗng-danh-sách-st/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-a4065-àng-phải-lọc-rỗng-danh-sách-st/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-a4065-àng-phải-lọc-rỗng-danh-sách-st/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [st] › Store Locator/StoreLocator.spec.cjs:218:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-020: tải lại trang (F5) sau khi chọn Hồ Chí Minh - Quận 1 vẫn giữ bộ lọc khu vực 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 5
+    Received: 186
+
+      225 |     await expect(provSelect(page).locator('option')).not.toHaveCount(1, { timeout: 25000 });
+      226 |     await expect(cards(page).first()).toBeVisible({ timeout: 25000 });
+    > 227 |     expect(await cards(page).count()).toBe(filteredCount);
+          |                                       ^
+      228 |   });
+      229 |
+      230 |   test('ST-021: điều hướng sang trang chủ rồi Back về Hệ thống cửa hàng vẫn hoạt động bình thường', async ({ page }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Store Locator/StoreLocator.spec.cjs:227:39
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-f4ad8-ận-1-vẫn-giữ-bộ-lọc-khu-vực-st/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-f4ad8-ận-1-vẫn-giữ-bộ-lọc-khu-vực-st/attachments/execution-screenshot-aaee40f8cbc80a39bc544a51a0b9bbcc40bfcfc6.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-f4ad8-ận-1-vẫn-giữ-bộ-lọc-khu-vực-st/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-f4ad8-ận-1-vẫn-giữ-bộ-lọc-khu-vực-st/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-f4ad8-ận-1-vẫn-giữ-bộ-lọc-khu-vực-st/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [st] › Store Locator/StoreLocator.spec.cjs:265:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-024: tải trang Hệ thống cửa hàng không phát sinh lỗi runtime JavaScript chưa bắt 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "Uncaught TypeError: Cannot read properties of null (reading 'clientWidth')",
+    + ]
+
+      272 |       await expect(p.locator('.boxMap-store').first()).toBeVisible({ timeout: 25000 });
+      273 |       await p.waitForTimeout(1000);
+    > 274 |       expect(errors).toEqual([]);
+          |                      ^
+      275 |     } finally {
+      276 |       await ctx.close();
+      277 |     }
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Store Locator/StoreLocator.spec.cjs:274:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/attachments/execution-screenshot-a45fe0e365e8f0070de892f33e015391db3f6666.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202225613-13186/artifacts/Store Locator-StoreLocator-bd60c-runtime-JavaScript-chưa-bắt-st/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15 failed
+    [pc] › Build PC/BuildPC.spec.mjs:97:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-025: tìm chính xác tên CPU trong popup trả về sản phẩm khớp ở kết quả đầu 
+    [pc] › Build PC/BuildPC.spec.mjs:182:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-033: đồng bộ trạng thái cấu hình khi mở hai tab và Reset ở tab A 
+    [pc] › Build PC/BuildPC.spec.mjs:202:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-034: nhấn phím Escape đóng popup chọn linh kiện 
+    [pc] › Build PC/BuildPC.spec.mjs:210:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-035: tìm kiếm chỉ chứa khoảng trắng trong popup vẫn giữ danh sách sản phẩm 
+    [sf] › Sforum/Sforum.spec.cjs:140:3 › Sforum — Trang tin tức công nghệ › SF-014: tìm kiếm từ khóa kỹ thuật chứa ký tự đặc biệt (C#, C++) giữ nguyên từ khóa 
+    [sf] › Sforum/Sforum.spec.cjs:160:3 › Sforum — Trang tin tức công nghệ › SF-017: từ khóa biên vượt dài 300 ký tự vẫn hiển thị tiêu đề và thông báo kết quả rõ ràng 
+    [sf] › Sforum/Sforum.spec.cjs:182:3 › Sforum — Trang tin tức công nghệ › SF-020: truy cập /sforum/search?tim_kiem= rỗng phải hiển thị hướng dẫn nhập từ khóa hoặc không hiện tiêu đề cụt 
+    [sf] › Sforum/Sforum.spec.cjs:201:3 › Sforum — Trang tin tức công nghệ › SF-022: điều hướng Back và Forward giữa chi tiết bài viết và kết quả tìm kiếm 
+    [sf] › Sforum/Sforum.spec.cjs:228:3 › Sforum — Trang tin tức công nghệ › SF-024: mở Chủ đề hot #Black Friday hiển thị danh sách bài viết tương ứng 
+    [st] › Store Locator/StoreLocator.spec.cjs:41:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-003: lọc Hồ Chí Minh + Quận 1 và đối chiếu địa chỉ 
+    [st] › Store Locator/StoreLocator.spec.cjs:124:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-010: mọi cửa hàng hiển thị khu vực Hà Nội đều có đủ liên kết SĐT tel: và Google Maps 
+    [st] › Store Locator/StoreLocator.spec.cjs:146:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-012: chọn lại mặc định "Chọn tỉnh/thành phố" khôi phục danh sách toàn quốc 
+    [st] › Store Locator/StoreLocator.spec.cjs:165:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-014: nhập từ khóa không tồn tại vào ô tìm kiếm cửa hàng phải lọc rỗng danh sách 
+    [st] › Store Locator/StoreLocator.spec.cjs:218:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-020: tải lại trang (F5) sau khi chọn Hồ Chí Minh - Quận 1 vẫn giữ bộ lọc khu vực 
+    [st] › Store Locator/StoreLocator.spec.cjs:265:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-024: tải trang Hệ thống cửa hàng không phát sinh lỗi runtime JavaScript chưa bắt 
+  3 skipped
+  53 passed (7.3m)
