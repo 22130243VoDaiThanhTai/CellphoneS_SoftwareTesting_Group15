@@ -1,0 +1,23 @@
+{
+  "id": "G15_23130216_PC_001",
+  "moduleFolder": "Build PC",
+  "startedAt": "2026-12-02T15:15:18.984Z",
+  "finishedAt": "2026-12-02T15:15:23.943Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/may-tinh-de-ban/build-pc.html",
+  "searchedExactName": "CPU Intel Core i5 12400F",
+  "returnedTop5": [
+    "CPU Intel Core i9 14900KF (Tray)",
+    "CPU AMD Ryzen 5 5600X",
+    "CPU AMD Ryzen 7 7700X (WOF)",
+    "CPU AMD Ryzen 7 9700X",
+    "CPU Intel Core Ultra 5 225F"
+  ],
+  "hasWrongBrand": true,
+  "gqlQuerySample": " query ProductBuildPC{ products( filter: { static: { name:\"CPU Intel Core i5 12400F\", categories: [\"1010\"], province_id: 30, stock: { from: 1 }, stock_available_id: [46, 4920], }, dynamic: { } }, page: 1, size: 10, ) { general{ product_id name url_path attributes child_product product_components product_component_detai",
+  "screenshots": [
+    "before_search.png",
+    "after_search_mismatch.png"
+  ],
+  "summary": "Searched \"CPU Intel Core i5 12400F\" -> top 3: CPU Intel Core i9 14900KF (Tray) | CPU AMD Ryzen 5 5600X | CPU AMD Ryzen 7 7700X (WOF)"
+}

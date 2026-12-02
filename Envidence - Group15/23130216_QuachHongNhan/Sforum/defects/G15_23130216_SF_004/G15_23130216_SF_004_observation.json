@@ -1,0 +1,70 @@
+{
+  "realArticles": [
+    {
+      "href": "/sforum/so-sanh-kha-nang-chup-dem-cua-oppo-find-x10-pro-max-va-xiaomi-17-ultra",
+      "h3": "Đọ khả năng chụp thiếu sáng của OPPO Find X10 Pro Max và Xiaomi 17 Ultra: Ai chụp đêm đỉnh hơn?"
+    },
+    {
+      "href": "/sforum/danh-gia-hieu-nang-asus-tuf-gaming-a15-fa506ncg",
+      "h3": "Có nên mua ASUS TUF Gaming A15 (FA506NCG) bản 8GB RAM? Test thực tế 5 tựa game từ eSports đến AAA cho kết quả bất ngờ!"
+    },
+    {
+      "href": "/sforum/can-canh-huawei-mate-x8",
+      "h3": "Cận cảnh Huawei Mate X8: Điện thoại gập siêu mỏng, công nghệ không nếp gấp thứ thiệt, giá 50 triệu"
+    },
+    {
+      "href": "/sforum/nhin-lai-samsung-galaxy-s26-ultra",
+      "h3": "Nhìn lại Samsung Galaxy S26 Ultra: Bất đắc dĩ trở thành \"flagship giá rẻ\", nhưng lại toàn diện?"
+    },
+    {
+      "href": "/sforum/honor-choice-t20-ra-mat",
+      "h3": "HONOR ra mắt điện thoại giá chỉ hơn 3 triệu nhưng có thiết kế tựa iPhone 18 Pro Max, pin 7000 mAh"
+    }
+  ],
+  "tagResults": [
+    {
+      "url": "https://cellphones.com.vn/sforum/tag/black-friday",
+      "h1s": [
+        ""
+      ],
+      "h2s": [
+        "NỔI BẬT NHẤT",
+        "Bài viết về \"Black Friday\"",
+        "Chủ đề hot",
+        "Thời gian mua sắm trực tuyến Black Friday diễn ra khi nào?",
+        "Tổng hợp các kinh nghiệm mua sắm trực tuyến Black Friday"
+      ],
+      "h3Count": 9,
+      "hasEmptyText": true,
+      "hasXemThem": true
+    },
+    {
+      "url": "https://cellphones.com.vn/sforum/tag/gta-6",
+      "h1s": [
+        ""
+      ],
+      "h2s": [
+        "NỔI BẬT NHẤT",
+        "Bài viết về \"GTA 6\"",
+        "Chủ đề hot"
+      ],
+      "h3Count": 4,
+      "hasEmptyText": true,
+      "hasXemThem": true
+    },
+    {
+      "url": "https://cellphones.com.vn/sforum/tag/xiaomi-18-pro-max",
+      "h1s": [
+        ""
+      ],
+      "h2s": [
+        "NỔI BẬT NHẤT",
+        "Bài viết về \"Xiaomi 18 Pro Max\"",
+        "Chủ đề hot"
+      ],
+      "h3Count": 4,
+      "hasEmptyText": true,
+      "hasXemThem": true
+    }
+  ]
+}

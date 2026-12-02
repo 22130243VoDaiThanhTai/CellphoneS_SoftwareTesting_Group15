@@ -1,0 +1,15 @@
+{
+  "id": "G15_23130216_SF_003",
+  "moduleFolder": "Sforum",
+  "startedAt": "2026-12-02T15:16:33.587Z",
+  "finishedAt": "2026-12-02T15:16:35.864Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/sforum/search?tim_kiem=",
+  "httpStatus": 200,
+  "h1": "Bạn đang tìm kiếm:",
+  "mainTextPreview": "",
+  "screenshots": [
+    "empty_tim_kiem_page.png"
+  ],
+  "summary": "HTTP 200, H1=\"Bạn đang tìm kiếm:\", preview=\"\""
+}

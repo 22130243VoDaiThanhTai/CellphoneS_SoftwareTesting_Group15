@@ -1,0 +1,17 @@
+{
+  "id": "G15_23130216_PC_004",
+  "moduleFolder": "Build PC",
+  "startedAt": "2026-12-02T15:15:38.757Z",
+  "finishedAt": "2026-12-02T15:15:44.054Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/may-tinh-de-ban/build-pc.html",
+  "input": "     ",
+  "countBefore": 10,
+  "countAfter": 0,
+  "emptyMessageVisible": true,
+  "screenshots": [
+    "before_whitespace_search.png",
+    "after_whitespace_empty.png"
+  ],
+  "summary": "Input 5 spaces -> cards dropped 10 -> 0, emptyMsg=true"
+}

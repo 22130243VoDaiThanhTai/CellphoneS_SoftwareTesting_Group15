@@ -1,0 +1,32 @@
+{
+  "id": "G15_23130216_ST_001",
+  "moduleFolder": "Store Locator",
+  "startedAt": "2026-12-02T15:16:40.888Z",
+  "finishedAt": "2026-12-02T15:16:47.790Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/dia-chi-cua-hang",
+  "countText": "Có 39 cửa hàng khu vực Hà Nội",
+  "totalCards": 39,
+  "defectiveEntries": [
+    {
+      "index": 9,
+      "addr": "CellphoneS Kho tổng Hà Nội",
+      "time": "",
+      "phone": "",
+      "telHref": "",
+      "mapHref": ""
+    },
+    {
+      "index": 18,
+      "addr": "CellphoneS Kho giao hàng Online",
+      "time": "8h00 - 22h00 (tất cả các ngày trong tuần)",
+      "phone": "",
+      "telHref": "",
+      "mapHref": ""
+    }
+  ],
+  "screenshots": [
+    "hanoi_warehouse_missing_tel_map.png"
+  ],
+  "summary": "Có 39 cửa hàng khu vực Hà Nội -> 2 entries missing tel:/Maps: CellphoneS Kho tổng Hà Nội, CellphoneS Kho giao hàng Online"
+}

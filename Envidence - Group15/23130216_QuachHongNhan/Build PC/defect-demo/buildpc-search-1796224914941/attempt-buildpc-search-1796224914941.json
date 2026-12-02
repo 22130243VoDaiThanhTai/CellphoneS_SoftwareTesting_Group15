@@ -1,0 +1,18 @@
+{
+  "defectId": "G15_23130216_PC_001",
+  "attempt": "buildpc-search-1796224914941",
+  "startedAt": "2026-12-02T15:21:55.401Z",
+  "viewport": "1280x800",
+  "url": "https://cellphones.com.vn/may-tinh-de-ban/build-pc.html",
+  "reproduced": true,
+  "httpStatus": 200,
+  "searchedExactName": "CPU Intel Core i5 12400F",
+  "beforeImage": "attempt-buildpc-search-1796224914941-before.png",
+  "graphqlStatus": 200,
+  "returnedTop5": [],
+  "graphqlQuery": " query ProductBuildPC{ products( filter: { static: { name:\"CPU Intel Core i5 12400F\", categories: [\"1010\"], province_id: 30, stock: { from: 1 }, stock_available_id: [46, 4920], filter_price : { from: 0, to: 0 } }, dynamic: { } }, page: 1, size: 10, ) { general{ product_id name url_path attributes child_product product_",
+  "afterImage": "attempt-buildpc-search-1796224914941-after-search.png",
+  "firstMatchesSearchedName": false,
+  "cleanup": "Không chọn linh kiện, không thêm giỏ, không gửi đơn hàng.",
+  "finishedAt": "2026-12-02T15:21:59.592Z"
+}
