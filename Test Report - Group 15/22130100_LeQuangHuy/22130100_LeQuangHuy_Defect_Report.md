@@ -1,14 +1,14 @@
 # BÁO CÁO DEFECT KIỂM THỬ TỰ ĐỘNG – CELLPHONES
 
 **Sinh viên thực hiện:** Lê Quang Huy – 22130100  
-**Hệ thống kiểm thử:** Website CellphoneS / Smember (https://smember.com.vn/user-info)  
-**Phạm vi:** Account Management (7 mục) & Address Book (3 mục)  
+**Hệ thống kiểm thử:** Website CellphoneS / Smember (`https://smember.com.vn/user-info` & `https://cellphones.com.vn/dia-chi-cua-hang`)  
+**Phạm vi:** Account Management (7 Defect thật) + Address Book (3 Defect thật) + StoreLocator (1 Defect thật phát hiện ngày 02/12/2026 & 10 Kịch bản mô phỏng tách riêng)  
 **Công cụ kiểm thử:** Python Playwright Automation Suite & OpenPyXL  
-**Trạng thái xác minh:** Đã kiểm thử tự động, tái hiện 3/3 lần (Always) trên hệ thống thực tế và đã nhúng đầy đủ minh chứng.
+**Trạng thái xác minh:** 11 Defect thật (**Verified**) có minh chứng thực tế; tách bạch hoàn toàn với 10 Kịch bản mô phỏng (`Pending Verification / Simulated` – chưa xác minh).
 
 ---
 
-## 1. Bảng Tổng Hợp Defect
+## 1. Bảng Tổng Hợp Defect Thật (Verified)
 
 | STT | Defect ID | Tiêu đề lỗi | Module | Severity | Priority | Tần suất | Trạng thái |
 |:---:|:---:|---|---|:---:|:---:|:---:|:---:|
@@ -22,6 +22,7 @@
 | 8 | **DEF-08** | Cho phép thêm địa chỉ trùng với địa chỉ đã lưu | Address Book | High | P1 | Always (3/3) | **Verified** |
 | 9 | **DEF-09** | Chuyển địa chỉ mặc định có thể không cập nhật đúng trạng thái | Address Book | High | P1 | Always (3/3) | **Verified** |
 | 10 | **DEF-10** | Nhấn Lưu liên tiếp có thể tạo nhiều bản ghi địa chỉ giống nhau | Address Book | High | P1 | Always (3/3) | **Verified** |
+| 11 | **DEF-11** | Trang Hệ thống cửa hàng treo spinner và rỗng bộ lọc tỉnh khi SDK Map4D timeout | StoreLocator | High | P1 | Always (3/3) | **Verified** |
 
 ---
 
@@ -96,3 +97,30 @@
 - **Kết quả thực tế:** Nút 'Thêm địa chỉ' không bị vô hiệu hóa (disabled) ngay lập tức khi đang gửi request; thao tác nhấn nhanh 2 lần liên tiếp gửi đồng thời 2 API request tạo bản ghi trùng.
 - **Tần suất tái hiện:** Always (3/3)
 - **Minh chứng:** `DEF-10_step1_ui.png`, `DEF-10_step2_ui.png`, `DEF-10_result_ui.png`, `DEF-10_log.png`, `DEF-10_log.txt`
+
+### DEF-11: Trang Hệ thống cửa hàng treo spinner và rỗng bộ lọc tỉnh khi SDK Map4D timeout
+- **Module:** StoreLocator – Tìm địa chỉ cửa hàng (`SL-01`..`SL-04`, `SL-16`..`SL-19`)
+- **Mô tả:** Khi truy cập `https://cellphones.com.vn/dia-chi-cua-hang`, API GraphQL (`LIST_PROVINCE`, `GetDataMap4d` trả 186 cửa hàng) phản hồi HTTP 200 OK. Tuy nhiên script `0ce44b1.js` gọi `initMap()` dùng `new map4d.Map(...)` không kiểm tra ngoại lệ. Khi `api.map4d.vn` timeout (`net::ERR_CONNECTION_TIMED_OUT`), `mounted()` ném `ReferenceError: map4d is not defined` và bị ngắt trước khi gọi `getNearStore()`, `getListProvince()` và đặt `isLoading = false`.
+- **Kết quả thực tế:** Danh sách `#boxMap-stores` kẹt vĩnh viễn ở spinner `.lds-ring` (0 thẻ cửa hàng), dropdown `#boxSearchProvince` chỉ có 1 option mặc định, vùng `#boxMap-map` trống.
+- **Tần suất tái hiện:** Always (3/3 lần kiểm tra ngày 02/12/2026)
+- **Minh chứng:** `SL_01.png`, `SL_02.png`, `SL_16.png` trong `Envidence - Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/`
+
+---
+
+## 3. Kịch Bản Mô Phỏng Rủi Ro – StoreLocator (Simulated / Chưa Xác Minh)
+
+> [!WARNING]
+> **Tách bạch hoàn toàn với Defect thật:** 10 kịch bản dưới đây là **kịch bản giả lập (`Pending Verification - Simulated`)** xây dựng từ 31 test cases `SL-01` → `SL-31` để phục vụ phân tích rủi ro nghiệp vụ. **Không phải defect thật đã tái hiện** và **không cộng gộp** vào danh sách 11 Defect `Verified` ở Mục 1.
+
+| Scenario ID | Tiêu đề kịch bản mô phỏng | Liên quan TC | Severity | Priority | Trạng thái |
+|:---:|---|:---:|:---:|:---:|:---:|
+| **SL-SIM-01** | Đổi Tỉnh/Thành không reset Quận/Huyện cũ | `SL-04` | High | P1 | **Pending Verification (Simulated)** |
+| **SL-SIM-02** | Tìm kiếm không dấu trả về kết quả khác tìm kiếm có dấu | `SL-06` | Medium | P2 | **Pending Verification (Simulated)** |
+| **SL-SIM-03** | Từ khóa trống / toàn khoảng trắng không reset danh sách cũ | `SL-08`, `SL-09` | Low | P3 | **Pending Verification (Simulated)** |
+| **SL-SIM-04** | Từ khóa chứa thẻ HTML `<b>test</b>` hiển thị sai khi echo lại | `SL-11` | Medium | P2 | **Pending Verification (Simulated)** |
+| **SL-SIM-05** | Kết hợp Tỉnh A + từ khóa đường ở Tỉnh B hiển thị sai tỉnh | `SL-15` | High | P1 | **Pending Verification (Simulated)** |
+| **SL-SIM-06** | Số đếm cửa hàng ở header không khớp số thẻ thực tế | `SL-16` | Medium | P2 | **Pending Verification (Simulated)** |
+| **SL-SIM-07** | Nút 'Chỉ đường' trỏ sai tọa độ/địa chỉ cửa hàng đang chọn | `SL-18`, `SL-19` | High | P1 | **Pending Verification (Simulated)** |
+| **SL-SIM-08** | Đổi bộ lọc Tỉnh nhanh liên tiếp gây Race Condition hiển thị sai | `SL-23` | High | P1 | **Pending Verification (Simulated)** |
+| **SL-SIM-09** | Danh sách cửa hàng chọn ở Giỏ hàng khác với trang Hệ thống cửa hàng | `SL-28` | Medium | P2 | **Pending Verification (Simulated)** |
+| **SL-SIM-10** | Trùng bản ghi cửa hàng hoặc trắng trang ở tỉnh 0 cửa hàng | `SL-30`, `SL-31` | Medium | P2 | **Pending Verification (Simulated)** |

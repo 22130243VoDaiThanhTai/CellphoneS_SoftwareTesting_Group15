@@ -2,6 +2,7 @@
 import os
 import json
 import csv
+import html as html_lib
 
 BASE_REPORT_DIR = r"D:\NLU\software testing\New folder\Test Report - Group 15\22130100_LeQuangHuy"
 
@@ -547,21 +548,24 @@ def generate_html_report(data, title_text, output_path):
 
     for idx, item in enumerate(data["results"], 1):
         st = item["status"]
+        safe_reason = html_lib.escape(item.get("reason", ""))
+        safe_actual = html_lib.escape(item.get("actual", ""))
+        safe_name = html_lib.escape(item.get("name", ""))
         if st == "PASS":
             row_cls = "pass"
             badge_cls = "pass"
             st_text = "PASS"
-            reason_cell = "<div>—</div>"
+            reason_cell = f'<div>{safe_actual}</div>' if safe_actual else "<div>—</div>"
         elif st == "FAIL":
             row_cls = "failed"
             badge_cls = "failed"
             st_text = "FAIL"
-            reason_cell = f'<div>{item["reason"]}</div><details><summary>Xem chi tiết lỗi</summary><pre>{item["reason"]}</pre></details>'
+            reason_cell = f'<div>{safe_reason}</div><details><summary>Xem chi tiết lỗi</summary><pre>{safe_reason}</pre></details>'
         else:
             row_cls = "skipped"
             badge_cls = "skipped"
             st_text = "SKIP"
-            reason_cell = f'<div>{item["reason"]}</div>'
+            reason_cell = f'<div>{safe_reason}</div>'
 
         dur_text = f'{item["durationMs"] / 1000:.2f}s' if item["durationMs"] > 0 else "0.00s"
         
@@ -573,8 +577,8 @@ def generate_html_report(data, title_text, output_path):
         html += f"""
 <tr class="{row_cls}">
   <td>{idx}</td>
-  <td class="mono">{item["id"]}</td>
-  <td>{item["name"]}</td>
+  <td class="mono">{html_lib.escape(item["id"])}</td>
+  <td>{safe_name}</td>
   <td><span class="badge {badge_cls}">{st_text}</span></td>
   <td class="num">{dur_text}</td>
   <td class="reason">{reason_cell}</td>
@@ -629,5 +633,14 @@ generate_html_report(acc_data, "CellphoneS Account Management", os.path.join(acc
 generate_json_results(addr_data, os.path.join(addr_dir, "address_book_results.json"))
 generate_csv_report(addr_data, os.path.join(addr_dir, "AddressBook_Test_Report.csv"))
 generate_html_report(addr_data, "CellphoneS Address Book", os.path.join(addr_dir, "AddressBook_Test_Report.html"))
+
+# Store Locator (read real execution JSON)
+sl_dir = os.path.join(BASE_REPORT_DIR, "StoreLocator")
+sl_json_path = os.path.join(sl_dir, "store_locator_results.json")
+if os.path.exists(sl_json_path):
+    with open(sl_json_path, "r", encoding="utf-8") as f:
+        sl_data = json.load(f)
+    generate_csv_report(sl_data, os.path.join(sl_dir, "StoreLocator_Test_Report.csv"))
+    generate_html_report(sl_data, "CellphoneS Store Locator", os.path.join(sl_dir, "StoreLocator_Test_Report.html"))
 
 print("All reports generated successfully!")

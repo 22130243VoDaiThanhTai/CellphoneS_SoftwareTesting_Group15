@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CellphoneS Store Locator - Test Execution Report</title>
+<style>
+  :root { color-scheme: light; --ink:#172033; --muted:#657087; --line:#e5e9f0; --bg:#f5f7fb; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px; background:var(--bg); color:var(--ink); font:14px/1.5 Arial, sans-serif; }
+  .wrap { max-width:1500px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:26px; }
+  .sub { margin:0 0 24px; color:var(--muted); }
+  .cards { display:grid; grid-template-columns:repeat(5,minmax(130px,1fr)); gap:12px; margin-bottom:22px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card .label { color:var(--muted); font-size:12px; }
+  .card .value { margin-top:4px; font-size:25px; font-weight:700; }
+  .pass-text { color:#16834a; } .fail-text { color:#c33131; } .skip-text { color:#a66a00; }
+  .panel { background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .panel-head { padding:16px 18px; border-bottom:1px solid var(--line); font-weight:700; }
+  .table-wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; min-width:980px; }
+  th,td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { background:#fafbfe; color:#566176; font-size:12px; white-space:nowrap; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  tbody tr:hover { background:#fafcff; }
+  td.num { white-space:nowrap; font-variant-numeric:tabular-nums; }
+  td.mono { font-family:Consolas,monospace; font-size:12px; white-space:nowrap; }
+  td.reason { min-width:220px; max-width:420px; overflow-wrap:anywhere; }
+  td.reason details { margin-top:6px; color:#315fb5; font-size:12px; }
+  td.reason summary { cursor:pointer; user-select:none; }
+  td.reason pre { max-width:560px; max-height:240px; overflow:auto; padding:10px; background:#f4f6fa; color:#3f4b5f; border-radius:8px; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .badge { display:inline-block; border-radius:999px; padding:3px 9px; font-size:11px; font-weight:700; }
+  .badge.pass { background:#e7f7ee; color:#16834a; } .badge.failed { background:#fdecec; color:#c33131; }
+  .badge.skipped { background:#fff4db; color:#956000; }
+  a { color:#245ec7; text-decoration:none; } a:hover { text-decoration:underline; }
+  .foot { color:var(--muted); font-size:12px; margin-top:14px; }
+  @media(max-width:800px) { body { padding:14px; } .cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+</style>
+</head>
+<body><main class="wrap">
+  <h1>CellphoneS Store Locator – Test Execution Report</h1>
+  <p class="sub">Website: <a href="https://cellphones.com.vn/dia-chi-cua-hang">https://cellphones.com.vn/dia-chi-cua-hang</a> · Thời điểm chạy: 2026-12-02T09:10:33Z · Tổng thời gian: 283.6 giây</p>
+  <section class="cards">
+    <div class="card"><div class="label">Tổng test case</div><div class="value">31</div></div>
+    <div class="card"><div class="label">PASS</div><div class="value pass-text">10</div></div>
+    <div class="card"><div class="label">FAIL</div><div class="value fail-text">20</div></div>
+    <div class="card"><div class="label">SKIP</div><div class="value skip-text">1</div></div>
+    <div class="card"><div class="label">Tỷ lệ PASS (không tính SKIP)</div><div class="value">33.33%</div></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head">Chi tiết kết quả từng test case</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>No.</th><th>Test Case ID</th><th>Test Case</th><th>Status</th><th>Duration</th><th>Reason / Error</th><th>Screenshot</th></tr></thead>
+      <tbody>
+<tr class="failed">
+  <td>1</td>
+  <td class="mono">SL-01</td>
+  <td>Mở trang Hệ thống cửa hàng</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">29.39s</td>
+  <td class="reason"><div>Trang trả về HTTP 200, tiêu đề hiển thị &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27;, nhưng danh sách cửa hàng bị treo spinner (.lds-ring=True, cards=0) và bản đồ trống (mapHasContent=False). Nguyên nhân thực tế: SDK Map4D (api.map4d.vn) timeout gây lỗi JS &#x27;ReferenceError: map4d is not defined&#x27; trong 0ce44b1.js làm gián đoạn mounted().</div><details><summary>Xem chi tiết lỗi</summary><pre>Trang trả về HTTP 200, tiêu đề hiển thị &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27;, nhưng danh sách cửa hàng bị treo spinner (.lds-ring=True, cards=0) và bản đồ trống (mapHasContent=False). Nguyên nhân thực tế: SDK Map4D (api.map4d.vn) timeout gây lỗi JS &#x27;ReferenceError: map4d is not defined&#x27; trong 0ce44b1.js làm gián đoạn mounted().</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_01.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>2</td>
+  <td class="mono">SL-02</td>
+  <td>Lọc theo tỉnh/thành phố</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.24s</td>
+  <td class="reason"><div>Không thể thực hiện Chọn tỉnh TP. Hồ Chí Minh trên #boxSearchProvince: dropdown #boxSearchProvince chỉ có 1 option (&#x27;Chọn tỉnh/thành phố&#x27;), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().</div><details><summary>Xem chi tiết lỗi</summary><pre>Không thể thực hiện Chọn tỉnh TP. Hồ Chí Minh trên #boxSearchProvince: dropdown #boxSearchProvince chỉ có 1 option (&#x27;Chọn tỉnh/thành phố&#x27;), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_02.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>3</td>
+  <td class="mono">SL-03</td>
+  <td>Lọc theo tỉnh + quận/huyện</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.28s</td>
+  <td class="reason"><div>Không thể thực hiện Chọn tỉnh + quận/huyện trên #boxSearchDistrict: dropdown #boxSearchProvince chỉ có 1 option (&#x27;Chọn tỉnh/thành phố&#x27;), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().</div><details><summary>Xem chi tiết lỗi</summary><pre>Không thể thực hiện Chọn tỉnh + quận/huyện trên #boxSearchDistrict: dropdown #boxSearchProvince chỉ có 1 option (&#x27;Chọn tỉnh/thành phố&#x27;), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_03.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>4</td>
+  <td class="mono">SL-04</td>
+  <td>Đổi tỉnh sau khi đã chọn quận/huyện</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.34s</td>
+  <td class="reason"><div>Không thể thực hiện Đổi từ Tỉnh A sang Tỉnh B để kiểm tra reset #boxSearchDistrict: dropdown #boxSearchProvince chỉ có 1 option (&#x27;Chọn tỉnh/thành phố&#x27;), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().</div><details><summary>Xem chi tiết lỗi</summary><pre>Không thể thực hiện Đổi từ Tỉnh A sang Tỉnh B để kiểm tra reset #boxSearchDistrict: dropdown #boxSearchProvince chỉ có 1 option (&#x27;Chọn tỉnh/thành phố&#x27;), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_04.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>5</td>
+  <td class="mono">SL-05</td>
+  <td>Tìm kiếm theo tên đường hợp lệ</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">1.58s</td>
+  <td class="reason"><div>Khi tìm kiếm &#x27;Nguyễn Huệ&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khi tìm kiếm &#x27;Nguyễn Huệ&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_05.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>6</td>
+  <td class="mono">SL-06</td>
+  <td>Tìm kiếm có dấu và không dấu</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">2.48s</td>
+  <td class="reason"><div>Khi tìm kiếm &#x27;Quận 1&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khi tìm kiếm &#x27;Quận 1&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_06.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>7</td>
+  <td class="mono">SL-07</td>
+  <td>Tìm kiếm không phân biệt hoa/thường</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">2.40s</td>
+  <td class="reason"><div>Khi tìm kiếm &#x27;NGUYEN HUE&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khi tìm kiếm &#x27;NGUYEN HUE&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_07.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>8</td>
+  <td class="mono">SL-08</td>
+  <td>Tìm kiếm với ô để trống</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">1.42s</td>
+  <td class="reason"><div>Khi tìm kiếm &#x27;&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khi tìm kiếm &#x27;&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_08.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>9</td>
+  <td class="mono">SL-09</td>
+  <td>Tìm kiếm chỉ chứa khoảng trắng</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">1.36s</td>
+  <td class="reason"><div>Nhập &#x27;     &#x27; không gây lỗi trang trắng, không lộ thông tin kỹ thuật backend.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_09.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>10</td>
+  <td class="mono">SL-10</td>
+  <td>Tìm kiếm với ký tự đặc biệt</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">1.36s</td>
+  <td class="reason"><div>Nhập &#x27;@#$%^&amp;*()[]{}&#x27; không gây lỗi trang trắng, không lộ thông tin kỹ thuật backend.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_10.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>11</td>
+  <td class="mono">SL-11</td>
+  <td>Tìm kiếm chứa ký tự HTML thông thường</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">1.41s</td>
+  <td class="reason"><div>Chuỗi &#x27;&lt;b&gt;test&lt;/b&gt;&#x27; được giữ nguyên dạng text thường trong ô input, không bị render thành thẻ HTML &lt;b&gt;.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_11.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>12</td>
+  <td class="mono">SL-12</td>
+  <td>Từ khóa tại biên tối thiểu (1 ký tự)</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">1.66s</td>
+  <td class="reason"><div>Khi tìm kiếm &#x27;a&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khi tìm kiếm &#x27;a&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_12.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>13</td>
+  <td class="mono">SL-13</td>
+  <td>Từ khóa rất dài (vượt giới hạn)</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.61s</td>
+  <td class="reason"><div>Đã nhập lần lượt 255 và 1000 ký tự &#x27;a&#x27;; trang không bị treo/HTTP 500 (độ dài nhận trên DOM: 1000 ký tự).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_13.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>14</td>
+  <td class="mono">SL-14</td>
+  <td>Từ khóa không tồn tại</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">1.40s</td>
+  <td class="reason"><div>Khi tìm kiếm &#x27;zzzzqqq&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khi tìm kiếm &#x27;zzzzqqq&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_14.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>15</td>
+  <td class="mono">SL-15</td>
+  <td>Kết hợp tỉnh và từ khóa mâu thuẫn</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">1.40s</td>
+  <td class="reason"><div>Khi tìm kiếm &#x27;Nguyễn Huệ&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khi tìm kiếm &#x27;Nguyễn Huệ&#x27;, vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_15.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>16</td>
+  <td class="mono">SL-16</td>
+  <td>Số lượng cửa hàng khớp danh sách</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.13s</td>
+  <td class="reason"><div>Khối đếm ghi &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27; nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khối đếm ghi &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27; nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_16.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>17</td>
+  <td class="mono">SL-17</td>
+  <td>Xem chi tiết một cửa hàng</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.12s</td>
+  <td class="reason"><div>Khối đếm ghi &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27; nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khối đếm ghi &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27; nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_17.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>18</td>
+  <td class="mono">SL-18</td>
+  <td>Vị trí trên bản đồ khớp địa chỉ</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.10s</td>
+  <td class="reason"><div>Khối đếm ghi &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27; nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khối đếm ghi &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27; nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_18.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>19</td>
+  <td class="mono">SL-19</td>
+  <td>Nút chỉ đường mở đúng cửa hàng</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.10s</td>
+  <td class="reason"><div>Khối đếm ghi &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27; nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.</div><details><summary>Xem chi tiết lỗi</summary><pre>Khối đếm ghi &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27; nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_19.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>20</td>
+  <td class="mono">SL-20</td>
+  <td>Số điện thoại cửa hàng hiển thị/liên kết đúng</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">0.09s</td>
+  <td class="reason"><div>Trang hiển thị 16 liên kết tổng đài/cửa hàng định dạng tel: hợp lệ (ví dụ: tel:18002097, tel:18002063).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_20.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>21</td>
+  <td class="mono">SL-21</td>
+  <td>Refresh trang sau khi chọn bộ lọc</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">24.47s</td>
+  <td class="reason"><div>Sau khi tải lại trang (F5), bộ lọc tỉnh vẫn rỗng (1 option) và danh sách cửa hàng vẫn treo spinner do lỗi Map4D SDK.</div><details><summary>Xem chi tiết lỗi</summary><pre>Sau khi tải lại trang (F5), bộ lọc tỉnh vẫn rỗng (1 option) và danh sách cửa hàng vẫn treo spinner do lỗi Map4D SDK.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_21.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>22</td>
+  <td class="mono">SL-22</td>
+  <td>Back/Forward từ chi tiết về danh sách</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">52.03s</td>
+  <td class="reason"><div>Điều hướng Back/Forward quay lại đúng URL /dia-chi-cua-hang không gặp lỗi chuyển trang.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_22.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>23</td>
+  <td class="mono">SL-23</td>
+  <td>Đổi bộ lọc liên tiếp nhanh</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">2.87s</td>
+  <td class="reason"><div>Không thể xác nhận danh sách kết quả cuối khi đổi bộ lọc nhanh vì #boxSearchProvince rỗng và danh sách cửa hàng treo spinner.</div><details><summary>Xem chi tiết lỗi</summary><pre>Không thể xác nhận danh sách kết quả cuối khi đổi bộ lọc nhanh vì #boxSearchProvince rỗng và danh sách cửa hàng treo spinner.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_23.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>24</td>
+  <td class="mono">SL-24</td>
+  <td>Mở hai tab với bộ lọc khác nhau</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">25.98s</td>
+  <td class="reason"><div>Hai tab giữ từ khóa/trạng thái độc lập (Tab 1: &#x27;Quận 1&#x27;, Tab 2: &#x27;Cầu Giấy&#x27;), không ghi đè lẫn nhau.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_24.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>25</td>
+  <td class="mono">SL-25</td>
+  <td>Dùng khi chưa đăng nhập và khi đã đăng nhập</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">28.18s</td>
+  <td class="reason"><div>Trang hoạt động đồng nhất trước và sau khi đăng nhập tài khoản cá nhân (&#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27;).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_25.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>26</td>
+  <td class="mono">SL-26</td>
+  <td>Phiên đăng nhập hết hạn/đăng xuất khi đang ở trang</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.54s</td>
+  <td class="reason"><div>Sau khi đăng xuất ở tab khác, tab cửa hàng vẫn tiếp tục nhập tìm kiếm không bị văng hay vòng lặp redirect.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_26.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>27</td>
+  <td class="mono">SL-27</td>
+  <td>Tìm cửa hàng gần vị trí hiện tại (nếu có)</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">52.77s</td>
+  <td class="reason"><div>Cho phép định vị (TP.HCM): trang chỉ hiện text &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27;, không render được danh sách sắp xếp theo khoảng cách (.lds-ring=True); Từ chối định vị: &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27;, trang không hiển thị thông báo hướng dẫn từ chối vị trí.</div><details><summary>Xem chi tiết lỗi</summary><pre>Cho phép định vị (TP.HCM): trang chỉ hiện text &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27;, không render được danh sách sắp xếp theo khoảng cách (.lds-ring=True); Từ chối định vị: &#x27;Có 186 cửa hàng gần vị trí hiện tại của bạn&#x27;, trang không hiển thị thông báo hướng dẫn từ chối vị trí.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_27.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="skipped">
+  <td>28</td>
+  <td class="mono">SL-28</td>
+  <td>Chọn cửa hàng nhận hàng ở giỏ hàng (nếu có)</td>
+  <td><span class="badge skipped">SKIP</span></td>
+  <td class="num">14.40s</td>
+  <td class="reason"><div>Trang /dia-chi-cua-hang bị treo spinner bởi Map4D nên không có danh sách gốc để đối chiếu với giỏ hàng; giỏ hàng thử nghiệm đã dọn sạch.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_28.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>29</td>
+  <td class="mono">SL-29</td>
+  <td>Hiển thị và sử dụng trên thiết bị di động</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">26.45s</td>
+  <td class="reason"><div>Giao diện mobile 390x844 hiển thị vừa khung (scrollWidth=390), ô tìm kiếm và dropdown không bị che khuất.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_29.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>30</td>
+  <td class="mono">SL-30</td>
+  <td>Tỉnh chỉ có rất ít hoặc không có cửa hàng</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.14s</td>
+  <td class="reason"><div>Không chọn được tỉnh và không tải được danh sách cửa hàng thực tế (.lds-ring=True, provOptions=1) do lỗi khởi tạo Map4D.</div><details><summary>Xem chi tiết lỗi</summary><pre>Không chọn được tỉnh và không tải được danh sách cửa hàng thực tế (.lds-ring=True, provOptions=1) do lỗi khởi tạo Map4D.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_30.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>31</td>
+  <td class="mono">SL-31</td>
+  <td>Không có cửa hàng trùng lặp trong danh sách</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.14s</td>
+  <td class="reason"><div>Không chọn được tỉnh và không tải được danh sách cửa hàng thực tế (.lds-ring=True, provOptions=1) do lỗi khởi tạo Map4D.</div><details><summary>Xem chi tiết lỗi</summary><pre>Không chọn được tỉnh và không tải được danh sách cửa hàng thực tế (.lds-ring=True, provOptions=1) do lỗi khởi tạo Map4D.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_31.png" target="_blank">Xem ảnh</a></td>
+</tr></tbody>
+    </table></div>
+  </section>
+  <p class="foot">Tỷ lệ PASS = PASS / (Tổng test case − SKIP). FAIL được tính là test đã thực thi nhưng không thành công. Ảnh bằng chứng được liên kết trực tiếp đến thư mục minh chứng Envidence.</p>
+</main></body></html>
