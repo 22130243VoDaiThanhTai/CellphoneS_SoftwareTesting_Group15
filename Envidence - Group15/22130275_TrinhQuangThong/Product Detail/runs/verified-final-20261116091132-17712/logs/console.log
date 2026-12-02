@@ -1,0 +1,78 @@
+
+Running 2 tests using 1 worker
+
+(node:18146) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (9.8s)
+(node:18192) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (9.8s)
+
+
+  1) [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+    Call Log:
+    - Timeout 8000ms exceeded while waiting on the predicate
+
+       at support/cart-check.cjs:24
+
+      22 |     const row=targetRow(page,id);
+      23 |     await row.locator('button.remove-item').click();
+    > 24 |     if(originalQty===0)await expect(row).toHaveCount(0);
+         |                    ^
+      25 |     else await expect(row.locator('.action > span').nth(1)).toHaveText(String(originalQty));
+      26 |   }
+      27 |   for(const item of before){
+        at cartSnapshot (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/cart-check.cjs:24:20)
+        at runCartCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/cart-check.cjs:69:18)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:297:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-45cc8b8799e2e17537355186c90eb5b1aa17c9d3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/error-context.md
+
+  2) [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+    Call Log:
+    - Timeout 8000ms exceeded while waiting on the predicate
+
+       at support/cart-check.cjs:24
+
+      22 |     const row=targetRow(page,id);
+      23 |     await row.locator('button.remove-item').click();
+    > 24 |     if(originalQty===0)await expect(row).toHaveCount(0);
+         |                    ^
+      25 |     else await expect(row.locator('.action > span').nth(1)).toHaveText(String(originalQty));
+      26 |   }
+      27 |   for(const item of before){
+        at cartSnapshot (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/cart-check.cjs:24:20)
+        at runCartCheck (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/cart-check.cjs:69:18)
+        at /Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/22130275_TrinhQuangThong.spec.js:297:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-116cc-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-116cc-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-3b03e1738d8daa3be4a167c9693806543ab403cf.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261116091132-17712/artifacts/22130275_TrinhQuangThong-T-116cc-n-tác-đúng-dữ-liệu-kiểm-thử-account/error-context.md
+
+  2 failed
+    [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+    [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 

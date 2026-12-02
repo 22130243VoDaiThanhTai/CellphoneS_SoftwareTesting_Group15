@@ -1,0 +1,14 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--project=account",
+    "--grep",
+    "PRODUCT_REVIEW_",
+    "--max-failures=1"
+  ],
+  "runId": "final-20261116093447-21633",
+  "startedAt": "2026-11-16T02:34:47.139Z",
+  "node": "v24.15.0"
+}

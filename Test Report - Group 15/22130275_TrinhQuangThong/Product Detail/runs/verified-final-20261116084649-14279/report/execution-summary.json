@@ -1,0 +1,68 @@
+{
+  "runId": "final-20261116084649-14279",
+  "startedAt": "2026-11-16T01:46:49.846Z",
+  "finishedAt": "2026-11-16T01:47:30.575Z",
+  "status": "failed",
+  "durationMs": 40656.965,
+  "discovered": 3,
+  "counts": {
+    "passed": 2,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 3,
+    "notRun": 0,
+    "passedPercent": 66.67,
+    "failedPercent": 33.33
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_COLOR_Select_02 - chọn Xanh Lá Xô Thơm và kiểm tra ảnh",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 8360,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084649-14279/artifacts/22130275_TrinhQuangThong-T-82ec0--Lá-Xô-Thơm-và-kiểm-tra-ảnh-pd/attachments/execution-screenshot-addb51f43030460e2cd4ea7c70d26b36ba3681e5.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Select_01 - chọn ảnh thu nhỏ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 9033,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084649-14279/artifacts/22130275_TrinhQuangThong-T-84510-elect-01---chọn-ảnh-thu-nhỏ-pd/attachments/execution-screenshot-cde0e2342170f7fc72354aaf3e501b51bf4645e4.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Open_01 - Escape đóng ảnh, không tự mở video",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 20532,
+      "errors": [
+        "Error: Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.teleport-modal-boxProductTvc button[aria-label=\"close\"]')\nExpected: hidden\nReceived: visible\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001 locator('.teleport-modal-boxProductTvc button[aria-label=\"close\"]') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('.teleport-modal-boxProductTvc button[aria-label=\"close\"]')\u001b[22m\n\u001b[2m    18 × locator resolved to <button aria-label=\"close\" class=\"modal-close modal__button is-large\">X</button>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084649-14279/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/attachments/unexpected-video-after-escape-96dc5c9d22cc91771f0e0cb3d01a809d94e39d08.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084649-14279/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084649-14279/artifacts/22130275_TrinhQuangThong-T-79f26--đóng-ảnh-không-tự-mở-video-pd/attachments/execution-screenshot-84e7de87280e346209c9d210a0099beb9ec9e0af.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

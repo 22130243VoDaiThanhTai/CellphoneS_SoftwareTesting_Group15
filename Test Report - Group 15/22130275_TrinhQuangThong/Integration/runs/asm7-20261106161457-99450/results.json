@@ -1,0 +1,3890 @@
+{
+  "config": {
+    "argv": [
+      "/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/node_modules/@playwright/test/cli.js",
+      "test"
+    ],
+    "configFile": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/playwright.config.js",
+    "rootDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "cp",
+        "name": "cp",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong_ASM7.spec.js"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "rv",
+        "name": "rv",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong_ASM7.spec.js"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "pd",
+        "name": "pd",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong_ASM7.spec.js"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "cp",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "snapshotDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "testIgnore": [],
+        "testMatch": "22130275_TrinhQuangThong_ASM7.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": false,
+          "launchOptions": {
+            "slowMo": 500
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "cp"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "rv",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "snapshotDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "testIgnore": [],
+        "testMatch": "22130275_TrinhQuangThong_ASM7.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": false,
+          "launchOptions": {
+            "slowMo": 500
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "rv"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "pd",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "snapshotDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts",
+        "testIgnore": [],
+        "testMatch": "22130275_TrinhQuangThong_ASM7.spec.js",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": false,
+          "launchOptions": {
+            "slowMo": 500
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "pd"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/results.json"
+        }
+      ],
+      [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/support/summary-reporter.cjs",
+        {
+          "reportDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/report",
+          "runId": "asm7-20261106161457-99450"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "22130275_TrinhQuangThong_ASM7.spec.js",
+      "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "So sánh sản phẩm",
+          "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+          "line": 421,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_COMPARE_PAGE_Open_01 - mở bảng một sản phẩm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10161,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:15:01.004Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-a4b65-n-01---mở-bảng-một-sản-phẩm-cp/attachments/execution-screenshot-ba48bd6ef90a662621dd19c7d62d37246f5fe6a9.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-7ab2fc9c9059b4e7aaa9",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 423,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Add_01 - thêm từ PDP",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16430,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:15:12.965Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "compare-tray-before-cleanup",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-e00e0-E-LIST-Add-01---thêm-từ-PDP-cp/attachments/compare-tray-before-cleanup-0aa5aa6479df81ace554a8ce6a42454f674ea10e.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-e00e0-E-LIST-Add-01---thêm-từ-PDP-cp/attachments/execution-screenshot-8ad7d4a48e90349bb2a91aff61f5be462bbea8b9.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-77e0da2cdf2a29f076df",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 425,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Open_01 - mở hộp tìm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10614,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:15:29.448Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-a70b4-SEARCH-Open-01---mở-hộp-tìm-cp/attachments/execution-screenshot-a6ed671a3d43aa3b4c19d250c2343b7091814a3f.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-2e283561cc2f0fb6b03e",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 426,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Search_01 - tìm iPhone 17",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11396,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:15:40.094Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-3de17-H-Search-01---tìm-iPhone-17-cp/attachments/execution-screenshot-fbb200b699beef780bc0f36c0b68d921d3c29ae3.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-91f7ccca9efa951674be",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 427,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Add_02 - thêm cùng hãng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14580,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:15:51.530Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-2ecaa-IST-Add-02---thêm-cùng-hãng-cp/attachments/execution-screenshot-f659d75e86e23070b018180567d5f2de7e4dd33b.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-3d3434396062174732f5",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 428,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Add_03 - thêm khác hãng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14516,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:16:06.151Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-c8c3e-IST-Add-03---thêm-khác-hãng-cp/attachments/execution-screenshot-dfc0395643e10ea868d04dc44e5da4eca855004e.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-0ba9e3bfb10119246412",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 429,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20256,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:16:20.709Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-d644f-IST-Add-04---ba-cột-độc-lập-cp/attachments/execution-screenshot-9788876f9967170f843274feee1da09f306f1450.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-7bea4d363847289eacd8",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 430,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 30820,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:16:41.007Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "compare-tray-before-cleanup",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-5377c--thử-thêm-thứ-tư-trong-khay-cp/attachments/compare-tray-before-cleanup-22b590a6b7a731c0c41a411e99fb77251a736cb2.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-5377c--thử-thêm-thứ-tư-trong-khay-cp/attachments/execution-screenshot-a744baa10a7deb3091b377bcc4b688e58c17fd0a.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-e09ff9ede0d78ceac44a",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 431,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Duplicate_01 - thêm lại cùng PDP",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16108,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:17:11.859Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "compare-tray-before-cleanup",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-ac099-cate-01---thêm-lại-cùng-PDP-cp/attachments/compare-tray-before-cleanup-ef8e9c76b5e89e5677b8450ac1e6da2afb847815.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-ac099-cate-01---thêm-lại-cùng-PDP-cp/attachments/execution-screenshot-67293ab297b0397242914239718f428ae0a23a22.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-35c62f04fcc2cf1cfb91",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 432,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Remove_01 - bỏ cột thứ hai",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15512,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:17:28.000Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-1a36f--Remove-01---bỏ-cột-thứ-hai-cp/attachments/execution-screenshot-01085a3ffb5fd3f71ab93e81722f27a2cb6d4a83.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-311ea1291273965fd0bb",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 433,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Remove_02 - bỏ cột cuối",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9191,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:17:43.563Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-d1526-IST-Remove-02---bỏ-cột-cuối-cp/attachments/execution-screenshot-b59685253b5f2881398b0157e2fb70ce27c57c39.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-6649377258585af6657a",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 434,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_LIST_Replace_01 - thêm lại ô đã bỏ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20171,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:17:52.787Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-80a75-place-01---thêm-lại-ô-đã-bỏ-cp/attachments/execution-screenshot-732d2d8a01682245c9193434ea30deb8aeebaf2c.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-918629cffb3d3f5db6a9",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 435,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SPECS_View_01 - tên hàng cơ bản",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6700,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:18:12.987Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-71125-S-View-01---tên-hàng-cơ-bản-cp/attachments/execution-screenshot-dd0d63f328c6c67345dfd396564a2911dd192775.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-ee17598d877497328240",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 436,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SPECS_View_02 - dung lượng 256 GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5944,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:18:19.721Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-14055-View-02---dung-lượng-256-GB-cp/attachments/execution-screenshot-2e13730188d6fd6e8a7c15053e41bd28e80b4c69.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-5741ad7fce33d8dca524",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 437,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SPECS_View_03 - giá trị cùng hàng Chipset",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13836,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:18:25.701Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f46ce---giá-trị-cùng-hàng-Chipset-cp/attachments/execution-screenshot-29a88b3bc38d100e457408ad7040853b616c5bee.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-5aa7ae40c227ce6baefc",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 438,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SPECS_Open_01 - mở cấu hình chi tiết",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10154,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:18:39.576Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-6a3c1-n-01---mở-cấu-hình-chi-tiết-cp/attachments/execution-screenshot-269285fa5df00721934bead8fe96a09258634fa8.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-6eb11701e63d32fdaf67",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 439,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Search_02 - từ khóa không tồn tại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12658,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:18:49.770Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-3cad6--02---từ-khóa-không-tồn-tại-cp/attachments/execution-screenshot-9108f09578f652916ce4b28ab354a3351be3ec4e.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-90232fd0317932b4cc19",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 440,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Clear_01 - xóa từ khóa",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11152,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:19:02.469Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-29880-ARCH-Clear-01---xóa-từ-khóa-cp/attachments/execution-screenshot-5c0b3bbc56e958ae9704b65cddf091ea9bffef6a.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-ec517e962ad6a794766c",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 441,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Input_01 - ba dấu cách",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11045,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:19:13.655Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-75a49-ARCH-Input-01---ba-dấu-cách-cp/attachments/execution-screenshot-f887072021274b27a44ce6043b5a15aac625ea52.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-64abbe3593395f5e94e5",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 442,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Input_02 - ký tự đặc biệt",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11538,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:19:24.739Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-5ea50-H-Input-02---ký-tự-đặc-biệt-cp/attachments/execution-screenshot-1d1e0f8c8083cf800dfc905fa52299a2a92d3e72.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-a7678c0f5c022b1e58d3",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 443,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_SEARCH_Input_03 - tiếng Việt có dấu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10519,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:19:36.319Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-c5ea5-nput-03---tiếng-Việt-có-dấu-cp/attachments/execution-screenshot-4149a3fc3a9819ffd729c3b9b938513e751fe092.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-c1a4dcb9f6bfc9ec2a4a",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 444,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_PAGE_Reload_01 - reload theo URL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10545,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:19:46.869Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-29faf-Reload-01---reload-theo-URL-cp/attachments/execution-screenshot-2a3b7422a19ebf9f122c0b88f36991e5621f2fa5.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-140c98e5dfc8c56187cf",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 445,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_PAGE_Open_02 - tab mới từ URL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7260,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:19:57.452Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "compare-direct-tab",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-25bda-GE-Open-02---tab-mới-từ-URL-cp/attachments/compare-direct-tab-3379475bbacdcb2827787beabe5d624d38aec611.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-25bda-GE-Open-02---tab-mới-từ-URL-cp/attachments/execution-screenshot-d8e788a693607dd504b4282a9f1d5353ab704ec9.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-85854582d235729d2103",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 446,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_PAGE_View_01 - chỉ kiểm tra href Mua ngay",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6620,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:20:04.754Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-7c32f--chỉ-kiểm-tra-href-Mua-ngay-cp/attachments/execution-screenshot-56bb4e03fe4480d086c3a60596fcd7bb5d6aebae.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-f50b11892d2316b52b23",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 447,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_COMPARE_PAGE_Responsive_01 - viewport 390x844",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "scope",
+                      "description": "Kiểm tra geometry/phần tử; vẫn cần xem ảnh để đánh giá khả năng đọc toàn bố cục."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "cp",
+                  "projectName": "cp",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10963,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:20:11.437Z",
+                      "annotations": [
+                        {
+                          "type": "scope",
+                          "description": "Kiểm tra geometry/phần tử; vẫn cần xem ảnh để đánh giá khả năng đọc toàn bố cục."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-16331-nsive-01---viewport-390x844-cp/attachments/execution-screenshot-ef789cbdf865cc9b4a2fd8958a60564716c870e6.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-9b39ba2ffa166d92f059",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 448,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Đánh giá sản phẩm",
+          "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+          "line": 481,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_01 - tiêu đề khu vực",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14508,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:20:25.737Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f2be9-Y-View-01---tiêu-đề-khu-vực-rv/attachments/execution-screenshot-396198078a64bad480cedb7d5b558ca2f0ea1b11.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-bbd6ee59deb30a9f42d3",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 483,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_02 - điểm trung bình",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15193,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:20:41.706Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-ea433-Y-View-02---điểm-trung-bình-rv/attachments/execution-screenshot-efca249666fcb0e5e190f98c7e00f8ba36b9e3e3.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-df5bffab5e5a0fc85baf",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 484,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_03 - tổng lượt hiện tại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14277,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:20:56.943Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f1f91-iew-03---tổng-lượt-hiện-tại-rv/attachments/execution-screenshot-1f6c0ccccf7671789ad70dbba86a80c0f4751049.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-2ec7c50411e68016c607",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 485,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_04 - phân bố năm sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16515,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:21:11.260Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-2e5f4-Y-View-04---phân-bố-năm-sao-rv/attachments/execution-screenshot-f07cdf3ac064d61a47527094b50d11eeede42e98.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-0bcd3713a8401fc071ed",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 486,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13966,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:21:27.812Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-6b0ea--View-05---điểm-trải-nghiệm-rv/attachments/execution-screenshot-6ef9fe5ca247271268153e901f53697987ccc8b9.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-7b9fba50b26d469bdd88",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 487,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_01 - lọc 5 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17212,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:21:41.815Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0e795-ILTER-Select-01---lọc-5-sao-rv/attachments/execution-screenshot-950a0e8413866b66e2931dbcfdfef2cb8b6a3e97.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-5957326497d67ca69ff4",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 488,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_02 - nhánh rỗng 4 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15254,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:21:59.069Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0c88a-elect-02---nhánh-rỗng-4-sao-rv/attachments/execution-screenshot-2fa388b45901a490ba2da0d8b9193eda735d3274.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-979a8cd85c4d03a1baeb",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 489,
+              "column": 57
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_03 - nhánh rỗng 3 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14894,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:22:14.367Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-e8898-elect-03---nhánh-rỗng-3-sao-rv/attachments/execution-screenshot-13433636921033ca00fd51456179b70547e9687c.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-2cf63a112ea6a0706bac",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 489,
+              "column": 57
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_04 - nhánh rỗng 2 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14597,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:22:29.297Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-5924a-elect-04---nhánh-rỗng-2-sao-rv/attachments/execution-screenshot-2a3da3aa37e3eb814314f56c1203bdf33c9914e6.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-d030d541f4c90aaa12a0",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 489,
+              "column": 57
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_05 - nhánh rỗng 1 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13953,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:22:43.940Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-d7efa-elect-05---nhánh-rỗng-1-sao-rv/attachments/execution-screenshot-59ecc71a0951f7aecce69be5541d4856fe6e5527.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-532c3b7da649bb1c4ab7",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 489,
+              "column": 57
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Clear_01 - Tất cả sau 4 sao",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15747,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:22:57.936Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f13fd-Clear-01---Tất-cả-sau-4-sao-rv/attachments/execution-screenshot-f2e0a72101fe57f1fe73a552df0f667b10d06e35.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-1123a14e712558611a46",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 490,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_06 - Có hình ảnh nhánh rỗng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13733,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:23:13.720Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-89647-06---Có-hình-ảnh-nhánh-rỗng-rv/attachments/execution-screenshot-fbf1752b298e042273dbea33de8e5dd38ae0a688.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-a98f4ee3274f8638909f",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 491,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FILTER_Select_07 - Đã mua hàng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15552,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:23:27.495Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-06882-TER-Select-07---Đã-mua-hàng-rv/attachments/execution-screenshot-bb3c1e4eab7312c1df42d905755d68d61b90ad0e.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-10aa14c9ffb5f42fbbec",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 492,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16869,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:23:43.077Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "review-full",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0d0db-en-01---Xem-tất-cả-đánh-giá-rv/attachments/review-full-ef6968d495cba26bb2f557964806b0c0b9a36c0d.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0d0db-en-01---Xem-tất-cả-đánh-giá-rv/attachments/execution-screenshot-593cbd52a7638121ce93dbbb472a3057d6999be8.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-0ed8d68fe12babda613e",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 493,
+              "column": 2
+            },
+            {
+              "title": "PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.004Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-38c94dde3db0ad6af914",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.005Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-24d94244948dbd33c4e8",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.006Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-779c55dde94e385fb293",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.006Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-7dd0214b6fd5e2ca08a1",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.007Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-a36c10e22f28aa4c69a8",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.007Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-c18c54cb5a28f44ca1db",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.007Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-228ba2f4fd768cfaf2cf",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.008Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-e851113a4d028a335768",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.008Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-8da7329e29a0162ba781",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.009Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-6eb5310f5f3e4b2c9666",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.011Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-69b659fed93c538871a8",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 497,
+                        "column": 33
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.011Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 497,
+                            "column": 33
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-3b7893fbe4cf00f3e76e",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 497,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Validate_01 - Nội dung ngắn hơn hướng dẫn tối thiểu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip-reason",
+                      "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 500,
+                        "column": 7
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 500,
+                        "column": 7
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.012Z",
+                      "annotations": [
+                        {
+                          "type": "skip-reason",
+                          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 500,
+                            "column": 7
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 500,
+                            "column": 7
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-bdbd6eb7b2f2f62a5079",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 500,
+              "column": 7
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Limit_01 - Nhập nội dung dài 1000 ký tự",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip-reason",
+                      "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 501,
+                        "column": 7
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 501,
+                        "column": 7
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.012Z",
+                      "annotations": [
+                        {
+                          "type": "skip-reason",
+                          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 501,
+                            "column": 7
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 501,
+                            "column": 7
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-593021aac6238f2e0993",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 501,
+              "column": 7
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Validate_02 - Nội dung chỉ có 15 dấu cách",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "skip-reason",
+                      "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 502,
+                        "column": 7
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 502,
+                        "column": 7
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "rv",
+                  "projectName": "rv",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:00.012Z",
+                      "annotations": [
+                        {
+                          "type": "skip-reason",
+                          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 502,
+                            "column": 7
+                          }
+                        },
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 502,
+                            "column": 7
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-1367713b9c65228b0033",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 502,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Trang chi tiết sản phẩm",
+          "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+          "line": 80,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_DETAIL_INFO_Open_01 - mở URL sản phẩm cố định",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12522,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:03.704Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-e6ff7-1---mở-URL-sản-phẩm-cố-định-pd/attachments/execution-screenshot-46be607fb962abe4afb19b061c091f7723e6b4f5.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-76db26c2495ee3f8ab7a",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 81,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_View_01 - hiển thị tên, giá, ảnh và thông số",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12419,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:17.573Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-32667-thị-tên-giá-ảnh-và-thông-số-pd/attachments/execution-screenshot-7146b7dc8790b05e7bc819d555c5139d0b5fbbed.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-f614066afcb5a9e601cc",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 86,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_View_02 - giá bán và giá gốc đang hiển thị",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "price-observation",
+                      "description": "Đã so sánh 1 phần tử giá gốc > giá bán"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12254,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:30.052Z",
+                      "annotations": [
+                        {
+                          "type": "price-observation",
+                          "description": "Đã so sánh 1 phần tử giá gốc > giá bán"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-067bf-án-và-giá-gốc-đang-hiển-thị-pd/attachments/execution-screenshot-9355d8967a7fdc31b5616fb6ddc175c68009d50a.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-c1110091526eed15d5f4",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 94,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_View_03 - không có nhãn phần trăm giảm cạnh giá",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12045,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:42.344Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-05c45-hãn-phần-trăm-giảm-cạnh-giá-pd/attachments/execution-screenshot-c58ac7db4634d190cd073f7d9906468974845ffc.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-6c2dd00e6d584362642c",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 116,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Select_01 - chọn 256GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16689,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:24:54.425Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-c4550-IANT-Select-01---chọn-256GB-pd/attachments/execution-screenshot-38940c235ae4fbfe11fc1a81fe45681f09f9a439.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-6256860112f50a67e768",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 125,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Select_02 - chọn 512GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16788,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:25:11.151Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-fcaaa-IANT-Select-02---chọn-512GB-pd/attachments/execution-screenshot-b001d7da3afe6d8c0f1007ed7d2ed419a8c930f2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-9dab55f2c468040e94f8",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 133,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Switch_01 - chuyển 512GB rồi về 256GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20935,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:25:27.967Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f1eb7---chuyển-512GB-rồi-về-256GB-pd/attachments/execution-screenshot-6ef056f517dca69367e109344df3896d9e0b63e4.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-d49eefc68f29f5565856",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 141,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Open_01 - mở trực tiếp URL 512GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9679,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:25:48.968Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-d754b-01---mở-trực-tiếp-URL-512GB-pd/attachments/execution-screenshot-69b3543d0f4c7841ec22c2ffdf9f1d1369308829.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-54e6238f3e969334f020",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 151,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COLOR_Select_01 - chọn lần lượt các màu đang hiển thị",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22139,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:25:58.676Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-db9bb--lượt-các-màu-đang-hiển-thị-pd/attachments/execution-screenshot-3b923b1d1def1498347c952899f1e6d56efa116a.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-fade27760b53640d7000",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 157,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COLOR_Select_02 - chọn Xanh Lá Xô Thơm và kiểm tra ảnh",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14092,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:26:20.861Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-425fd--Lá-Xô-Thơm-và-kiểm-tra-ảnh-pd/attachments/execution-screenshot-81b185d716befdcaa87522dc1d61daff9741affd.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-f8f6b06ef99ac42463a9",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 162,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_VARIANT_Switch_02 - giữ màu Tím khi đổi sang 512GB",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17824,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:26:34.992Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-59508--màu-Tím-khi-đổi-sang-512GB-pd/attachments/execution-screenshot-5a6233f5b8aa7af50a0dd041728fd64a8702d767.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-56325113531ae83b2f78",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 174,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_GALLERY_Select_01 - chọn ảnh thu nhỏ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14767,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:26:52.853Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-71206-elect-01---chọn-ảnh-thu-nhỏ-pd/attachments/execution-screenshot-60c9ca4c1b10addd29e748cc05ea383dcc9e28f5.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-8d9e6e7a9378d6b6c903",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 182,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11846,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:27:07.652Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0a54b-e-01---chuyển-ảnh-bằng-Next-pd/attachments/execution-screenshot-9eb0b12c56b12a556f24b8467908e00f7d1736be.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-f9972a2fbc63f42eb29b",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 203,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_GALLERY_Navigate_02 - Previous tại slide đầu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12812,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:27:19.541Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-14ebd-02---Previous-tại-slide-đầu-pd/attachments/execution-screenshot-8999f3db0cbfea1e29db890d055a5b2351794144.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-d05940bec97e8a248f92",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 211,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_GALLERY_Open_01 - mở ảnh lớn, Escape và đóng hộp thoại video",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16944,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:27:32.402Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-7efb7-ape-và-đóng-hộp-thoại-video-pd/attachments/execution-screenshot-9370f8f522b307eb1f293e6171d28d3bd894085f.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-dc6df9ff4a69226ecd11",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 218,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_View_04 - hiển thị khối Khuyến mãi đi kèm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13287,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:27:49.393Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-3601a--thị-khối-Khuyến-mãi-đi-kèm-pd/attachments/execution-screenshot-14b43fd685625d91f2fbb4f54e493acdaeb06d95.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-191a4300d11839f90296",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 231,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_INFO_Open_02 - mở phần mô tả sản phẩm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14666,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:28:02.719Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-9f9ca-02---mở-phần-mô-tả-sản-phẩm-pd/attachments/execution-screenshot-4141b052de574b2556a49ff2926e365aef7d8e44.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-eb4ee99802761bd98fce",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 240,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_SPECS_View_01 - hiển thị các hàng thông số",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12084,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:28:17.423Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-2a95d--hiển-thị-các-hàng-thông-số-pd/attachments/execution-screenshot-54c626ebc6cfa79801a267cb50d8943c594b1440.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-2eddc55d0e31f7d332d2",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 246,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_SPECS_Open_01 - mở bảng thông số mở rộng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14164,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:28:29.550Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-376b8----mở-bảng-thông-số-mở-rộng-pd/attachments/execution-screenshot-d3732cc479cdb6e58f6a284acc57848f0663a88f.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-11a86ae5a7fb3999e264",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 253,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_SPECS_Switch_01 - chuyển nhóm Màn hình",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14553,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:28:43.742Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-129ba-h-01---chuyển-nhóm-Màn-hình-pd/attachments/execution-screenshot-9d91416ca741f8f960331dce84326d0414935a05.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-25b36930c286644b3a9f",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 262,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 272,
+                        "column": 68
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:28:58.329Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 272,
+                            "column": 68
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-a528c8b73c4fce633f1a",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 272,
+              "column": 68
+            },
+            {
+              "title": "PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 272,
+                        "column": 68
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:28:58.336Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 272,
+                            "column": 68
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-0133ace7f290a97eab1c",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 272,
+              "column": 68
+            },
+            {
+              "title": "PRODUCT_DETAIL_COLOR_Switch_01 - đổi giữa hai màu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15772,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:28:58.336Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-032e1-witch-01---đổi-giữa-hai-màu-pd/attachments/execution-screenshot-c82820194a0b0acdc199050d520488cc2e2d44d2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-95314467d7d3dae618d9",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 282,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_ERROR_Open_01 - URL không tồn tại",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4630,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:29:14.151Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-8cd0b-Open-01---URL-không-tồn-tại-pd/attachments/execution-screenshot-3621da066dbc042ba818b05d770657b0dbe6d374.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-f7f194e77a8ce6262010",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 290,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_ERROR_Security_01 - URL chứa payload script",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                        "line": 298,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:29:18.820Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+                            "line": 298,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-862d433d12beada02249",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 298,
+              "column": 8
+            },
+            {
+              "title": "PRODUCT_DETAIL_COMPAT_Reload_01 - tải lại vẫn giữ màu và URL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20652,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:29:18.820Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-fa7f4--tải-lại-vẫn-giữ-màu-và-URL-pd/attachments/execution-screenshot-3e45bf17e70d4f13c472a45544117a3ce06d8b79.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-7f14a4c17db4114c3728",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 302,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COMPAT_Navigate_01 - Back rồi Forward",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 38928,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:29:39.527Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/test-failed-1.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/attachments/execution-screenshot-bc2f02c8ad1893712e72a4e639427429f27f2f40.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-882dbb12f1f3c6bf3945",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 312,
+              "column": 3
+            },
+            {
+              "title": "PRODUCT_DETAIL_COMPAT_View_01 - hiển thị ở viewport 390x844",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pd",
+                  "projectName": "pd",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20403,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-06T09:30:24.449Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-76c91-hiển-thị-ở-viewport-390x844-pd/attachments/execution-screenshot-86bd32af3f59fa9e61d0fc865a78d0bd3ff64e98.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91dec9d55ea8350a0ac7-c3589129d254e1e4f3a3",
+              "file": "22130275_TrinhQuangThong_ASM7.spec.js",
+              "line": 326,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-06T09:14:59.021Z",
+    "duration": 948200.3539999999,
+    "expected": 63,
+    "skipped": 18,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "mode": "Playwright assertions in existing in-memory context; not a Playwright Test runner report",
+  "date": "2026-11-06T09:10:42.221Z",
+  "source": "scripts/support/cart-check.cjs",
+  "sourceSha256": "d20e5aa86e5341760e92643913bb633f5d508fb30f50568492317726333efa95",
+  "records": [
+    {
+      "id": "PRODUCT_DETAIL_ACTION_Add_01",
+      "startedAt": "2026-11-06T09:10:42.221Z",
+      "observation": {
+        "action": "Add",
+        "buttonLabel": "Thêm vào giỏ",
+        "cleanup": "Đã khôi phục giỏ trước kiểm thử; không đặt hàng/checkout/thanh toán"
+      },
+      "status": "passed",
+      "finishedAt": "2026-11-06T09:10:50.848Z"
+    },
+    {
+      "id": "PRODUCT_DETAIL_ACTION_Buy_01",
+      "startedAt": "2026-11-06T09:11:56.146Z",
+      "observation": {
+        "action": "Buy",
+        "buttonLabel": "MUA NGAY",
+        "cleanup": "Đã khôi phục giỏ trước kiểm thử; không đặt hàng/checkout/thanh toán"
+      },
+      "status": "passed",
+      "finishedAt": "2026-11-06T09:12:11.488Z"
+    }
+  ]
+}

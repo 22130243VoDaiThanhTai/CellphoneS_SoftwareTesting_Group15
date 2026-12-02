@@ -1,0 +1,253 @@
+{
+  "runId": "final-20261116093106-20607",
+  "startedAt": "2026-11-16T02:31:07.900Z",
+  "finishedAt": "2026-11-16T02:33:52.779Z",
+  "status": "failed",
+  "durationMs": 164772.212,
+  "discovered": 12,
+  "counts": {
+    "passed": 0,
+    "failed": 12,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 12,
+    "notRun": 0,
+    "passedPercent": 0,
+    "failedPercent": 100
+  },
+  "records": [
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 12752,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-5455f-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-010e21e1a35e7f4431d4680ccd0c66f4c008056c.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 12111,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-f2c9e-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-a8a67724b9506ac13ab298bb52fc461a821c8a0e.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 11925,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-2f3df-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-4fe8cf8a044927814e754c71582c5c9e70ed498e.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 12241,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e6008-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-4184181074c56693cfdfddef546c8a8e001094a4.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 12258,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-27352-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-95a61b5b0a38fc186597424673cb8531e803d94a.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 12109,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    17 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-15c67-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-5211c4ed402c5dec1f78bff805fa6afac55cf5d2.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 12046,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-9b619-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-d791b880d27ce599f0cb55b21117713b09946587.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 14208,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-ae829-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-c16ccf6d204dd1e755d4200d4a78d335ecb8a98d.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 11651,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-4c231-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-2e442b04f8a8cd439d22537348863559dc501147.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 11948,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-e512a-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-7ed1f06031fcb264ae198e3ab095c8581a26b1d2.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 11994,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-482ca-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-dc02411098dcf04dcb98fe7a3874f1cdeaf7ca45.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "account",
+      "title": "PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 12550,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/test-failed-3.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/test-failed-4.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116093106-20607/artifacts/22130275_TrinhQuangThong-Đ-7081e-form-đã-đăng-nhập-không-gửi-account/attachments/execution-screenshot-aba3b6a5705399b3390fd59bfca1028fd1a840f1.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

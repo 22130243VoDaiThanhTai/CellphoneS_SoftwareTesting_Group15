@@ -1,0 +1,257 @@
+{
+  "project": "CellphoneS Checkout Form & VAT",
+  "site": "https://cellphones.com.vn/iphone-18-pro-max.html",
+  "runAt": "2026-11-29T14:08:20.202Z",
+  "durationMs": 604325,
+  "total": 30,
+  "passed": 27,
+  "failed": 0,
+  "skipped": 3,
+  "results": [
+    {
+      "id": "CHECKOUT_PDP_01",
+      "name": "Thêm sản phẩm từ trang chi tiết bằng nút Mua ngay",
+      "status": "PASS",
+      "durationMs": 63124,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_PDP_01_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Cart_02",
+      "name": "Mở Checkout từ giỏ hàng bằng nút Tiến hành đặt hàng",
+      "status": "PASS",
+      "durationMs": 28813,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Cart_02_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Contact_03",
+      "name": "Nhập đầy đủ thông tin cơ bản của khách hàng",
+      "status": "PASS",
+      "durationMs": 12022,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Contact_03_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Validation_04",
+      "name": "Bỏ trống Họ và tên khi tiếp tục Checkout",
+      "status": "PASS",
+      "durationMs": 14858,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_04_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Validation_05",
+      "name": "Nhập Họ và tên chỉ chứa khoảng trắng",
+      "status": "PASS",
+      "durationMs": 14812,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_05_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Validation_06",
+      "name": "Bỏ trống Số điện thoại khách hàng",
+      "status": "PASS",
+      "durationMs": 15137,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_06_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Validation_07",
+      "name": "Nhập Số điện thoại có chứa ký tự chữ",
+      "status": "PASS",
+      "durationMs": 14862,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_07_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Validation_08",
+      "name": "Nhập Số điện thoại hợp lệ và rời focus",
+      "status": "PASS",
+      "durationMs": 14312,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Validation_08_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Email_09",
+      "name": "Bỏ trống Email khách hàng",
+      "status": "PASS",
+      "durationMs": 14181,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Email_09_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Email_10",
+      "name": "Nhập Email khách hàng sai định dạng",
+      "status": "PASS",
+      "durationMs": 13789,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Email_10_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Email_11",
+      "name": "Nhập Email khách hàng hợp lệ",
+      "status": "PASS",
+      "durationMs": 15265,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Email_11_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Delivery_12",
+      "name": "Chọn phương thức Giao hàng tận nơi",
+      "status": "PASS",
+      "durationMs": 14798,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Delivery_12_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Delivery_13",
+      "name": "Chuyển phương thức nhận hàng sang Nhận tại cửa hàng",
+      "status": "PASS",
+      "durationMs": 16259,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Delivery_13_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Store_14",
+      "name": "Chọn một cửa hàng nhận hàng trong danh sách",
+      "status": "SKIPPED",
+      "durationMs": 43665,
+      "reason": "Không tìm thấy danh sách cửa hàng khả dụng để chọn.",
+      "error": "Không tìm thấy danh sách cửa hàng khả dụng để chọn.",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Store_14_skipped.png"
+    },
+    {
+      "id": "CHECKOUT_Delivery_15",
+      "name": "Chuyển từ Nhận tại cửa hàng về Giao hàng tận nơi",
+      "status": "PASS",
+      "durationMs": 13961,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Delivery_15_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Address_16",
+      "name": "Để trống địa chỉ giao hàng và thử tiếp tục",
+      "status": "PASS",
+      "durationMs": 17803,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Address_16_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Address_17",
+      "name": "Nhập địa chỉ giao hàng đầy đủ",
+      "status": "PASS",
+      "durationMs": 15150,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Address_17_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Address_18",
+      "name": "Nhập địa chỉ giao hàng có ký tự đặc biệt hợp lệ",
+      "status": "PASS",
+      "durationMs": 17367,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Address_18_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Note_19",
+      "name": "Nhập ghi chú giao hàng thông thường",
+      "status": "PASS",
+      "durationMs": 12533,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Note_19_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Note_20",
+      "name": "Nhập ghi chú giao hàng dài (>500 ký tự)",
+      "status": "PASS",
+      "durationMs": 12892,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Note_20_pass.png"
+    },
+    {
+      "id": "CHECKOUT_VAT_21",
+      "name": "Bật yêu cầu xuất hóa đơn công ty",
+      "status": "PASS",
+      "durationMs": 14851,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_21_pass.png"
+    },
+    {
+      "id": "CHECKOUT_VAT_22",
+      "name": "Nhập Email nhận hóa đơn VAT sai định dạng",
+      "status": "SKIPPED",
+      "durationMs": 14260,
+      "reason": "Không phân biệt được ô Email nhận hóa đơn VAT riêng trên form hiện tại.",
+      "error": "Không phân biệt được ô Email nhận hóa đơn VAT riêng trên form hiện tại.",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_22_skipped.png"
+    },
+    {
+      "id": "CHECKOUT_VAT_23",
+      "name": "Bỏ trống Tên công ty khi yêu cầu hóa đơn",
+      "status": "PASS",
+      "durationMs": 17749,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_23_pass.png"
+    },
+    {
+      "id": "CHECKOUT_VAT_24",
+      "name": "Bỏ trống Địa chỉ công ty khi yêu cầu hóa đơn",
+      "status": "PASS",
+      "durationMs": 16322,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_24_pass.png"
+    },
+    {
+      "id": "CHECKOUT_VAT_25",
+      "name": "Nhập Mã số thuế chứa ký tự chữ",
+      "status": "PASS",
+      "durationMs": 15995,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_25_pass.png"
+    },
+    {
+      "id": "CHECKOUT_VAT_26",
+      "name": "Nhập đầy đủ thông tin công ty để xuất hóa đơn",
+      "status": "PASS",
+      "durationMs": 13528,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_26_pass.png"
+    },
+    {
+      "id": "CHECKOUT_VAT_27",
+      "name": "Tắt yêu cầu xuất hóa đơn sau khi đã nhập thông tin công ty",
+      "status": "PASS",
+      "durationMs": 15992,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_27_pass.png"
+    },
+    {
+      "id": "CHECKOUT_VAT_28",
+      "name": "Bật lại yêu cầu xuất hóa đơn sau khi đã tắt",
+      "status": "PASS",
+      "durationMs": 16684,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_VAT_28_pass.png"
+    },
+    {
+      "id": "CHECKOUT_Captcha_29",
+      "name": "Thử tiếp tục khi chưa hoàn thành xác minh CAPTCHA",
+      "status": "SKIPPED",
+      "durationMs": 16178,
+      "reason": "CAPTCHA không xuất hiện trong phiên Checkout hiện tại (không áp dụng cho phiên này).",
+      "error": "CAPTCHA không xuất hiện trong phiên Checkout hiện tại (không áp dụng cho phiên này).",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Captcha_29_skipped.png"
+    },
+    {
+      "id": "CHECKOUT_Submit_30",
+      "name": "Hoàn tất form Checkout hợp lệ và chuyển sang bước chọn thanh toán",
+      "status": "PASS",
+      "durationMs": 43431,
+      "reason": "",
+      "screenshot": "../../../Envidence - Group15/22130243_VoDaiThanhTai/Checkout Form/Screenshots/CHECKOUT_Submit_30_pass.png"
+    }
+  ],
+  "passRate": 100,
+  "executionRate": 90
+}

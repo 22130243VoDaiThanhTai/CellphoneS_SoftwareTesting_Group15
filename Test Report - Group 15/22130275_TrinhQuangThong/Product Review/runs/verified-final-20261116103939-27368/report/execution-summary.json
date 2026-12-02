@@ -1,0 +1,39 @@
+{
+  "runId": "final-20261116103939-27368",
+  "startedAt": "2026-11-16T03:39:39.887Z",
+  "finishedAt": "2026-11-16T03:39:49.845Z",
+  "status": "passed",
+  "durationMs": 10089.512,
+  "discovered": 1,
+  "counts": {
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 1,
+    "notRun": 0,
+    "passedPercent": 100,
+    "failedPercent": 0
+  },
+  "records": [
+    {
+      "module": "rv",
+      "project": "rv",
+      "title": "PRODUCT_REVIEW_AUTH_Open_01 - khách chưa đăng nhập mở Viết đánh giá",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 8473,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116103939-27368/artifacts/22130275_TrinhQuangThong-Đ-568d0--đăng-nhập-mở-Viết-đánh-giá-rv/attachments/guest-review-login-required-313a7447be40064f9598b9f7b28ab224cd3cfa0d.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116103939-27368/artifacts/22130275_TrinhQuangThong-Đ-568d0--đăng-nhập-mở-Viết-đánh-giá-rv/attachments/execution-screenshot-24e1d6915d8d8bed8bc8a65ff3ca7bcb1ae0ed04.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

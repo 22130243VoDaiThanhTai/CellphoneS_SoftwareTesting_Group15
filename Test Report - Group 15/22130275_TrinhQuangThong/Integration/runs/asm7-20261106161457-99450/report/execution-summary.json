@@ -1,0 +1,1173 @@
+{
+  "runId": "asm7-20261106161457-99450",
+  "startedAt": "2026-11-06T09:14:59.617Z",
+  "finishedAt": "2026-11-06T09:30:47.741Z",
+  "status": "failed",
+  "durationMs": 948200.3539999999,
+  "discovered": 82,
+  "counts": {
+    "passed": 63,
+    "failed": 0,
+    "skipped": 18,
+    "timedOut": 1,
+    "interrupted": 0
+  },
+  "records": [
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_PAGE_Open_01 - mở bảng một sản phẩm",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10161,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-a4b65-n-01---mở-bảng-một-sản-phẩm-cp/attachments/execution-screenshot-ba48bd6ef90a662621dd19c7d62d37246f5fe6a9.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Add_01 - thêm từ PDP",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 16430,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-e00e0-E-LIST-Add-01---thêm-từ-PDP-cp/attachments/compare-tray-before-cleanup-0aa5aa6479df81ace554a8ce6a42454f674ea10e.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-e00e0-E-LIST-Add-01---thêm-từ-PDP-cp/attachments/execution-screenshot-8ad7d4a48e90349bb2a91aff61f5be462bbea8b9.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SEARCH_Open_01 - mở hộp tìm",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10614,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-a70b4-SEARCH-Open-01---mở-hộp-tìm-cp/attachments/execution-screenshot-a6ed671a3d43aa3b4c19d250c2343b7091814a3f.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SEARCH_Search_01 - tìm iPhone 17",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 11396,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-3de17-H-Search-01---tìm-iPhone-17-cp/attachments/execution-screenshot-fbb200b699beef780bc0f36c0b68d921d3c29ae3.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Add_02 - thêm cùng hãng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14580,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-2ecaa-IST-Add-02---thêm-cùng-hãng-cp/attachments/execution-screenshot-f659d75e86e23070b018180567d5f2de7e4dd33b.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Add_03 - thêm khác hãng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14516,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-c8c3e-IST-Add-03---thêm-khác-hãng-cp/attachments/execution-screenshot-dfc0395643e10ea868d04dc44e5da4eca855004e.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 20256,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-d644f-IST-Add-04---ba-cột-độc-lập-cp/attachments/execution-screenshot-9788876f9967170f843274feee1da09f306f1450.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 30820,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-5377c--thử-thêm-thứ-tư-trong-khay-cp/attachments/compare-tray-before-cleanup-22b590a6b7a731c0c41a411e99fb77251a736cb2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-5377c--thử-thêm-thứ-tư-trong-khay-cp/attachments/execution-screenshot-a744baa10a7deb3091b377bcc4b688e58c17fd0a.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Duplicate_01 - thêm lại cùng PDP",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 16108,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-ac099-cate-01---thêm-lại-cùng-PDP-cp/attachments/compare-tray-before-cleanup-ef8e9c76b5e89e5677b8450ac1e6da2afb847815.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-ac099-cate-01---thêm-lại-cùng-PDP-cp/attachments/execution-screenshot-67293ab297b0397242914239718f428ae0a23a22.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Remove_01 - bỏ cột thứ hai",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 15512,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-1a36f--Remove-01---bỏ-cột-thứ-hai-cp/attachments/execution-screenshot-01085a3ffb5fd3f71ab93e81722f27a2cb6d4a83.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Remove_02 - bỏ cột cuối",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 9191,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-d1526-IST-Remove-02---bỏ-cột-cuối-cp/attachments/execution-screenshot-b59685253b5f2881398b0157e2fb70ce27c57c39.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Replace_01 - thêm lại ô đã bỏ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 20171,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-80a75-place-01---thêm-lại-ô-đã-bỏ-cp/attachments/execution-screenshot-732d2d8a01682245c9193434ea30deb8aeebaf2c.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SPECS_View_01 - tên hàng cơ bản",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 6700,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-71125-S-View-01---tên-hàng-cơ-bản-cp/attachments/execution-screenshot-dd0d63f328c6c67345dfd396564a2911dd192775.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SPECS_View_02 - dung lượng 256 GB",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 5944,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-14055-View-02---dung-lượng-256-GB-cp/attachments/execution-screenshot-2e13730188d6fd6e8a7c15053e41bd28e80b4c69.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SPECS_View_03 - giá trị cùng hàng Chipset",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 13836,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f46ce---giá-trị-cùng-hàng-Chipset-cp/attachments/execution-screenshot-29a88b3bc38d100e457408ad7040853b616c5bee.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SPECS_Open_01 - mở cấu hình chi tiết",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10154,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-6a3c1-n-01---mở-cấu-hình-chi-tiết-cp/attachments/execution-screenshot-269285fa5df00721934bead8fe96a09258634fa8.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SEARCH_Search_02 - từ khóa không tồn tại",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12658,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-3cad6--02---từ-khóa-không-tồn-tại-cp/attachments/execution-screenshot-9108f09578f652916ce4b28ab354a3351be3ec4e.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SEARCH_Clear_01 - xóa từ khóa",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 11152,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-29880-ARCH-Clear-01---xóa-từ-khóa-cp/attachments/execution-screenshot-5c0b3bbc56e958ae9704b65cddf091ea9bffef6a.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SEARCH_Input_01 - ba dấu cách",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 11045,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-75a49-ARCH-Input-01---ba-dấu-cách-cp/attachments/execution-screenshot-f887072021274b27a44ce6043b5a15aac625ea52.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SEARCH_Input_02 - ký tự đặc biệt",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 11538,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-5ea50-H-Input-02---ký-tự-đặc-biệt-cp/attachments/execution-screenshot-1d1e0f8c8083cf800dfc905fa52299a2a92d3e72.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_SEARCH_Input_03 - tiếng Việt có dấu",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10519,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-c5ea5-nput-03---tiếng-Việt-có-dấu-cp/attachments/execution-screenshot-4149a3fc3a9819ffd729c3b9b938513e751fe092.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_PAGE_Reload_01 - reload theo URL",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10545,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-29faf-Reload-01---reload-theo-URL-cp/attachments/execution-screenshot-2a3b7422a19ebf9f122c0b88f36991e5621f2fa5.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_PAGE_Open_02 - tab mới từ URL",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 7260,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-25bda-GE-Open-02---tab-mới-từ-URL-cp/attachments/compare-direct-tab-3379475bbacdcb2827787beabe5d624d38aec611.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-25bda-GE-Open-02---tab-mới-từ-URL-cp/attachments/execution-screenshot-d8e788a693607dd504b4282a9f1d5353ab704ec9.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_PAGE_View_01 - chỉ kiểm tra href Mua ngay",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 6620,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-7c32f--chỉ-kiểm-tra-href-Mua-ngay-cp/attachments/execution-screenshot-56bb4e03fe4480d086c3a60596fcd7bb5d6aebae.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "title": "PRODUCT_COMPARE_PAGE_Responsive_01 - viewport 390x844",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10963,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "scope",
+          "description": "Kiểm tra geometry/phần tử; vẫn cần xem ảnh để đánh giá khả năng đọc toàn bố cục."
+        }
+      ],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-16331-nsive-01---viewport-390x844-cp/attachments/execution-screenshot-ef789cbdf865cc9b4a2fd8958a60564716c870e6.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_SUMMARY_View_01 - tiêu đề khu vực",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14508,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f2be9-Y-View-01---tiêu-đề-khu-vực-rv/attachments/execution-screenshot-396198078a64bad480cedb7d5b558ca2f0ea1b11.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_SUMMARY_View_02 - điểm trung bình",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 15193,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-ea433-Y-View-02---điểm-trung-bình-rv/attachments/execution-screenshot-efca249666fcb0e5e190f98c7e00f8ba36b9e3e3.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_SUMMARY_View_03 - tổng lượt hiện tại",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14277,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f1f91-iew-03---tổng-lượt-hiện-tại-rv/attachments/execution-screenshot-1f6c0ccccf7671789ad70dbba86a80c0f4751049.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_SUMMARY_View_04 - phân bố năm sao",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 16515,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-2e5f4-Y-View-04---phân-bố-năm-sao-rv/attachments/execution-screenshot-f07cdf3ac064d61a47527094b50d11eeede42e98.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 13966,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-6b0ea--View-05---điểm-trải-nghiệm-rv/attachments/execution-screenshot-6ef9fe5ca247271268153e901f53697987ccc8b9.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FILTER_Select_01 - lọc 5 sao",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 17212,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0e795-ILTER-Select-01---lọc-5-sao-rv/attachments/execution-screenshot-950a0e8413866b66e2931dbcfdfef2cb8b6a3e97.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FILTER_Select_02 - nhánh rỗng 4 sao",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 15254,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0c88a-elect-02---nhánh-rỗng-4-sao-rv/attachments/execution-screenshot-2fa388b45901a490ba2da0d8b9193eda735d3274.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FILTER_Select_03 - nhánh rỗng 3 sao",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14894,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-e8898-elect-03---nhánh-rỗng-3-sao-rv/attachments/execution-screenshot-13433636921033ca00fd51456179b70547e9687c.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FILTER_Select_04 - nhánh rỗng 2 sao",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14597,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-5924a-elect-04---nhánh-rỗng-2-sao-rv/attachments/execution-screenshot-2a3da3aa37e3eb814314f56c1203bdf33c9914e6.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FILTER_Select_05 - nhánh rỗng 1 sao",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 13953,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-d7efa-elect-05---nhánh-rỗng-1-sao-rv/attachments/execution-screenshot-59ecc71a0951f7aecce69be5541d4856fe6e5527.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FILTER_Clear_01 - Tất cả sau 4 sao",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 15747,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f13fd-Clear-01---Tất-cả-sau-4-sao-rv/attachments/execution-screenshot-f2e0a72101fe57f1fe73a552df0f667b10d06e35.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FILTER_Select_06 - Có hình ảnh nhánh rỗng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 13733,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-89647-06---Có-hình-ảnh-nhánh-rỗng-rv/attachments/execution-screenshot-fbf1752b298e042273dbea33de8e5dd38ae0a688.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FILTER_Select_07 - Đã mua hàng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 15552,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-06882-TER-Select-07---Đã-mua-hàng-rv/attachments/execution-screenshot-bb3c1e4eab7312c1df42d905755d68d61b90ad0e.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 16869,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0d0db-en-01---Xem-tất-cả-đánh-giá-rv/attachments/review-full-ef6968d495cba26bb2f557964806b0c0b9a36c0d.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0d0db-en-01---Xem-tất-cả-đánh-giá-rv/attachments/execution-screenshot-593cbd52a7638121ce93dbbb472a3057d6999be8.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 497,
+            "column": 33
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Validate_01 - Nội dung ngắn hơn hướng dẫn tối thiểu",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip-reason",
+          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 500,
+            "column": 7
+          }
+        },
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 500,
+            "column": 7
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Limit_01 - Nhập nội dung dài 1000 ký tự",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip-reason",
+          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 501,
+            "column": 7
+          }
+        },
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 501,
+            "column": 7
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "rv",
+      "title": "PRODUCT_REVIEW_CONTENT_Validate_02 - Nội dung chỉ có 15 dấu cách",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip-reason",
+          "description": "Expected còn CẦN XÁC MINH trong workbook; cần đặc tả/môi trường cho phép gửi thử. Không suy từ nhập liệu sang validation.",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 502,
+            "column": 7
+          }
+        },
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 502,
+            "column": 7
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_INFO_Open_01 - mở URL sản phẩm cố định",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12522,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-e6ff7-1---mở-URL-sản-phẩm-cố-định-pd/attachments/execution-screenshot-46be607fb962abe4afb19b061c091f7723e6b4f5.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_INFO_View_01 - hiển thị tên, giá, ảnh và thông số",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12419,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-32667-thị-tên-giá-ảnh-và-thông-số-pd/attachments/execution-screenshot-7146b7dc8790b05e7bc819d555c5139d0b5fbbed.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_INFO_View_02 - giá bán và giá gốc đang hiển thị",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12254,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "price-observation",
+          "description": "Đã so sánh 1 phần tử giá gốc > giá bán"
+        }
+      ],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-067bf-án-và-giá-gốc-đang-hiển-thị-pd/attachments/execution-screenshot-9355d8967a7fdc31b5616fb6ddc175c68009d50a.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_INFO_View_03 - không có nhãn phần trăm giảm cạnh giá",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12045,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-05c45-hãn-phần-trăm-giảm-cạnh-giá-pd/attachments/execution-screenshot-c58ac7db4634d190cd073f7d9906468974845ffc.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_VARIANT_Select_01 - chọn 256GB",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 16689,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-c4550-IANT-Select-01---chọn-256GB-pd/attachments/execution-screenshot-38940c235ae4fbfe11fc1a81fe45681f09f9a439.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_VARIANT_Select_02 - chọn 512GB",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 16788,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-fcaaa-IANT-Select-02---chọn-512GB-pd/attachments/execution-screenshot-b001d7da3afe6d8c0f1007ed7d2ed419a8c930f2.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_VARIANT_Switch_01 - chuyển 512GB rồi về 256GB",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 20935,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-f1eb7---chuyển-512GB-rồi-về-256GB-pd/attachments/execution-screenshot-6ef056f517dca69367e109344df3896d9e0b63e4.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_VARIANT_Open_01 - mở trực tiếp URL 512GB",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 9679,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-d754b-01---mở-trực-tiếp-URL-512GB-pd/attachments/execution-screenshot-69b3543d0f4c7841ec22c2ffdf9f1d1369308829.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_COLOR_Select_01 - chọn lần lượt các màu đang hiển thị",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 22139,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-db9bb--lượt-các-màu-đang-hiển-thị-pd/attachments/execution-screenshot-3b923b1d1def1498347c952899f1e6d56efa116a.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_COLOR_Select_02 - chọn Xanh Lá Xô Thơm và kiểm tra ảnh",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14092,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-425fd--Lá-Xô-Thơm-và-kiểm-tra-ảnh-pd/attachments/execution-screenshot-81b185d716befdcaa87522dc1d61daff9741affd.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_VARIANT_Switch_02 - giữ màu Tím khi đổi sang 512GB",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 17824,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-59508--màu-Tím-khi-đổi-sang-512GB-pd/attachments/execution-screenshot-5a6233f5b8aa7af50a0dd041728fd64a8702d767.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Select_01 - chọn ảnh thu nhỏ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14767,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-71206-elect-01---chọn-ảnh-thu-nhỏ-pd/attachments/execution-screenshot-60c9ca4c1b10addd29e748cc05ea383dcc9e28f5.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 11846,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-0a54b-e-01---chuyển-ảnh-bằng-Next-pd/attachments/execution-screenshot-9eb0b12c56b12a556f24b8467908e00f7d1736be.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Navigate_02 - Previous tại slide đầu",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12812,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-14ebd-02---Previous-tại-slide-đầu-pd/attachments/execution-screenshot-8999f3db0cbfea1e29db890d055a5b2351794144.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Open_01 - mở ảnh lớn, Escape và đóng hộp thoại video",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 16944,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-7efb7-ape-và-đóng-hộp-thoại-video-pd/attachments/execution-screenshot-9370f8f522b307eb1f293e6171d28d3bd894085f.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_INFO_View_04 - hiển thị khối Khuyến mãi đi kèm",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 13287,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-3601a--thị-khối-Khuyến-mãi-đi-kèm-pd/attachments/execution-screenshot-14b43fd685625d91f2fbb4f54e493acdaeb06d95.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_INFO_Open_02 - mở phần mô tả sản phẩm",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14666,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-9f9ca-02---mở-phần-mô-tả-sản-phẩm-pd/attachments/execution-screenshot-4141b052de574b2556a49ff2926e365aef7d8e44.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_SPECS_View_01 - hiển thị các hàng thông số",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 12084,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-2a95d--hiển-thị-các-hàng-thông-số-pd/attachments/execution-screenshot-54c626ebc6cfa79801a267cb50d8943c594b1440.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_SPECS_Open_01 - mở bảng thông số mở rộng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14164,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-376b8----mở-bảng-thông-số-mở-rộng-pd/attachments/execution-screenshot-d3732cc479cdb6e58f6a284acc57848f0663a88f.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_SPECS_Switch_01 - chuyển nhóm Màn hình",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 14553,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-129ba-h-01---chuyển-nhóm-Màn-hình-pd/attachments/execution-screenshot-9d91416ca741f8f960331dce84326d0414935a05.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 272,
+            "column": 68
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 272,
+            "column": 68
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_COLOR_Switch_01 - đổi giữa hai màu",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 15772,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-032e1-witch-01---đổi-giữa-hai-màu-pd/attachments/execution-screenshot-c82820194a0b0acdc199050d520488cc2e2d44d2.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_ERROR_Open_01 - URL không tồn tại",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4630,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-8cd0b-Open-01---URL-không-tồn-tại-pd/attachments/execution-screenshot-3621da066dbc042ba818b05d770657b0dbe6d374.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_ERROR_Security_01 - URL chứa payload script",
+      "status": "skipped",
+      "retry": 0,
+      "durationMs": 0,
+      "errors": [],
+      "annotations": [
+        {
+          "type": "skip",
+          "location": {
+            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/22130275_TrinhQuangThong_ASM7.spec.js",
+            "line": 298,
+            "column": 8
+          }
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_COMPAT_Reload_01 - tải lại vẫn giữ màu và URL",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 20652,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-fa7f4--tải-lại-vẫn-giữ-màu-và-URL-pd/attachments/execution-screenshot-3e45bf17e70d4f13c472a45544117a3ce06d8b79.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_COMPAT_Navigate_01 - Back rồi Forward",
+      "status": "timedOut",
+      "retry": 0,
+      "durationMs": 38928,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/attachments/execution-screenshot-bc2f02c8ad1893712e72a4e639427429f27f2f40.png"
+      ]
+    },
+    {
+      "module": "pd",
+      "title": "PRODUCT_DETAIL_COMPAT_View_01 - hiển thị ở viewport 390x844",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 20403,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/scripts/run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-76c91-hiển-thị-ở-viewport-390x844-pd/attachments/execution-screenshot-86bd32af3f59fa9e61d0fc865a78d0bd3ff64e98.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

@@ -1,0 +1,20 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Kết quả final-20261116084649-14279</title>
+<style>body{font:16px Arial,sans-serif;margin:30px;color:#172033}h1{font-size:26px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #bac7d6;padding:10px;text-align:left;vertical-align:top}th{background:#10274b;color:white}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.failed,.timedOut{color:#a32222;font-weight:bold}.passed{color:#166434}.interrupted,.skipped{color:#735000}a{color:#154f98}</style>
+<h1>Playwright — Báo cáo kết quả cá nhân</h1><p>22130275 · Trịnh Quang Thông · Group15 · final-20261116084649-14279</p>
+<p><b>Passed 2 · Failed/timeout 1 · Skipped 0 · Interrupted 0 · Chưa chạy 0</b></p><p>Bắt đầu UTC: 2026-11-16T01:46:49.846Z. Thời gian runner: 40.66s. Nhận diện: 3; có bản ghi: 3.</p>
+<p>HTML rút gọn tạo từ <a href="execution-summary.json">JSON thực tế của runner</a>, giữ nguyên trạng thái và lỗi. Không phải giao diện HTML mặc định của Playwright. Bản raw có trace được lưu ngoài repo. Không cộng các lượt thành một run hoặc kết quả toàn nhóm.</p>
+<table><thead><tr><th>Project</th><th>Test</th><th>Kết quả</th><th>Giây</th><th>Minh chứng</th></tr></thead><tbody><tr><td>pd</td><td>PRODUCT_DETAIL_COLOR_Select_02 - chọn Xanh Lá Xô Thơm và kiểm tra ảnh</td><td class="passed">passed</td><td>8.36</td><td><a href="../../../../../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/runs/verified-final-20261116084649-14279/screenshots/pd_PRODUCT_DETAIL_COLOR_Select_02_bb35a85a8794.png">Ảnh 1</a></td></tr><tr><td>pd</td><td>PRODUCT_DETAIL_GALLERY_Select_01 - chọn ảnh thu nhỏ</td><td class="passed">passed</td><td>9.03</td><td><a href="../../../../../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/runs/verified-final-20261116084649-14279/screenshots/pd_PRODUCT_DETAIL_GALLERY_Select_01_bf0ac0812562.png">Ảnh 1</a></td></tr><tr><td>pd</td><td>PRODUCT_DETAIL_GALLERY_Open_01 - Escape đóng ảnh, không tự mở video</td><td class="failed">failed</td><td>20.53</td><td><a href="../../../../../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/runs/verified-final-20261116084649-14279/screenshots/pd_PRODUCT_DETAIL_GALLERY_Open_01_a8e75a82a13b.png">Ảnh 1</a> <a href="../../../../../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/runs/verified-final-20261116084649-14279/screenshots/pd_PRODUCT_DETAIL_GALLERY_Open_01_fe02f0879729.png">Ảnh 2</a> <a href="../../../../../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/runs/verified-final-20261116084649-14279/screenshots/pd_PRODUCT_DETAIL_GALLERY_Open_01_092e095b61e4.png">Ảnh 3</a><details><summary>Lỗi / lý do</summary><pre>Error: Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001
+
+expect(locator).toBeHidden() failed
+
+Locator:  locator(&#x27;.teleport-modal-boxProductTvc button[aria-label=&quot;close&quot;]&#x27;)
+Expected: hidden
+Received: visible
+Timeout:  8000ms
+
+Call log:
+  - Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001 locator(&#x27;.teleport-modal-boxProductTvc button[aria-label=&quot;close&quot;]&#x27;) with timeout 8000ms
+  - waiting for locator(&#x27;.teleport-modal-boxProductTvc button[aria-label=&quot;close&quot;]&#x27;)
+    18 × locator resolved to &lt;button aria-label=&quot;close&quot; class=&quot;modal-close modal__button is-large&quot;&gt;X&lt;/button&gt;
+       - unexpected value &quot;visible&quot;
+</pre></details></td></tr></tbody></table></html>

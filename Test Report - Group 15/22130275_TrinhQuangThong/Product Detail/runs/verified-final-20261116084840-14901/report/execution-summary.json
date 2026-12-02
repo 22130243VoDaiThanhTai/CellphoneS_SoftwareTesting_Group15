@@ -1,0 +1,38 @@
+{
+  "runId": "final-20261116084840-14901",
+  "startedAt": "2026-11-16T01:48:41.420Z",
+  "finishedAt": "2026-11-16T01:48:50.203Z",
+  "status": "passed",
+  "durationMs": 8940.429,
+  "discovered": 1,
+  "counts": {
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 1,
+    "notRun": 0,
+    "passedPercent": 100,
+    "failedPercent": 0
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "pd",
+      "title": "PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 7536,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084840-14901/artifacts/22130275_TrinhQuangThong-T-034e2-e-01---chuyển-ảnh-bằng-Next-pd/attachments/execution-screenshot-48db02dbcda9fed54383266b366969e740c07722.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

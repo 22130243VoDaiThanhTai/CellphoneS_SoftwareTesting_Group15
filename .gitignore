@@ -1,6 +1,7 @@
 .DS_Store
-node_modules/
+node_modules
+.env
 playwright-report/
 test-results/
-.DS_Store
-.env
+Test Report - Group 15/22130275_TrinhQuangThong/Integration/runs/final-*/
+Envidence - Group15/22130275_TrinhQuangThong/Product Detail/defect-demo/

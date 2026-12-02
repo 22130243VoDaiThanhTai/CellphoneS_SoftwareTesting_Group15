@@ -1,0 +1,13 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--project=account",
+    "--grep",
+    "PRODUCT_DETAIL_ACTION_(Add|Buy)_01"
+  ],
+  "runId": "final-20261116091132-17712",
+  "startedAt": "2026-11-16T02:11:32.440Z",
+  "node": "v24.15.0"
+}

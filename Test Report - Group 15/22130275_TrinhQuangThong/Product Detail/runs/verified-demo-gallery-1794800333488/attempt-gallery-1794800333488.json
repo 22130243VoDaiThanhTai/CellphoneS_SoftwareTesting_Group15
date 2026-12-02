@@ -1,0 +1,17 @@
+{
+  "attempt": "gallery-1794800333488",
+  "startedAt": "2026-11-16T03:38:54.337Z",
+  "viewport": "1280x800",
+  "url": "https://cellphones.com.vn/iphone-17-256gb.html",
+  "httpStatus": 200,
+  "photoHref": "https://cdn2.cellphones.com.vn/x/media/catalog/product/i/p/iphone-17-256gb.jpg",
+  "videoBefore": false,
+  "beforeImage": "attempt-gallery-1794800333488-before.png",
+  "photoOpenImage": "attempt-gallery-1794800333488-photo.png",
+  "videoAfterEscape": true,
+  "videoIframe": "https://www.youtube.com/embed/nK9Qivs4f3s?rel=0",
+  "afterEscapeImage": "attempt-gallery-1794800333488-after-escape.png",
+  "reproduced": true,
+  "cleanup": "Đóng popup video bằng X; không gửi form, không thao tác giỏ.",
+  "finishedAt": "2026-11-16T03:39:03.104Z"
+}

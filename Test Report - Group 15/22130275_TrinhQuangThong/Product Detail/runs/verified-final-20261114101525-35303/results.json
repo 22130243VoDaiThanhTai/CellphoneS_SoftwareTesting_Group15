@@ -1,0 +1,544 @@
+{
+  "config": {
+    "argv": [
+      "/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/node_modules/@playwright/test/cli.js",
+      "test",
+      "--project=account",
+      "--max-failures=1"
+    ],
+    "configFile": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/playwright.config.js",
+    "rootDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 1,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "cp",
+        "name": "cp",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "rv",
+        "name": "rv",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "pd",
+        "name": "pd",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "account",
+        "name": "account",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": [
+          "22130275_TrinhQuangThong.spec.js"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "account",
+        "testDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "snapshotDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts",
+        "testIgnore": [],
+        "testMatch": "22130275_TrinhQuangThong.spec.js",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": false,
+          "launchOptions": {
+            "slowMo": 500
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "account"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/results.json"
+        }
+      ],
+      [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/summary-reporter.cjs",
+        {
+          "reportDir": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/report",
+          "runId": "final-20261114101525-35303"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "22130275_TrinhQuangThong.spec.js",
+      "file": "22130275_TrinhQuangThong.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Trang chi tiết sản phẩm",
+          "file": "22130275_TrinhQuangThong.spec.js",
+          "line": 81,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "interrupted",
+                      "duration": 1037,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 240000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    288 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m        - unexpected value \"hidden\"\u001b[22m\n\u001b[2m  - Test ended.\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 240000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    288 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m        - unexpected value \"hidden\"\u001b[22m\n\u001b[2m  - Test ended.\u001b[22m\n\n    at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs:21:69)",
+                        "location": {
+                          "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs",
+                          "column": 69,
+                          "line": 21
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/fixtures.cjs:21\n\n  19 |       // dùng budget 15s cho bước chuẩn bị cần dữ liệu tải động và thao tác người dùng.\n  20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');\n> 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});\n     |                                                                     ^\n  22 |       await setup.close();\n  23 |       await use(context);\n  24 |     } finally { await context.close(); }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs",
+                            "column": 69,
+                            "line": 21
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 240000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    288 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m        - unexpected value \"hidden\"\u001b[22m\n\u001b[2m  - Test ended.\u001b[22m\n\n\n   at support/fixtures.cjs:21\n\n  19 |       // dùng budget 15s cho bước chuẩn bị cần dữ liệu tải động và thao tác người dùng.\n  20 |       console.log('CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.');\n> 21 |       await base.expect(setup.locator('form.modal-review-content')).toBeVisible({timeout:240000});\n     |                                                                     ^\n  22 |       await setup.close();\n  23 |       await use(context);\n  24 |     } finally { await context.close(); }\n    at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs:21:69)"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "CẦN THAO TÁC THỦ CÔNG: đăng nhập trong Chrome kiểm thử, quay lại sản phẩm, mở Viết đánh giá. Không gửi form. Phiên chỉ trong bộ nhớ; không lưu cookie/mật khẩu.\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-14T03:15:27.139Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png"
+                        },
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114101525-35303/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-f2e92f3d5e5e7b88678c4eb34e35a34abd1b9e74.png"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs",
+                        "column": 69,
+                        "line": 21
+                      }
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-c982728a47f64973b1e6",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 282,
+              "column": 68
+            },
+            {
+              "title": "PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-8400306ced97bfb72d46",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 282,
+              "column": 68
+            }
+          ]
+        },
+        {
+          "title": "Đánh giá sản phẩm",
+          "file": "22130275_TrinhQuangThong.spec.js",
+          "line": 509,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-07e9fa797e10b52a5cb4",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-c4e06c06cde885bebded",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-01193dfe3048edd27da5",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-f913f41ce8a9285df501",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b19d477ca314da0c2ec7",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-e14450e777c33d0bc61b",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-a38320cb5871d5619396",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-3ccd4d71f5820419c5b5",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-d598f9e12b8438289696",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-b547d1f1ffff9d5485aa",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-57100023685726ef15ad",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            },
+            {
+              "title": "PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "account",
+                  "projectName": "account",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "917ec8eac5239a0fa2da-45c6fca7e7d41704d007",
+              "file": "22130275_TrinhQuangThong.spec.js",
+              "line": 525,
+              "column": 33
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-14T03:15:26.190Z",
+    "duration": 251233.06699999998,
+    "expected": 0,
+    "skipped": 14,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

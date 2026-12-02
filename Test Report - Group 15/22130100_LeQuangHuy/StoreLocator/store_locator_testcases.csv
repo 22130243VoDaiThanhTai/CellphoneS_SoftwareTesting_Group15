@@ -1,0 +1,75 @@
+TC ID,Chức năng,Tiêu đề test case,Nhóm,Ưu tiên,Tiền điều kiện,Các bước thực hiện,Dữ liệu test,Kết quả mong đợi,Kết quả thực tế,Trạng thái,Minh chứng
+SL-01,Tìm địa chỉ cửa hàng,Mở trang Hệ thống cửa hàng,Functional,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Truy cập trang Hệ thống cửa hàng
+2. Quan sát danh sách và bản đồ",-,Trang tải không lỗi; hiển thị danh sách cửa hàng và bản đồ (hoặc khung bản đồ),Chưa thực thi,Not Run,
+SL-02,Tìm địa chỉ cửa hàng,Lọc theo tỉnh/thành phố,Functional,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn một tỉnh/thành có cửa hàng
+2. Quan sát danh sách",Tỉnh/thành: TP. Hồ Chí Minh,Chỉ hiển thị cửa hàng thuộc tỉnh/thành đã chọn; địa chỉ đều chứa đúng tỉnh/thành,Chưa thực thi,Not Run,
+SL-03,Tìm địa chỉ cửa hàng,Lọc theo tỉnh + quận/huyện,Functional,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn tỉnh/thành
+2. Chọn một quận/huyện có cửa hàng",Tỉnh + quận/huyện bất kỳ có cửa hàng,Danh sách chỉ gồm cửa hàng thuộc quận/huyện đó,Chưa thực thi,Not Run,
+SL-04,Tìm địa chỉ cửa hàng,Đổi tỉnh sau khi đã chọn quận/huyện,Business Logic,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn tỉnh A, quận X
+2. Đổi sang tỉnh B
+3. Quan sát ô quận/huyện và danh sách",Tỉnh A -> Tỉnh B,Danh sách quận/huyện cập nhật theo tỉnh B; quận X bị reset; danh sách không lẫn dữ liệu tỉnh A,Chưa thực thi,Not Run,
+SL-05,Tìm địa chỉ cửa hàng,Tìm kiếm theo tên đường hợp lệ,Functional,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Nhập tên đường có cửa hàng vào ô tìm kiếm
+2. Bấm tìm/Enter",Tên đường của một cửa hàng đã biết,Hiển thị các cửa hàng khớp với từ khóa,Chưa thực thi,Not Run,
+SL-06,Tìm địa chỉ cửa hàng,Tìm kiếm có dấu và không dấu,Input Validation,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Tìm 'Quận 1'
+2. Tìm lại 'quan 1'
+3. So sánh kết quả",'Quận 1' và 'quan 1',"Hai lần tìm trả về kết quả tương đương (hoặc hành vi nhất quán, có giải thích)",Chưa thực thi,Not Run,
+SL-07,Tìm địa chỉ cửa hàng,Tìm kiếm không phân biệt hoa/thường,Input Validation,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Tìm bằng chữ thường
+2. Tìm bằng chữ HOA
+3. So sánh",'nguyen hue' và 'NGUYEN HUE',Kết quả giống nhau,Chưa thực thi,Not Run,
+SL-08,Tìm địa chỉ cửa hàng,Tìm kiếm với ô để trống,Input Validation,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Để trống ô tìm kiếm
+2. Bấm tìm/Enter",(rỗng),Không lỗi; hiển thị toàn bộ danh sách hoặc yêu cầu nhập từ khóa rõ ràng,Chưa thực thi,Not Run,
+SL-09,Tìm địa chỉ cửa hàng,Tìm kiếm chỉ chứa khoảng trắng,Input Validation,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Nhập vài khoảng trắng
+2. Bấm tìm",'     ',Được xử lý như rỗng (trim); không báo lỗi kỹ thuật,Chưa thực thi,Not Run,
+SL-10,Tìm địa chỉ cửa hàng,Tìm kiếm với ký tự đặc biệt,Input Validation,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Nhập ký tự đặc biệt
+2. Bấm tìm",@#$%^&*()[]{},Không lỗi/trang trắng; thông báo không tìm thấy; không lộ thông tin kỹ thuật,Chưa thực thi,Not Run,
+SL-11,Tìm địa chỉ cửa hàng,Tìm kiếm chứa ký tự HTML thông thường,Input Validation,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Nhập chuỗi có thẻ HTML đơn giản
+2. Bấm tìm
+3. Quan sát cách từ khóa hiển thị lại",<b>test</b>,"Từ khóa được hiển thị dạng văn bản thường, không bị render thành định dạng HTML",Chưa thực thi,Not Run,
+SL-12,Tìm địa chỉ cửa hàng,Từ khóa tại biên tối thiểu (1 ký tự),Boundary Value,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Nhập 1 ký tự
+2. Bấm tìm",'a',Xử lý nhất quán: có kết quả hợp lý hoặc yêu cầu nhập thêm; không lỗi,Chưa thực thi,Not Run,
+SL-13,Tìm địa chỉ cửa hàng,Từ khóa rất dài (vượt giới hạn),Boundary Value,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Nhập chuỗi 255 ký tự rồi 1000 ký tự
+2. Bấm tìm","Chuỗi lặp 'a' x255, x1000",Không treo/lỗi 500; có giới hạn hoặc thông báo không tìm thấy,Chưa thực thi,Not Run,
+SL-14,Tìm địa chỉ cửa hàng,Từ khóa không tồn tại,Functional,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Nhập từ khóa không khớp cửa hàng nào
+2. Bấm tìm",'zzzzqqq',Hiển thị thông báo không tìm thấy; không giữ lại kết quả của lần tìm trước,Chưa thực thi,Not Run,
+SL-15,Tìm địa chỉ cửa hàng,Kết hợp tỉnh và từ khóa mâu thuẫn,Input Validation,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn tỉnh A
+2. Nhập tên đường chỉ có ở tỉnh B
+3. Tìm",Tỉnh Hà Nội + đường của TP.HCM,Kết quả rỗng hoặc chỉ gồm cửa hàng thỏa cả hai điều kiện; không hiển thị cửa hàng sai tỉnh,Chưa thực thi,Not Run,
+SL-16,Tìm địa chỉ cửa hàng,Số lượng cửa hàng khớp danh sách,Business Logic,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Lọc theo một tỉnh
+2. So sánh số lượng hiển thị (nếu có) với số mục thực tế",Một tỉnh có nhiều cửa hàng,Số lượng hiển thị bằng số cửa hàng trong danh sách,Chưa thực thi,Not Run,
+SL-17,Tìm địa chỉ cửa hàng,Xem chi tiết một cửa hàng,Functional,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Bấm vào một cửa hàng trong danh sách
+2. Xem thông tin chi tiết",Cửa hàng bất kỳ,"Hiển thị đúng địa chỉ, giờ mở cửa, SĐT; marker bản đồ đúng cửa hàng đã chọn",Chưa thực thi,Not Run,
+SL-18,Tìm địa chỉ cửa hàng,Vị trí trên bản đồ khớp địa chỉ,Integration,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn cửa hàng
+2. Đối chiếu marker bản đồ với địa chỉ ghi trong danh sách",Cửa hàng bất kỳ,Marker nằm đúng khu vực/đường của địa chỉ hiển thị,Chưa thực thi,Not Run,
+SL-19,Tìm địa chỉ cửa hàng,Nút chỉ đường mở đúng cửa hàng,Integration,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn cửa hàng
+2. Bấm 'Chỉ đường'/mở bản đồ
+3. Đối chiếu điểm đến",Cửa hàng bất kỳ,Mở ứng dụng/trang bản đồ với điểm đến đúng cửa hàng đã chọn,Chưa thực thi,Not Run,
+SL-20,Tìm địa chỉ cửa hàng,Số điện thoại cửa hàng hiển thị/liên kết đúng,Functional,Low,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Xem SĐT trong chi tiết cửa hàng
+2. Bấm vào SĐT (trên mobile)",Cửa hàng bất kỳ,SĐT đúng định dạng; bấm vào mở trình gọi đúng số (nếu có liên kết),Chưa thực thi,Not Run,
+SL-21,Tìm địa chỉ cửa hàng,Refresh trang sau khi chọn bộ lọc,State Management,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn tỉnh + quận
+2. Nhấn F5
+3. Quan sát bộ lọc và danh sách",Tỉnh + quận bất kỳ,"Bộ lọc và danh sách nhất quán với nhau (giữ nguyên hoặc reset cả hai); không hiển thị bộ lọc một đằng, danh sách một nẻo",Chưa thực thi,Not Run,
+SL-22,Tìm địa chỉ cửa hàng,Back/Forward từ chi tiết về danh sách,State Management,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Lọc theo tỉnh
+2. Mở chi tiết cửa hàng
+3. Bấm Back, rồi Forward",Tỉnh bất kỳ,"Quay lại đúng trạng thái trước đó, không lỗi, không mất bộ lọc không giải thích được",Chưa thực thi,Not Run,
+SL-23,Tìm địa chỉ cửa hàng,Đổi bộ lọc liên tiếp nhanh,State Management,High,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn tỉnh A, B, C liên tiếp thật nhanh
+2. Chờ tải xong",3 tỉnh khác nhau,"Danh sách cuối khớp lựa chọn cuối (C), không lẫn kết quả của A/B",Chưa thực thi,Not Run,
+SL-24,Tìm địa chỉ cửa hàng,Mở hai tab với bộ lọc khác nhau,State Management,Low,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Mở tab 1 lọc tỉnh A
+2. Mở tab 2 lọc tỉnh B
+3. Quay lại tab 1, thao tác tiếp",2 tỉnh khác nhau,"Hai tab hoạt động độc lập, không ghi đè trạng thái của nhau",Chưa thực thi,Not Run,
+SL-25,Tìm địa chỉ cửa hàng,Dùng khi chưa đăng nhập và khi đã đăng nhập,Session & Authentication,Medium,Có tài khoản test của chính bạn,"1. Dùng tìm cửa hàng khi chưa đăng nhập
+2. Đăng nhập, lặp lại
+3. So sánh",Tài khoản test cá nhân,Chức năng hoạt động và cho kết quả như nhau ở cả hai trạng thái,Chưa thực thi,Not Run,
+SL-26,Tìm địa chỉ cửa hàng,Phiên đăng nhập hết hạn/đăng xuất khi đang ở trang,Session & Authentication,Medium,"Đang đăng nhập, mở trang cửa hàng","1. Đăng xuất ở tab khác
+2. Quay lại tab cửa hàng, tiếp tục tìm kiếm",Tài khoản test cá nhân,Tìm kiếm vẫn hoạt động; không lỗi hay vòng lặp chuyển hướng bất thường,Chưa thực thi,Not Run,
+SL-27,Tìm địa chỉ cửa hàng,Tìm cửa hàng gần vị trí hiện tại (nếu có),Integration,Medium,Trình duyệt hỗ trợ định vị; chức năng có trên site,"1. Cho phép quyền vị trí
+2. Dùng chức năng tìm gần tôi
+3. Lặp lại khi từ chối quyền",Cho phép / từ chối vị trí,"Cho phép: sắp xếp/hiển thị theo khoảng cách hợp lý. Từ chối: thông báo rõ, không lỗi",Chưa thực thi,Not Run,
+SL-28,Tìm địa chỉ cửa hàng,Chọn cửa hàng nhận hàng ở giỏ hàng (nếu có),Integration,Medium,Có sản phẩm trong giỏ; không đặt đơn thật,"1. Vào bước chọn nhận tại cửa hàng
+2. Chọn cửa hàng
+3. Đối chiếu địa chỉ với trang Hệ thống cửa hàng",Cửa hàng bất kỳ,Danh sách và địa chỉ cửa hàng đồng nhất giữa giỏ hàng và trang Hệ thống cửa hàng,Chưa thực thi,Not Run,
+SL-29,Tìm địa chỉ cửa hàng,Hiển thị và sử dụng trên thiết bị di động,Functional,Medium,Trình duyệt mobile hoặc chế độ responsive,"1. Mở trang trên mobile
+2. Dùng bộ lọc, tìm kiếm, xem chi tiết",Mobile,"Bộ lọc, danh sách, bản đồ dùng được; không có thao tác bị che/không bấm được",Chưa thực thi,Not Run,
+SL-30,Tìm địa chỉ cửa hàng,Tỉnh chỉ có rất ít hoặc không có cửa hàng,Boundary Value,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Chọn tỉnh có nhiều cửa hàng
+2. Chọn tỉnh có 1 cửa hàng hoặc không có",Tỉnh nhiều / ít / không có,"Hiển thị đúng số lượng; tỉnh không có cửa hàng thì có thông báo phù hợp, không trang trắng",Chưa thực thi,Not Run,
+SL-31,Tìm địa chỉ cửa hàng,Không có cửa hàng trùng lặp trong danh sách,Business Logic,Medium,Website truy cập được; mở trang Hệ thống cửa hàng,"1. Lọc theo một tỉnh
+2. Rà soát danh sách tìm mục trùng tên/địa chỉ",Một tỉnh nhiều cửa hàng,Mỗi cửa hàng xuất hiện đúng một lần,Chưa thực thi,Not Run,

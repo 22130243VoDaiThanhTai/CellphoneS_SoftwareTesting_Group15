@@ -1,0 +1,13 @@
+
+Running 4 tests using 1 worker
+
+(node:13935) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [cp] › 22130275_TrinhQuangThong.spec.js:455:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập (22.5s)
+  ✓  2 [cp] › 22130275_TrinhQuangThong.spec.js:456:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay (26.7s)
+(node:14223) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  3 [rv] › 22130275_TrinhQuangThong.spec.js:516:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm (8.8s)
+  ✓  4 [rv] › 22130275_TrinhQuangThong.spec.js:522:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá (10.2s)
+
+  4 passed (1.2m)

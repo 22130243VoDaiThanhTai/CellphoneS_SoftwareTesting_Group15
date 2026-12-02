@@ -1,0 +1,6 @@
+[2026-11-14 14:46:22] [INFO] Starting DEF-07: Kiểm tra đổi mật khẩu trùng mật khẩu hiện tại
+[2026-11-14 14:46:36] [STEP 1] Mở popup Đổi mật khẩu
+[2026-11-14 14:46:36] [STEP 2] Nhập mật khẩu mới trùng hoàn toàn với mật khẩu cũ
+[2026-11-14 14:46:36] [STEP 3] Bấm Đổi mật khẩu và ghi nhận phản hồi hệ thống
+[2026-11-14 14:46:37] [ACTUAL RESULT] Hệ thống không chặn việc đặt mật khẩu mới trùng mật khẩu cũ ngay tại client; không có thông báo yêu cầu mật khẩu mới phải khác mật khẩu hiện tại.
+[2026-11-14 14:46:37] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified

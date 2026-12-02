@@ -1,0 +1,35 @@
+{
+  "attempt": 2,
+  "browser": "156.0.8078.80",
+  "viewport": "1280x800",
+  "startedAt": "2026-11-08T09:24:37.032Z",
+  "mode": "Defect reproduction; not a product Passed result",
+  "baselineCounts": [
+    10,
+    15,
+    18
+  ],
+  "baseline": [
+    "8997a5ead533b65b8e209e8bdcb32160b523a688a89bcad74aa11f3422e64258",
+    "2d95ceea70b8eb4f0362f68ecffadd938d65ddfc7fc67847099dc7c2b4451420",
+    "1e5aed82506ac6bcf33d65ce4ce8edd96f1682d8750f491a5edc5f86ee776b4b",
+    "60c448c029bc7ae9e206a50a2c74ccb4ba92b56267107273483e22be4e228895",
+    "072ffc82fed2f74ad393286459107ac65123977d6c54febd93a13d0b21bda00a",
+    "107da5bf4ea55892f6d30ef3759d28fece8b4fd471840d26c694b4fea120a46a",
+    "22c9f7c49d12fe1c2102c63b07c48adc8ba6eb4d165df0f31f378e65265271a4",
+    "1646e4cffe52f8181dfc93ff823f7c5547a2bd20286c5eb7bc7d963e67ee25d0",
+    "7be428ebea5d116c866f893eab36f588a183f3c38e7744def29944eaafd5d31e",
+    "4523729cfd3c8f423d49d05d72027c8b48e5ab5eacc351babda37c3d136194ac",
+    "00f78b9077b80a2b8e6fd3b436720579f1a0b9854c72097f7f230679e2847e88",
+    "14355bb638b58cf3e53ef37dd5f7931681f7946072266b3a9bfe81ffd683c804",
+    "67647e8350eeb3ac137ffe598f477ad8009aae48d3dc623bc65c65e1ad7f057c",
+    "6ac3b42af63d046ebdab11ec56dd0c4878094a6f79d4787f818ff4ee4b046ef1",
+    "fd0bdcdddc9c5cc3bbea6c193963827787ea439eba697d1939615d0ed51f09e1",
+    "c261dec786af821a9ad39fe4f0d4332be2401c901eef5ce48628263973d19fa4",
+    "5aaa3c57a6f80cc61715af941a3bc7a6f6de0ca803139acb352d332157e116b2",
+    "04a7bc5ca9abee57dd6c264c41144e25f9a076697e3a866d61b23a6c571cc983"
+  ],
+  "reproduced": false,
+  "error": "expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+  "finishedAt": "2026-11-08T09:24:49.713Z"
+}

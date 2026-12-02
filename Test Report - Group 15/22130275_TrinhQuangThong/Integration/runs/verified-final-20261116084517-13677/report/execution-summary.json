@@ -1,0 +1,79 @@
+{
+  "runId": "final-20261116084517-13677",
+  "startedAt": "2026-11-16T01:45:17.651Z",
+  "finishedAt": "2026-11-16T01:46:28.713Z",
+  "status": "passed",
+  "durationMs": 71044.86899999999,
+  "discovered": 4,
+  "counts": {
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 4,
+    "notRun": 0,
+    "passedPercent": 100,
+    "failedPercent": 0
+  },
+  "records": [
+    {
+      "module": "cp",
+      "project": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 22504,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084517-13677/artifacts/22130275_TrinhQuangThong-S-46cbe-IST-Add-04---ba-cột-độc-lập-cp/attachments/execution-screenshot-77ca97d1c373f442ee721efc23805aaa66aeac4e.png"
+      ]
+    },
+    {
+      "module": "cp",
+      "project": "cp",
+      "title": "PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 26747,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084517-13677/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/attachments/compare-tray-before-cleanup-b79af29aee8060670004a734b0d4b794bf2f0fa5.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084517-13677/artifacts/22130275_TrinhQuangThong-S-37fa8--thử-thêm-thứ-tư-trong-khay-cp/attachments/execution-screenshot-f378498fe4eb5613f61ce2176a0d5364a9fc2822.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "rv",
+      "title": "PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 8808,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084517-13677/artifacts/22130275_TrinhQuangThong-Đ-3dc87--View-05---điểm-trải-nghiệm-rv/attachments/execution-screenshot-1ba18398332b278eecf813e1374419fd2baaa481.png"
+      ]
+    },
+    {
+      "module": "rv",
+      "project": "rv",
+      "title": "PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 10214,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084517-13677/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/attachments/review-full-8cc93160123f62f3ab38be8b1d64a0d795d76382.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261116084517-13677/artifacts/22130275_TrinhQuangThong-Đ-b308c-en-01---Xem-tất-cả-đánh-giá-rv/attachments/execution-screenshot-21ce883077b2e3dd6f55be1a2bbca103643f54ee.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

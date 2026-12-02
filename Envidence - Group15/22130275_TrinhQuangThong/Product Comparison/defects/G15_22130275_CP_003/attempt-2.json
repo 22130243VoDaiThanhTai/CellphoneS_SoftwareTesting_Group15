@@ -1,0 +1,64 @@
+{
+  "attempt": 2,
+  "browser": "156.0.8078.80",
+  "viewport": "1280x800",
+  "startedAt": "2026-11-07T13:04:15.527Z",
+  "mode": "Defect reproduction; not a product Passed result",
+  "badStatus": 200,
+  "badNames": [
+    "iPhone 17 256GB | Chính hãng",
+    "iPhone 17 512GB | Chính hãng"
+  ],
+  "badHeading": "So Sánh iPhone 17 256GB | Chính hãng và iPhone 17 512GB | Chính hãng và undefined",
+  "badSamples": [
+    {
+      "elapsedMs": 1,
+      "query": "iPhone 17 Pro 256GB",
+      "products": 0
+    },
+    {
+      "elapsedMs": 264,
+      "query": "iPhone 17 Pro 256GB",
+      "products": 0
+    },
+    {
+      "elapsedMs": 818,
+      "query": "iPhone 17 Pro 256GB",
+      "products": 0
+    },
+    {
+      "elapsedMs": 1326,
+      "query": "iPhone 17 Pro 256GB",
+      "products": 0
+    },
+    {
+      "elapsedMs": 1835,
+      "query": "iPhone 17 Pro 256GB",
+      "products": 0
+    },
+    {
+      "elapsedMs": 2345,
+      "query": "iPhone 17 Pro 256GB",
+      "products": 0
+    },
+    {
+      "elapsedMs": 2854,
+      "query": "iPhone 17 Pro 256GB",
+      "products": 0
+    },
+    {
+      "elapsedMs": 3361,
+      "query": "iPhone 17 Pro 256GB",
+      "products": 0
+    }
+  ],
+  "controlNames": [
+    "iPhone 17 256GB | Chính hãng",
+    "iPhone 17 512GB | Chính hãng",
+    "iPhone 17 Pro 256GB | Chính hãng"
+  ],
+  "controlUrl": "https://cellphones.com.vn/so-sanh/iphone-17-256gb-vs-iphone-17-512gb-vs-iphone-17-pro",
+  "reproduced": true,
+  "cleanup": "Chỉ chỉnh danh sách so sánh trong context khách riêng rồi đóng; không giỏ hàng hoặc gửi form.",
+  "finishedAt": "2026-11-07T13:04:29.663Z"
+}

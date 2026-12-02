@@ -1,0 +1,36 @@
+{
+  "runId": "final-20261114102018-38175",
+  "startedAt": "2026-11-14T03:20:19.256Z",
+  "finishedAt": "2026-11-14T03:24:37.743Z",
+  "status": "failed",
+  "durationMs": 258618.596,
+  "discovered": 14,
+  "counts": {
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "records": [
+    {
+      "module": "pd",
+      "project": "account",
+      "title": "PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử",
+      "status": "failed",
+      "retry": 0,
+      "durationMs": 892,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form.modal-review-content')\nExpected: visible\nReceived: hidden\nTimeout:  240000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('form.modal-review-content') with timeout 240000ms\u001b[22m\n\u001b[2m  - waiting for locator('form.modal-review-content')\u001b[22m\n\u001b[2m    387 × locator resolved to <form enctype=\"multipart/form-data\" class=\"modal-review-content p-4\">…</form>\u001b[22m\n\u001b[2m        - unexpected value \"hidden\"\u001b[22m\n"
+      ],
+      "annotations": [],
+      "screenshots": [
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114102018-38175/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114102018-38175/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-88a380e2984e57f935c46d72a0b974b836bbdd32.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114102018-38175/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png",
+        "/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/reports/22130275_TrinhQuangThong/runs/final-20261114102018-38175/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-3.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: PD/CP/RV — 22130275 Trịnh Quang Thông. Only modules selected in this run; not a full group suite."
+}

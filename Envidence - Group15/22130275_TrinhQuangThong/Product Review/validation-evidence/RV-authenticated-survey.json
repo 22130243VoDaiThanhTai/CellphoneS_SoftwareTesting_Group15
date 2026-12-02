@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-11-07T14:10:10.182Z",
+  "browser": "156.0.8078.80",
+  "url": "https://cellphones.com.vn/iphone-17-256gb/review",
+  "authentication": "Người dùng đăng nhập thủ công; không xuất cookie hoặc lưu mật khẩu.",
+  "checks": [
+    {
+      "input": "rỗng",
+      "observed": "Form còn mở, không ghi nhận request tạo review trong lượt quan sát; chưa coi thiếu thông báo là defect."
+    },
+    {
+      "input": "QA TEST 123456",
+      "length": 14,
+      "observed": "Không ghi nhận request tạo review trước lượt nhập hợp lệ; chưa thấy bằng chứng chấp nhận dưới15 ký tự."
+    },
+    {
+      "input": "Kiểm thử QA 22130275 — đây là nội dung kiểm thử gửi nhận xét, không phải nhận xét trải nghiệm sản phẩm.",
+      "length": 103,
+      "rating": 3,
+      "observed": "Theo quyền cho phép gửi thật của người dùng, đã bấm gửi1 nội dung ghi rõ kiểm thử QA. Request /customer-service/v2/review/create trảHTTP200; form đóng và xóa nội dung. Chưa khẳng định review đã xuất bản công khai hoặc được duyệt."
+    }
+  ],
+  "metadataOnlyPosts": [
+    {
+      "path": "/customer-service/v2/review/create",
+      "status": 200
+    },
+    {
+      "path": "/graphql-customer/graphql/query",
+      "status": 200
+    },
+    {
+      "path": "/graphql-customer/graphql/query",
+      "status": 200
+    }
+  ],
+  "noDefectConfirmed": true
+}

@@ -1,0 +1,126 @@
+{
+  "attempt": 3,
+  "browser": "156.0.8078.80",
+  "viewport": "1280x800",
+  "startedAt": "2026-11-07T06:03:35.872Z",
+  "mode": "Defect reproduction; not a product Passed result",
+  "beforeCount": 5,
+  "filterControls": [
+    {
+      "text": "Tất cả",
+      "tag": "DIV",
+      "tabindex": null,
+      "tabIndex": -1,
+      "role": null
+    },
+    {
+      "text": "Có hình ảnh",
+      "tag": "DIV",
+      "tabindex": null,
+      "tabIndex": -1,
+      "role": null
+    },
+    {
+      "text": "Đã mua hàng",
+      "tag": "DIV",
+      "tabindex": null,
+      "tabIndex": -1,
+      "role": null
+    },
+    {
+      "text": "5 sao",
+      "tag": "DIV",
+      "tabindex": null,
+      "tabIndex": -1,
+      "role": null
+    },
+    {
+      "text": "4 sao",
+      "tag": "DIV",
+      "tabindex": null,
+      "tabIndex": -1,
+      "role": null
+    },
+    {
+      "text": "3 sao",
+      "tag": "DIV",
+      "tabindex": null,
+      "tabIndex": -1,
+      "role": null
+    },
+    {
+      "text": "2 sao",
+      "tag": "DIV",
+      "tabindex": null,
+      "tabIndex": -1,
+      "role": null
+    },
+    {
+      "text": "1 sao",
+      "tag": "DIV",
+      "tabindex": null,
+      "tabIndex": -1,
+      "role": null
+    }
+  ],
+  "trail": [
+    {
+      "tag": "TEXTAREA",
+      "cls": "textarea",
+      "text": "",
+      "placeholder": "Xin mời chia sẻ một số cảm nhận về sản phẩm (nhập tối thiểu 15 kí tự)",
+      "inReview": true,
+      "inFilter": false
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "button modal__button has-text-white",
+      "text": "GỬI\n                ĐÁNH GIÁ",
+      "placeholder": null,
+      "inReview": true,
+      "inFilter": false
+    },
+    {
+      "tag": "A",
+      "cls": "",
+      "text": "1800.2097",
+      "placeholder": null,
+      "inReview": false,
+      "inFilter": false
+    },
+    {
+      "tag": "A",
+      "cls": "",
+      "text": "1800.2063",
+      "placeholder": null,
+      "inReview": false,
+      "inFilter": false
+    },
+    {
+      "tag": "A",
+      "cls": "",
+      "text": "",
+      "placeholder": null,
+      "inReview": false,
+      "inFilter": false
+    },
+    {
+      "tag": "A",
+      "cls": "",
+      "text": "",
+      "placeholder": null,
+      "inReview": false,
+      "inFilter": false
+    }
+  ],
+  "hiddenFormFocused": true,
+  "formVisible": false,
+  "active": [
+    "\n          Tất cả\n        "
+  ],
+  "afterCount": 5,
+  "pointerControlWorks": true,
+  "reproduced": true,
+  "cleanup": "Không nhập hoặc submit form ẩn; chỉ Tab và lọc đánh giá rồi đóng context khách.",
+  "finishedAt": "2026-11-07T06:03:39.125Z"
+}

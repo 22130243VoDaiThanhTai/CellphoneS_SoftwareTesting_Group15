@@ -1,0 +1,45 @@
+
+Running 14 tests using 1 worker
+
+(node:34544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 [account] › 22130275_TrinhQuangThong.spec.js:282:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (966ms)
+Testing stopped early after 1 maximum allowed failures.
+
+
+  1) [account] › 22130275_TrinhQuangThong.spec.js:282:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('.boxReview').getByText('Viết đánh giá', { exact: true })
+
+
+       at support/fixtures.cjs:20
+
+      18 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+      19 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+    > 20 |       await setup.locator('.boxReview').getByText('Viết đánh giá',{exact:true}).click();
+         |                                                                                 ^
+      21 |       // Modal đăng nhập nằm trên quảng cáo: không chạy handler đóng quảng cáo phía dưới modal.
+      22 |       await setup.removeLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'));
+      23 |       await setup.removeLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}));
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs:20:81)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101418-34209/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101418-34209/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-607d9b0e2752b738bac4b5734de6189a7fc3f551.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114101418-34209/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261114101418-34209/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/error-context.md
+
+  1 failed
+    [account] › 22130275_TrinhQuangThong.spec.js:282:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+  13 did not run
+  1 error was not a part of any test, see above for details

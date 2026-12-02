@@ -1,0 +1,21 @@
+
+Running 14 tests using 1 worker
+
+(node:22587) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (8.1s)
+  ✓   2 [account] › 22130275_TrinhQuangThong.spec.js:293:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (8.1s)
+  ✓   3 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi (2.7s)
+  ✓   4 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi (2.9s)
+  ✓   5 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi (3.9s)
+  ✓   6 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi (3.6s)
+  ✓   7 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi (3.0s)
+  ✓   8 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi (3.4s)
+  ✓   9 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi (3.1s)
+  ✓  10 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi (3.0s)
+  ✓  11 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi (2.9s)
+  ✓  12 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi (2.8s)
+  ✓  13 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi (3.1s)
+  ✓  14 [account] › 22130275_TrinhQuangThong.spec.js:537:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi (2.8s)
+
+  14 passed (55.2s)

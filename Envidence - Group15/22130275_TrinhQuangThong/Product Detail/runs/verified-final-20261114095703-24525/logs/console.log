@@ -1,0 +1,49 @@
+
+Running 14 tests using 1 worker
+
+(node:24865) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 [account] › 22130275_TrinhQuangThong.spec.js:273:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử (1.1s)
+Testing stopped early after 1 maximum allowed failures.
+
+
+  1) [account] › 22130275_TrinhQuangThong.spec.js:273:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+
+    TimeoutError: page.goto: Timeout 15000ms exceeded.
+    Call log:
+      - navigating to "https://cellphones.com.vn/iphone-17-256gb.html", waiting until "domcontentloaded"
+
+
+       at support/fixtures.cjs:15
+
+      13 |     setup.setDefaultTimeout(15000);
+      14 |     try {
+    > 15 |       const response = await setup.goto('/iphone-17-256gb.html', {waitUntil:'domcontentloaded'});
+         |                                    ^
+      16 |       await assertAvailable(setup,response);
+      17 |       await setup.addLocatorHandler(setup.locator('#subscriberEmail button.cancel-button-top'), async button=>{await button.click();});
+      18 |       await setup.addLocatorHandler(setup.getByRole('button',{name:'Từ chối',exact:true}),async button=>{await button.click();});
+        at Object.base.test.extend.accountContext.scope (/Users/admin/Documents/CellphoneS_SoftwareTesting_Group15/test-scripts/22130275_TrinhQuangThong_TestScripts/support/fixtures.cjs:15:36)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114095703-24525/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114095703-24525/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/attachments/execution-screenshot-c0dc6630fa8da96469beb8d83fce134a84226eb9.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../reports/22130275_TrinhQuangThong/runs/final-20261114095703-24525/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../reports/22130275_TrinhQuangThong/runs/final-20261114095703-24525/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../reports/22130275_TrinhQuangThong/runs/final-20261114095703-24525/artifacts/22130275_TrinhQuangThong-T-a90d2-n-tác-đúng-dữ-liệu-kiểm-thử-account/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [account] › 22130275_TrinhQuangThong.spec.js:273:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử 
+  13 did not run
+  1 error was not a part of any test, see above for details

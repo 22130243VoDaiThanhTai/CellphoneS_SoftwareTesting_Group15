@@ -1,0 +1,123 @@
+
+Running 82 tests using 1 worker
+
+(node:99688) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:423:3 › So sánh sản phẩm › PRODUCT_COMPARE_PAGE_Open_01 - mở bảng một sản phẩm (10.2s)
+  ✓   2 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:425:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Add_01 - thêm từ PDP (16.4s)
+  ✓   3 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:426:3 › So sánh sản phẩm › PRODUCT_COMPARE_SEARCH_Open_01 - mở hộp tìm (10.6s)
+  ✓   4 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:427:3 › So sánh sản phẩm › PRODUCT_COMPARE_SEARCH_Search_01 - tìm iPhone 17 (11.4s)
+  ✓   5 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:428:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Add_02 - thêm cùng hãng (14.6s)
+  ✓   6 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:429:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Add_03 - thêm khác hãng (14.5s)
+  ✓   7 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:430:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Add_04 - ba cột độc lập (20.3s)
+  ✓   8 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:431:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Limit_01 - thử thêm thứ tư trong khay (30.8s)
+  ✓   9 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:432:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Duplicate_01 - thêm lại cùng PDP (16.1s)
+  ✓  10 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:433:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Remove_01 - bỏ cột thứ hai (15.5s)
+  ✓  11 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:434:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Remove_02 - bỏ cột cuối (9.2s)
+  ✓  12 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:435:3 › So sánh sản phẩm › PRODUCT_COMPARE_LIST_Replace_01 - thêm lại ô đã bỏ (20.2s)
+  ✓  13 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:436:3 › So sánh sản phẩm › PRODUCT_COMPARE_SPECS_View_01 - tên hàng cơ bản (6.7s)
+  ✓  14 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:437:3 › So sánh sản phẩm › PRODUCT_COMPARE_SPECS_View_02 - dung lượng 256 GB (5.9s)
+  ✓  15 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:438:3 › So sánh sản phẩm › PRODUCT_COMPARE_SPECS_View_03 - giá trị cùng hàng Chipset (13.8s)
+  ✓  16 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:439:3 › So sánh sản phẩm › PRODUCT_COMPARE_SPECS_Open_01 - mở cấu hình chi tiết (10.2s)
+  ✓  17 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:440:3 › So sánh sản phẩm › PRODUCT_COMPARE_SEARCH_Search_02 - từ khóa không tồn tại (12.7s)
+  ✓  18 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:441:3 › So sánh sản phẩm › PRODUCT_COMPARE_SEARCH_Clear_01 - xóa từ khóa (11.2s)
+  ✓  19 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:442:3 › So sánh sản phẩm › PRODUCT_COMPARE_SEARCH_Input_01 - ba dấu cách (11.0s)
+  ✓  20 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:443:3 › So sánh sản phẩm › PRODUCT_COMPARE_SEARCH_Input_02 - ký tự đặc biệt (11.5s)
+  ✓  21 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:444:3 › So sánh sản phẩm › PRODUCT_COMPARE_SEARCH_Input_03 - tiếng Việt có dấu (10.5s)
+  ✓  22 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:445:3 › So sánh sản phẩm › PRODUCT_COMPARE_PAGE_Reload_01 - reload theo URL (10.5s)
+  ✓  23 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:446:3 › So sánh sản phẩm › PRODUCT_COMPARE_PAGE_Open_02 - tab mới từ URL (7.3s)
+  ✓  24 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:447:3 › So sánh sản phẩm › PRODUCT_COMPARE_PAGE_View_01 - chỉ kiểm tra href Mua ngay (6.6s)
+  ✓  25 [cp] › 22130275_TrinhQuangThong_ASM7.spec.js:448:3 › So sánh sản phẩm › PRODUCT_COMPARE_PAGE_Responsive_01 - viewport 390x844 (11.0s)
+(node:1477) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  26 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:483:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_01 - tiêu đề khu vực (14.5s)
+  ✓  27 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:484:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_02 - điểm trung bình (15.2s)
+  ✓  28 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:485:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_03 - tổng lượt hiện tại (14.3s)
+  ✓  29 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:486:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_04 - phân bố năm sao (16.5s)
+  ✓  30 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:487:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_SUMMARY_View_05 - điểm trải nghiệm (14.0s)
+  ✓  31 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:488:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_FILTER_Select_01 - lọc 5 sao (17.2s)
+  ✓  32 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:489:57 › Đánh giá sản phẩm › PRODUCT_REVIEW_FILTER_Select_02 - nhánh rỗng 4 sao (15.3s)
+  ✓  33 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:489:57 › Đánh giá sản phẩm › PRODUCT_REVIEW_FILTER_Select_03 - nhánh rỗng 3 sao (14.9s)
+  ✓  34 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:489:57 › Đánh giá sản phẩm › PRODUCT_REVIEW_FILTER_Select_04 - nhánh rỗng 2 sao (14.6s)
+  ✓  35 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:489:57 › Đánh giá sản phẩm › PRODUCT_REVIEW_FILTER_Select_05 - nhánh rỗng 1 sao (14.0s)
+  ✓  36 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:490:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_FILTER_Clear_01 - Tất cả sau 4 sao (15.7s)
+  ✓  37 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:491:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_FILTER_Select_06 - Có hình ảnh nhánh rỗng (13.7s)
+  ✓  38 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:492:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_FILTER_Select_07 - Đã mua hàng (15.6s)
+  ✓  39 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:493:2 › Đánh giá sản phẩm › PRODUCT_REVIEW_LIST_Open_01 - Xem tất cả đánh giá (16.9s)
+  -  40 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_Open_01 - form đã đăng nhập, không gửi
+  -  41 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_FORM_View_01 - form đã đăng nhập, không gửi
+  -  42 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Select_01 - form đã đăng nhập, không gửi
+  -  43 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_RATING_Switch_01 - form đã đăng nhập, không gửi
+  -  44 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_View_01 - form đã đăng nhập, không gửi
+  -  45 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Clear_01 - form đã đăng nhập, không gửi
+  -  46 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_ATTACHMENT_View_01 - form đã đăng nhập, không gửi
+  -  47 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_01 - form đã đăng nhập, không gửi
+  -  48 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_02 - form đã đăng nhập, không gửi
+  -  49 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_03 - form đã đăng nhập, không gửi
+  -  50 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Input_04 - form đã đăng nhập, không gửi
+  -  51 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:497:33 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Security_01 - form đã đăng nhập, không gửi
+  -  52 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:500:7 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Validate_01 - Nội dung ngắn hơn hướng dẫn tối thiểu
+  -  53 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:501:7 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Limit_01 - Nhập nội dung dài 1000 ký tự
+  -  54 [rv] › 22130275_TrinhQuangThong_ASM7.spec.js:502:7 › Đánh giá sản phẩm › PRODUCT_REVIEW_CONTENT_Validate_02 - Nội dung chỉ có 15 dấu cách
+(node:2559) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  55 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:81:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_INFO_Open_01 - mở URL sản phẩm cố định (12.5s)
+  ✓  56 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:86:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_INFO_View_01 - hiển thị tên, giá, ảnh và thông số (12.4s)
+  ✓  57 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:94:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_INFO_View_02 - giá bán và giá gốc đang hiển thị (12.3s)
+  ✓  58 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:116:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_INFO_View_03 - không có nhãn phần trăm giảm cạnh giá (12.0s)
+  ✓  59 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:125:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_VARIANT_Select_01 - chọn 256GB (16.7s)
+  ✓  60 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:133:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_VARIANT_Select_02 - chọn 512GB (16.8s)
+  ✓  61 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:141:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_VARIANT_Switch_01 - chuyển 512GB rồi về 256GB (20.9s)
+  ✓  62 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:151:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_VARIANT_Open_01 - mở trực tiếp URL 512GB (9.7s)
+  ✓  63 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:157:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_COLOR_Select_01 - chọn lần lượt các màu đang hiển thị (22.1s)
+  ✓  64 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:162:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_COLOR_Select_02 - chọn Xanh Lá Xô Thơm và kiểm tra ảnh (14.1s)
+  ✓  65 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:174:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_VARIANT_Switch_02 - giữ màu Tím khi đổi sang 512GB (17.8s)
+  ✓  66 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:182:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Select_01 - chọn ảnh thu nhỏ (14.8s)
+  ✓  67 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:203:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Navigate_01 - chuyển ảnh bằng Next (11.8s)
+  ✓  68 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:211:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Navigate_02 - Previous tại slide đầu (12.8s)
+  ✓  69 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:218:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_GALLERY_Open_01 - mở ảnh lớn, Escape và đóng hộp thoại video (16.9s)
+  ✓  70 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:231:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_INFO_View_04 - hiển thị khối Khuyến mãi đi kèm (13.3s)
+  ✓  71 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:240:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_INFO_Open_02 - mở phần mô tả sản phẩm (14.7s)
+  ✓  72 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:246:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_SPECS_View_01 - hiển thị các hàng thông số (12.1s)
+  ✓  73 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:253:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_SPECS_Open_01 - mở bảng thông số mở rộng (14.2s)
+  ✓  74 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:262:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_SPECS_Switch_01 - chuyển nhóm Màn hình (14.6s)
+  -  75 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:272:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Add_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử
+  -  76 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:272:68 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ACTION_Buy_01 - tới giỏ và hoàn tác đúng dữ liệu kiểm thử
+  ✓  77 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:282:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_COLOR_Switch_01 - đổi giữa hai màu (15.8s)
+  ✓  78 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:290:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ERROR_Open_01 - URL không tồn tại (4.6s)
+  -  79 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:298:8 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_ERROR_Security_01 - URL chứa payload script
+  ✓  80 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:302:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_COMPAT_Reload_01 - tải lại vẫn giữ màu và URL (20.7s)
+  ✘  81 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:312:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_COMPAT_Navigate_01 - Back rồi Forward (38.9s)
+(node:4219) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  82 [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:326:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_COMPAT_View_01 - hiển thị ở viewport 390x844 (20.4s)
+
+
+  1) [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:312:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_COMPAT_Navigate_01 - Back rồi Forward 
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/attachments/execution-screenshot-bc2f02c8ad1893712e72a4e639427429f27f2f40.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/trace.zip
+    Usage:
+
+        npx playwright show-trace run-evidence/asm7-20261106161457-99450/artifacts/22130275_TrinhQuangThong_A-24e41-igate-01---Back-rồi-Forward-pd/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Slow test file: [cp] › 22130275_TrinhQuangThong_ASM7.spec.js (5.3m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 failed
+    [pd] › 22130275_TrinhQuangThong_ASM7.spec.js:312:3 › Trang chi tiết sản phẩm › PRODUCT_DETAIL_COMPAT_Navigate_01 - Back rồi Forward 
+  18 skipped
+  63 passed (15.8m)
