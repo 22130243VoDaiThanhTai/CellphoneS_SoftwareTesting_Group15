@@ -1,86 +1,91 @@
-# Function Analysis — Quách Hồng Nhân, 23130216, Group 15
+# Function Analysis — Quách Hồng Nhân, 23130216, Group15
 
-Phạm vi: **03 chức năng cá nhân** trên website CellphoneS (`https://cellphones.com.vn`): **Build PC (`PC`)**, **Sforum (`SF`)** và **Hệ thống cửa hàng / Store Locator (`ST`)**.
-> Ghi chú: Phân biệt rõ hành vi đã quan sát thực tế trên website với quy tắc nghiệp vụ/yêu cầu chất lượng đề xuất; không coi mọi hành vi hiện tại của website là đúng nghiệp vụ.
+Phạm vi: ba chức năng cá nhân **Build PC (PC)**, **Sforum (SF)** và **Store Locator (ST)** trên website thực tế CellphoneS (`https://cellphones.com.vn`). Tổng hợp từ bài ASM8, khảo sát thực tế trên DOM/GraphQL ngày 02/12/2026, workbook kiểm thử chính và bộ script Playwright cá nhân. Quy tắc dưới đây phân biệt hành vi quan sát được trên website với tiêu chuẩn chất lượng kỳ vọng, không coi mọi hành vi hiện hữu của website là đúng nghiệp vụ.
 
----
+## 1. Xây dựng và quản lý cấu hình PC (Build PC — PC)
 
-## 1. Xây dựng và quản lý cấu hình PC — Build PC (`PC`)
+**Mục đích:** hỗ trợ khách hàng tự chọn tổ hợp linh kiện PC theo 14 nhóm (8 nhóm cốt lõi: CPU, Mainboard, RAM, Ổ cứng SSD, Card màn hình, Nguồn máy tính, Case máy tính, Tản nhiệt CPU; và 6 nhóm bổ sung: Ổ cứng HDD, Màn hình máy tính, Chuột, Bàn phím, Tai nghe, Loa), theo dõi tổng chi phí tạm tính, điều chỉnh số lượng, thay thế/xóa từng linh kiện, xuất file cấu hình hoặc làm lại từ đầu. URL cơ sở: `https://cellphones.com.vn/may-tinh-de-ban/build-pc.html`.
 
-* **Mục đích:** Cho phép người dùng tự chọn, thay đổi, xóa, điều chỉnh số lượng linh kiện theo từng nhóm (CPU, Mainboard, RAM, SSD, VGA, PSU, Case, Tản nhiệt...), xem tổng chi phí tạm tính và xuất cấu hình.
-* **URL cơ sở:** `https://cellphones.com.vn/may-tinh-de-ban/build-pc.html`
-* **Luồng xử lý chính:** Mở trang Build PC (hoặc đi từ danh mục Máy tính để bàn → Build PC) → xem trạng thái rỗng → mở popup chọn linh kiện từng nhóm → tìm kiếm/lọc linh kiện trong popup → chọn sản phẩm → kiểm tra tổng tiền → thay đổi/tăng giảm số lượng/xóa linh kiện → chọn lại từ đầu (Reset) hoặc tải file cấu hình.
+**Luồng chính:** mở trang Build PC (hoặc đi từ danh mục Máy tính để bàn → Build PC) → kiểm tra 14 nhóm linh kiện ở trạng thái rỗng (`0đ`) → bấm **Chọn** mở popup chọn linh kiện → tìm kiếm hoặc chọn linh kiện đầu tiên → đối chiếu danh sách đã chọn và tổng tiền tạm tính → tăng/giảm số lượng (`+`/`-`), thay đổi hoặc xóa linh kiện → tải file cấu hình hoặc **Chọn lại từ đầu** (Reset). Kiểm thử dừng trước đặt hàng/thanh toán và không thao tác ghi vào tài khoản khách hàng.
 
-| Thành phần | Input / Điều kiện | Output kỳ vọng |
+| Thành phần | Input / điều kiện | Output quan sát |
 |---|---|---|
-| Truy cập & Điều hướng | URL trực tiếp, điều hướng từ danh mục Máy tính để bàn | Mở đúng trang `Build PC`, hiển thị tiêu đề `Build PC` và đầy đủ các nhóm linh kiện |
-| Trạng thái rỗng | Phiên mới chưa chọn linh kiện | Hiển thị thông báo "Bạn chưa chọn cấu hình nào", không có dòng linh kiện và không hiển thị tổng tiền sai |
-| Danh sách chọn linh kiện | Mở/đóng popup theo từng nhóm (`CPU`, `Mainboard`, `RAM`, `Ổ cứng SSD`, `Card màn hình`, `Nguồn máy tính`, `Case máy tính`, `Tản nhiệt CPU`...) | Popup hiển thị đúng sản phẩm thuộc nhóm đã chọn; đóng popup không chọn giữ nguyên cấu hình |
-| Tìm kiếm trong popup | Tên linh kiện hợp lệ, chuỗi không tồn tại (`zzx_no_product_987654`), xóa từ khóa, chuỗi khoảng trắng/ký tự đặc biệt/chuỗi dài | Trả về sản phẩm khớp tên, hiển thị "Không tìm thấy sản phẩm" khi rỗng, khôi phục danh sách ban đầu khi xóa từ khóa |
-| Chọn / Thay / Xóa / Số lượng / Reset | Chọn 1 hoặc nhiều nhóm, thay linh kiện trong nhóm, nhấp đúp nút Chọn, tăng/giảm số lượng, xác nhận/hủy Xóa, bấm Chọn lại từ đầu | Cập nhật đúng nhóm, giữ nguyên nhóm khác, tổng tiền luôn bằng $\sum (\text{giá bán} \times \text{số lượng})$, không thêm trùng |
-| State & Xuất file | F5 Reload, Back/Forward, mở 2 tab, bấm Tải file cấu hình (`PC-029`) | Trạng thái nhất quán hoặc có thông báo rõ ràng; file tải xuống mở được và khớp danh sách linh kiện |
+| Truy cập & danh mục | URL trực tiếp `/may-tinh-de-ban/build-pc.html` hoặc từ `Máy tính để bàn` → `Build PC` | Hiển thị tiêu đề `Build PC`, đủ 14 nhóm linh kiện, tạm tính `0đ` khi chưa chọn |
+| Popup chọn linh kiện | Nhấn `Chọn` tại nhóm linh kiện; đóng bằng nút `X`, phím `Escape` | Mở popup tương ứng category (gọi GraphQL `ProductBuildPC`), tải danh sách thẻ `.product-info`; đóng `X` giữ nguyên trạng thái trước đó |
+| Tìm kiếm trong popup | Tên CPU chính xác, chuỗi không khớp (`zzx_no_product_987654`), chuỗi khoảng trắng (`'     '`), xóa trắng từ khóa | Gửi GraphQL `ProductBuildPC`; chuỗi không khớp hiển thị `Không tìm thấy sản phẩm`, xóa từ khóa khôi phục danh sách |
+| Chọn / Thay / Xóa / Reset | Chọn 1–8 nhóm cốt lõi, nhấp đúp nút `Chọn`, thay sản phẩm khác tên, xóa 1 nhóm, bấm `Chọn lại từ đầu` | Cập nhật thẻ đã chọn, giữ nguyên các nhóm khác, tính lại tổng tiền tạm tính, Reset đưa cấu hình về 0 linh kiện (`0đ`) |
+| Số lượng & Xuất cấu hình | Nút `+`, `-`, xác nhận xóa khi giảm tại 1 (`Không`), bấm `Tải file cấu hình` | Tổng tiền cập nhật theo `đơn giá × số lượng`; bấm `-` tại 1 hiện modal `Bạn có muốn xoá sản phẩm này ?`; nút tải mở tab xem/xuất cấu hình |
+| Trạng thái & Responsive | `F5` Reload, mở 2 tab cùng phiên rồi Reset ở Tab A, viewport mobile `390×844` | `localStorage.buildPc` khôi phục cấu hình sau `F5`; kiểm tra đồng bộ đa tab và chống tràn ngang trên mobile |
 
-* **Quy tắc nghiệp vụ (Business Rules):**
-  * Giá bán và danh mục sản phẩm là dữ liệu động theo thời điểm; tổng tiền phải bằng tổng `giá bán × số lượng` của các linh kiện đang được chọn (không cộng giá gạch ngang).
-  * Mỗi nhóm linh kiện cốt lõi chỉ giữ đúng 1 sản phẩm đang chọn (chọn mới sẽ thay thế sản phẩm cũ của nhóm đó, không ghi đè sang nhóm khác).
-  * Giảm số lượng khi đang là `1` phải hiện hộp thoại xác nhận xóa; chọn Hủy phải giữ nguyên linh kiện với số lượng `1`.
-  * Nhấp đúp nút Chọn không được cộng trùng 2 lần vào cấu hình.
-* **Ngoại lệ & Tình huống dễ phát sinh lỗi:**
-  * Xóa từ khóa tìm kiếm trong popup CPU từng ghi nhận truy vấn `ProductBuildPC` mang `filter_price` từ `0` đến `0` và thứ tự kết quả tìm tên chính xác không đưa sản phẩm khớp nhất lên đầu (cần xác minh làm defect).
-  * Popup quảng cáo ("Bữa khác nha!") / banner cookie che thao tác; SKU hết hàng (`PC-024`); nút tải file cấu hình không kích hoạt download (`PC-029`); kiểm tra lưu/mở cấu hình (`PC-027`, `PC-028`); thao tác bằng bàn phím (Tab/Escape trên popup) và State Management (F5/Back/2 tab).
-* **Độ phủ hiện tại:** 30 ID `PC-001`..`PC-030` + 1 luồng số lượng trong workbook (`[Cần bổ sung thêm các case State Management, Boundary, Input Validation, Accessibility cho bản Final]`).
+**Quy tắc và cơ sở kiểm thử:**
 
----
+- Giá linh kiện, tên SKU và khuyến mãi là dữ liệu động trên production; không ghi cứng một mức giá hay mã CPU cố định trong assertion.
+- Tổng tiền tạm tính luôn phải bằng tổng `đơn giá × số lượng` của tất cả linh kiện đang chọn; thay/xóa một nhóm không làm mất hoặc sai giá các nhóm khác.
+- Không cho phép thêm trùng sản phẩm vào cùng một nhóm khi người dùng nhấp đúp nút chọn; giảm số lượng từ `1` phải yêu cầu xác nhận trước khi xóa.
+- Tìm kiếm đúng tên sản phẩm đang tồn tại trong nhóm phải trả về sản phẩm khớp ở đầu kết quả; chuỗi toàn khoảng trắng phải được `trim()` như tìm kiếm rỗng.
+- Các lỗi đã xác minh gồm: tìm chính xác tên CPU trả sai dòng/khác hãng hoặc rỗng khi `filter_price: 0..0` (`G15_23130216_PC_001`), mất đồng bộ giữa 2 tab khi Reset (`G15_23130216_PC_002`), phím `Escape` không đóng popup và focus nằm ngoài modal (`G15_23130216_PC_003`), nhập toàn khoảng trắng làm rỗng danh sách (`G15_23130216_PC_004`). Giữ nguyên Expected ở các test case tương ứng, không hạ chuẩn để ép Pass.
 
-## 2. Trang tin tức công nghệ — Sforum (`SF`)
+**Ngoại lệ:** popup voucher `#subscriberEmail`, banner cookie, popup khuyến mãi `"Bữa khác nha!"` che nút bấm; mạng chậm khi tải tuần tự 8 modal; danh mục hiện hành không có SKU hết hàng (`PC-024`) và UI chưa cung cấp tính năng Lưu/Mở lại cấu hình vào tài khoản (`PC-027`, `PC-028` — chủ động ghi nhận `Skipped` có lý do); dừng toàn bộ khi gặp HTTP 403/CAPTCHA.
 
-* **Mục đích:** Cung cấp tin tức công nghệ, đánh giá, thủ thuật; cho phép duyệt bài viết theo danh mục, tìm kiếm bài viết theo từ khóa và đọc nội dung chi tiết bài viết.
-* **URL cơ sở:** `https://cellphones.com.vn/sforum`
-* **Luồng xử lý chính:** Mở trang chủ Sforum → xem bài nổi bật & danh sách bài viết → nhập từ khóa vào ô Tìm kiếm và nhấn Enter → xem danh sách kết quả tìm kiếm → mở bài viết chi tiết → điều hướng theo danh mục (ví dụ `Tin công nghệ`) → bấm logo quay về trang chủ Sforum.
+**Độ phủ:** **36 ID (`PC-001`..`PC-036`)** trong workbook và **21 khai báo test** trong `Build PC/BuildPC.spec.mjs` (33 ID thực thi tự động, 3 ID chủ động skip vì thiếu tiền đề trên UI online). Bao phủ đầy đủ Positive, Negative, Boundary, Input Validation, Business Logic, Exception, State Management, Accessibility và Responsive.
 
-| Thành phần | Input / Điều kiện | Output kỳ vọng |
+## 2. Trang tin tức công nghệ (Sforum — SF)
+
+**Mục đích:** cổng tin tức công nghệ của CellphoneS giúp người dùng duyệt bài viết nổi bật, đọc chi tiết bài viết, duyệt theo danh mục (`Đánh giá`, `Thủ thuật`), khám phá `Chủ đề hot` (Tag) và tìm kiếm bài viết theo từ khóa. URL cơ sở: `https://cellphones.com.vn/sforum`.
+
+**Luồng chính:** mở trang chủ `/sforum` → xem `CHỦ ĐỀ HOT` và `NỔI BẬT NHẤT` → mở trực tiếp bài viết từ trang chủ hoặc điều hướng sang danh mục (`Đánh giá`, `Thủ thuật`) → nhập từ khóa vào ô `Tìm kiếm` và nhấn `Enter` → đối chiếu danh sách kết quả, bấm `Xem thêm` tải trang tiếp theo → mở chi tiết bài viết và kiểm tra `Back`/`Forward`/`F5`/đa tab → nhấp logo `#logo-header` quay về trang chủ.
+
+| Thành phần | Input / điều kiện | Output quan sát |
 |---|---|---|
-| Trang chủ Sforum | Truy cập `/sforum` | Hiển thị logo `#logo-header`, menu danh mục, mục `NỔI BẬT NHẤT` và danh sách bài viết (`h3`) |
-| Tìm kiếm bài viết | Từ khóa hợp lệ (`iPhone`), có dấu/không dấu, hoa/thường, không khớp (`zzxnoarticle987654`), rỗng/khoảng trắng, ký tự đặc biệt/HTML (`<b>test</b>`), từ khóa dài | Điều hướng đúng `/sforum/search?tim_kiem=...`, tiêu đề `h1` khớp từ khóa, hiển thị bài liên quan hoặc thông báo "Không có kết quả bạn cần tìm" mà không lỗi/không render HTML thô |
-| Chi tiết bài viết | Nhấp bài từ trang chủ hoặc trang kết quả tìm kiếm | Chuyển khỏi trang search, `h1` khớp tiêu đề bài đã chọn, thẻ `article` hiển thị nội dung đầy đủ |
-| Danh mục & Điều hướng | Nhấp danh mục (`Tin công nghệ`...), bấm logo `#logo-header`, Back/Forward, F5 Reload, viewport mobile | URL khớp `href` danh mục, `h1` đúng tên danh mục, có danh sách bài; bấm logo quay về `/sforum` |
+| Trang chủ & Danh mục | `/sforum`, liên kết `/sforum/danh-gia` (`Đánh giá`), `/sforum/thu-thuat` (`Thủ thuật`) | Logo `#logo-header`, khu vực `NỔI BẬT NHẤT`, các thẻ bài viết `h3` và trang danh mục đúng `h1` |
+| Tìm kiếm cơ bản | `'iPhone'`, `'IPHONE'`, `'điện thoại'`, `'dien thoai'`, `'zzxnoarticle987654'` | Điều hướng `/sforum/search?tim_kiem=...`, `h1` phản ánh từ khóa, danh sách bài viết liên quan hoặc thông báo `Không có kết quả bạn cần tìm` |
+| Phân trang & Chi tiết bài | Nút `Xem thêm` tại trang tìm kiếm; nhấp bài viết từ kết quả tìm kiếm hoặc trang chủ | Số bài viết tăng không trùng tiêu đề; chi tiết bài viết có `h1` khớp tiêu đề và thẻ `<article>` chứa nội dung đầy đủ |
+| Biên & Validation tìm kiếm | Chuỗi rỗng `''`, khoảng trắng `'     '`, 1 ký tự `'a'`, 300 ký tự `'a'`, ký tự kỹ thuật `'C++'`/`'C#'`/`'test_123_abc'`, thẻ HTML `'<b>test</b>'` | Rỗng/khoảng trắng giữ nguyên trang chủ; `<b>test</b>` không render HTML (an toàn XSS); 1 ký tự hoạt động bình thường |
+| Ngoại lệ URL & Chủ đề hot | `/sforum/khong-ton-tai-slug-999999`, `/sforum/search`, `/sforum/search?tim_kiem=`, `/sforum/tag/black-friday` | Slug không tồn tại trả HTTP 404 rõ ràng; kiểm tra phản hồi khi thiếu/rỗng tham số và tính nhất quán danh sách bài viết của trang Chủ đề hot |
+| Trạng thái & Responsive | `F5` trên trang tìm kiếm, `Back`/`Forward`, 2 tab tìm `'iPhone'` & `'Samsung'`, viewport mobile `390×844` | Giữ từ khóa sau `F5`, `Back`/`Forward` đúng lịch sử, 2 tab độc lập và không tràn ngang trên mobile |
 
-* **Quy tắc nghiệp vụ (Business Rules):**
-  * Kết quả tìm kiếm phải phản ánh đúng từ khóa người dùng nhập (lưu ý quan sát ASM8: UI tự xóa dấu `_` trong chuỗi `zzx_no_article_987654` thành `zzxnoarticle987654` — cần kiểm tra kỹ tính nhất quán Input Validation).
-  * Bài viết mở từ danh sách tìm kiếm phải đúng bài trong vùng kết quả chính, không mở nhầm bài sidebar.
-  * Nội dung người dùng nhập vào ô tìm kiếm phải được escape an toàn, không gây trang trắng/HTTP 500.
-* **Ngoại lệ & Tình huống dễ phát sinh lỗi:**
-  * Banner cookie Sforum có cơ chế đổi nút ("Từ chối" → "Xác nhận") không tự biến mất ngay; Hydration chậm của menu React.
-  * Từ khóa có ký tự đặc biệt (`_`, `%`, `&`, `#`, HTML tag), tìm kiếm rỗng/khoảng trắng, phân trang/tải thêm bài viết, slug bài viết không tồn tại, Back/Forward từ chi tiết bài viết về trang tìm kiếm.
-* **Độ phủ hiện tại:** 6 case nền tảng `SF-001`..`SF-006` (`[Cần mở rộng lên ~25–30 TC phủ đủ 8 nhóm Test Scenarios và nhập vào sheet Sforum của workbook Excel]`).
+**Quy tắc và cơ sở kiểm thử:**
 
----
+- Danh sách bài viết và chủ đề hot thay đổi theo thời điểm xuất bản; assertion dựa trên mẫu liên kết/tiêu đề thực tế của từng phiên chạy thay vì cố định tên bài viết.
+- Ô tìm kiếm phải xử lý an toàn đầu vào XSS (không render thẻ HTML), chấp nhận tiếng Việt có dấu/không dấu và không phân biệt hoa thường, đồng thời không được tự ý xóa ký tự kỹ thuật (`#`, `+`, `_`) hay đẩy người dùng ra màn hình lỗi HTTP 403 khi nhập chuỗi dài.
+- Bấm `Xem thêm` phải tải thêm bài mới và không sinh tiêu đề trùng lặp; truy cập trang Chủ đề hot có bài nổi bật không được mâu thuẫn báo `"Không có bài viết nào."`.
+- Bốn defect thực tế đã xác minh trên Sforum: tìm kiếm 300 ký tự không kiểm soát `maxlength` làm văng sang trang HTTP 403 `"Website đang bảo trì"` (`G15_23130216_SF_001`), tự xóa ký tự đặc biệt `#`, `+`, `_` (`G15_23130216_SF_002`), `/sforum/search?tim_kiem=` trả HTTP 200 kèm `H1` cụt và treo skeleton vô hạn (`G15_23130216_SF_003`), và các trang Chủ đề hot (`#Black Friday`, `#GTA 6`, `#Xiaomi 18 Pro Max`) báo `"Không có bài viết nào."` dù ngay phía trên có 4 bài `NỔI BẬT NHẤT` + `<h1>` rỗng (`G15_23130216_SF_004`).
 
-## 3. Hệ thống cửa hàng — Store Locator (`ST`)
+**Ngoại lệ:** thanh menu trên Sforum đã thay đổi cấu trúc (không còn mục top-level `Tin công nghệ`, thay bằng danh mục `Đánh giá` và `Thủ thuật`); trên trang chủ có thẻ hashtag `#Black Friday` dùng `<h3>` nên cần phân biệt với bài viết thực; banner cookie xuất hiện trễ ở góc dưới trái.
 
-* **Mục đích:** Giúp khách hàng tra cứu danh sách cửa hàng CellphoneS trên toàn quốc, lọc theo Tỉnh/Thành phố và Quận/Huyện, tìm kiếm theo địa chỉ, xem giờ mở cửa, số điện thoại liên hệ và liên kết chỉ đường Google Maps.
-* **URL cơ sở:** `https://cellphones.com.vn/dia-chi-cua-hang`
-* **Luồng xử lý chính:** Mở trang Hệ thống cửa hàng → chờ tải danh sách cửa hàng và dropdown Tỉnh/Thành → xem tổng số cửa hàng → chọn Tỉnh/Thành (`Hồ Chí Minh`, `Hà Nội`...) → chọn Quận/Huyện (`Quận 1`...) → đổi Tỉnh/Thành để kiểm tra reset Quận/Huyện → xem thông tin chi tiết cửa hàng (địa chỉ, giờ mở cửa, số điện thoại `tel:`) và liên kết `Xem đường đi` (Google Maps).
+**Độ phủ:** **25 ID (`SF-001`..`SF-025`)** tương ứng **25 khai báo test** trong `Sforum/Sforum.spec.cjs`, phủ đủ 8 nhóm kỹ thuật kiểm thử.
 
-| Thành phần | Input / Điều kiện | Output kỳ vọng |
+## 3. Hệ thống cửa hàng (Store Locator — ST)
+
+**Mục đích:** giúp khách hàng tra cứu danh sách cửa hàng CellphoneS toàn quốc, lọc theo Tỉnh/Thành phố và Quận/Huyện, tìm vị trí gần nhất, xem giờ mở cửa, gọi điện trực tiếp (`tel:`), xem vị trí trên bản đồ Map4D và mở chỉ đường trên Google Maps. URL cơ sở: `https://cellphones.com.vn/dia-chi-cua-hang`.
+
+**Luồng chính:** mở trang `/dia-chi-cua-hang` → đối chiếu tổng số cửa hàng toàn quốc và trạng thái bản đồ Map4D → lọc theo Tỉnh/Thành phố (`Hồ Chí Minh`, `Hà Nội`, `Đà Nẵng`, `Cần Thơ`) → lọc tiếp theo Quận/Huyện (`Quận 1`) → đổi sang tỉnh khác để kiểm tra reset quận và chọn lại mặc định `Chọn tỉnh/thành phố` → kiểm tra thông tin cửa hàng (địa chỉ, giờ mở cửa, `tel:`, Google Maps `daddr`) → thử tìm kiếm ở ô vị trí và kiểm tra `F5`, `Back`, đổi tỉnh nhanh liên tiếp, đa tab, mobile.
+
+| Thành phần | Input / điều kiện | Output quan sát |
 |---|---|---|
-| Tải trang & Danh sách | Truy cập `/dia-chi-cua-hang` | Dropdown Tỉnh/Thành tải đủ lựa chọn (>1 option), danh sách thẻ `.boxMap-store` hiển thị và khớp số đếm ở `.boxMap-store-count` |
-| Lọc Tỉnh/Thành & Quận/Huyện | Chọn `Hồ Chí Minh`, chọn `Quận 1`, đổi sang `Hà Nội`, đổi nhanh liên tiếp nhiều tỉnh | Địa chỉ các cửa hàng vật lý thuộc đúng tỉnh/quận (chấp nhận định dạng `TP HCM`/`TP. HCM`, ghi nhận rõ ngoại lệ `CellphoneS Kho giao hàng Online`); đổi tỉnh phải reset dropdown quận về giá trị mặc định (`0`) |
-| Tìm kiếm cửa hàng | Tên đường hợp lệ, có dấu/không dấu, hoa/thường, khoảng trắng, ký tự đặc biệt, từ khóa không tồn tại | Lọc đúng cửa hàng tương ứng hoặc hiển thị trạng thái không có kết quả rõ ràng, không lỗi giao diện |
-| Thông tin & Chỉ đường | Thẻ cửa hàng trong danh sách | Có tên `CellphoneS`, giờ mở cửa đúng định dạng (`\d{1,2}h\d{2}`), số điện thoại hợp lệ khớp `href="tel:..."`, link `Xem đường đi` trỏ `https://www.google.com/maps?daddr=...` hợp lệ |
-| State & Ngoại lệ | F5 Reload, Back/Forward, mở 2 tab, viewport mobile (`390x844`), timeout SDK bản đồ bên thứ ba | Giữ trải nghiệm ổn định; không treo spinner vĩnh viễn khi dịch vụ bản đồ ngoài gặp sự cố |
+| Danh sách & Bản đồ | Mở `/dia-chi-cua-hang` | Tải `>50` tỉnh/thành, hiển thị tổng số cửa hàng toàn quốc khớp số thẻ `.boxMap-store`, bản đồ Map4D hiển thị `canvas`/`iframe` và tắt spinner `.lds-ring` |
+| Bộ lọc Tỉnh / Quận | `Hồ Chí Minh`, `Hồ Chí Minh` + `Quận 1`, đổi sang `Hà Nội`, `Đà Nẵng`, `Cần Thơ`, chọn lại mặc định | Dòng `.boxMap-store-count` cập nhật đúng khu vực; đổi tỉnh tự reset dropdown quận về `'0'`; chọn lại mặc định khôi phục toàn bộ danh sách |
+| Thông tin & Liên kết | Thẻ `.boxMap-store` bán lẻ | Hiển thị địa chỉ `CellphoneS`, giờ mở cửa định dạng `XhXX`, số điện thoại `0XXXXXXXXX` khớp `a[href^="tel:"]` và nút `Xem đường đi` trỏ `www.google.com/maps?daddr=...` |
+| Ô tìm kiếm vị trí | `'zzzzqqq999'`, `'Nguyễn Huệ'`, `'<b>test</b>'`, `'     '`, `'@#$%^&*()[]{}'`, `'a'`, 255 ký tự `'a'` | Không render HTML (an toàn XSS), không crash/HTTP 500; kiểm tra khả năng lọc thực tế của ô tìm kiếm |
+| Trạng thái, Ngoại lệ & Mobile | `F5` sau khi lọc `HCM/Quận 1`, đi `/` rồi `Back`, đổi nhanh 3 tỉnh, 2 tab độc lập, `pageerror`, viewport `390×844` | `Back`, đổi nhanh 3 tỉnh, 2 tab và mobile hoạt động ổn định; ghi nhận hành vi mất bộ lọc khi `F5` và lỗi JS runtime khi tải trang |
 
-* **Quy tắc nghiệp vụ (Business Rules):**
-  * Số lượng hiển thị ở dòng tổng `.boxMap-store-count` phải khớp với số thẻ `.boxMap-store` thực tế đang hiển thị.
-  * Đổi Tỉnh/Thành bắt buộc reset Quận/Huyện về trạng thái mặc định và làm mới lại danh sách cửa hàng theo tỉnh mới.
-  * Ngoại lệ `CellphoneS Kho giao hàng Online` (không có địa chỉ vật lý) cần được kiểm soát rõ, không che lấp lỗi sai địa phương của cửa hàng vật lý.
-* **Ngoại lệ & Tình huống dễ phát sinh lỗi:**
-  * Lỗi dịch vụ bản đồ ngoài (`Map4D` SDK timeout gây `ReferenceError: map4d is not defined` làm treo spinner `.lds-ring` và rỗng dropdown tỉnh — cần kiểm tra lại tại thời điểm chạy Final).
-  * Chuyển lọc Tỉnh nhanh liên tiếp (Race Condition), kết hợp Tỉnh + từ khóa mâu thuẫn, tỉnh ít/0 cửa hàng, responsive trên màn hình nhỏ.
-* **Độ phủ hiện tại:** 6 case nền tảng `ST-001`..`ST-006` (`[Cần mở rộng lên ~25–30 TC phủ đủ 8 nhóm Test Scenarios và nhập vào sheet Store Locator của workbook Excel; lưu ý thống nhất phân công với thành viên cùng nhóm để tránh trùng lặp chức năng]`).
+**Quy tắc và cơ sở kiểm thử:**
 
----
+- Tổng số cửa hàng toàn quốc và từng khu vực có thể thay đổi khi CellphoneS mở rộng/đóng cửa hàng; luôn đối chiếu động giữa số đếm ở `.boxMap-store-count` và số phần tử `.boxMap-store` thực tế.
+- Mọi bản ghi hiển thị trong danh sách cửa hàng bán lẻ phải có đủ thông tin tối thiểu để khách đến mua hoặc liên hệ (địa chỉ hợp lệ, giờ mở cửa, `tel:` đúng định dạng, liên kết Google Maps) và không trùng lặp hoàn toàn địa chỉ.
+- Bốn defect thực tế đã xác minh trên Store Locator: danh sách bán lẻ Hà Nội (`39 cửa hàng`) lẫn 2 kho nội bộ (`CellphoneS Kho tổng Hà Nội`, `CellphoneS Kho giao hàng Online`) thiếu SĐT `tel:` và link Google Maps (`G15_23130216_ST_001`), ô tìm kiếm vị trí không lọc danh sách cửa hàng khi nhập từ khóa + Enter (`G15_23130216_ST_002`), bộ lọc Tỉnh/Quận không đồng bộ URL nên mất sạch khi `F5` (`G15_23130216_ST_003`), và phát sinh 2 lỗi runtime JS chưa bắt (`Uncaught TypeError`) khi tải trang cùng 186/186 thẻ cửa hàng không thể focus bằng bàn phím (`G15_23130216_ST_004`).
 
-## 4. Traceability & Đồng bộ tài liệu online
-* Toàn bộ Test Scenarios, Test Steps, Test Data, Expected/Actual Result và Evidence được quản lý đồng bộ tại `Group15_23130216_QuachHongNhan.xlsx` và cập nhật trực tiếp lên **Google Sheets 1 dùng chung của nhóm**.
-* Danh sách tối thiểu 10 Defects được quản lý tại `23130216_QuachHongNhan_Defects.xlsx`, phân tích tại `DefectAnalysis.md` và cập nhật lên **Google Sheets `Group15_Defects`** của nhóm.
+**Ngoại lệ:** thời gian nạp dữ liệu tỉnh/quận và bản đồ Map4D phụ thuộc kết nối mạng; một số cửa hàng tại tỉnh có thể chứa kho nội bộ; cần dừng ngay nếu gặp HTTP 403/CAPTCHA.
+
+**Độ phủ:** **25 ID (`ST-001`..`ST-025`)** tương ứng **25 khai báo test** trong `Store Locator/StoreLocator.spec.cjs`, phủ đủ các nhóm chức năng, dữ liệu, validation, biên, trạng thái, ngoại lệ và responsive.
+
+## Traceability và điểm cần hoàn thiện
+
+- Toàn bộ Test Scenarios (`TestDesign`), điều kiện đầu vào (`Preconditions`, `Test Data / Input`), các bước (`Test procedure`), `Expected Result`, `Actual Result`, `Evidence` và cột `Automation` của cả **86 Test Case ID (PC 36 / SF 25 / ST 25)** được quản lý tập trung trong workbook chính [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xlsx) theo đúng mẫu 7 sheet, 14 cột A–N của nhóm; không tạo bảng test case Markdown trùng lặp.
+- Cả **12 defect thực tế** đều được liên kết hai chiều tới Test Case ID trong [23130216_QuachHongNhan_Defects.xlsx](23130216_QuachHongNhan_Defects.xlsx) (đúng mẫu 7 cột, 2 dòng/defect) và [DefectAnalysis.md](DefectAnalysis.md).
+- Về phạm vi chức năng nhóm: `Store Locator` hiện có trùng tên chức năng với thành viên Lê Quang Huy trên nhánh `main`; trong phạm vi cá nhân, bộ kịch bản vẫn giữ đủ 3 chức năng từ ASM8 theo quyết định đã thống nhất và cần nhóm lưu ý khi tổng hợp báo cáo cấp nhóm.
+- Đây là tài liệu phân tích cá nhân; khi tích hợp cuối kỳ, cần đồng bộ trực tiếp lên bộ tài liệu online chung và bảng `Group15_Defects` của nhóm.
+
+## Cấu trúc theo main ngày 02/12/2026
+
+Script cá nhân đã tổ chức đúng theo cấu trúc nhánh `main` gồm `Build PC/BuildPC.spec.mjs`, `Sforum/Sforum.spec.cjs` và `Store Locator/StoreLocator.spec.cjs` trong `Automation Testing Project - Group 15/23130216_QuachHongNhan`, kèm cấu hình Playwright, Page Object (`pages/`), helper chung (`support/`), dữ liệu (`test-data/`) và kịch bản demo bảo vệ (`defects/reproduce-defect.cjs`). Báo cáo/Excel/HTML nằm trong `Test Report - Group 15/23130216_QuachHongNhan`; ảnh và log minh chứng nằm trong `Envidence - Group15/23130216_QuachHongNhan`, chia đúng theo từng chức năng và `Integration/`.

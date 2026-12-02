@@ -1,0 +1,86 @@
+# Test Execution Report — Quách Hồng Nhân, 23130216
+
+Cập nhật ngày **02/12/2026** cho ba chức năng cá nhân **Build PC (PC)**, **Sforum (SF)** và **Store Locator (ST)** trên website thực tế CellphoneS (`https://cellphones.com.vn`). Bao gồm lượt chạy baseline đầy đủ 71 khai báo test (`final-20261202225613-13186`), lượt chạy kiểm chứng lại 3 case lỗi script/DOM (`final-20261202231053-13710`) và lượt chạy demo bảo vệ `G15_23130216_PC_001`. Không phải lượt chạy Full Suite toàn nhóm; không gộp nhiều lượt thành một lượt chạy đơn lẻ.
+
+## Kiểm chứng lại 3 case lỗi script/selector và chạy demo defect ngày 02/12/2026
+
+- **Targeted rerun `final-20261202231053-13710`**: chạy lại đúng 3 case (`SF-022`, `ST-003`, `ST-012`) từng thất bại ở baseline do hydration/selector không khớp DOM thật (không phải lỗi nghiệp vụ riêng). Kết quả đạt **3 Passed / 0 Failed / 0 Skipped**, tổng thời gian **14,41 giây**: [HTML](Integration/runs/final-20261202231053-13710/report/index.html), [JSON](Integration/runs/final-20261202231053-13710/report/execution-summary.json).
+  - `SF-022` (`2,8s`, Passed): ở baseline, thao tác `fill('iPhone')` + `Enter` chạy ngay sau `domcontentloaded` trước khi input tìm kiếm hoàn tất hydrate sự kiện bàn phím. Bổ sung click focus và retry `Enter` 1 lần trong helper `find()` giúp điều hướng `Back`/`Forward` đạt ổn định.
+  - `ST-003` (`5,4s`, Passed): ở baseline, lọc `Hồ Chí Minh → Quận 1` trả về 4 cửa hàng bán lẻ đúng Quận 1 kèm 1 bản ghi kho nội bộ `CellphoneS Kho tổng Hồ Chí Minh` (cùng nguyên nhân dữ liệu kho lẫn vào danh sách bán lẻ như `G15_23130216_ST_001` đã kiểm chứng ở `ST-010`). Đồng bộ bộ lọc bỏ tiền tố `CellphoneS Kho` cho `ST-003` giống `ST-002`/`ST-004` để tách bạch kiểm tra lọc địa chỉ với kiểm tra dữ liệu kho ở `ST-010`.
+  - `ST-012` (`4,5s`, Passed): ở baseline, script gọi `selectOption({ index: 0 })` lên `<option disabled>Chọn tỉnh/thành phố</option>` nên bị timeout 20s. Trên DOM thực tế của CellphoneS, thao tác khôi phục toàn quốc là bấm nút `"Hiển thị thông tin tất cả cửa hàng"`; đã cập nhật đúng selector và bước kiểm thử tương ứng.
+- **Demo tái hiện defect `G15_23130216_PC_001`**: chạy lệnh `PW_HEADLESS=1 npm run demo:defect` (`defects/reproduce-defect.cjs`), exit code `0`, in kết quả **`REPRODUCED`**. Payload GraphQL `ProductBuildPC` ghi nhận truy vấn gửi `filter_price: { from: 0, to: 0 }` kèm tên CPU chính xác `"CPU Intel Core i5 12400F"`, làm danh sách trả về rỗng/sai dòng. Bằng chứng gồm 2 ảnh chụp trước/sau và tệp quan sát tại [JSON demo](../../Envidence%20-%20Group15/23130216_QuachHongNhan/Build%20PC/defect-demo/buildpc-search-1796224914941/attempt-buildpc-search-1796224914941.json). Demo báo `REPRODUCED` chỉ xác nhận tái hiện lỗi; acceptance test `PC-025` vẫn giữ trạng thái `Failed`.
+
+## Kết quả runner thực tế ngày 02/12/2026
+
+| Run ID | Phạm vi | Nhận diện | Passed | Failed | Timeout | Skipped | Thời gian | Báo cáo |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| `final-20261202225613-13186` | Baseline đủ 3 chức năng cá nhân (`pc`, `sf`, `st`) | 71 | 53 | 15 | 0 | 3 | 437,55s | [HTML](Integration/runs/final-20261202225613-13186/report/index.html), [JSON](Integration/runs/final-20261202225613-13186/report/execution-summary.json) |
+| `final-20261202231053-13710` | Targeted rerun 3 case sau sửa selector/hydration (`SF-022`, `ST-003`, `ST-012`) | 3 | 3 | 0 | 0 | 0 | 14,41s | [HTML](Integration/runs/final-20261202231053-13710/report/index.html), [JSON](Integration/runs/final-20261202231053-13710/report/execution-summary.json) |
+
+### Phân bố baseline (`final-20261202225613-13186`) và cách tính tỷ lệ
+
+Nguồn duy nhất của bảng này: [execution-summary.json](Integration/runs/final-20261202225613-13186/report/execution-summary.json). Toàn bộ 71 khai báo test chạy tuần tự (`1 worker`, `retries: 0`, headless Chromium `vi-VN`), không phát sinh `timedOut` hay `interrupted`. Ba case `Skipped` (`PC-024`, `PC-027`, `PC-028`) là các case chủ động bỏ qua vì thiếu tiền đề trên UI online hiện hành.
+
+| Chức năng | Khai báo test | Số ID phủ | Passed | Failed | Timeout | Skipped |
+|---|---:|---:|---:|---:|---:|---:|
+| Build PC (`pc`) | 21 | 36 | 14 | 4 | 0 | 3 |
+| Sforum (`sf`) | 25 | 25 | 20 | 5 | 0 | 0 |
+| Store Locator (`st`) | 25 | 25 | 19 | 6 | 0 | 0 |
+| **Tổng baseline** | **71** | **86** | **53** | **15** | **0** | **3** |
+
+- **Trên mẫu số 68 khai báo đã thực thi** (`Passed + Failed`, loại trừ 3 `Skipped`): Passed `53/68` = **77,94%**, Failed `15/68` = **22,06%** (khớp đúng `metrics` trong `execution-summary.json`).
+- **Trên mẫu số toàn bộ 71 khai báo**: Passed `53/71` = **74,65%**, Failed `15/71` = **21,13%**, Skipped `3/71` = **4,23%** (làm tròn độc lập). Hai mẫu số này được tách bạch, không dùng thay thế cho nhau.
+- **Thời gian thực thi toàn baseline:** **437,55 giây** (~**7 phút 18 giây**), lấy trực tiếp từ `durationMs` của runner.
+
+## Kết quả mới nhất từng dòng workbook (86 Test Case ID)
+
+Workbook [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xlsx) theo dõi trạng thái mới nhất có bằng chứng của cả **86 Test Case ID** (83 ID đã thực thi từ baseline `final-20261202225613-13186` kết hợp targeted rerun `final-20261202231053-13710` cho 3 ID `SF-022`, `ST-003`, `ST-012`, và 3 ID `Skipped`). Mỗi dòng ghi rõ `Run ID`, kết quả thực tế và đường dẫn bằng chứng tương ứng; không gộp 2 lượt chạy thành một lượt duy nhất.
+
+| Chức năng | Passed | Failed | Skipped | Untested | Tổng ID | Báo cáo HTML |
+|---|---:|---:|---:|---:|---:|---|
+| Build PC | 29 | 4 | 3 | 0 | 36 | [Build PC/index.html](Build%20PC/index.html) |
+| Sforum | 21 | 4 | 0 | 0 | 25 | [Sforum/index.html](Sforum/index.html) |
+| Store Locator | 21 | 4 | 0 | 0 | 25 | [Store Locator/index.html](Store%20Locator/index.html) |
+| **Tổng cá nhân** | **71** | **12** | **3** | **0** | **86** | |
+
+- **Tỷ lệ trên 83 ID đã thực thi** (sau targeted rerun): Passed `71/83` = **85,54%**, Failed `12/83` = **14,46%**.
+- **Tỷ lệ trên toàn bộ 86 ID**: Passed `71/86` = **82,56%**, Failed `12/86` = **13,95%**, Skipped `3/86` = **3,49%**.
+- Cả **12 Test Case ID đang `Failed`** đều tương ứng chính xác 1–1 với **12 defect thực tế** đã xác minh trên CellphoneS.
+
+## Phân tích 15 trường hợp thất bại ở baseline
+
+| Test Case ID | Quan sát thực tế ở baseline | Phân loại | Trạng thái sau triage | Liên kết Defect |
+|---|---|---|---|---|
+| `PC-025` | Tìm `"CPU Intel Core i5 12400F"` nhưng kết quả đầu trả `"CPU Intel Core i9 14900KF (Tray)"` và các CPU AMD Ryzen | Lỗi website (tìm kiếm) | Giữ `Failed` | `G15_23130216_PC_001` |
+| `PC-033` | Reset ở Tab A còn 0 linh kiện nhưng Tab B vẫn hiển thị `1` linh kiện (`.build-component-complete` count = `1`) | Lỗi website (đồng bộ đa tab) | Giữ `Failed` | `G15_23130216_PC_002` |
+| `PC-034` | Nhấn `Escape` khi mở modal CPU nhưng ô tìm kiếm trong modal vẫn `visible` | Lỗi website (bàn phím/modal) | Giữ `Failed` | `G15_23130216_PC_003` |
+| `PC-035` | Nhập 5 dấu cách `'     '` vào ô tìm kiếm CPU làm danh sách tụt về `0` sản phẩm | Lỗi website (không trim input) | Giữ `Failed` | `G15_23130216_PC_004` |
+| `SF-014` | Tìm `"C++"` nhưng H1 hiển thị `"Bạn đang tìm kiếm: C"` (bị xóa dấu `+`) | Lỗi website (validation/strip ký tự) | Giữ `Failed` | `G15_23130216_SF_002` |
+| `SF-017` | Tìm 300 ký tự `'a'` trả HTTP 403 `"Website đang bảo trì"`, mất toàn bộ H1 và giao diện Sforum | Lỗi website (biên độ dài / 403) | Giữ `Failed` | `G15_23130216_SF_001` |
+| `SF-020` | Mở `/sforum/search?tim_kiem=` trả HTTP 200 với H1 cụt `"Bạn đang tìm kiếm:"` và treo skeleton vô hạn | Lỗi website (ngoại lệ tham số rỗng) | Giữ `Failed` | `G15_23130216_SF_003` |
+| `SF-022` | `fill('iPhone')` + `Enter` chạy trước khi input kịp hydrate nên URL vẫn ở `/sforum` | Lỗi timing script | **Passed** tại rerun `final-20261202231053-13710` | Không phải defect |
+| `SF-024` | Mở Chủ đề hot `#Black Friday` (`/sforum/tag/black-friday`) hiển thị `"Không có bài viết nào."` dù có 4 bài `NỔI BẬT NHẤT` | Lỗi website (dữ liệu tag mâu thuẫn) | Giữ `Failed` | `G15_23130216_SF_004` |
+| `ST-003` | Danh sách `HCM / Quận 1` lẫn thêm 1 kho `CellphoneS Kho tổng Hồ Chí Minh` không ghi Quận 1 | Khớp mẫu kho nội bộ (`ST_001`) + lọc kiểm chứng địa chỉ | **Passed** tại rerun `final-20261202231053-13710` | Ghi nhận bổ sung vào `G15_23130216_ST_001` |
+| `ST-010` | Danh sách Hà Nội chứa 2 kho nội bộ (`Kho tổng Hà Nội`, `Kho giao hàng Online`) thiếu `tel:` và Google Maps | Lỗi website (dữ liệu kho lẫn bán lẻ) | Giữ `Failed` | `G15_23130216_ST_001` |
+| `ST-012` | Script chọn `<option disabled>Chọn tỉnh/thành phố</option>` thay vì bấm nút `"Hiển thị thông tin tất cả cửa hàng"` | Lỗi selector script | **Passed** tại rerun `final-20261202231053-13710` | Không phải defect |
+| `ST-014` | Nhập `'zzzzqqq999'` + `Enter` tại `Hồ Chí Minh` vẫn giữ nguyên toàn bộ `51` cửa hàng | Lỗi website (ô tìm kiếm không lọc) | Giữ `Failed` | `G15_23130216_ST_002` |
+| `ST-020` | Nhấn `F5` sau khi lọc `HCM/Quận 1` (5 cửa hàng) làm mất bộ lọc và quay về `186` cửa hàng | Lỗi website (không lưu state URL) | Giữ `Failed` | `G15_23130216_ST_003` |
+| `ST-024` | Tải trang `/dia-chi-cua-hang` phát sinh 2 lỗi `Uncaught TypeError` (`clientWidth`, `unshift`) | Lỗi website (runtime JS) | Giữ `Failed` | `G15_23130216_ST_004` |
+
+## Lịch sử được giữ để đối chiếu
+
+| Lượt / giai đoạn | Phạm vi | Kết quả gốc | Ghi chú |
+|---|---|---|---|
+| ASM8 (`Build PC`, `Sforum`, `Store Locator`) | 22 test cơ bản (30 TC Build PC trong Excel, 6 test Sforum, 6 test Store Locator) | Chạy thực tế trên nhánh `HongNhan` trước khi đồng bộ cấu trúc `main` | Đã giữ đầy đủ lịch sử commit trên nhánh `HongNhan` khi hợp nhất `main` |
+| Final Baseline (`final-20261202225613-13186`) | 71 khai báo test phủ 86 ID | 53 Passed, 15 Failed, 3 Skipped (`437,55s`) | Đủ 3 chức năng theo chuẩn `main` |
+| Final Targeted Rerun (`final-20261202231053-13710`) | 3 case sửa selector/hydration (`SF-022`, `ST-003`, `ST-012`) | 3 Passed, 0 Failed (`14,41s`) | Xác nhận 12 case còn lại là 100% lỗi thật của website |
+
+## An toàn và phần còn lại
+
+- Toàn bộ lượt chạy thực thi trên phiên khách sạch của `https://cellphones.com.vn`, không lưu thông tin đăng nhập, không đặt hàng/thanh toán và không làm ảnh hưởng dữ liệu người dùng khác.
+- Guard HTTP 403/CAPTCHA hoạt động xuyên suốt các lượt chạy; chỉ tách ngoại lệ có kiểm soát cho `SF-017` để ghi nhận chính xác defect biên độ dài 300 ký tự mà không chặn 33 test hợp lệ phía sau.
+- Công việc còn lại ở cấp nhóm: ghép phần kiểm thử cá nhân vào nhánh `main` qua Pull Request, thống nhất phạm vi chức năng trùng (`Store Locator`), đồng bộ sheet cá nhân vào file online `Group15_Defects` và chạy Full Suite tích hợp toàn nhóm.
+
+## Cấu trúc theo main ngày 02/12/2026
+
+Mã nguồn lưu trong `Automation Testing Project - Group 15/23130216_QuachHongNhan/` (`Build PC/BuildPC.spec.mjs`, `Sforum/Sforum.spec.cjs`, `Store Locator/StoreLocator.spec.cjs`). Báo cáo tổng hợp, hai file Excel chuẩn mẫu nhóm và ba trang HTML di động lưu tại `Test Report - Group 15/23130216_QuachHongNhan/`; ảnh chụp và log lưu tại `Envidence - Group15/23130216_QuachHongNhan/` theo từng chức năng và `Integration/runs/`.
