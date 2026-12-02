@@ -47,6 +47,7 @@ const trackedFiles = [
   'Store Locator/StoreLocator.spec.cjs',
   'pages/build-pc.mjs',
   'support/fixtures.cjs',
+  'support/site-guard.cjs',
   'support/summary-reporter.cjs',
   'test-data/data.json',
   'playwright.config.js',

@@ -44,9 +44,9 @@ module.exports = defineConfig({
   use: {
     baseURL: 'https://cellphones.com.vn',
     browserName: 'chromium',
-    channel: process.env.PW_CHANNEL || 'chrome',
-    headless: false,
-    launchOptions: { slowMo: 300 },
+    ...(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {}),
+    headless: process.env.PW_HEADLESS === '1',
+    launchOptions: { slowMo: process.env.PW_HEADLESS === '1' ? 0 : 250 },
     viewport: { width: 1280, height: 800 },
     locale: 'vi-VN',
     actionTimeout: 20000,

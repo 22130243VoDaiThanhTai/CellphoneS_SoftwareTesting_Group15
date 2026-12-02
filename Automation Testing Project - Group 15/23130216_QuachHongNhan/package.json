@@ -9,7 +9,8 @@
     "test:pc": "node run-suite.cjs --project=pc",
     "test:sf": "node run-suite.cjs --project=sf",
     "test:st": "node run-suite.cjs --project=st",
-    "test:list": "playwright test --list"
+    "test:list": "playwright test --list",
+    "demo:defect": "node defects/reproduce-defect.cjs"
   },
   "devDependencies": {
     "@playwright/test": "1.64.1"

@@ -2,27 +2,7 @@ const base = require('@playwright/test');
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-
-function markBlocked(details) {
-  const flag = process.env.GROUP15_BLOCK_FILE;
-  if (!flag) return;
-  fs.mkdirSync(path.dirname(flag), { recursive: true });
-  fs.writeFileSync(flag, JSON.stringify({ at: new Date().toISOString(), ...details }, null, 2));
-}
-
-async function assertAvailable(page, response) {
-  if (response?.status() === 403) {
-    markBlocked({ reason: 'HTTP 403 main document', url: page.url() });
-    throw new Error('Website trả HTTP 403; dừng các test còn lại của lượt chạy.');
-  }
-  const challenge = page
-    .getByText(/Access to cellphones\.com\.vn was denied|HTTP ERROR 403|verify you are human|complete the CAPTCHA/i)
-    .first();
-  if (await challenge.isVisible().catch(() => false)) {
-    markBlocked({ reason: 'Visible access challenge', url: page.url() });
-    throw new Error('Trang có CAPTCHA/thông báo chặn; không tiếp tục hoặc vượt chặn.');
-  }
-}
+const { markBlocked, assertAvailable } = require('./site-guard.cjs');
 
 const test = base.test.extend({
   group15Guard: [
@@ -30,6 +10,7 @@ const test = base.test.extend({
       const flag = process.env.GROUP15_BLOCK_FILE;
       test.skip(Boolean(flag && fs.existsSync(flag)), 'Lượt chạy đã gặp HTTP 403/CAPTCHA; không thử vượt chặn.');
 
+      const allowBoundary403 = testInfo.annotations.some(a => a.type === 'allow-boundary-403');
       const onResponse = response => {
         const request = response.request();
         if (
@@ -39,6 +20,11 @@ const test = base.test.extend({
           new URL(response.url()).hostname === 'cellphones.com.vn' &&
           response.status() === 403
         ) {
+          const parsedUrl = new URL(response.url());
+          const q = parsedUrl.searchParams.get('tim_kiem') || '';
+          if (allowBoundary403 && parsedUrl.pathname.startsWith('/sforum/search') && q.length >= 200) {
+            return;
+          }
           markBlocked({ reason: 'HTTP 403 navigation', url: response.url(), test: testInfo.title });
         }
       };
@@ -54,6 +40,12 @@ const test = base.test.extend({
           }
         );
       }
+      await page.addLocatorHandler(
+        page.locator('#subscriberEmail button.cancel-button-top'),
+        async button => {
+          await button.click();
+        }
+      );
       await page.addLocatorHandler(
         page.getByRole('button', { name: 'Bữa khác nha!', exact: true }),
         async button => {

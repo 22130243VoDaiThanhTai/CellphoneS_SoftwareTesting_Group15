@@ -31,8 +31,10 @@ export class BuildPcPage {
     await this.dismissPromotion();
   }
   async dismissPromotion() {
+    const emailClose = this.page.locator('#subscriberEmail button.cancel-button-top').first();
+    if (await emailClose.isVisible().catch(() => false)) await emailClose.click().catch(() => {});
     const dismiss = this.page.getByRole('button', {name: 'Bữa khác nha!', exact: true});
-    if (await dismiss.isVisible()) await dismiss.click();
+    if (await dismiss.isVisible().catch(() => false)) await dismiss.click().catch(() => {});
   }
   async openGroup(group) {
     await this.dismissPromotion();
