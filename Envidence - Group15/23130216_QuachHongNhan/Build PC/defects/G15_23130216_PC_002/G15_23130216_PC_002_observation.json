@@ -1,0 +1,17 @@
+{
+  "id": "G15_23130216_PC_002",
+  "moduleFolder": "Build PC",
+  "startedAt": "2026-12-02T15:15:44.061Z",
+  "finishedAt": "2026-12-02T15:15:53.560Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/may-tinh-de-ban/build-pc.html",
+  "tabBBefore": 1,
+  "tabAAfterReset": 0,
+  "tabBAfterResetWithoutReload": 1,
+  "screenshots": [
+    "tabB_before_reset.png",
+    "tabA_after_reset.png",
+    "tabB_stale_after_tabA_reset.png"
+  ],
+  "summary": "Tab A reset (0 items), Tab B remains stale (1 item) without storage sync"
+}

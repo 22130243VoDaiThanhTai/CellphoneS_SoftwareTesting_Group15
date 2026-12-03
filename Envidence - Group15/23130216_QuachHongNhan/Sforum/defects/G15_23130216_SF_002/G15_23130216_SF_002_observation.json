@@ -1,0 +1,30 @@
+{
+  "id": "G15_23130216_SF_002",
+  "moduleFolder": "Sforum",
+  "startedAt": "2026-12-02T15:16:22.337Z",
+  "finishedAt": "2026-12-02T15:16:33.581Z",
+  "reproduced": true,
+  "samples": [
+    {
+      "input": "C#",
+      "url": "https://cellphones.com.vn/sforum/search?tim_kiem=C",
+      "h1": "Bạn đang tìm kiếm: C"
+    },
+    {
+      "input": "C++",
+      "url": "https://cellphones.com.vn/sforum/search?tim_kiem=C",
+      "h1": "Bạn đang tìm kiếm: C"
+    },
+    {
+      "input": "test_123_abc",
+      "url": "https://cellphones.com.vn/sforum/search?tim_kiem=test123abc",
+      "h1": "Bạn đang tìm kiếm: test123abc"
+    }
+  ],
+  "screenshots": [
+    "search_csharp.png",
+    "search_cpp.png",
+    "search_underscore.png"
+  ],
+  "summary": "\"C#\" -> \"Bạn đang tìm kiếm: C\"; \"C++\" -> \"Bạn đang tìm kiếm: C\"; \"test_123_abc\" -> \"Bạn đang tìm kiếm: test123abc\""
+}

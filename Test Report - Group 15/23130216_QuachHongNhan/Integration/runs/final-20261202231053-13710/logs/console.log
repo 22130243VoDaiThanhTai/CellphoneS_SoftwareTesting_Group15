@@ -1,0 +1,8 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 [sf] › Sforum/Sforum.spec.cjs:209:3 › Sforum — Trang tin tức công nghệ › SF-022: điều hướng Back và Forward giữa chi tiết bài viết và kết quả tìm kiếm (2.8s)
+  ✓  2 [st] › Store Locator/StoreLocator.spec.cjs:41:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-003: lọc Hồ Chí Minh + Quận 1 và đối chiếu địa chỉ (5.4s)
+  ✓  3 [st] › Store Locator/StoreLocator.spec.cjs:148:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-012: bấm "Hiển thị thông tin tất cả cửa hàng" khôi phục danh sách toàn quốc (4.5s)
+
+  3 passed (14.4s)

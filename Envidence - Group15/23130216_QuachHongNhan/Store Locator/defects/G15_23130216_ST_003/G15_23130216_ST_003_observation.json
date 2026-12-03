@@ -1,0 +1,18 @@
+{
+  "id": "G15_23130216_ST_003",
+  "moduleFolder": "Store Locator",
+  "startedAt": "2026-12-02T15:16:57.972Z",
+  "finishedAt": "2026-12-02T15:17:09.176Z",
+  "reproduced": true,
+  "urlBeforeReload": "https://cellphones.com.vn/dia-chi-cua-hang",
+  "countFiltered": 5,
+  "countTextFiltered": "Có 5 cửa hàng khu vực Quận 1",
+  "provAfterReload": "0",
+  "countAfterReload": 186,
+  "countTextAfterReload": "Có 186 cửa hàng gần vị trí hiện tại của bạn",
+  "screenshots": [
+    "before_reload_hcm_q1.png",
+    "after_reload_reset_all.png"
+  ],
+  "summary": "Filtered HCM/Q1 (5, url=https://cellphones.com.vn/dia-chi-cua-hang) -> F5 reset to 186 (Có 186 cửa hàng gần vị trí hiện tại của bạn)"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "G15_23130216_ST_004",
+  "moduleFolder": "Store Locator",
+  "startedAt": "2026-12-02T15:17:09.183Z",
+  "finishedAt": "2026-12-02T15:17:14.556Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/dia-chi-cua-hang",
+  "pageErrors": [
+    "Uncaught TypeError: Cannot read properties of null (reading 'clientWidth')",
+    "Uncaught TypeError: Cannot read properties of undefined (reading 'unshift')"
+  ],
+  "cardA11y": {
+    "total": 186,
+    "nonFocusableCards": 186,
+    "sampleTag": "DIV",
+    "sampleTabIndex": -1
+  },
+  "screenshots": [
+    "store_locator_runtime_error.png"
+  ],
+  "summary": "pageErrors=2 (Uncaught TypeError: Cannot read properties of null (reading 'clientWidth')), nonFocusableCards=186/186"
+}

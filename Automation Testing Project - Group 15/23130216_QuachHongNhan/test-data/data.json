@@ -1,0 +1,33 @@
+{
+  "baseUrl": "https://cellphones.com.vn",
+  "buildPc": {
+    "path": "/may-tinh-de-ban/build-pc.html",
+    "coreGroups": [
+      "CPU",
+      "Mainboard",
+      "RAM",
+      "Ổ cứng SSD",
+      "Card màn hình",
+      "Nguồn máy tính",
+      "Case máy tính",
+      "Tản nhiệt CPU"
+    ],
+    "noResultKeyword": "zzx_no_product_987654"
+  },
+  "sforum": {
+    "path": "/sforum",
+    "validKeyword": "iPhone",
+    "noResultKeyword": "zzxnoarticle987654",
+    "categories": ["Đánh giá", "Thủ thuật"]
+  },
+  "storeLocator": {
+    "path": "/dia-chi-cua-hang",
+    "provinces": {
+      "hcm": "Hồ Chí Minh",
+      "hanoi": "Hà Nội"
+    },
+    "districts": {
+      "hcmDistrict1": "Quận 1"
+    }
+  }
+}

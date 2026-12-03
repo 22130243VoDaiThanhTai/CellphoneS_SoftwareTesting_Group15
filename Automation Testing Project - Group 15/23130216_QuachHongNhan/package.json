@@ -1,0 +1,18 @@
+{
+  "name": "cellphones-group15-23130216",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Final Project: Build PC, Sforum và Hệ thống cửa hàng (Store Locator) — 23130216 Quách Hồng Nhân",
+  "scripts": {
+    "test": "node run-suite.cjs",
+    "test:headed": "node run-suite.cjs --headed",
+    "test:pc": "node run-suite.cjs --project=pc",
+    "test:sf": "node run-suite.cjs --project=sf",
+    "test:st": "node run-suite.cjs --project=st",
+    "test:list": "playwright test --list",
+    "demo:defect": "node defects/reproduce-defect.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1"
+  }
+}

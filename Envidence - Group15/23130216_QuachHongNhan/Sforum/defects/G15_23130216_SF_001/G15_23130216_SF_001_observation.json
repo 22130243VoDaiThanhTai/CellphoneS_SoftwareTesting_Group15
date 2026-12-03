@@ -1,0 +1,18 @@
+{
+  "id": "G15_23130216_SF_001",
+  "moduleFolder": "Sforum",
+  "startedAt": "2026-12-02T15:15:53.569Z",
+  "finishedAt": "2026-12-02T15:16:22.333Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/sforum/search?tim_kiem=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "inputLength": 300,
+  "h1": "",
+  "h3Count": 0,
+  "emptyMessageVisible": false,
+  "mainTextLength": 0,
+  "screenshots": [
+    "before_submit_300chars.png",
+    "after_submit_blank_page.png"
+  ],
+  "summary": "300-char search -> h1=\"\", h3Count=0, emptyMsg=false, mainTextLen=0"
+}

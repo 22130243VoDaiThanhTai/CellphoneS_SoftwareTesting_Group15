@@ -1,0 +1,20 @@
+{
+  "id": "G15_23130216_PC_003",
+  "moduleFolder": "Build PC",
+  "startedAt": "2026-12-02T15:15:35.071Z",
+  "finishedAt": "2026-12-02T15:15:38.750Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/may-tinh-de-ban/build-pc.html",
+  "activeBeforeEsc": {
+    "tag": "BUTTON",
+    "cls": "build-component-not-complete-select-btn button__select-pc",
+    "text": "Chọn",
+    "insideModal": false
+  },
+  "modalStillOpenAfterEscape": true,
+  "screenshots": [
+    "modal_open_before_escape.png",
+    "modal_still_open_after_escape.png"
+  ],
+  "summary": "activeElement insideModal=false (build-component-not-complete-select-btn button__select-pc), stillOpenAfterEscape=true"
+}

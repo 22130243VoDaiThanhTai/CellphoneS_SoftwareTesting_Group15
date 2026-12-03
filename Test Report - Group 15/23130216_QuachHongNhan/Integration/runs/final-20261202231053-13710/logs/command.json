@@ -1,0 +1,12 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "--grep",
+    "SF-022|ST-003|ST-012"
+  ],
+  "runId": "final-20261202231053-13710",
+  "startedAt": "2026-12-02T16:10:53.407Z",
+  "node": "v22.23.5"
+}

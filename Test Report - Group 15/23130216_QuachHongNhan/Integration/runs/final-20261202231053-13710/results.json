@@ -1,0 +1,392 @@
+{
+  "config": {
+    "argv": [
+      "/opt/homebrew/Cellar/node@22/22.23.5_1/bin/node",
+      "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/node_modules/@playwright/test/cli.js",
+      "test",
+      "--grep",
+      "SF-022|ST-003|ST-012"
+    ],
+    "configFile": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/playwright.config.js",
+    "rootDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "pc",
+        "name": "pc",
+        "testDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": [
+          "/Build PC\\/.*\\.spec\\.(js|cjs|mjs)$/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "sf",
+        "name": "sf",
+        "testDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": [
+          "/Sforum\\/.*\\.spec\\.(js|cjs|mjs)$/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "st",
+        "name": "st",
+        "testDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": [
+          "/Store Locator\\/.*\\.spec\\.(js|cjs|mjs)$/"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "pc",
+        "testDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "snapshotDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "headless": true,
+          "launchOptions": {
+            "slowMo": 0
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "pc"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "sf",
+        "testDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "snapshotDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "headless": true,
+          "launchOptions": {
+            "slowMo": 0
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "sf"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "st",
+        "testDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "snapshotDir": "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "headless": true,
+          "launchOptions": {
+            "slowMo": 0
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "st"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/quachnhan/Downloads/test/Test Report - Group 15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/quachnhan/Downloads/test/Test Report - Group 15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/results.json"
+        }
+      ],
+      [
+        "/Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/support/summary-reporter.cjs",
+        {
+          "reportDir": "/Users/quachnhan/Downloads/test/Test Report - Group 15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/report",
+          "runId": "final-20261202231053-13710"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Sforum/Sforum.spec.cjs",
+      "file": "Sforum/Sforum.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Sforum — Trang tin tức công nghệ",
+          "file": "Sforum/Sforum.spec.cjs",
+          "line": 27,
+          "column": 6,
+          "specs": [
+            {
+              "title": "SF-022: điều hướng Back và Forward giữa chi tiết bài viết và kết quả tìm kiếm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "sf",
+                  "projectName": "sf",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2828,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T16:10:54.388Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/attachments/execution-screenshot-d160d7fe9d834d75139e1c804b1123695266e89b.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1f62daf3fe5d56efe119-140d4b40391991e1f3a7",
+              "file": "Sforum/Sforum.spec.cjs",
+              "line": 209,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Store Locator/StoreLocator.spec.cjs",
+      "file": "Store Locator/StoreLocator.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Store Locator — Hệ thống cửa hàng CellphoneS",
+          "file": "Store Locator/StoreLocator.spec.cjs",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "ST-003: lọc Hồ Chí Minh + Quận 1 và đối chiếu địa chỉ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "st",
+                  "projectName": "st",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5446,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T16:10:58.058Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/attachments/execution-screenshot-c2c98a4a9c96201f1ebf42e8462be03e82460109.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a655c2a7774d8e7ef3cd-f05ad007f4bfd3f1bb2a",
+              "file": "Store Locator/StoreLocator.spec.cjs",
+              "line": 41,
+              "column": 3
+            },
+            {
+              "title": "ST-012: bấm \"Hiển thị thông tin tất cả cửa hàng\" khôi phục danh sách toàn quốc",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "st",
+                  "projectName": "st",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4546,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T16:11:03.627Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts/Store Locator-StoreLocator-4538b-ôi-phục-danh-sách-toàn-quốc-st/attachments/execution-screenshot-3676578ce6d5f6fdcb15f66e9bc0cb1d9a4c23c2.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a655c2a7774d8e7ef3cd-2f91a91376f08a857ef6",
+              "file": "Store Locator/StoreLocator.spec.cjs",
+              "line": 148,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T16:10:53.844Z",
+    "duration": 14409.715,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

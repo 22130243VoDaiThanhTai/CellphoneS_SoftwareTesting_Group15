@@ -1,0 +1,17 @@
+{
+  "id": "G15_23130216_ST_002",
+  "moduleFolder": "Store Locator",
+  "startedAt": "2026-12-02T15:16:47.797Z",
+  "finishedAt": "2026-12-02T15:16:57.960Z",
+  "reproduced": true,
+  "url": "https://cellphones.com.vn/dia-chi-cua-hang",
+  "inpPlaceholder": "Nhập vị trí để tìm cửa hàng gần nhất",
+  "countBefore": 51,
+  "countAfterNotFound": 51,
+  "countAfterStreet": 51,
+  "screenshots": [
+    "before_search_input.png",
+    "after_search_notfound_still_all.png"
+  ],
+  "summary": "HCM stores=51; Enter \"zzzzqqq999\" -> still 51; Enter \"Nguyễn Huệ\" -> still 51"
+}

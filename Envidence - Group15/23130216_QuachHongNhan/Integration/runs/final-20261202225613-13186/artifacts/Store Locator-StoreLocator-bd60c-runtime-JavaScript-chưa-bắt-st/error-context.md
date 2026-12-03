@@ -1,0 +1,3498 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Store Locator/StoreLocator.spec.cjs >> Store Locator — Hệ thống cửa hàng CellphoneS >> ST-024: tải trang Hệ thống cửa hàng không phát sinh lỗi runtime JavaScript chưa bắt
+- Location: Store Locator/StoreLocator.spec.cjs:265:3
+
+# Error details
+
+```
+Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  - 1
++ Received  + 3
+
+- Array []
++ Array [
++   "Uncaught TypeError: Cannot read properties of null (reading 'clientWidth')",
++ ]
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - banner [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e9]:
+          - generic [ref=e15]:
+            - text: Sản phẩm
+            - strong [ref=e16]: Chính hãng - Xuất VAT
+            - text: đầy đủ
+          - generic [ref=e22]:
+            - strong [ref=e23]: Giao nhanh - Miễn phí
+            - text: cho đơn 300k
+          - generic [ref=e28]:
+            - strong [ref=e29]: Thu cũ
+            - text: giá ngon -
+            - strong [ref=e30]: Lên đời
+            - text: tiết kiệm
+          - generic [ref=e36]:
+            - text: Sản phẩm
+            - strong [ref=e37]: Chính hãng - Xuất VAT
+            - text: đầy đủ
+          - generic [ref=e43]:
+            - strong [ref=e44]: Giao nhanh - Miễn phí
+            - text: cho đơn 300k
+          - generic [ref=e49]:
+            - strong [ref=e50]: Thu cũ
+            - text: giá ngon -
+            - strong [ref=e51]: Lên đời
+            - text: tiết kiệm
+        - generic [ref=e52]:
+          - link "Cửa hàng gần bạn" [ref=e53] [cursor=pointer]:
+            - /url: /dia-chi-cua-hang
+          - link "Tra cứu đơn hàng" [ref=e61] [cursor=pointer]:
+            - /url: https://smember.com.vn/order?company_id=cellphones
+          - link "1800 2097" [ref=e66] [cursor=pointer]:
+            - /url: tel:18002097
+      - navigation [ref=e73]:
+        - link [ref=e74] [cursor=pointer]:
+          - /url: https://cellphones.com.vn/
+          - img "CellphoneS" [ref=e76]
+          - generic:
+            - img "CellphoneS"
+        - generic [ref=e77]:
+          - button "Danh mục" [ref=e78] [cursor=pointer]
+          - button "Hồ Chí Minh" [ref=e87] [cursor=pointer]
+        - generic [ref=e97]:
+          - button [ref=e99]
+          - textbox "Bạn muốn mua gì hôm nay?" [ref=e104]
+        - generic [ref=e105]:
+          - generic [ref=e106] [cursor=pointer]:
+            - generic [ref=e107]: Giỏ hàng
+            - generic [ref=e108]: "0"
+          - button "Đăng nhập" [ref=e115]
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - img "CPS store" [ref=e126]
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - paragraph [ref=e133]: 186 cửa hàng
+              - generic [ref=e134]:
+                - img "CPS ant icon" [ref=e135]
+                - paragraph [ref=e136]: ">3 triệu Smember"
+              - generic [ref=e137]:
+                - img "dtv-logo" [ref=e138]
+                - paragraph [ref=e139]: 37 cửa hàng
+              - generic [ref=e140]:
+                - img "dtv-logo" [ref=e141]
+                - paragraph [ref=e142]: 4 cửa hàng
+            - paragraph [ref=e144]: "CellphoneS là hệ thống bán lẻ chính hãng các sản phẩm Apple, Samsung, Xiaomi, OPPO , ASUS, Sony, Lenovo, JBL,… phủ rộng khắp toàn quốc, đa dạng các thiết bị Điện thoại - Máy tính - Phụ kiện - Gia dụng - TV có giá bán tốt nhất và luôn có quầy trải nghiệm dùng thử. CellphoneS có CARES.vn - hệ thống trung tâm uỷ quyền chính hãng Apple bảo hành iPhone, iPad, Mac, Airpods,... CellphoneS có chuỗi cửa hàng dịch vụ bảo hành và chăm sóc điện thoại - máy tính Điện Thoại Vui. CellphoneS cung cấp dịch vụ mua hàng trả góp 3 không: không trả trước - không lãi suất - không phụ phí và miễn phí giao hàng tại nhà."
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - paragraph [ref=e147]: Vui lòng chọn hệ thống cửa hàng
+            - generic [ref=e148]:
+              - generic [ref=e149]:
+                - img "cps-logo" [ref=e151] [cursor=pointer]
+                - paragraph [ref=e152]: (Hệ thống bán lẻ)
+              - generic [ref=e153]:
+                - img "dtv-logo" [ref=e155] [cursor=pointer]
+                - paragraph [ref=e156]: (Chăm sóc điện thoại - máy tính)
+              - generic [ref=e157]:
+                - img "asp-logo" [ref=e159] [cursor=pointer]
+                - paragraph [ref=e160]: (Bảo hành ủy quyền Apple)
+            - generic [ref=e161]:
+              - textbox "Nhập vị trí để tìm cửa hàng gần nhất" [ref=e163]
+              - generic [ref=e164]:
+                - combobox [ref=e165] [cursor=pointer]:
+                  - option "Chọn tỉnh/thành phố" [disabled] [selected]
+                  - option "An Giang"
+                  - option "Bà Rịa - Vũng Tàu"
+                  - option "Bạc Liêu"
+                  - option "Bắc Giang"
+                  - option "Bắc Ninh"
+                  - option "Bến Tre"
+                  - option "Bình Dương"
+                  - option "Bình Định"
+                  - option "Bình Phước"
+                  - option "Bình Thuận"
+                  - option "Cà Mau"
+                  - option "Cần Thơ"
+                  - option "Đà Nẵng"
+                  - option "Đắk Lắk"
+                  - option "Đồng Nai"
+                  - option "Đồng Tháp"
+                  - option "Gia Lai"
+                  - option "Hà Nam"
+                  - option "Hà Nội"
+                  - option "Hà Tĩnh"
+                  - option "Hải Dương"
+                  - option "Hải Phòng"
+                  - option "Hậu Giang"
+                  - option "Hòa Bình"
+                  - option "Hồ Chí Minh"
+                  - option "Hưng Yên"
+                  - option "Khánh Hòa"
+                  - option "Kiên Giang"
+                  - option "Lạng Sơn"
+                  - option "Lào Cai"
+                  - option "Lâm Đồng"
+                  - option "Long An"
+                  - option "Nam Định"
+                  - option "Nghệ An"
+                  - option "Ninh Bình"
+                  - option "Ninh Thuận"
+                  - option "Phú Thọ"
+                  - option "Phú Yên"
+                  - option "Quảng Bình"
+                  - option "Quảng Ngãi"
+                  - option "Quảng Ninh"
+                  - option "Quảng Trị"
+                  - option "Sóc Trăng"
+                  - option "Tây Ninh"
+                  - option "Thái Bình"
+                  - option "Thái Nguyên"
+                  - option "Thanh Hóa"
+                  - option "Thừa Thiên - Huế"
+                  - option "Tiền Giang"
+                  - option "Trà Vinh"
+                  - option "Vĩnh Long"
+                  - option "Vĩnh Phúc"
+                  - option "Yên Bái"
+                - combobox [ref=e166] [cursor=pointer]:
+                  - option "Chọn quận/huyện" [disabled] [selected]
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e169]:
+                - text: Có
+                - strong [ref=e170]: "186"
+                - text: cửa hàng gần vị trí hiện tại của bạn
+              - generic [ref=e171] [cursor=pointer]:
+                - paragraph [ref=e172]: CellphoneS 218-220 Trần Quang Khải, P. Tân Định, Q.1, TP. HCM
+                - generic [ref=e173]:
+                  - img "info" [ref=e174]
+                  - strong [ref=e177]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e178]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e183]: "02871000218"
+                - generic [ref=e188]:
+                  - link "Gọi điện |" [ref=e189]:
+                    - /url: tel:02871000218
+                  - link "Chat Zalo |" [ref=e194]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e196]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 220 Trần Quang Khải, Tân Định, Quận 1,
+                    - img "marker-google-logo" [ref=e197]
+                    - text: Xem đường đi
+              - generic [ref=e198] [cursor=pointer]:
+                - paragraph [ref=e199]: CellphoneS 55B Trần Quang Khải, P. Tân Định, Q. 1, TP. HCM
+                - generic [ref=e200]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e205]: "02871083355"
+                - generic [ref=e210]:
+                  - link "Gọi điện |" [ref=e211]:
+                    - /url: tel:02871083355
+                  - link "Chat Zalo |" [ref=e216]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e218]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 55B Trần Quang Khải, P, Quận 1,
+                    - img "marker-google-logo" [ref=e219]
+                    - text: Xem đường đi
+              - generic [ref=e220] [cursor=pointer]:
+                - paragraph [ref=e221]: CellphoneS 114 Phan Đăng Lưu, P. 3, Q. Phú Nhuận, TP. HCM
+                - generic [ref=e222]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e227]: "02871097020"
+                - generic [ref=e232]:
+                  - link "Gọi điện |" [ref=e233]:
+                    - /url: tel:02871097020
+                  - link "Chat Zalo |" [ref=e238]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e240]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại, laptop, phụ kiện | CellphoneS Phú Nhuận - Phan Đăng Lưu, 114 Phan Đăng Lưu, Phường 3, Phú Nhuận,
+                    - img "marker-google-logo" [ref=e241]
+                    - text: Xem đường đi
+              - generic [ref=e242] [cursor=pointer]:
+                - paragraph [ref=e243]: CellphoneS 157-159 Nguyễn Thị Minh Khai, P. Phạm Ngũ Lão, Q. 1, TP. HCM
+                - generic [ref=e244]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e249]: "02871066159"
+                - generic [ref=e254]:
+                  - link "Gọi điện |" [ref=e255]:
+                    - /url: tel:02871066159
+                  - link "Chat Zalo |" [ref=e260]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e262]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 157 - 159, Đ. Nguyễn Thị Minh Khai, Phường Phạm Ngũ Lão, Quận 1, Hồ Chí Minh 7000
+                    - img "marker-google-logo" [ref=e263]
+                    - text: Xem đường đi
+              - generic [ref=e264] [cursor=pointer]:
+                - paragraph [ref=e265]: CellphoneS 134 Nguyễn Thái Học, P. Phạm Ngũ Lão, Q.1, TP HCM
+                - generic [ref=e266]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e271]: "02871000132"
+                - generic [ref=e276]:
+                  - link "Gọi điện |" [ref=e277]:
+                    - /url: tel:02871000132
+                  - link "Chat Zalo |" [ref=e282]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e284]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại CellphoneS - Nguyễn Thái Học, 134 Nguyễn Thái Học, Phường Phạm Ngũ Lão, Quận 1,
+                    - img "marker-google-logo" [ref=e285]
+                    - text: Xem đường đi
+              - generic [ref=e286] [cursor=pointer]:
+                - paragraph [ref=e287]: CellphoneS 377-379 Điện Biên Phủ, P. 25, Q. Bình Thạnh, TP. HCM
+                - generic [ref=e288]:
+                  - img "info" [ref=e289]
+                  - strong [ref=e292]: TRUNG TÂM LAPTOP - PC - GIA DỤNG
+                - generic [ref=e293]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e298]: "02871077377"
+                - generic [ref=e303]:
+                  - link "Gọi điện |" [ref=e304]:
+                    - /url: tel:02871077377
+                  - link "Chat Zalo |" [ref=e309]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e311]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 377 Điện Biên Phủ, Phường 25, Bình Thạnh,
+                    - img "marker-google-logo" [ref=e312]
+                    - text: Xem đường đi
+              - generic [ref=e313] [cursor=pointer]:
+                - paragraph [ref=e314]: CellphoneS Số 296 đường 3 tháng 2, Phường Hòa Hưng, Thành phố Hồ Chí Minh, Việt Nam
+                - generic [ref=e315]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e320]: "02871066288"
+                - generic [ref=e325]:
+                  - link "Gọi điện |" [ref=e326]:
+                    - /url: tel:02871066288
+                  - link "Chat Zalo |" [ref=e331]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e333]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=296 3 Tháng 2, Hòa Hưng, Hồ Chí Minh 70000, Vietn
+                    - img "marker-google-logo" [ref=e334]
+                    - text: Xem đường đi
+              - generic [ref=e335] [cursor=pointer]:
+                - paragraph [ref=e336]: CellphoneS 567 Lê Quang Định, P.1, Q. Gò Vấp, TP. HCM
+                - generic [ref=e337]:
+                  - img "info" [ref=e338]
+                  - strong [ref=e341]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e342]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e347]: "02871000567"
+                - generic [ref=e352]:
+                  - link "Gọi điện |" [ref=e353]:
+                    - /url: tel:02871000567
+                  - link "Chat Zalo |" [ref=e358]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e360]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 567 Lê Quang Định, Phường 1, Gò Vấp,
+                    - img "marker-google-logo" [ref=e361]
+                    - text: Xem đường đi
+              - generic [ref=e362] [cursor=pointer]:
+                - paragraph [ref=e363]: CellphoneS 190B Hoàng Văn Thụ, P4, Q. Tân Bình, TP. HCM
+                - generic [ref=e364]:
+                  - img "info" [ref=e365]
+                  - strong [ref=e368]: TRUNG TÂM LAPTOP - PC - GIA DỤNG
+                - generic [ref=e369]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e374]: "02871000190"
+                - generic [ref=e379]:
+                  - link "Gọi điện |" [ref=e380]:
+                    - /url: tel:02871000190
+                  - link "Chat Zalo |" [ref=e385]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e387]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Trung tâm Laptop, Smart Home giá rẻ | CellphoneS Hoàng Văn Thụ - Tân Bình, 190B Hoàng Văn Thụ, Phường 4, Tân Bình,
+                    - img "marker-google-logo" [ref=e388]
+                    - text: Xem đường đi
+              - generic [ref=e389] [cursor=pointer]:
+                - paragraph [ref=e390]: CellphoneS 536 Xô Viết Nghệ Tĩnh, P. 25, Q. Bình Thạnh, TP. HCM
+                - generic [ref=e391]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e396]: "02871065536"
+                - generic [ref=e401]:
+                  - link "Gọi điện |" [ref=e402]:
+                    - /url: tel:02871065536
+                  - link "Chat Zalo |" [ref=e407]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e409]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 536 Xô Viết Nghệ Tĩnh, Phường 25, Q. Bình Thạnh,
+                    - img "marker-google-logo" [ref=e410]
+                    - text: Xem đường đi
+              - generic [ref=e411] [cursor=pointer]:
+                - paragraph [ref=e412]: CellphoneS 347 Nguyễn Tri Phương, Phường 5, Quận 10, TP. HCM
+                - generic [ref=e413]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e418]: "02871000347"
+                - generic [ref=e423]:
+                  - link "Gọi điện |" [ref=e424]:
+                    - /url: tel:02871000347
+                  - link "Chat Zalo |" [ref=e429]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e431]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 347 Nguyễn Tri Phương, Phường 5, Quận 10,
+                    - img "marker-google-logo" [ref=e432]
+                    - text: Xem đường đi
+              - generic [ref=e433] [cursor=pointer]:
+                - paragraph [ref=e434]: CellphoneS 785 Trần Hưng Đạo, P.1, Q.5, TP. HCM
+                - generic [ref=e435]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e440]: "02871011785"
+                - generic [ref=e445]:
+                  - link "Gọi điện |" [ref=e446]:
+                    - /url: tel:02871011785
+                  - link [ref=e451]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 785 Đ. Trần Hưng Đạo, Phường 1, Quận 5, Hồ Chí Minh 007
+                    - img "marker-google-logo" [ref=e452]
+                    - text: Xem đường đi
+              - generic [ref=e453] [cursor=pointer]:
+                - paragraph [ref=e454]: CellphoneS 177 Khánh Hội, P. 3, Q. 4, TP. HCM
+                - generic [ref=e455]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e460]: "02871067171"
+                - generic [ref=e465]:
+                  - link "Gọi điện |" [ref=e466]:
+                    - /url: tel:02871067171
+                  - link "Chat Zalo |" [ref=e471]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e473]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 177 Khánh Hội, Phường 3, Quận 4,
+                    - img "marker-google-logo" [ref=e474]
+                    - text: Xem đường đi
+              - generic [ref=e475] [cursor=pointer]:
+                - paragraph [ref=e476]: CellphoneS 59 Quang Trung, P. 10, Q. Gò Vấp, TP. HCM
+                - generic [ref=e477]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e482]: "02871088059"
+                - generic [ref=e487]:
+                  - link "Gọi điện |" [ref=e488]:
+                    - /url: tel:02871088059
+                  - link "Chat Zalo |" [ref=e493]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e495]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphone S, 59 Quang Trung, Phường 10, Gò Vấp,
+                    - img "marker-google-logo" [ref=e496]
+                    - text: Xem đường đi
+              - generic [ref=e497] [cursor=pointer]:
+                - paragraph [ref=e498]: CellphoneS 457B Lê Đại Hành, P.11, Q.11, TP. HCM
+                - generic [ref=e499]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e504]: "02871000457"
+                - generic [ref=e509]:
+                  - link "Gọi điện |" [ref=e510]:
+                    - /url: tel:02871000457
+                  - link "Chat Zalo |" [ref=e515]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e517]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 457B Đ. Lê Đại Hành, Phường 11, Quận 11,
+                    - img "marker-google-logo" [ref=e518]
+                    - text: Xem đường đi
+              - generic [ref=e519] [cursor=pointer]:
+                - paragraph [ref=e520]: CellphoneS 139 Trần Não, P. Bình An, Q.2, TP. HCM
+                - generic [ref=e521]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e526]: "02871000139"
+                - generic [ref=e531]:
+                  - link "Gọi điện |" [ref=e532]:
+                    - /url: tel:02871000139
+                  - link "Chat Zalo |" [ref=e537]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e539]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 139 Đ. Trần Não, P. Bình An, Quận 2,
+                    - img "marker-google-logo" [ref=e540]
+                    - text: Xem đường đi
+              - generic [ref=e541] [cursor=pointer]:
+                - paragraph [ref=e542]: CellphoneS 672-674 Âu Cơ, P. 14, Q. Tân Bình, TP. HCM
+                - generic [ref=e543]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e548]: "02871088672"
+                - generic [ref=e553]:
+                  - link "Gọi điện |" [ref=e554]:
+                    - /url: tel:02871088672
+                  - link "Chat Zalo |" [ref=e559]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e561]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 674 Đ. Âu Cơ, Phường 14, Tân Bình,
+                    - img "marker-google-logo" [ref=e562]
+                    - text: Xem đường đi
+              - generic [ref=e563] [cursor=pointer]:
+                - paragraph [ref=e564]: CellphoneS 359 Cộng Hòa, P.13, Q. Tân Bình, TP. HCM
+                - generic [ref=e565]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e570]: "02871015359"
+                - generic [ref=e575]:
+                  - link "Gọi điện |" [ref=e576]:
+                    - /url: tel:02871015359
+                  - link "Chat Zalo |" [ref=e581]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e583]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 359 Đ. Cộng Hòa, Phường 13, Tân Bình,
+                    - img "marker-google-logo" [ref=e584]
+                    - text: Xem đường đi
+              - generic [ref=e585] [cursor=pointer]:
+                - paragraph [ref=e586]: CellphoneS 525 Quang Trung, P.10, Q. Gò Vấp, TP. HCM
+                - generic [ref=e587]:
+                  - img "info" [ref=e588]
+                  - strong [ref=e591]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e593]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e598]: "02871000525"
+                - generic [ref=e603]:
+                  - link "Gọi điện |" [ref=e604]:
+                    - /url: tel:02871000525
+                  - link "Chat Zalo |" [ref=e609]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e611]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 525A Quang Trung, Phường 10, Gò Vấp,
+                    - img "marker-google-logo" [ref=e612]
+                    - text: Xem đường đi
+              - generic [ref=e613] [cursor=pointer]:
+                - paragraph [ref=e614]: CellphoneS 272 Nguyễn Oanh, P.17, Q. Gò Vấp, TP. HCM
+                - generic [ref=e615]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e620]: "02871000272"
+                - generic [ref=e625]:
+                  - link "Gọi điện |" [ref=e626]:
+                    - /url: tel:02871000272
+                  - link "Chat Zalo |" [ref=e631]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e633]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 272-274, 278 Nguyễn Oanh, Phường 17, Gò Vấp,
+                    - img "marker-google-logo" [ref=e634]
+                    - text: Xem đường đi
+              - generic [ref=e635] [cursor=pointer]:
+                - paragraph [ref=e636]: CellphoneS 579 Dương Bá Trạc, P.1, Q.8, TP. HCM
+                - generic [ref=e637]:
+                  - img "info" [ref=e638]
+                  - strong [ref=e641]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e642]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e647]: "02871001579"
+                - generic [ref=e652]:
+                  - link "Gọi điện |" [ref=e653]:
+                    - /url: tel:02871001579
+                  - link "Chat Zalo |" [ref=e658]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e660]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 579 D. Bá Trạc, Phường 1, Quận 8,
+                    - img "marker-google-logo" [ref=e661]
+                    - text: Xem đường đi
+              - generic [ref=e662] [cursor=pointer]:
+                - paragraph [ref=e663]: CellphoneS 956 Âu Cơ, P.14, Q. Tân Bình, TP. HCM
+                - generic [ref=e664]:
+                  - img "info" [ref=e665]
+                  - strong [ref=e668]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e670]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e675]: "02871000956"
+                - generic [ref=e680]:
+                  - link "Gọi điện |" [ref=e681]:
+                    - /url: tel:02871000956
+                  - link "Chat Zalo |" [ref=e686]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e688]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Trung tâm Laptop, Smart Home giá rẻ, 956 Đ. Âu Cơ, Phường 14, Tân Bình,
+                    - img "marker-google-logo" [ref=e689]
+                    - text: Xem đường đi
+              - generic [ref=e690] [cursor=pointer]:
+                - paragraph [ref=e691]: CellphoneS 435 Nguyễn Thị Thập, P. Tân Phong, Q.7, TP. HCM
+                - generic [ref=e692]:
+                  - img "info" [ref=e693]
+                  - strong [ref=e696]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e697]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e702]: "02871000435"
+                - generic [ref=e707]:
+                  - link "Gọi điện |" [ref=e708]:
+                    - /url: tel:02871000435
+                  - link "Chat Zalo |" [ref=e713]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e715]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Trung tâm Laptop, Smart Home chính hãng, giá tốt, 435 Nguyễn Thị Thập, Tân Phong, Quận 7,
+                    - img "marker-google-logo" [ref=e716]
+                    - text: Xem đường đi
+              - generic [ref=e717] [cursor=pointer]:
+                - paragraph [ref=e718]: CellphoneS C3/1A Phạm Hùng, X. Bình Hưng, H. Bình Chánh, TP. HCM
+                - generic [ref=e719]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e724]: "02871000312"
+                - generic [ref=e729]:
+                  - link "Gọi điện |" [ref=e730]:
+                    - /url: tel:02871000312
+                  - link "Chat Zalo |" [ref=e735]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e737]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, Hẻm C3 Phạm Hùng, Bình Hưng, Bình Chánh,
+                    - img "marker-google-logo" [ref=e738]
+                    - text: Xem đường đi
+              - generic [ref=e739] [cursor=pointer]:
+                - paragraph [ref=e740]: CellphoneS 248 Nguyễn Thị Thập, P. Tân Quy, Q.7, TP. HCM
+                - generic [ref=e741]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e746]: "02871088248"
+                - generic [ref=e751]:
+                  - link "Gọi điện |" [ref=e752]:
+                    - /url: tel:02871088248
+                  - link "Chat Zalo |" [ref=e757]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e759]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 248 Nguyễn Thị Thập, P, Quận 7,
+                    - img "marker-google-logo" [ref=e760]
+                    - text: Xem đường đi
+              - generic [ref=e761] [cursor=pointer]:
+                - paragraph [ref=e762]: CellphoneS 161 Nguyễn Sơn, P. Phú Thạnh, Q. Tân Phú, TP. HCM
+                - generic [ref=e763]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e768]: "02871016161"
+                - generic [ref=e773]:
+                  - link "Gọi điện |" [ref=e774]:
+                    - /url: tel:02871016161
+                  - link "Chat Zalo |" [ref=e779]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e781]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 161 Nguyễn Sơn, Phú Thạnh, Tân Phú,
+                    - img "marker-google-logo" [ref=e782]
+                    - text: Xem đường đi
+              - generic [ref=e783] [cursor=pointer]:
+                - paragraph [ref=e784]: CellphoneS 571 Huỳnh Tấn Phát, P. Tân Thuận Đông, Q.7, TP. HCM
+                - generic [ref=e785]:
+                  - img "info" [ref=e786]
+                  - strong [ref=e789]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e791]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e796]: "02871000571"
+                - generic [ref=e801]:
+                  - link "Gọi điện |" [ref=e802]:
+                    - /url: tel:02871000571
+                  - link "Chat Zalo |" [ref=e807]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e809]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Huỳnh Tấn Phát, 571 Huỳnh Tấn Phát, Tân Thuận Đông, Quận 7,
+                    - img "marker-google-logo" [ref=e810]
+                    - text: Xem đường đi
+              - generic [ref=e811] [cursor=pointer]:
+                - paragraph [ref=e812]: CellphoneS 458 - 460 Hậu Giang, P.12, Q.6, TP. HCM
+                - generic [ref=e813]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e818]: "02871000460"
+                - generic [ref=e823]:
+                  - link "Gọi điện |" [ref=e824]:
+                    - /url: tel:02871000460
+                  - link "Chat Zalo |" [ref=e829]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e831]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại, laptop, phụ kiện | CellphoneS 458 Hậu Giang, 460 Đường Hậu Giang, Phường 12, Quận 6,
+                    - img "marker-google-logo" [ref=e832]
+                    - text: Xem đường đi
+              - generic [ref=e833] [cursor=pointer]:
+                - paragraph [ref=e834]: CellphoneS 190 Nguyễn Thị Định, khu phố 2, P. An Phú, Q.2, TP. HCM
+                - generic [ref=e835]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e840]: "02871010190"
+                - generic [ref=e845]:
+                  - link "Gọi điện |" [ref=e846]:
+                    - /url: tel:02871010190
+                  - link "Chat Zalo |" [ref=e851]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e853]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 190 Nguyễn Thị Định, An Phú, Quận 2,
+                    - img "marker-google-logo" [ref=e854]
+                    - text: Xem đường đi
+              - generic [ref=e855] [cursor=pointer]:
+                - paragraph [ref=e856]: CellphoneS 449 - 451 Tân Kỳ Tân Quý, P. Tân Quý, Q. Tân Phú, TP. HCM
+                - generic [ref=e857]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e862]: "02871000449"
+                - generic [ref=e867]:
+                  - link "Gọi điện |" [ref=e868]:
+                    - /url: tel:02871000449
+                  - link "Chat Zalo |" [ref=e873]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e875]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphone S, 449-451 Tân Kỳ Tân Quý, Tân Quý, Tân Phú,
+                    - img "marker-google-logo" [ref=e876]
+                    - text: Xem đường đi
+              - generic [ref=e877] [cursor=pointer]:
+                - paragraph [ref=e878]: CellphoneS 386 Hương Lộ 2, P. Bình Trị Đông, Q. Bình Tân (Ngã Tư Bốn Xã), TP. HCM
+                - generic [ref=e879]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e884]: "02871087386"
+                - generic [ref=e889]:
+                  - link "Gọi điện |" [ref=e890]:
+                    - /url: tel:02871087386
+                  - link "Chat Zalo |" [ref=e895]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e897]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 386 Hương Lộ 2 (Ngã Tư Bốn Xã, P, Bình Tân,
+                    - img "marker-google-logo" [ref=e898]
+                    - text: Xem đường đi
+              - generic [ref=e899] [cursor=pointer]:
+                - paragraph [ref=e900]: CellphoneS 17 Phan Văn Hớn, P. Tân Thới Nhất, Q.12, TP. HCM
+                - generic [ref=e901]:
+                  - img "info" [ref=e902]
+                  - strong [ref=e905]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e906]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e911]: "02871012017"
+                - generic [ref=e916]:
+                  - link "Gọi điện |" [ref=e917]:
+                    - /url: tel:02871012017
+                  - link "Chat Zalo |" [ref=e922]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e924]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 17 Phan Văn Hớn, Tân Thới Nhất, Quận 12,
+                    - img "marker-google-logo" [ref=e925]
+                    - text: Xem đường đi
+              - generic [ref=e926] [cursor=pointer]:
+                - paragraph [ref=e927]: CellphoneS 472 - 474 Lê Trọng Tấn, P. Tây Thạnh, Q. Tân Phú, TP. HCM
+                - generic [ref=e928]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e933]: "02871000472"
+                - generic [ref=e938]:
+                  - link "Gọi điện |" [ref=e939]:
+                    - /url: tel:02871000472
+                  - link "Chat Zalo |" [ref=e944]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e946]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 474 đường Lê Trọng Tấn, Sơn Kỳ, Tân Phú,
+                    - img "marker-google-logo" [ref=e947]
+                    - text: Xem đường đi
+              - generic [ref=e948] [cursor=pointer]:
+                - paragraph [ref=e949]: CellphoneS 632A Kha Vạn Cân, P. Linh Đông, TP. Thủ Đức, TP. HCM
+                - generic [ref=e950]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e955]: "02871000632"
+                - generic [ref=e960]:
+                  - link "Gọi điện |" [ref=e961]:
+                    - /url: tel:02871000632
+                  - link "Chat Zalo |" [ref=e966]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e968]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 632A Đ. Kha Vạn Cân, P, Thủ Đức,
+                    - img "marker-google-logo" [ref=e969]
+                    - text: Xem đường đi
+              - generic [ref=e970] [cursor=pointer]:
+                - paragraph [ref=e971]: CellphoneS 1075B Hậu Giang, P. 11, Q. 6, TP. HCM
+                - generic [ref=e972]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e977]: "02871088075"
+                - generic [ref=e982]:
+                  - link "Gọi điện |" [ref=e983]:
+                    - /url: tel:02871088075
+                  - link "Chat Zalo |" [ref=e988]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e990]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 1075B Đường Hậu Giang, Phường 11, Quận 6,
+                    - img "marker-google-logo" [ref=e991]
+                    - text: Xem đường đi
+              - generic [ref=e992] [cursor=pointer]:
+                - paragraph [ref=e993]: CellphoneS 241-243, Đỗ Xuân Hợp, P. Phước Long B, Q.9, TP. HCM
+                - generic [ref=e994]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e999]: "02871088241"
+                - generic [ref=e1004]:
+                  - link "Gọi điện |" [ref=e1005]:
+                    - /url: tel:02871088241
+                  - link "Chat Zalo |" [ref=e1010]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1012]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 241-243 Đ Đỗ Xuân Hợp, Phước Long B, Quận 9,
+                    - img "marker-google-logo" [ref=e1013]
+                    - text: Xem đường đi
+              - generic [ref=e1014] [cursor=pointer]:
+                - paragraph [ref=e1015]: CellphoneS 888 Tỉnh Lộ 10, P. Bình Trị Đông A, Q. Bình Tân, TP. HCM
+                - generic [ref=e1016]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1021]: "02871068880"
+                - generic [ref=e1026]:
+                  - link "Gọi điện |" [ref=e1027]:
+                    - /url: tel:02871068880
+                  - link "Chat Zalo |" [ref=e1032]:
+                    - /url: https://oa.zalo.me/1789543726746345449
+                  - link [ref=e1034]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 888 TL10, Bình Trị Đông A, Bình Tân, Hồ Chí Minh 7000
+                    - img "marker-google-logo" [ref=e1035]
+                    - text: Xem đường đi
+              - generic [ref=e1036] [cursor=pointer]:
+                - paragraph [ref=e1037]: CellphoneS Số 71 Tô Ngọc Vân, Khu phố 4, Phường Linh Tây, Quận Thủ Đức, Thành phố Hồ Chí Minh
+                - generic [ref=e1038]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1043]: "02871245071"
+                - generic [ref=e1048]:
+                  - link "Gọi điện |" [ref=e1049]:
+                    - /url: tel:02871245071
+                  - link "Chat Zalo |" [ref=e1054]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1056]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 71 Đ. Tô Ngọc Vân, Linh Xuân, Hồ Chí Minh 71309, Vietn
+                    - img "marker-google-logo" [ref=e1057]
+                    - text: Xem đường đi
+              - generic [ref=e1058] [cursor=pointer]:
+                - paragraph [ref=e1059]: CellphoneS 18 Võ Văn Ngân, P. Trường Thọ, Q. Thủ Đức, TP. HCM
+                - generic [ref=e1060]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1065]: "02871097939"
+                - generic [ref=e1070]:
+                  - link "Gọi điện |" [ref=e1071]:
+                    - /url: tel:02871097939
+                  - link "Chat Zalo |" [ref=e1076]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1078]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 18 Đ. Võ Văn Ngân, Linh Chiểu, Thủ Đức,
+                    - img "marker-google-logo" [ref=e1079]
+                    - text: Xem đường đi
+              - generic [ref=e1080] [cursor=pointer]:
+                - paragraph [ref=e1081]: CellphoneS 1A Nguyễn Ảnh Thủ, khu phố 1, P. Hiệp Thành, Q.12, TP. HCM
+                - generic [ref=e1082]:
+                  - img "info" [ref=e1083]
+                  - strong [ref=e1086]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e1087]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1092]: "02871088001"
+                - generic [ref=e1097]:
+                  - link "Gọi điện |" [ref=e1098]:
+                    - /url: tel:02871088001
+                  - link "Chat Zalo |" [ref=e1103]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1105]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Trung tâm Laptop, Smart Home giá rẻ, 1K Nguyễn Ảnh Thủ, Hiệp
+                    - img "marker-google-logo" [ref=e1106]
+                    - text: Xem đường đi
+              - generic [ref=e1107] [cursor=pointer]:
+                - paragraph [ref=e1108]: CellphoneS 127 Nguyễn Thị Tú, P. Bình Hưng Hoà B, Q. Bình Tân, TP. HCM
+                - generic [ref=e1109]:
+                  - img "info" [ref=e1110]
+                  - strong [ref=e1113]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e1115]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1120]: "02871000229"
+                - generic [ref=e1125]:
+                  - link "Gọi điện |" [ref=e1126]:
+                    - /url: tel:02871000229
+                  - link "Chat Zalo |" [ref=e1131]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1133]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 127 Nguyễn Thị Tú, Bình Hưng Hoà B, Bình Tân,
+                    - img "marker-google-logo" [ref=e1134]
+                    - text: Xem đường đi
+              - generic [ref=e1135] [cursor=pointer]:
+                - paragraph [ref=e1136]: CellphoneS 943 Kha Vạn Cân, P. Linh Trung, Thủ Đức, TP. HCM
+                - generic [ref=e1137]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1142]: "02871000943"
+                - generic [ref=e1147]:
+                  - link "Gọi điện |" [ref=e1148]:
+                    - /url: tel:02871000943
+                  - link "Chat Zalo |" [ref=e1153]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1155]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 943 Kha Vạn Cân | Cửa hàng điện thoại, máy tính, laptop, phụ kiện giá rẻ, 943 Đ. Kha Vạn Cân, Linh Chiểu, Thủ Đức,
+                    - img "marker-google-logo" [ref=e1156]
+                    - text: Xem đường đi
+              - generic [ref=e1157] [cursor=pointer]:
+                - paragraph [ref=e1158]: CellphoneS 93/8C Nguyễn Ảnh Thủ, P. Trung Mỹ Tây, Q.12, TP. HCM
+                - generic [ref=e1159]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1164]: "02871000093"
+                - generic [ref=e1169]:
+                  - link "Gọi điện |" [ref=e1170]:
+                    - /url: tel:02871000093
+                  - link "Chat Zalo |" [ref=e1175]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1177]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 93/8C Nguyễn Ảnh Thủ, P, Quận 12,
+                    - img "marker-google-logo" [ref=e1178]
+                    - text: Xem đường đi
+              - generic [ref=e1179] [cursor=pointer]:
+                - paragraph [ref=e1180]: CellphoneS 1716/1 Huỳnh Tấn Phát, thị trấn Nhà Bè, Huyện Nhà Bè, TP. HCM
+                - generic [ref=e1181]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1186]: "02871061716"
+                - generic [ref=e1191]:
+                  - link "Gọi điện |" [ref=e1192]:
+                    - /url: tel:02871061716
+                  - link "Chat Zalo |" [ref=e1197]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1199]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 1716/1 Huỳnh Tấn Phát, 1716/1, Huỳnh Tấn Phát, Khu phố 5, Nhà Bè,
+                    - img "marker-google-logo" [ref=e1200]
+                    - text: Xem đường đi
+              - generic [ref=e1201] [cursor=pointer]:
+                - paragraph [ref=e1202]: CellphoneS 125 Lê Văn Việt, P. Hiệp Phú, Q. 9, TP. HCM
+                - generic [ref=e1203]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1208]: "02871061125"
+                - generic [ref=e1213]:
+                  - link "Gọi điện |" [ref=e1214]:
+                    - /url: tel:02871061125
+                  - link "Chat Zalo |" [ref=e1219]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1221]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 123-125 Đ. Lê Văn Việt, P, Quận 9,
+                    - img "marker-google-logo" [ref=e1222]
+                    - text: Xem đường đi
+              - generic [ref=e1223] [cursor=pointer]:
+                - paragraph [ref=e1224]: CellphoneS Kho tổng Hồ Chí Minh
+                - link [ref=e1226]:
+                  - /url: ""
+                  - img "marker-google-logo" [ref=e1227]
+                  - text: Xem đường đi
+              - generic [ref=e1228] [cursor=pointer]:
+                - paragraph [ref=e1229]: CellphoneS 20/7E Ấp Tiền Lân, Xã Bà Điểm, Huyện Hóc Môn, TP. Hồ Chí Minh
+                - generic [ref=e1230]: Dự kiến mở bán (11/12)
+                - generic [ref=e1235]: "02871081207"
+                - generic [ref=e1240]:
+                  - link "Gọi điện |" [ref=e1241]:
+                    - /url: tel:02871081207
+                  - link "Chat Zalo |" [ref=e1246]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1248]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 20/7E Ấp Tiền Lân, Hóc Môn, Hồ Chí Minh 71706, Vietn
+                    - img "marker-google-logo" [ref=e1249]
+                    - text: Xem đường đi
+              - generic [ref=e1250] [cursor=pointer]:
+                - paragraph [ref=e1251]: CellphoneS 241 Lê Văn Việt, P. Hiệp Phú, Q.9, TP. HCM
+                - generic [ref=e1252]:
+                  - img "info" [ref=e1253]
+                  - strong [ref=e1256]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e1258]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1263]: "02871000241"
+                - generic [ref=e1268]:
+                  - link "Gọi điện |" [ref=e1269]:
+                    - /url: tel:02871000241
+                  - link "Chat Zalo |" [ref=e1274]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1276]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng Laptop, Smart Home | CellphoneS - 241 Lê Văn Việt, 241 Đ. Lê Văn Việt, Hiệp Phú, Quận 9,
+                    - img "marker-google-logo" [ref=e1277]
+                    - text: Xem đường đi
+              - generic [ref=e1278] [cursor=pointer]:
+                - paragraph [ref=e1279]: CellphoneS 100, Nguyễn Văn Tiết, P. Lái Thiêu, TX. Thuận An, Bình Dương
+                - generic [ref=e1280]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1285]: "02871019100"
+                - generic [ref=e1290]:
+                  - link "Gọi điện |" [ref=e1291]:
+                    - /url: tel:02871019100
+                  - link "Chat Zalo |" [ref=e1296]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1298]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 100 Nguyễn Văn Tiết | Cửa hàng điện thoại, máy tính, laptop, phụ kiện giá rẻ, 100 Nguyễn Văn Tiết, Lái Thiêu, Thuận An, Bình Dương 752
+                    - img "marker-google-logo" [ref=e1299]
+                    - text: Xem đường đi
+              - generic [ref=e1300] [cursor=pointer]:
+                - paragraph [ref=e1301]: CellphoneS 4/39 Quang Trung, Thới Tam Thôn, H. Hóc Môn, TP. HCM
+                - generic [ref=e1302]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1307]: "02871088439"
+                - generic [ref=e1312]:
+                  - link "Gọi điện |" [ref=e1313]:
+                    - /url: tel:02871088439
+                  - link "Chat Zalo |" [ref=e1318]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1320]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 39A Đ. Quang Trung, Thới Tam Thôn, H. Hóc Môn,
+                    - img "marker-google-logo" [ref=e1321]
+                    - text: Xem đường đi
+              - generic [ref=e1322] [cursor=pointer]:
+                - paragraph [ref=e1323]: CellphoneS 253 Nguyễn An Ninh, TP. Dĩ An, Bình Dương
+                - generic [ref=e1324]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1329]: "02871000253"
+                - generic [ref=e1334]:
+                  - link "Gọi điện |" [ref=e1335]:
+                    - /url: tel:02871000253
+                  - link "Chat Zalo |" [ref=e1340]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1342]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 253 Nguyễn An Ninh, Dĩ An, Bình Dương 820000, Việt N
+                    - img "marker-google-logo" [ref=e1343]
+                    - text: Xem đường đi
+              - generic [ref=e1344] [cursor=pointer]:
+                - paragraph [ref=e1345]: CellphoneS 2 Lê Hồng Phong, P. Tân Bình, TP. Dĩ An, T. Bình Dương
+                - generic [ref=e1346]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1351]: "02871226602"
+                - generic [ref=e1356]:
+                  - link "Gọi điện |" [ref=e1357]:
+                    - /url: tel:02871226602
+                  - link "Chat Zalo |" [ref=e1362]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1364]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 2 Lê Hồng Phong, Tân Đông Hiệp, Dĩ An, Bình Dương 753
+                    - img "marker-google-logo" [ref=e1365]
+                    - text: Xem đường đi
+              - generic [ref=e1366] [cursor=pointer]:
+                - paragraph [ref=e1367]: CellphoneS 63/1 Đường 22 tháng 12 , P. An Phú, TP. Thuận An, Bình Dương
+                - generic [ref=e1368]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1373]: "02871007063"
+                - generic [ref=e1378]:
+                  - link "Gọi điện |" [ref=e1379]:
+                    - /url: tel:02871007063
+                  - link "Chat Zalo |" [ref=e1384]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1386]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 63/1 Đường 22 Tháng 12, 63/1 Đ. 22 Tháng 12, An Phú, Thuận An, Bình Dương 752
+                    - img "marker-google-logo" [ref=e1387]
+                    - text: Xem đường đi
+              - generic [ref=e1388] [cursor=pointer]:
+                - paragraph [ref=e1389]: CellphoneS 427 Đại lộ Bình Dương, P. Phú Cường, TP. Thủ Dầu Một, Bình Dương
+                - generic [ref=e1390]:
+                  - img "info" [ref=e1391]
+                  - strong [ref=e1394]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e1396]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1401]: "02871000427"
+                - generic [ref=e1406]:
+                  - link "Gọi điện |" [ref=e1407]:
+                    - /url: tel:02871000427
+                  - link "Chat Zalo |" [ref=e1412]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1414]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 427 Đại lộ Bình Dương, Phú Cường, Bình Dương, 820000, Việt N
+                    - img "marker-google-logo" [ref=e1415]
+                    - text: Xem đường đi
+              - generic [ref=e1416] [cursor=pointer]:
+                - paragraph [ref=e1417]: CellphoneS 183 - 185 Phú Lợi, P. Phú Lợi, TP. Thủ Dầu 1, Bình Dương
+                - generic [ref=e1418]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1423]: "02871000183"
+                - generic [ref=e1428]:
+                  - link "Gọi điện |" [ref=e1429]:
+                    - /url: tel:02871000183
+                  - link "Chat Zalo |" [ref=e1434]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1436]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Thủ Dầu Một, Bình dương | Cửa hàng điện thoại, laptop, phụ kiện giá rẻ, 183 - 185 Đ. Phú Lợi, Phú Lợi, Thủ Dầu Một, Bình Dương 8200
+                    - img "marker-google-logo" [ref=e1437]
+                    - text: Xem đường đi
+              - generic [ref=e1438] [cursor=pointer]:
+                - paragraph [ref=e1439]: "CellphoneS Thửa đất số: 76, 506, 639, tờ bản đồ số: 157, địa chỉ: Xã Đức Hòa, Tỉnh Long An"
+                - generic [ref=e1440]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1445]: "02871082076"
+                - generic [ref=e1450]:
+                  - link "Gọi điện |" [ref=e1451]:
+                    - /url: tel:02871082076
+                  - link "Chat Zalo |" [ref=e1456]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1458]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, Đức Hòa, Tây Ninh 82722, Vietn
+                    - img "marker-google-logo" [ref=e1459]
+                    - text: Xem đường đi
+              - generic [ref=e1460] [cursor=pointer]:
+                - paragraph [ref=e1461]: CellphoneS 57 Phạm Văn Thuận, P. Tân Tiến, TP. Biên Hòa, Đồng Nai
+                - generic [ref=e1462]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1467]: "02871000057"
+                - generic [ref=e1472]:
+                  - link "Gọi điện |" [ref=e1473]:
+                    - /url: tel:02871000057
+                  - link "Chat Zalo |" [ref=e1478]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1480]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 57 Phạm Văn Thuận, Tân Tiến, Biên Hòa, Đồng Nai 760
+                    - img "marker-google-logo" [ref=e1481]
+                    - text: Xem đường đi
+              - generic [ref=e1482] [cursor=pointer]:
+                - paragraph [ref=e1483]: CellphoneS 58 Tỉnh Lộ 8, Ấp 1, Xã Tân Thạnh Tây, Huyện Củ Chi, TP. HCM
+                - generic [ref=e1484]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1489]: "02871200058"
+                - generic [ref=e1494]:
+                  - link "Gọi điện |" [ref=e1495]:
+                    - /url: tel:02871200058
+                  - link "Chat Zalo |" [ref=e1500]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1502]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 58 TL8, Ấp 1, Củ Chi, Hồ Chí Minh 700
+                    - img "marker-google-logo" [ref=e1503]
+                    - text: Xem đường đi
+              - generic [ref=e1504] [cursor=pointer]:
+                - paragraph [ref=e1505]: CellphoneS 7 - 9 - 11 Bùi Văn Hòa, P. Long Bình, TP. Biên Hòa, Đồng Nai
+                - generic [ref=e1506]: 8h00 - 21h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1511]: "02871007911"
+                - generic [ref=e1516]:
+                  - link "Gọi điện |" [ref=e1517]:
+                    - /url: tel:02871007911
+                  - link "Chat Zalo |" [ref=e1522]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1524]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Bùi Văn Hoà | Đồng Nai, 7 -9 -11 Đ. Bùi Văn Hòa, Long Bình,
+                    - img "marker-google-logo" [ref=e1525]
+                    - text: Xem đường đi
+              - generic [ref=e1526] [cursor=pointer]:
+                - paragraph [ref=e1527]: CellphoneS Số F1 Đường Đồng Khởi, Khu phố 14, P. Tam Hiệp, Đồng Nai
+                - generic [ref=e1528]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1533]: "02871070001"
+                - generic [ref=e1538]:
+                  - link "Gọi điện |" [ref=e1539]:
+                    - /url: tel:02871070001
+                  - link "Chat Zalo |" [ref=e1544]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1546]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, F1 Đ. Đồng Khởi, Tam Hiệp, Biên Hòa, Đồng Nai 760
+                    - img "marker-google-logo" [ref=e1547]
+                    - text: Xem đường đi
+              - generic [ref=e1548] [cursor=pointer]:
+                - paragraph [ref=e1549]: CellphoneS 237 Lý Thái Tổ , Xã Nhơn Trạch, T. Đồng Nai
+                - generic [ref=e1550]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1555]: "02871228237"
+                - generic [ref=e1560]:
+                  - link "Gọi điện |" [ref=e1561]:
+                    - /url: tel:02871228237
+                  - link "Chat Zalo |" [ref=e1566]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1568]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 237 Lý Thái Tổ, Đồng Nai - Cửa hàng điện thoại, laptop, phụ kiện chính hãng, 237 Lý Thái Tổ, Hiệp Phước, Nhơn Trạch, Đồng Nai 760
+                    - img "marker-google-logo" [ref=e1569]
+                    - text: Xem đường đi
+              - generic [ref=e1570] [cursor=pointer]:
+                - paragraph [ref=e1571]: CellphoneS 82-84 Nguyễn Hữu Thọ, Khu phố 3, Thị Trấn Bến Lức, Long An
+                - generic [ref=e1572]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e1577]: "02871000082"
+                - generic [ref=e1582]:
+                  - link "Gọi điện |" [ref=e1583]:
+                    - /url: tel:02871000082
+                  - link "Chat Zalo |" [ref=e1588]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1590]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại, laptop, phụ kiện | CellphoneS Nguyễn Hữu Thọ - Long An, 82-84 Đ. Nguyễn Hữu Thọ, TT. Bến Lức, Bến Lức, Long An 82100, Việt N
+                    - img "marker-google-logo" [ref=e1591]
+                    - text: Xem đường đi
+              - generic [ref=e1592] [cursor=pointer]:
+                - paragraph [ref=e1593]: CellphoneS 193 Tỉnh Lộ 8, Khu phố 3, Thị trấn Củ Chi, H. Củ Chi, TP. HCM
+                - generic [ref=e1594]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1599]: "02871000193"
+                - generic [ref=e1604]:
+                  - link "Gọi điện |" [ref=e1605]:
+                    - /url: tel:02871000193
+                  - link "Chat Zalo |" [ref=e1610]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1612]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại, laptop máy tính, phụ kiện chính hãng giá tốt, 193 TL8, Khu phố 3, Củ Chi,
+                    - img "marker-google-logo" [ref=e1613]
+                    - text: Xem đường đi
+              - generic [ref=e1614] [cursor=pointer]:
+                - paragraph [ref=e1615]: CellphoneS 307 Lê Duẩn, TT. Long Thành, H. Long Thành, Đồng Nai
+                - generic [ref=e1616]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1621]: "02871067307"
+                - generic [ref=e1626]:
+                  - link "Gọi điện |" [ref=e1627]:
+                    - /url: tel:02871067307
+                  - link [ref=e1632]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại, laptop CellphoneS 307 Lê Duẩn, Lê Duẩn/307 Khu Phước hải, TT. Long
+                    - img "marker-google-logo" [ref=e1633]
+                    - text: Xem đường đi
+              - generic [ref=e1634] [cursor=pointer]:
+                - paragraph [ref=e1635]: CellphoneS Số 156 DT 747, Tân Uyên, Bình Dương
+                - generic [ref=e1636]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1641]: "02871200156"
+                - generic [ref=e1646]:
+                  - link "Gọi điện |" [ref=e1647]:
+                    - /url: tel:02871200156
+                  - link "Chat Zalo |" [ref=e1652]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1654]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, ĐT747/156 Ấp 1, X, Tổ 4, Tân Uyên, Bình Dương 750
+                    - img "marker-google-logo" [ref=e1655]
+                    - text: Xem đường đi
+              - generic [ref=e1656] [cursor=pointer]:
+                - paragraph [ref=e1657]: CellphoneS Chợ Đêm Mỹ Phước 1, xã Thới Hòa, thị xã Bến Cát, T. Bình Dương
+                - generic [ref=e1658]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1663]: "02871049449"
+                - generic [ref=e1668]:
+                  - link "Gọi điện |" [ref=e1669]:
+                    - /url: tel:02871049449
+                  - link "Chat Zalo |" [ref=e1674]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1676]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, Chợ đêm Mỹ, Phước 1, Thới Hòa, Hồ Chí Minh 75911, Vietn
+                    - img "marker-google-logo" [ref=e1677]
+                    - text: Xem đường đi
+              - generic [ref=e1678] [cursor=pointer]:
+                - paragraph [ref=e1679]: CellphoneS Địa chỉ 58 Đường 30/4, thị trấn Trảng Bom, huyện Trảng Bom, tỉnh Đồng Nai
+                - generic [ref=e1680]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1685]: "02871220058"
+                - generic [ref=e1690]:
+                  - link "Gọi điện |" [ref=e1691]:
+                    - /url: tel:02871220058
+                  - link "Chat Zalo |" [ref=e1696]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1698]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng, 58 Đường Ba Mươi Tháng Tư, TT. Tràng Bỏm, Trảng Bom, Đồng Nai 760
+                    - img "marker-google-logo" [ref=e1699]
+                    - text: Xem đường đi
+              - generic [ref=e1700] [cursor=pointer]:
+                - paragraph [ref=e1701]: CellphoneS 122 Hùng Vương, P. 2, TP. Tân An, Long An
+                - generic [ref=e1702]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e1707]: "02871000122"
+                - generic [ref=e1712]:
+                  - link "Gọi điện |" [ref=e1713]:
+                    - /url: tel:02871000122
+                  - link "Chat Zalo |" [ref=e1718]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1720]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Long An - Cửa hàng điện thoại, laptop, máy tính, phụ kiện chính hãng giá rẻ, 122 Đ. Hùng Vương, Phường 2, Tân An, Long An 82100, Việt N
+                    - img "marker-google-logo" [ref=e1721]
+                    - text: Xem đường đi
+              - generic [ref=e1722] [cursor=pointer]:
+                - paragraph [ref=e1723]: CellphoneS 839 đường Độc Lập, Tổ 3, Ấp Mỹ Tân, Xã Mỹ Xuân, H. Tân Thành, T. Bà Rịa – Vũng Tàu
+                - generic [ref=e1724]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1729]: "02871013836"
+                - generic [ref=e1734]:
+                  - link "Gọi điện |" [ref=e1735]:
+                    - /url: tel:02871013836
+                  - link "Chat Zalo |" [ref=e1740]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1742]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 839 Đ. Độc Lập, Tân Phước, Hồ Chí Minh 78706, Vietn
+                    - img "marker-google-logo" [ref=e1743]
+                    - text: Xem đường đi
+              - generic [ref=e1744] [cursor=pointer]:
+                - paragraph [ref=e1745]: CellphoneS 214 Quốc Lộ 22, Thị Trấn Trảng Bàng, Tây Ninh
+                - generic [ref=e1746]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1751]: "02871000214"
+                - generic [ref=e1756]:
+                  - link "Gọi điện |" [ref=e1757]:
+                    - /url: tel:02871000214
+                  - link "Chat Zalo |" [ref=e1762]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1764]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại CellphoneS Trảng Bàng - Tây Ninh, 214 QL22, Trảng Bàng, Tây Ninh 8400
+                    - img "marker-google-logo" [ref=e1765]
+                    - text: Xem đường đi
+              - generic [ref=e1766] [cursor=pointer]:
+                - paragraph [ref=e1767]: CellphoneS 472 Ấp Bắc, P.5, TP. Mỹ Tho, Tiền Giang
+                - generic [ref=e1768]: 7h30 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e1773]: "02871008472"
+                - generic [ref=e1778]:
+                  - link "Gọi điện |" [ref=e1779]:
+                    - /url: tel:02871008472
+                  - link "Chat Zalo |" [ref=e1784]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1786]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Tiền Giang - Trung tâm Laptop, Smart Home, 472 đường Ấp Bắc, Phường 10,
+                    - img "marker-google-logo" [ref=e1787]
+                    - text: Xem đường đi
+              - generic [ref=e1788] [cursor=pointer]:
+                - paragraph [ref=e1789]: CellphoneS 175 Hùng Vương, P. Xuân Hòa, TX. Long Khánh, Đồng Nai
+                - generic [ref=e1790]: 8h00 - 21h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1795]: "02871000175"
+                - generic [ref=e1800]:
+                  - link "Gọi điện |" [ref=e1801]:
+                    - /url: tel:02871000175
+                  - link "Chat Zalo |" [ref=e1806]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1808]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Đồng Nai - Cửa hàng điện thoại, laptop, phụ kiện chính hãng giá tốt, 175 Đường Hùng Vương, Xuân Hoà, Long Khánh, Đồng Nai 810000, Việt N
+                    - img "marker-google-logo" [ref=e1809]
+                    - text: Xem đường đi
+              - generic [ref=e1810] [cursor=pointer]:
+                - paragraph [ref=e1811]: CellphoneS 31 Nguyễn Hữu Thọ, P. Phước Trung, TP. Bà Rịa, Bà Rịa-Vũng Tàu
+                - generic [ref=e1812]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1817]: "02871054031"
+                - generic [ref=e1822]:
+                  - link "Gọi điện |" [ref=e1823]:
+                    - /url: tel:02871054031
+                  - link [ref=e1828]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 31 Nguyễn Hữu Thọ, Phước Trung, Bà Rịa, Bà Rịa - Vũng Tàu 78000, Vietn
+                    - img "marker-google-logo" [ref=e1829]
+                    - text: Xem đường đi
+              - generic [ref=e1830] [cursor=pointer]:
+                - paragraph [ref=e1831]: CellphoneS 491 đường 30/4, P. Rạch Dừa, TP. Vũng Tàu, Bà Rịa - Vũng Tàu
+                - generic [ref=e1832]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1837]: "02871000491"
+                - generic [ref=e1842]:
+                  - link "Gọi điện |" [ref=e1843]:
+                    - /url: tel:02871000491
+                  - link "Chat Zalo |" [ref=e1848]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1850]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Vũng Tàu - Trung tâm laptop, Smart Home, 491 Đ. 30 Tháng 4, Phường Rạch Rừa,
+                    - img "marker-google-logo" [ref=e1851]
+                    - text: Xem đường đi
+              - generic [ref=e1852] [cursor=pointer]:
+                - paragraph [ref=e1853]: CellphoneS 165 Lê Hồng Phong, P.8, TP. Vũng Tàu, Bà Rịa - Vũng Tàu
+                - generic [ref=e1854]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1859]: "02871000165"
+                - generic [ref=e1864]:
+                  - link "Gọi điện |" [ref=e1865]:
+                    - /url: tel:02871000165
+                  - link "Chat Zalo |" [ref=e1870]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1872]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Trung tâm laptop, Smart Home - CellphoneS Vũng Tàu, 165 Lê Hồng Phong, Phường 8,
+                    - img "marker-google-logo" [ref=e1873]
+                    - text: Xem đường đi
+              - generic [ref=e1874] [cursor=pointer]:
+                - paragraph [ref=e1875]: CellphoneS 300A Đoàn Hoàng Minh, P. Phú Khương, TP. Bến Tre, T. Bến Tre
+                - generic [ref=e1876]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1881]: "02871211300"
+                - generic [ref=e1886]:
+                  - link "Gọi điện |" [ref=e1887]:
+                    - /url: tel:02871211300
+                  - link "Chat Zalo |" [ref=e1892]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1894]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 300A Đoàn Hoàng Minh, Phường 5, Bến Tre, 860
+                    - img "marker-google-logo" [ref=e1895]
+                    - text: Xem đường đi
+              - generic [ref=e1896] [cursor=pointer]:
+                - paragraph [ref=e1897]: CellphoneS 15C - 18C Đại Lộ Đồng Khởi, P. Phú Khương, TP. Bến Tre, Bến Tre
+                - generic [ref=e1898]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e1903]: "02871000015"
+                - generic [ref=e1908]:
+                  - link "Gọi điện |" [ref=e1909]:
+                    - /url: tel:02871000015
+                  - link "Chat Zalo |" [ref=e1914]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1916]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại, laptop máy tính, phụ kiện chính hãng giá tốt, 18C Đại Lộ Đồng Khởi, P. Phú Khương, Bến Tre, 930000, Việt N
+                    - img "marker-google-logo" [ref=e1917]
+                    - text: Xem đường đi
+              - generic [ref=e1918] [cursor=pointer]:
+                - paragraph [ref=e1919]: CellphoneS 966 -968 Phú Riềng Đỏ, TP. Đồng Xoài, Bình Phước
+                - generic [ref=e1920]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1925]: "02871010966"
+                - generic [ref=e1930]:
+                  - link "Gọi điện |" [ref=e1931]:
+                    - /url: tel:02871010966
+                  - link [ref=e1936]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 7 Hùng Vương, Tân Bình, Đồng Xoài, Bình Phước 830000, Vietn
+                    - img "marker-google-logo" [ref=e1937]
+                    - text: Xem đường đi
+              - generic [ref=e1938] [cursor=pointer]:
+                - paragraph [ref=e1939]: CellphoneS 855 Cách Mạng Tháng 8, P. Hiệp Ninh, TP. Tây Ninh, Tây Ninh
+                - generic [ref=e1940]: Từ 8h00 - 22h00 tất cả các ngày trong tuần
+                - generic [ref=e1945]: "02871000855"
+                - generic [ref=e1950]:
+                  - link "Gọi điện |" [ref=e1951]:
+                    - /url: tel:02871000855
+                  - link "Chat Zalo |" [ref=e1956]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e1958]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Tây Ninh - Trung tâm Laptop, Smart Home, 855 Cách Mạng Tháng 8, Hiệp Ninh, Tây Ninh, 8400
+                    - img "marker-google-logo" [ref=e1959]
+                    - text: Xem đường đi
+              - generic [ref=e1960] [cursor=pointer]:
+                - paragraph [ref=e1961]: CellphoneS 56D Phạm Thái Bường, Khóm 1, P.4, TP. Vĩnh Long
+                - generic [ref=e1962]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e1967]: "02871000056"
+                - generic [ref=e1972]:
+                  - link "Gọi điện |" [ref=e1973]:
+                    - /url: tel:02871000056
+                  - link [ref=e1978]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Vĩnh Long - Cửa hàng điện thoại, laptop, phụ kiện chính hãng, 56D Phạm Thái Bường, Khóm 1, Vĩnh Long, 85000, Vietn
+                    - img "marker-google-logo" [ref=e1979]
+                    - text: Xem đường đi
+              - generic [ref=e1980] [cursor=pointer]:
+                - paragraph [ref=e1981]: CellphoneS Số 4 và số 6 đường Lê Thái Tổ, Phường 2, TP. Vĩnh Long
+                - generic [ref=e1982]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e1987]: "02871004167"
+                - generic [ref=e1992]:
+                  - link "Gọi điện |" [ref=e1993]:
+                    - /url: tel:02871004167
+                  - link "Chat Zalo |" [ref=e1998]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2000]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 6 đường Lê Thái Tổ, Long Châu, Vĩnh Long 85118, Vietn
+                    - img "marker-google-logo" [ref=e2001]
+                    - text: Xem đường đi
+              - generic [ref=e2002] [cursor=pointer]:
+                - paragraph [ref=e2003]: CellphoneS 24 Điện Biên Phủ, P. 6, TP. Trà Vinh, Trà Vinh
+                - generic [ref=e2004]: 7h30 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e2009]: "02871000024"
+                - generic [ref=e2014]:
+                  - link "Gọi điện |" [ref=e2015]:
+                    - /url: tel:02871000024
+                  - link "Chat Zalo |" [ref=e2020]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2022]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Trà Vinh - Cửa hàng điện thoại, laptop, phụ kiện chính hãng giá tốt, 24 Điện Biên Phủ, Khóm 7, Trà Vinh, 870
+                    - img "marker-google-logo" [ref=e2023]
+                    - text: Xem đường đi
+              - generic [ref=e2024] [cursor=pointer]:
+                - paragraph [ref=e2025]: CellphoneS 103 – 105 Hùng Vương, Phường 1, TP. Sa Đéc, T. Đồng Tháp
+                - generic [ref=e2026]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2031]: "02871038103"
+                - generic [ref=e2036]:
+                  - link "Gọi điện |" [ref=e2037]:
+                    - /url: tel:02871038103
+                  - link "Chat Zalo |" [ref=e2042]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2044]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 103 -105 Đ. Hùng Vương, Sa Đéc, Đồng Tháp 81000, Vietn
+                    - img "marker-google-logo" [ref=e2045]
+                    - text: Xem đường đi
+              - generic [ref=e2046] [cursor=pointer]:
+                - paragraph [ref=e2047]: CellphoneS 81 Nguyễn Huệ, P.1, TP. Cao Lãnh, Đồng Tháp
+                - generic [ref=e2048]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e2053]: "02871000181"
+                - generic [ref=e2058]:
+                  - link "Gọi điện |" [ref=e2059]:
+                    - /url: tel:02871000181
+                  - link "Chat Zalo |" [ref=e2064]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2066]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Cao Lãnh | 81 Nguyễn Huệ, 81 Đ. Nguyễn Huệ, Phường 1, TP. Cao Lãnh, Đồng Tháp 811
+                    - img "marker-google-logo" [ref=e2067]
+                    - text: Xem đường đi
+              - generic [ref=e2068] [cursor=pointer]:
+                - paragraph [ref=e2069]: CellphoneS 131A - 133 Cách Mạng Tháng 8 , Ninh Kiều, Cần Thơ
+                - generic [ref=e2070]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2075]: "02871010133"
+                - generic [ref=e2080]:
+                  - link "Gọi điện |" [ref=e2081]:
+                    - /url: tel:02871010133
+                  - link "Chat Zalo |" [ref=e2086]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2088]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Cần Thơ, 131A-133, Đ. Cách Mạng Tháng 8, An Hoà, Ninh Kiều, Cần Thơ 941
+                    - img "marker-google-logo" [ref=e2089]
+                    - text: Xem đường đi
+              - generic [ref=e2090] [cursor=pointer]:
+                - paragraph [ref=e2091]: CellphoneS 141 Nguyễn Văn Cừ, P. Tân An, TP. Cần Thơ
+                - generic [ref=e2092]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2097]: "02871018141"
+                - generic [ref=e2102]:
+                  - link "Gọi điện |" [ref=e2103]:
+                    - /url: tel:02871018141
+                  - link "Chat Zalo |" [ref=e2108]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2110]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 141 Nguyễn Văn Cừ, 141 Đ. Nguyễn Văn Cừ, phường, Tân An, Cần Thơ 940
+                    - img "marker-google-logo" [ref=e2111]
+                    - text: Xem đường đi
+              - generic [ref=e2112] [cursor=pointer]:
+                - paragraph [ref=e2113]: CellphoneS 272 đường 30 tháng 4, P. Hưng Lợi, Q. Ninh Kiều, Cần Thơ
+                - generic [ref=e2114]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2119]: "02871009272"
+                - generic [ref=e2124]:
+                  - link "Gọi điện |" [ref=e2125]:
+                    - /url: tel:02871009272
+                  - link "Chat Zalo |" [ref=e2130]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2132]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Cần Thơ - Trung tâm laptop, Smart Home, 272 Đ. 30 Tháng 4, Hưng Lợi, Ninh Kiều, Cần Thơ 9000
+                    - img "marker-google-logo" [ref=e2133]
+                    - text: Xem đường đi
+              - generic [ref=e2134] [cursor=pointer]:
+                - paragraph [ref=e2135]: CellphoneS 1393 Trần Hưng Đạo, P. Mỹ Long, TP. Long Xuyên, An Giang
+                - generic [ref=e2136]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e2141]: "02871061393"
+                - generic [ref=e2146]:
+                  - link "Gọi điện |" [ref=e2147]:
+                    - /url: tel:02871061393
+                  - link [ref=e2152]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 1393 Trần Hưng Đạo, Mỹ Long,
+                    - img "marker-google-logo" [ref=e2153]
+                    - text: Xem đường đi
+              - generic [ref=e2154] [cursor=pointer]:
+                - paragraph [ref=e2155]: CellphoneS 912 - 915 Trần Hưng Đạo, P. Bình Khánh, TP. Long Xuyên, An Giang
+                - generic [ref=e2156]: 8h00 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e2161]: "02871009912"
+                - generic [ref=e2166]:
+                  - link "Gọi điện |" [ref=e2167]:
+                    - /url: tel:02871009912
+                  - link "Chat Zalo |" [ref=e2172]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2174]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại CellphoneS An Giang, 912-915 Trần Hưng Đạo, p. Bình Khánh,
+                    - img "marker-google-logo" [ref=e2175]
+                    - text: Xem đường đi
+              - generic [ref=e2176] [cursor=pointer]:
+                - paragraph [ref=e2177]: CellphoneS 739 Trần Phú, Bảo Lộc, Lâm Đồng
+                - generic [ref=e2178]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2183]: "02871200739"
+                - generic [ref=e2188]:
+                  - link "Gọi điện |" [ref=e2189]:
+                    - /url: tel:02871200739
+                  - link "Chat Zalo |" [ref=e2194]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2196]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 739 Trần Phú, Phường 2, Bảo Lộc, Lâm Đồng 664
+                    - img "marker-google-logo" [ref=e2197]
+                    - text: Xem đường đi
+              - generic [ref=e2198] [cursor=pointer]:
+                - paragraph [ref=e2199]: CellphoneS 91 Hùng Vương, P. 6, TP. Sóc Trăng, Sóc Trăng
+                - generic [ref=e2200]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2205]: "02871007091"
+                - generic [ref=e2210]:
+                  - link "Gọi điện |" [ref=e2211]:
+                    - /url: tel:02871007091
+                  - link "Chat Zalo |" [ref=e2216]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2218]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 91 Hùng Vương, Phường 6, Sóc Trăng, 960
+                    - img "marker-google-logo" [ref=e2219]
+                    - text: Xem đường đi
+              - generic [ref=e2220] [cursor=pointer]:
+                - paragraph [ref=e2221]: CellphoneS 165B - 167 - 169, Trần Hưng Đạo, Khu phố 2, TP. Phan Thiết, Bình Thuận
+                - generic [ref=e2222]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2227]: "02871007165"
+                - generic [ref=e2232]:
+                  - link "Gọi điện |" [ref=e2233]:
+                    - /url: tel:02871007165
+                  - link "Chat Zalo |" [ref=e2238]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2240]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 165B Trần Hưng Đạo, Phan Thiết, 165B - 167 - 169, Trần Hưng Đạo, Khu phố 2,
+                    - img "marker-google-logo" [ref=e2241]
+                    - text: Xem đường đi
+              - generic [ref=e2242] [cursor=pointer]:
+                - paragraph [ref=e2243]: CellphoneS 272 Lê Lợi, P. Châu Đốc, An Giang
+                - generic [ref=e2244]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2249]: "02871206272"
+                - generic [ref=e2254]:
+                  - link "Gọi điện |" [ref=e2255]:
+                    - /url: tel:02871206272
+                  - link "Chat Zalo |" [ref=e2260]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2262]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 272 Đ. Lê Lợi, Châu Phú B, Châu Đốc, An Giang 901
+                    - img "marker-google-logo" [ref=e2263]
+                    - text: Xem đường đi
+              - generic [ref=e2264] [cursor=pointer]:
+                - paragraph [ref=e2265]: CellphoneS Số 78, đường Nguyễn Công Trứ, Phường I, Thành phố Vị Thanh, Tỉnh Hậu Giang
+                - generic [ref=e2266]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2271]: "02871245078"
+                - generic [ref=e2276]:
+                  - link "Gọi điện |" [ref=e2277]:
+                    - /url: tel:02871245078
+                  - link "Chat Zalo |" [ref=e2282]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2284]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 78 Nguyễn Công Trứ, kv2, Vị Thanh, Cần Thơ 95115, Vietn
+                    - img "marker-google-logo" [ref=e2285]
+                    - text: Xem đường đi
+              - generic [ref=e2286] [cursor=pointer]:
+                - paragraph [ref=e2287]: CellphoneS 405 Nguyễn Trung Trực, P. Rạch Giá, An Giang
+                - generic [ref=e2288]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2293]: "02871235405"
+                - generic [ref=e2298]:
+                  - link "Gọi điện |" [ref=e2299]:
+                    - /url: tel:02871235405
+                  - link "Chat Zalo |" [ref=e2304]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2306]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 405 Nguyễn Trung Trực, An Giang, Rạch Giá, Kiên Giang 900
+                    - img "marker-google-logo" [ref=e2307]
+                    - text: Xem đường đi
+              - generic [ref=e2308] [cursor=pointer]:
+                - paragraph [ref=e2309]: CellphoneS 287-289 Trần Phú, Phường 7, TP Bạc Liêu, Tỉnh Bạc Liêu
+                - generic [ref=e2310]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2315]: "02871201289"
+                - generic [ref=e2320]:
+                  - link "Gọi điện |" [ref=e2321]:
+                    - /url: tel:02871201289
+                  - link "Chat Zalo |" [ref=e2326]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2328]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 287-289 Trần Phú, Phường 7, Bạc Liêu, 842
+                    - img "marker-google-logo" [ref=e2329]
+                    - text: Xem đường đi
+              - generic [ref=e2330] [cursor=pointer]:
+                - paragraph [ref=e2331]: CellphoneS 117 - 119 Nguyễn Trung Trực, TP. Rạch Giá, Kiên Giang
+                - generic [ref=e2332]: 7h30 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e2337]: "02871000117"
+                - generic [ref=e2342]:
+                  - link "Gọi điện |" [ref=e2343]:
+                    - /url: tel:02871000117
+                  - link "Chat Zalo |" [ref=e2348]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2350]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Kiên Giang - Trung tâm laptop, Smart Home, 117 - 119 Nguyễn Trung Trực, Phường Vĩnh Bảo, Rạch Giá, Kiên Giang 9200
+                    - img "marker-google-logo" [ref=e2351]
+                    - text: Xem đường đi
+              - generic [ref=e2352] [cursor=pointer]:
+                - paragraph [ref=e2353]: CellphoneS 81 Thống Nhất, Huyện Đức Trọng, Lâm Đồng
+                - generic [ref=e2354]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2359]: "02871239081"
+                - generic [ref=e2364]:
+                  - link "Gọi điện |" [ref=e2365]:
+                    - /url: tel:02871239081
+                  - link "Chat Zalo |" [ref=e2370]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2372]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 81 Thống Nhất, Liên Nghĩa, Đức Trọng, Lâm Đồng 6700
+                    - img "marker-google-logo" [ref=e2373]
+                    - text: Xem đường đi
+              - generic [ref=e2374] [cursor=pointer]:
+                - paragraph [ref=e2375]: CellphoneS 4 Nguyễn Văn Cừ, P.1, TP. Đà Lạt, Lâm Đồng
+                - generic [ref=e2376]: 8h00 - 21h00 (Thứ 2 đến thứ 6), 8h00 - 22h00 (Thứ 7 và chủ nhật)
+                - generic [ref=e2381]: "02871000494"
+                - generic [ref=e2386]:
+                  - link "Gọi điện |" [ref=e2387]:
+                    - /url: tel:02871000494
+                  - link "Chat Zalo |" [ref=e2392]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2394]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại Đà Lạt, 4 Đường Nguyễn Văn Cừ, Phường 1,
+                    - img "marker-google-logo" [ref=e2395]
+                    - text: Xem đường đi
+              - generic [ref=e2396] [cursor=pointer]:
+                - paragraph [ref=e2397]: CellphoneS 279 Đường Bùi Thị Xuân, Phường 8, Đà Lạt, Lâm Đồng
+                - generic [ref=e2398]: 8h00 - 21h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2403]: "02871200279"
+                - generic [ref=e2408]:
+                  - link "Gọi điện |" [ref=e2409]:
+                    - /url: tel:02871200279
+                  - link "Chat Zalo |" [ref=e2414]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2416]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 279 Đ. Bùi Thị Xuân, Phường 8, Đà Lạt, Lâm Đồng 661
+                    - img "marker-google-logo" [ref=e2417]
+                    - text: Xem đường đi
+              - generic [ref=e2418] [cursor=pointer]:
+                - paragraph [ref=e2419]: CellphoneS 34 -36 -38 Trần Hưng Đạo, P. 5, TP. Cà Mau, Cà Mau
+                - generic [ref=e2420]: 7h30 - 21h30 (tất cả các ngày trong tuần)
+                - generic [ref=e2425]: "02871009034"
+                - generic [ref=e2430]:
+                  - link "Gọi điện |" [ref=e2431]:
+                    - /url: tel:02871009034
+                  - link "Chat Zalo |" [ref=e2436]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2438]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CELLPHONES 34 TRẦN HƯNG ĐẠO , CÀ MAU, 34 -36 -38 Đ. Trần Hưng Đạo, Phường 5,
+                    - img "marker-google-logo" [ref=e2439]
+                    - text: Xem đường đi
+              - generic [ref=e2440] [cursor=pointer]:
+                - paragraph [ref=e2441]: CellphoneS 429 Lê Duẩn, Phường Ea Tam, TP. Buôn Ma Thuột, Đắk Lắk
+                - generic [ref=e2442]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2447]: "02871038430"
+                - generic [ref=e2452]:
+                  - link "Gọi điện |" [ref=e2453]:
+                    - /url: tel:02871038430
+                  - link "Chat Zalo |" [ref=e2458]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2460]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Đắk LắK, 429 Lê Duẩn, Ea Kao, Đắk Lắk 63123, Vietn
+                    - img "marker-google-logo" [ref=e2461]
+                    - text: Xem đường đi
+              - generic [ref=e2462] [cursor=pointer]:
+                - paragraph [ref=e2463]: CellphoneS 114 - 116 Phan Bội Châu, P. Thống Nhất, TP. Buôn Ma Thuột, Đắk Lắk
+                - generic [ref=e2464]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2469]: "02871067114"
+                - generic [ref=e2474]:
+                  - link "Gọi điện |" [ref=e2475]:
+                    - /url: tel:02871067114
+                  - link "Chat Zalo |" [ref=e2480]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2482]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 114 - 116, Phan Bội Châu, Thống Nhất,
+                    - img "marker-google-logo" [ref=e2483]
+                    - text: Xem đường đi
+              - generic [ref=e2484] [cursor=pointer]:
+                - paragraph [ref=e2485]: CellphoneS 339 Thống Nhất, P. Thanh Sơn, TP. Phan Rang - Tháp Chàm, Ninh Thuận
+                - generic [ref=e2486]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2491]: "02871072340"
+                - generic [ref=e2496]:
+                  - link "Gọi điện |" [ref=e2497]:
+                    - /url: tel:02871072340
+                  - link [ref=e2502]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 339 Thống Nhất, Thanh Son, Phan Rang-Tháp Chàm, Ninh Thuận 6600
+                    - img "marker-google-logo" [ref=e2503]
+                    - text: Xem đường đi
+              - generic [ref=e2504] [cursor=pointer]:
+                - paragraph [ref=e2505]: CellphoneS 35 Hùng Vương, TP. Phú Quốc, Kiên Giang
+                - generic [ref=e2506]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2511]: "02871000735"
+                - generic [ref=e2516]:
+                  - link "Gọi điện |" [ref=e2517]:
+                    - /url: tel:02871000735
+                  - link "Chat Zalo |" [ref=e2522]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2524]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Phú Quốc, 35 Hùng Vương, TT. Dương Đông, Phú Quốc, Kiên Giang 910
+                    - img "marker-google-logo" [ref=e2525]
+                    - text: Xem đường đi
+              - generic [ref=e2526] [cursor=pointer]:
+                - paragraph [ref=e2527]: CellphoneS 3 Thái Nguyên, P. Phước Tân, TP. Nha Trang, Khánh Hòa
+                - generic [ref=e2528]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2533]: "02871017903"
+                - generic [ref=e2538]:
+                  - link "Gọi điện |" [ref=e2539]:
+                    - /url: tel:02871017903
+                  - link [ref=e2544]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Thái Nguyên, Nha Trang - Cửa hàng điện thoại, laptop, 3 Thái Nguyên, Phước Tân, Nha Trang, Khánh Hòa 57100, Vietn
+                    - img "marker-google-logo" [ref=e2545]
+                    - text: Xem đường đi
+              - generic [ref=e2546] [cursor=pointer]:
+                - paragraph [ref=e2547]: CellphoneS Số 01 Hòn Chồng, P. Vĩnh Phước, TP. Nha Trang, Khánh Hòa
+                - generic [ref=e2548]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2553]: "02871234901"
+                - generic [ref=e2558]:
+                  - link "Gọi điện |" [ref=e2559]:
+                    - /url: tel:02871234901
+                  - link "Chat Zalo |" [ref=e2564]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2566]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 01 Hòn Chồng, Vĩnh Phước, Nha Trang, Khánh Hòa 6500
+                    - img "marker-google-logo" [ref=e2567]
+                    - text: Xem đường đi
+              - generic [ref=e2568] [cursor=pointer]:
+                - paragraph [ref=e2569]: CellphoneS 21 Quang Trung, P. Hội Thương, TP. Pleiku, Gia Lai
+                - generic [ref=e2570]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2575]: "02871011021"
+                - generic [ref=e2580]:
+                  - link "Gọi điện |" [ref=e2581]:
+                    - /url: tel:02871011021
+                  - link [ref=e2586]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Gia Lai, 21 Quang Trung, P. Hội Thương, Pleiku, Gia Lai 6000
+                    - img "marker-google-logo" [ref=e2587]
+                    - text: Xem đường đi
+              - generic [ref=e2588] [cursor=pointer]:
+                - paragraph [ref=e2589]: CellphoneS 105-105B Trần Hưng Đạo, Phường 1, TP. Tuy Hòa, T. Phú Yên
+                - generic [ref=e2590]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2595]: "02871048105"
+                - generic [ref=e2600]:
+                  - link "Gọi điện |" [ref=e2601]:
+                    - /url: tel:02871048105
+                  - link "Chat Zalo |" [ref=e2606]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2608]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 105 Trần Hưng Đạo, Tuy Hòa, Đắk Lắk 56122, Vietn
+                    - img "marker-google-logo" [ref=e2609]
+                    - text: Xem đường đi
+              - generic [ref=e2610] [cursor=pointer]:
+                - paragraph [ref=e2611]: CellphoneS 669 Trần Hưng Đạo, P. Lê Hồng Phong, TP. Quy Nhơn, Bình Định
+                - generic [ref=e2612]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2617]: "02871010669"
+                - generic [ref=e2622]:
+                  - link "Gọi điện |" [ref=e2623]:
+                    - /url: tel:02871010669
+                  - link [ref=e2628]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 669, Trần Hưng Đạo, Quy Nhơn, Bình Định 551
+                    - img "marker-google-logo" [ref=e2629]
+                    - text: Xem đường đi
+              - generic [ref=e2630] [cursor=pointer]:
+                - paragraph [ref=e2631]: CellphoneS 289 Quang Trung, P. Trần Hưng Đạo, TP. Quảng Ngãi, Quảng Ngãi
+                - generic [ref=e2632]: 8h00 - 22h00
+                - generic [ref=e2637]: "02871056289"
+                - generic [ref=e2642]:
+                  - link "Gọi điện |" [ref=e2643]:
+                    - /url: tel:02871056289
+                  - link [ref=e2648]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Quảng Ngãi, 289 Đ. Quang Trung, Trần Hưng Đạo, Quảng Ngãi, 5700
+                    - img "marker-google-logo" [ref=e2649]
+                    - text: Xem đường đi
+              - generic [ref=e2650] [cursor=pointer]:
+                - paragraph [ref=e2651]: CellphoneS 329 Nguyễn Hữu Thọ, P. Hoà Cường, Q. Hải Châu, TP. Đà Nẵng
+                - generic [ref=e2652]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2657]: "02367109329"
+                - generic [ref=e2662]:
+                  - link "Gọi điện |" [ref=e2663]:
+                    - /url: tel:02367109329
+                  - link "Chat Zalo |" [ref=e2668]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2670]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 327 - 329 Nguyễn Hữu Thọ, Khuê Trung, Cẩm Lệ, Đà Nẵng 500
+                    - img "marker-google-logo" [ref=e2671]
+                    - text: Xem đường đi
+              - generic [ref=e2672] [cursor=pointer]:
+                - paragraph [ref=e2673]: CellphoneS 749 Tôn Đức Thắng, P. Hoà Khánh Bắc, Q. Liên Chiểu, Đà Nẵng
+                - generic [ref=e2674]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2679]: "02471007749"
+                - generic [ref=e2684]:
+                  - link "Gọi điện |" [ref=e2685]:
+                    - /url: tel:02471007749
+                  - link [ref=e2690]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 749 Tôn Đức Thắng, Hoà Khánh Bắc, Liên Chiểu, Đà Nẵng 50600, Vietn
+                    - img "marker-google-logo" [ref=e2691]
+                    - text: Xem đường đi
+              - generic [ref=e2692] [cursor=pointer]:
+                - paragraph [ref=e2693]: CellphoneS 369 Nguyễn Văn Linh, Thạc Gián, Thanh Khê, Đà Nẵng
+                - generic [ref=e2694]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2699]: "02471010369"
+                - generic [ref=e2704]:
+                  - link "Gọi điện |" [ref=e2705]:
+                    - /url: tel:02471010369
+                  - link "Chat Zalo |" [ref=e2710]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2712]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Trung tâm Laptop, Smart Home chính hãng, giá tốt, 369 Nguyễn Văn Linh, Thạc Gián, Thanh Khê, Đà Nẵng 5500
+                    - img "marker-google-logo" [ref=e2713]
+                    - text: Xem đường đi
+              - generic [ref=e2714] [cursor=pointer]:
+                - paragraph [ref=e2715]: CellphoneS 311 - 313 Điện Biên Phủ, P. Hòa Khuê, Q. Thanh Khê, Đà nẵng
+                - generic [ref=e2716]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2721]: "02471000912"
+                - generic [ref=e2726]:
+                  - link "Gọi điện |" [ref=e2727]:
+                    - /url: tel:02471000912
+                  - link "Chat Zalo |" [ref=e2732]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2734]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Đà Nẵng, 313 Điện Biên Phủ, P, Thanh Khê, Đà Nẵng 500
+                    - img "marker-google-logo" [ref=e2735]
+                    - text: Xem đường đi
+              - generic [ref=e2736] [cursor=pointer]:
+                - paragraph [ref=e2737]: CellphoneS 11 Nguyễn Văn Thoại, P. An Hải Đông, Q. Sơn Trà, Đà Nẵng
+                - generic [ref=e2738]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2743]: "02471091011"
+                - generic [ref=e2748]:
+                  - link "Gọi điện |" [ref=e2749]:
+                    - /url: tel:02471091011
+                  - link [ref=e2754]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Đà Nẵng, 11 Nguyễn Văn Thoại, tổ 2, Sơn Trà, Đà Nẵng 500
+                    - img "marker-google-logo" [ref=e2755]
+                    - text: Xem đường đi
+              - generic [ref=e2756] [cursor=pointer]:
+                - paragraph [ref=e2757]: CellphoneS 05 Hùng Vương, P. Phú Hội, TP. Huế, Thừa Thiên Huế
+                - generic [ref=e2758]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2763]: "02471095905"
+                - generic [ref=e2768]:
+                  - link "Gọi điện |" [ref=e2769]:
+                    - /url: tel:02471095905
+                  - link "Chat Zalo |" [ref=e2774]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2776]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Huế, 5 Hùng Vương, Phú Hội,
+                    - img "marker-google-logo" [ref=e2777]
+                    - text: Xem đường đi
+              - generic [ref=e2778] [cursor=pointer]:
+                - paragraph [ref=e2779]: CellphoneS 11 Hùng Vương, Thành phố Đông Hà, Quảng Trị
+                - generic [ref=e2780]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2785]: "02471229011"
+                - generic [ref=e2790]:
+                  - link "Gọi điện |" [ref=e2791]:
+                    - /url: tel:02471229011
+                  - link "Chat Zalo |" [ref=e2796]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2798]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 11 Hùng Vương, Đông Hà, Quảng Trị 48115, Vietn
+                    - img "marker-google-logo" [ref=e2799]
+                    - text: Xem đường đi
+              - generic [ref=e2800] [cursor=pointer]:
+                - paragraph [ref=e2801]: CellphoneS 117 Trần Hưng Đạo, TP. Đồng Hới, Quảng Bình
+                - generic [ref=e2802]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2807]: "02471010117"
+                - generic [ref=e2812]:
+                  - link "Gọi điện |" [ref=e2813]:
+                    - /url: tel:02471010117
+                  - link "Chat Zalo |" [ref=e2818]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2820]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 117 Trần Hưng Đạo, Phường Hải Thịnh, Đồng Hới, Quảng Bình 471
+                    - img "marker-google-logo" [ref=e2821]
+                    - text: Xem đường đi
+              - generic [ref=e2822] [cursor=pointer]:
+                - paragraph [ref=e2823]: CellphoneS 81 Trần Phú, P. Trần Phú, TP. Hà Tĩnh, Hà Tĩnh
+                - generic [ref=e2824]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2829]: "02471018081"
+                - generic [ref=e2834]:
+                  - link "Gọi điện |" [ref=e2835]:
+                    - /url: tel:02471018081
+                  - link [ref=e2840]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Hà tĩnh, 81 Trần Phú, P, Hà Tĩnh, 451
+                    - img "marker-google-logo" [ref=e2841]
+                    - text: Xem đường đi
+              - generic [ref=e2842] [cursor=pointer]:
+                - paragraph [ref=e2843]: CellphoneS 61 Lê Lợi, P. Lê Lợi, TP. Vinh, Nghệ An
+                - generic [ref=e2844]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2849]: "02471000061"
+                - generic [ref=e2854]:
+                  - link "Gọi điện |" [ref=e2855]:
+                    - /url: tel:02471000061
+                  - link "Chat Zalo |" [ref=e2860]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2862]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS
+                    - img "marker-google-logo" [ref=e2863]
+                    - text: Xem đường đi
+              - generic [ref=e2864] [cursor=pointer]:
+                - paragraph [ref=e2865]: CellphoneS 77 Nguyễn Phong Sắc, P. Hưng Dũng, TP. Vinh, T. Nghệ An
+                - generic [ref=e2866]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2871]: "02471210777"
+                - generic [ref=e2876]:
+                  - link "Gọi điện |" [ref=e2877]:
+                    - /url: tel:02471210777
+                  - link "Chat Zalo |" [ref=e2882]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2884]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 77 Nguyễn Phong Sắc, Trường Vinh, Nghệ An 43131, Vietn
+                    - img "marker-google-logo" [ref=e2885]
+                    - text: Xem đường đi
+              - generic [ref=e2886] [cursor=pointer]:
+                - paragraph [ref=e2887]: CellphoneS 262 Trần Phú, P. Lam Sơn, Thành phố Thanh Hóa, Thanh Hóa
+                - generic [ref=e2888]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2893]: "02471000260"
+                - generic [ref=e2898]:
+                  - link "Gọi điện |" [ref=e2899]:
+                    - /url: tel:02471000260
+                  - link "Chat Zalo |" [ref=e2904]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2906]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Thanh Hóa - Cửa hàng điện thoại, laptop, phụ kiện chính hãng, 262 Trần Phú, P. Lam Sơn,
+                    - img "marker-google-logo" [ref=e2907]
+                    - text: Xem đường đi
+              - generic [ref=e2908] [cursor=pointer]:
+                - paragraph [ref=e2909]: CellphoneS Số 745 Bà Triệu, phường Đông Thọ, thành phố Thanh Hóa
+                - generic [ref=e2910]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2915]: "02471080745"
+                - generic [ref=e2920]:
+                  - link "Gọi điện |" [ref=e2921]:
+                    - /url: tel:02471080745
+                  - link "Chat Zalo |" [ref=e2926]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2928]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 745 Đ. Bà Triệu, Hạc
+                    - img "marker-google-logo" [ref=e2929]
+                    - text: Xem đường đi
+              - generic [ref=e2930] [cursor=pointer]:
+                - paragraph [ref=e2931]: CellphoneS 933 Trần Hưng Đạo, P. Hoa Lư, H. Hoa Lư, Ninh Bình
+                - generic [ref=e2932]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2937]: "02471007933"
+                - generic [ref=e2942]:
+                  - link "Gọi điện |" [ref=e2943]:
+                    - /url: tel:02471007933
+                  - link "Chat Zalo |" [ref=e2948]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e2950]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 933 Trần Hưng Đạo, Vân Gia, Ninh Bình, 4300
+                    - img "marker-google-logo" [ref=e2951]
+                    - text: Xem đường đi
+              - generic [ref=e2952] [cursor=pointer]:
+                - paragraph [ref=e2953]: CellphoneS 159 Trần Hưng Đạo, P. Trần Hưng Đạo, TP. Nam Định, Nam Định
+                - generic [ref=e2954]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2959]: "02471059159"
+                - generic [ref=e2964]:
+                  - link "Gọi điện |" [ref=e2965]:
+                    - /url: tel:02471059159
+                  - link [ref=e2970]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Nam Định, 159 Trần Hưng Đạo, Bà Triệu, TP. Nam Định, Nam Định 4200
+                    - img "marker-google-logo" [ref=e2971]
+                    - text: Xem đường đi
+              - generic [ref=e2972] [cursor=pointer]:
+                - paragraph [ref=e2973]: CellphoneS 333 Lý Bôn, P. Đề Thám, TP. Thái Bình, Thái Bình
+                - generic [ref=e2974]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2979]: "02471023033"
+                - generic [ref=e2984]:
+                  - link "Gọi điện |" [ref=e2985]:
+                    - /url: tel:02471023033
+                  - link [ref=e2990]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Thái Bình, 333 Lý Bôn, P. Đề Thám, Thái Bình, 4100
+                    - img "marker-google-logo" [ref=e2991]
+                    - text: Xem đường đi
+              - generic [ref=e2992] [cursor=pointer]:
+                - paragraph [ref=e2993]: CellphoneS 276 Lê Hoàn, P. Quang Trung, TP. Phủ Lý, T. Hà Nam
+                - generic [ref=e2994]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e2999]: "02471080276"
+                - generic [ref=e3004]:
+                  - link "Gọi điện |" [ref=e3005]:
+                    - /url: tel:02471080276
+                  - link "Chat Zalo |" [ref=e3010]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3012]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Hà Nam, 276 Lê Hoàn, Châu Cầu, Phủ Lý, Hà Nam 180
+                    - img "marker-google-logo" [ref=e3013]
+                    - text: Xem đường đi
+              - generic [ref=e3014] [cursor=pointer]:
+                - paragraph [ref=e3015]: CellphoneS Số 138A + 138B Điện Biên 1, P. Hiến Nam, TP. Hưng Yên, T. Hưng Yên
+                - generic [ref=e3016]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3021]: "02471010138"
+                - generic [ref=e3026]:
+                  - link "Gọi điện |" [ref=e3027]:
+                    - /url: tel:02471010138
+                  - link "Chat Zalo |" [ref=e3032]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3034]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 138A - 138B Điện Biên 1, Phố Hiến, Hưng Yên 17123, Vietn
+                    - img "marker-google-logo" [ref=e3035]
+                    - text: Xem đường đi
+              - generic [ref=e3036] [cursor=pointer]:
+                - paragraph [ref=e3037]: CellphoneS 78 Ngô Gia Tự, TP. Hải Phòng
+                - generic [ref=e3038]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3043]: "02257103078"
+                - generic [ref=e3048]:
+                  - link "Gọi điện |" [ref=e3049]:
+                    - /url: tel:02257103078
+                  - link "Chat Zalo |" [ref=e3054]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3056]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 78 Ngô Gia Tự, Cát Bi, Hải An, Hải Phòng 048
+                    - img "marker-google-logo" [ref=e3057]
+                    - text: Xem đường đi
+              - generic [ref=e3058] [cursor=pointer]:
+                - paragraph [ref=e3059]: CellphoneS 278P Trần Nguyên Hãn, P. Niệm Nghĩa, Q. Lê Chân, TP. Hải Phòng
+                - generic [ref=e3060]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3065]: "02471010278"
+                - generic [ref=e3070]:
+                  - link "Gọi điện |" [ref=e3071]:
+                    - /url: tel:02471010278
+                  - link [ref=e3076]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=278P P. Trần Nguyên Hãn, Niệm Nghĩa, Lê Chân, Hải Phòng 04000, Việt N
+                    - img "marker-google-logo" [ref=e3077]
+                    - text: Xem đường đi
+              - generic [ref=e3078] [cursor=pointer]:
+                - paragraph [ref=e3079]: CellphoneS 162 Lạch Tray, P. Lạch Tray, Q. Ngô Quyền, TP. Hải Phòng
+                - generic [ref=e3080]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3085]: "02471010162"
+                - generic [ref=e3090]:
+                  - link "Gọi điện |" [ref=e3091]:
+                    - /url: tel:02471010162
+                  - link "Chat Zalo |" [ref=e3096]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3098]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 162 Lạch Tray, Ngô Quyền, Hải Phòng 040
+                    - img "marker-google-logo" [ref=e3099]
+                    - text: Xem đường đi
+              - generic [ref=e3100] [cursor=pointer]:
+                - paragraph [ref=e3101]: CellphoneS 163a đường Đà Nẵng, P. Lạc Viên, Q. Ngô Quyền, TP. Hải Phòng
+                - generic [ref=e3102]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3107]: "02471010163"
+                - generic [ref=e3112]:
+                  - link "Gọi điện |" [ref=e3113]:
+                    - /url: tel:02471010163
+                  - link "Chat Zalo |" [ref=e3118]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3120]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 163A Đà Nẵng| Hải Phòng, 163A Đà Nẵng, Ngô Quyền, Hải Phòng 1800
+                    - img "marker-google-logo" [ref=e3121]
+                    - text: Xem đường đi
+              - generic [ref=e3122] [cursor=pointer]:
+                - paragraph [ref=e3123]: CellphoneS 102 + 104 Phố Ga, thị trấn Thường Tín, H. Thường Tín, TP. Hà Nội
+                - generic [ref=e3124]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3129]: "02471000102"
+                - generic [ref=e3134]:
+                  - link "Gọi điện |" [ref=e3135]:
+                    - /url: tel:02471000102
+                  - link "Chat Zalo |" [ref=e3140]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3142]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphones, Phố Ga, Bình Vọng, Thường Tín, Hà Nội 13606, Vietn
+                    - img "marker-google-logo" [ref=e3143]
+                    - text: Xem đường đi
+              - generic [ref=e3144] [cursor=pointer]:
+                - paragraph [ref=e3145]: CellphoneS 321 Cù Chính Lan, phường Phương Lâm, TP. Hòa Bình, T. Hòa Bình
+                - generic [ref=e3146]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3151]: "02471010321"
+                - generic [ref=e3156]:
+                  - link "Gọi điện |" [ref=e3157]:
+                    - /url: tel:02471010321
+                  - link "Chat Zalo |" [ref=e3162]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3164]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Phú Thọ, 321 Cù Chính Lan, Hòa Bình, Phú Thọ 35000, Vietn
+                    - img "marker-google-logo" [ref=e3165]
+                    - text: Xem đường đi
+              - generic [ref=e3166] [cursor=pointer]:
+                - paragraph [ref=e3167]: CellphoneS Số 02 - 04 - 04A - 06 Nguyễn Lương Bằng, khu 12, P. Bình Hàn, TP. Hải Dương, Hải Dương
+                - generic [ref=e3168]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3173]: "02471020206"
+                - generic [ref=e3178]:
+                  - link "Gọi điện |" [ref=e3179]:
+                    - /url: tel:02471020206
+                  - link "Chat Zalo |" [ref=e3184]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3186]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 04 - 06 Nguyễn Lương Bằng, P. Bình Hàn,
+                    - img "marker-google-logo" [ref=e3187]
+                    - text: Xem đường đi
+              - generic [ref=e3188] [cursor=pointer]:
+                - paragraph [ref=e3189]: CellphoneS 19 Trần Hưng Đạo, P. Hồng Gai, Quảng Ninh
+                - generic [ref=e3190]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3195]: "02471010126"
+                - generic [ref=e3200]:
+                  - link "Gọi điện |" [ref=e3201]:
+                    - /url: tel:02471010126
+                  - link "Chat Zalo |" [ref=e3206]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3208]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 19 Trần Hưng Đạo, P. Bạch Đằng, Quảng Ninh, 2000
+                    - img "marker-google-logo" [ref=e3209]
+                    - text: Xem đường đi
+              - generic [ref=e3210] [cursor=pointer]:
+                - paragraph [ref=e3211]: CellphoneS 690 Hạ Long, Phường Bãi Cháy, TP. Hạ Long, Quảng Ninh
+                - generic [ref=e3212]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3217]: "02037109690"
+                - generic [ref=e3222]:
+                  - link "Gọi điện |" [ref=e3223]:
+                    - /url: tel:02037109690
+                  - link "Chat Zalo |" [ref=e3228]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3230]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, Bãi Cháy, Hạ Long, Quảng Ninh 011
+                    - img "marker-google-logo" [ref=e3231]
+                    - text: Xem đường đi
+              - generic [ref=e3232] [cursor=pointer]:
+                - paragraph [ref=e3233]: CellphoneS 361 Ngọc Hồi, X. Văn Điển, H. Thanh Trì, Hà Nội
+                - generic [ref=e3234]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3239]: "02471230361"
+                - generic [ref=e3244]:
+                  - link "Gọi điện |" [ref=e3245]:
+                    - /url: tel:02471230361
+                  - link [ref=e3250]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 361 Đ. Ngọc Hồi, Văn Điển, Thanh Trì, Hà Nội 125
+                    - img "marker-google-logo" [ref=e3251]
+                    - text: Xem đường đi
+              - generic [ref=e3252] [cursor=pointer]:
+                - paragraph [ref=e3253]: CellphoneS 770 Quang Trung, P. Dương Nội, Q. Hà Đông, Hà Nội
+                - generic [ref=e3254]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3259]: "02471000770"
+                - generic [ref=e3264]:
+                  - link "Gọi điện |" [ref=e3265]:
+                    - /url: tel:02471000770
+                  - link "Chat Zalo |" [ref=e3270]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3272]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 770 Đ. Quang Trung, La Khê, Hà Đông, Hà Nội 121
+                    - img "marker-google-logo" [ref=e3273]
+                    - text: Xem đường đi
+              - generic [ref=e3274] [cursor=pointer]:
+                - paragraph [ref=e3275]: CellphoneS 267 Đường Quang Trung, P. Quang Trung, Q. Hà Đông, Hà Nội
+                - generic [ref=e3276]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3281]: "02471000267"
+                - generic [ref=e3286]:
+                  - link "Gọi điện |" [ref=e3287]:
+                    - /url: tel:02471000267
+                  - link "Chat Zalo |" [ref=e3292]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3294]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá rẻ, 267 Đ. Quang Trung, P. Quang Trung, Hà Đông, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3295]
+                    - text: Xem đường đi
+              - generic [ref=e3296] [cursor=pointer]:
+                - paragraph [ref=e3297]: CellphoneS 87 Phùng Hưng, P. Phúc La, Q. Hà Đông, Hà Nội
+                - generic [ref=e3298]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3303]: "02471010087"
+                - generic [ref=e3308]:
+                  - link "Gọi điện |" [ref=e3309]:
+                    - /url: tel:02471010087
+                  - link [ref=e3314]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphones Phùng Hưng, 87 Đ. Phùng Hưng, P. Phúc La, Hà Đông, Hà Nội 2600
+                    - img "marker-google-logo" [ref=e3315]
+                    - text: Xem đường đi
+              - generic [ref=e3316] [cursor=pointer]:
+                - paragraph [ref=e3317]: CellphoneS 265 Lĩnh Nam, P. Vĩnh Hưng, Q. Hoàng Mai, Hà Nội
+                - generic [ref=e3318]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3323]: "02471030265"
+                - generic [ref=e3328]:
+                  - link "Gọi điện |" [ref=e3329]:
+                    - /url: tel:02471030265
+                  - link [ref=e3334]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS 265 Lĩnh Nam, Hà Nội, 265 Đ. Lĩnh Nam, Vĩnh Hưng, Hoàng Mai, Hà Nội 1700
+                    - img "marker-google-logo" [ref=e3335]
+                    - text: Xem đường đi
+              - generic [ref=e3336] [cursor=pointer]:
+                - paragraph [ref=e3337]: CellphoneS 546 Trương Định, P. Tân Mai, Q. Hoàng Mai - Ngã tư Tân Mai, Trương Định, Hà Nội
+                - generic [ref=e3338]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3343]: "02471088546"
+                - generic [ref=e3348]:
+                  - link "Gọi điện |" [ref=e3349]:
+                    - /url: tel:02471088546
+                  - link "Chat Zalo |" [ref=e3354]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3356]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Hệ thống bán lẻ di động toàn quốc, 546 Trương Định, Tân Mai, Hoàng Mai, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3357]
+                    - text: Xem đường đi
+              - generic [ref=e3358] [cursor=pointer]:
+                - paragraph [ref=e3359]: CellphoneS 140 -142 Vạn Phúc, P. Vạn Phúc, Q. Hà Đông, Hà Nội
+                - generic [ref=e3360]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3365]: "02471010140"
+                - generic [ref=e3370]:
+                  - link "Gọi điện |" [ref=e3371]:
+                    - /url: tel:02471010140
+                  - link "Chat Zalo |" [ref=e3376]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3378]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphone S, 140 Đường Vạn Phúc, P, Hà Đông, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3379]
+                    - text: Xem đường đi
+              - generic [ref=e3380] [cursor=pointer]:
+                - paragraph [ref=e3381]: CellphoneS 543 Nguyễn Trãi, P. Thanh Xuân Nam, Q. Thanh Xuân, Hà Nội
+                - generic [ref=e3382]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3387]: "02471085543"
+                - generic [ref=e3392]:
+                  - link "Gọi điện |" [ref=e3393]:
+                    - /url: tel:02471085543
+                  - link "Chat Zalo |" [ref=e3398]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3400]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 543 Đ. Nguyễn Trãi, P, Q. Thanh Xuân, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3401]
+                    - text: Xem đường đi
+              - generic [ref=e3402] [cursor=pointer]:
+                - paragraph [ref=e3403]: CellphoneS Kho tổng Hà Nội
+                - link [ref=e3405]:
+                  - /url: ""
+                  - img "marker-google-logo" [ref=e3406]
+                  - text: Xem đường đi
+              - generic [ref=e3407] [cursor=pointer]:
+                - paragraph [ref=e3408]: CellphoneS 282 Minh Khai, Q. Hai Bà Trưng, Hà Nội
+                - generic [ref=e3409]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3414]: "02471010282"
+                - generic [ref=e3419]:
+                  - link "Gọi điện |" [ref=e3420]:
+                    - /url: tel:02471010282
+                  - link "Chat Zalo |" [ref=e3425]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3427]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 282 P. Minh Khai, Mai Động, Hai Bà Trưng, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3428]
+                    - text: Xem đường đi
+              - generic [ref=e3429] [cursor=pointer]:
+                - paragraph [ref=e3430]: CellphoneS 213 Trần Phú, P. Cẩm Tây, TP. Cẩm Phả, Quảng Ninh
+                - generic [ref=e3431]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3436]: "02471080213"
+                - generic [ref=e3441]:
+                  - link "Gọi điện |" [ref=e3442]:
+                    - /url: tel:02471080213
+                  - link "Chat Zalo |" [ref=e3447]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3449]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Quảng Ninh, 213 Trần Phú, Cẩm Tây, Cẩm Phả, Quảng Ninh 012
+                    - img "marker-google-logo" [ref=e3450]
+                    - text: Xem đường đi
+              - generic [ref=e3451] [cursor=pointer]:
+                - paragraph [ref=e3452]: CellphoneS 300 Nguyễn Trãi, Q. Thanh Xuân, Hà Nội
+                - generic [ref=e3453]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3458]: "02471000300"
+                - generic [ref=e3463]:
+                  - link "Gọi điện |" [ref=e3464]:
+                    - /url: tel:02471000300
+                  - link "Chat Zalo |" [ref=e3469]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3471]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 300 Đ. Nguyễn Trãi, Thanh Xuân Trung, Thanh Xuân, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3472]
+                    - text: Xem đường đi
+              - generic [ref=e3473] [cursor=pointer]:
+                - paragraph [ref=e3474]: CellphoneS 51 Đại Cồ Việt, P. Lê Đại Hành, Q. Hai Bà Trưng, Hà Nội
+                - generic [ref=e3475]:
+                  - img "info" [ref=e3476]
+                  - strong [ref=e3479]: TRUNG TÂM LAPTOP - GIA DỤNG
+                - generic [ref=e3480]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3485]: "02471000051"
+                - generic [ref=e3490]:
+                  - link "Gọi điện |" [ref=e3491]:
+                    - /url: tel:02471000051
+                  - link "Chat Zalo |" [ref=e3496]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3498]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 51 Đại Cồ Việt, P, Hai Bà Trưng, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3499]
+                    - text: Xem đường đi
+              - generic [ref=e3500] [cursor=pointer]:
+                - paragraph [ref=e3501]: CellphoneS 21 Thái Hà, P. Trung Liệt, Q. Đống Đa, Hà Nội
+                - generic [ref=e3502]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3507]: "02471066119"
+                - generic [ref=e3512]:
+                  - link "Gọi điện |" [ref=e3513]:
+                    - /url: tel:02471066119
+                  - link "Chat Zalo |" [ref=e3518]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3520]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Thái Hà, 21 P. Thái Hà, Trung Liệt, Đống Đa, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3521]
+                    - text: Xem đường đi
+              - generic [ref=e3522] [cursor=pointer]:
+                - paragraph [ref=e3523]: CellphoneS 51 Ngô Xuân Quảng, TT. Trâu Quỳ, H. Gia Lâm, Hà Nội
+                - generic [ref=e3524]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3529]: "02471000951"
+                - generic [ref=e3534]:
+                  - link "Gọi điện |" [ref=e3535]:
+                    - /url: tel:02471000951
+                  - link "Chat Zalo |" [ref=e3540]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3542]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại CellphoneS - Máy tính, phụ kiện chính hãng giá tốt, 51 Ngô Xuân Quảng, Trâu Quỳ, Gia Lâm, Hà Nội 124
+                    - img "marker-google-logo" [ref=e3543]
+                    - text: Xem đường đi
+              - generic [ref=e3544] [cursor=pointer]:
+                - paragraph [ref=e3545]: CellphoneS 42/A10 Lê Trọng Tấn, X. An Khánh, H. Hoài Đức, Hà Nội
+                - generic [ref=e3546]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3551]: "02471210042"
+                - generic [ref=e3556]:
+                  - link "Gọi điện |" [ref=e3557]:
+                    - /url: tel:02471210042
+                  - link "Chat Zalo |" [ref=e3562]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3564]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 42 A10 Đ. Lê Trọng Tấn, An Phú, Hà Nội, 160
+                    - img "marker-google-logo" [ref=e3565]
+                    - text: Xem đường đi
+              - generic [ref=e3566] [cursor=pointer]:
+                - paragraph [ref=e3567]: CellphoneS HUB PC 133 Thái Hà, P. Trung Liệt, Q, Đống Đa, Hà Nội
+                - generic [ref=e3568]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3573]: "02471007133"
+                - generic [ref=e3578]:
+                  - link "Gọi điện |" [ref=e3579]:
+                    - /url: tel:02471007133
+                  - link "Chat Zalo |" [ref=e3584]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3586]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Thái Hà, 133 P. Thái Hà, P, Đống Đa, Hà N
+                    - img "marker-google-logo" [ref=e3587]
+                    - text: Xem đường đi
+              - generic [ref=e3588] [cursor=pointer]:
+                - paragraph [ref=e3589]: CellphoneS 133 Thái Hà, P. Trung Liệt, Q, Đống Đa, Hà Nội
+                - generic [ref=e3590]:
+                  - img "info" [ref=e3591]
+                  - generic [ref=e3592]:
+                    - strong [ref=e3594]: TRUNG TÂM LAPTOP - GIA DỤNG
+                    - generic [ref=e3595]:
+                      - strong [ref=e3596]: "Gọi shop:"
+                      - link [ref=e3597]:
+                        - /url: tel:02471003133
+                        - strong [ref=e3598]: "02471003133"
+                      - strong [ref=e3599]: "|"
+                      - link [ref=e3600]:
+                        - /url: https://oa.zalo.me/3894196696036261863
+                        - strong [ref=e3601]: Zalo với shop
+                - generic [ref=e3602]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3607]: "02471003133"
+                - generic [ref=e3612]:
+                  - link "Gọi điện |" [ref=e3613]:
+                    - /url: tel:02471003133
+                  - link "Chat Zalo |" [ref=e3618]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3620]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Thái Hà, 133 P. Thái Hà, P, Đống Đa, Hà N
+                    - img "marker-google-logo" [ref=e3621]
+                    - text: Xem đường đi
+              - generic [ref=e3622] [cursor=pointer]:
+                - paragraph [ref=e3623]: CellphoneS Kho giao hàng Online
+                - generic [ref=e3624]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - link [ref=e3630]:
+                  - /url: ""
+                  - img "marker-google-logo" [ref=e3631]
+                  - text: Xem đường đi
+              - generic [ref=e3632] [cursor=pointer]:
+                - paragraph [ref=e3633]: CellphoneS 360 Xã Đàn, P. Nam Đồng, Q. Đống Đa, Hà Nội
+                - generic [ref=e3634]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3639]: "02471010384"
+                - generic [ref=e3644]:
+                  - link "Gọi điện |" [ref=e3645]:
+                    - /url: tel:02471010384
+                  - link "Chat Zalo |" [ref=e3650]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3652]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 360 Đường P. Xã Đàn, Phương Liên, Đống Đa, Hà N
+                    - img "marker-google-logo" [ref=e3653]
+                    - text: Xem đường đi
+              - generic [ref=e3654] [cursor=pointer]:
+                - paragraph [ref=e3655]: CellphoneS 48 Trần Duy Hưng, P. Trung Hoà, Q. Cầu Giấy, Hà Nội
+                - generic [ref=e3656]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3661]: "02471000048"
+                - generic [ref=e3666]:
+                  - link "Gọi điện |" [ref=e3667]:
+                    - /url: tel:02471000048
+                  - link "Chat Zalo |" [ref=e3672]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3674]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 48 Đ. Trần Duy Hưng, Trung Hoà, Cầu Giấy, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3675]
+                    - text: Xem đường đi
+              - generic [ref=e3676] [cursor=pointer]:
+                - paragraph [ref=e3677]: CellphoneS 55A Hàng Bài, P. Hàng Bài, Q. Hoàn Kiếm, Hà Nội
+                - generic [ref=e3678]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3683]: "02471010055"
+                - generic [ref=e3688]:
+                  - link "Gọi điện |" [ref=e3689]:
+                    - /url: tel:02471010055
+                  - link [ref=e3694]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 55A P. Hàng Bài, Hàng Bài, Hoàn Kiếm, Hà Nội 110
+                    - img "marker-google-logo" [ref=e3695]
+                    - text: Xem đường đi
+              - generic [ref=e3696] [cursor=pointer]:
+                - paragraph [ref=e3697]: CellphoneS 50 Lê Quang Đạo, P. Phú Đô, Q. Nam Từ Liêm, Hà Nội
+                - generic [ref=e3698]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3703]: "02471017050"
+                - generic [ref=e3708]:
+                  - link "Gọi điện |" [ref=e3709]:
+                    - /url: tel:02471017050
+                  - link [ref=e3714]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Nam Từ Liêm, 50 Đ.Lê Quang Đạo, Phú Đô, Nam Từ Liêm, Hà Nội 2200
+                    - img "marker-google-logo" [ref=e3715]
+                    - text: Xem đường đi
+              - generic [ref=e3716] [cursor=pointer]:
+                - paragraph [ref=e3717]: CellphoneS 21A Hàng Bài, P. Hàng Bài, Q. Hoàn Kiếm, Hà Nội
+                - generic [ref=e3718]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3723]: "02471062121"
+                - generic [ref=e3728]:
+                  - link "Gọi điện |" [ref=e3729]:
+                    - /url: tel:02471062121
+                  - link "Chat Zalo |" [ref=e3734]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3736]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại CellphoneS Hoàn Kiếm - Hàng Bài, 21A P. Hàng Bài, P, Hoàn Kiếm, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3737]
+                    - text: Xem đường đi
+              - generic [ref=e3738] [cursor=pointer]:
+                - paragraph [ref=e3739]: CellphoneS 310 Cầu Giấy, P. Dịch Vọng, Q. Cầu Giấy, Hà Nội
+                - generic [ref=e3740]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3745]: "02471066306"
+                - generic [ref=e3750]:
+                  - link "Gọi điện |" [ref=e3751]:
+                    - /url: tel:02471066306
+                  - link "Chat Zalo |" [ref=e3756]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3758]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 310 Đ. Cầu Giấy, Dịch Vọng, Cầu Giấy, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3759]
+                    - text: Xem đường đi
+              - generic [ref=e3760] [cursor=pointer]:
+                - paragraph [ref=e3761]: CellphoneS 280 Nguyễn Văn Cừ, P. Bồ Đề, Q. Long Biên, Hà Nội
+                - generic [ref=e3762]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3767]: "02471066365"
+                - generic [ref=e3772]:
+                  - link "Gọi điện |" [ref=e3773]:
+                    - /url: tel:02471066365
+                  - link "Chat Zalo |" [ref=e3778]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3780]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 280 Đ. Nguyễn Văn Cừ, Ngọc Lâm, Long Biên, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3781]
+                    - text: Xem đường đi
+              - generic [ref=e3782] [cursor=pointer]:
+                - paragraph [ref=e3783]: CellphoneS 160 Nguyễn Khánh Toàn, P. Quan Hoa, Q. Cầu Giấy, Hà Nội
+                - generic [ref=e3784]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3789]: "02471061160"
+                - generic [ref=e3794]:
+                  - link "Gọi điện |" [ref=e3795]:
+                    - /url: tel:02471061160
+                  - link "Chat Zalo |" [ref=e3800]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3802]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại, laptop, phụ kiện | CellphoneS Quận Cầu Giấy - Nguyễn Khánh Toàn, 160 Nguyễn Khánh Toàn, P, Cầu Giấy, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3803]
+                    - text: Xem đường đi
+              - generic [ref=e3804] [cursor=pointer]:
+                - paragraph [ref=e3805]: CellphoneS 126 Hồ Tùng Mậu, P. Mai Dịch, Q. Cầu Giấy, Hà Nội
+                - generic [ref=e3806]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3811]: "02471089126"
+                - generic [ref=e3816]:
+                  - link "Gọi điện |" [ref=e3817]:
+                    - /url: tel:02471089126
+                  - link "Chat Zalo |" [ref=e3822]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3824]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Cầu Giấy - Trung tâm laptop, Smart Home, 126 Đ. Hồ Tùng Mậu, Mai Dịch, Cầu Giấy, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3825]
+                    - text: Xem đường đi
+              - generic [ref=e3826] [cursor=pointer]:
+                - paragraph [ref=e3827]: CellphoneS 343-345 Nguyễn Văn Cừ, P. Bồ Đề, Q. Long Biên, Hà Nội
+                - generic [ref=e3828]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3833]: "02471200345"
+                - generic [ref=e3838]:
+                  - link "Gọi điện |" [ref=e3839]:
+                    - /url: tel:02471200345
+                  - link "Chat Zalo |" [ref=e3844]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3846]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại, laptop, phụ kiện chính hãng, 345 Đ. Nguyễn Văn Cừ, Ngọc Lâm, Long Biên, Hà Nội 100
+                    - img "marker-google-logo" [ref=e3847]
+                    - text: Xem đường đi
+              - generic [ref=e3848] [cursor=pointer]:
+                - paragraph [ref=e3849]: CellphoneS 248 Hồ Tùng Mậu, P. Phú Diễn, TP. Hà Nội
+                - generic [ref=e3850]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3855]: "02471200248"
+                - generic [ref=e3860]:
+                  - link "Gọi điện |" [ref=e3861]:
+                    - /url: tel:02471200248
+                  - link "Chat Zalo |" [ref=e3866]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3868]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphones, 248 - 250 Đ. Hồ Tùng Mậu, Cầu Diễn, Bắc Từ Liêm, Hà Nội 1220
+                    - img "marker-google-logo" [ref=e3869]
+                    - text: Xem đường đi
+              - generic [ref=e3870] [cursor=pointer]:
+                - paragraph [ref=e3871]: CellphoneS 283 Hồ Tùng Mậu, P. Cầu Diễn, Q. Nam Từ Liêm, Hà Nội
+                - generic [ref=e3872]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3877]: "02471088283"
+                - generic [ref=e3882]:
+                  - link "Gọi điện |" [ref=e3883]:
+                    - /url: tel:02471088283
+                  - link "Chat Zalo |" [ref=e3888]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3890]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 283 Đ. Hồ Tùng Mậu, Cầu Diễn, Nam Từ Liêm, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3891]
+                    - text: Xem đường đi
+              - generic [ref=e3892] [cursor=pointer]:
+                - paragraph [ref=e3893]: CellphoneS Số 44 Cầu Diễn, Phường Cầu Diễn, Quận Bắc Từ Liêm, Thành Phố Hà Nội
+                - generic [ref=e3894]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3899]: "02471230042"
+                - generic [ref=e3904]:
+                  - link "Gọi điện |" [ref=e3905]:
+                    - /url: tel:02471230042
+                  - link "Chat Zalo |" [ref=e3910]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3912]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 42 - 44 Đ. Cầu Diễn, Phú Diễn, Hà Nội 11916, Vietn
+                    - img "marker-google-logo" [ref=e3913]
+                    - text: Xem đường đi
+              - generic [ref=e3914] [cursor=pointer]:
+                - paragraph [ref=e3915]: CellphoneS 143 Nghi Tàm, P. Tây Hồ, Q. Tây Hồ, Hà Nội
+                - generic [ref=e3916]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3921]: "02471200143"
+                - generic [ref=e3926]:
+                  - link "Gọi điện |" [ref=e3927]:
+                    - /url: tel:02471200143
+                  - link "Chat Zalo |" [ref=e3932]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3934]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 143 Đ. Nghi Tàm, Yên Phụ, Tây Hồ, Hà Nội 112
+                    - img "marker-google-logo" [ref=e3935]
+                    - text: Xem đường đi
+              - generic [ref=e3936] [cursor=pointer]:
+                - paragraph [ref=e3937]: CellphoneS 124 - 126 - 128 Lạc Long Quân, P. Bưởi, Q. Tây Hồ, Hà Nội
+                - generic [ref=e3938]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3943]: "02471010128"
+                - generic [ref=e3948]:
+                  - link "Gọi điện |" [ref=e3949]:
+                    - /url: tel:02471010128
+                  - link "Chat Zalo |" [ref=e3954]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3956]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS - Cửa hàng điện thoại chính hãng giá tốt, 124, 126-128 Đ. Lạc Long Quân, Tây Hồ, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3957]
+                    - text: Xem đường đi
+              - generic [ref=e3958] [cursor=pointer]:
+                - paragraph [ref=e3959]: CellphoneS 252 Ngô Gia Tự, P. Đức Giang, Q. Long Biên, Hà Nội
+                - generic [ref=e3960]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3965]: "02471015252"
+                - generic [ref=e3970]:
+                  - link "Gọi điện |" [ref=e3971]:
+                    - /url: tel:02471015252
+                  - link "Chat Zalo |" [ref=e3976]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e3978]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 252 Đ. Ng. Gia Tự, P, Long Biên, Hà Nội 1000
+                    - img "marker-google-logo" [ref=e3979]
+                    - text: Xem đường đi
+              - generic [ref=e3980] [cursor=pointer]:
+                - paragraph [ref=e3981]: CellphoneS 244 Phạm Văn Đồng, P. Cổ Nhuế, Q. Bắc Từ Liêm, Hà Nội
+                - generic [ref=e3982]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e3987]: "02471007244"
+                - generic [ref=e3992]:
+                  - link "Gọi điện |" [ref=e3993]:
+                    - /url: tel:02471007244
+                  - link [ref=e3998]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 244 Phạm Văn Đồng, Cổ Nhuế, Bắc Từ Liêm, Hà Nội 100
+                    - img "marker-google-logo" [ref=e3999]
+                    - text: Xem đường đi
+              - generic [ref=e4000] [cursor=pointer]:
+                - paragraph [ref=e4001]: CellphoneS 89 Tây Sơn, thị trấn Phùng, H.Đan Phượng, TP. Hà Nội
+                - generic [ref=e4002]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4007]: "02471230089"
+                - generic [ref=e4012]:
+                  - link "Gọi điện |" [ref=e4013]:
+                    - /url: tel:02471230089
+                  - link "Chat Zalo |" [ref=e4018]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4020]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 89 Tây Sơn, Đan Phượng, Hà Nội 100000, Vietn
+                    - img "marker-google-logo" [ref=e4021]
+                    - text: Xem đường đi
+              - generic [ref=e4022] [cursor=pointer]:
+                - paragraph [ref=e4023]: CellphoneS 242 Trần Phú, TX. Từ Sơn, Bắc Ninh
+                - generic [ref=e4024]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4029]: "02471080242"
+                - generic [ref=e4034]:
+                  - link "Gọi điện |" [ref=e4035]:
+                    - /url: tel:02471080242
+                  - link "Chat Zalo |" [ref=e4040]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4042]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 242 Đ. Trần Phú, TX. Từ Sơn, Từ Sơn, Bắc Ninh 160
+                    - img "marker-google-logo" [ref=e4043]
+                    - text: Xem đường đi
+              - generic [ref=e4044] [cursor=pointer]:
+                - paragraph [ref=e4045]: CellphoneS 679 Trạm Trôi , TT. Trạm Trôi, H. Hoài Đức, Hà Nội
+                - generic [ref=e4046]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4051]: "02471006679"
+                - generic [ref=e4056]:
+                  - link "Gọi điện |" [ref=e4057]:
+                    - /url: tel:02471006679
+                  - link "Chat Zalo |" [ref=e4062]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4064]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 679 Đ. Vạn Xuân, TT. Trạm Trôi, Hoài Đức, Hà Nội 132
+                    - img "marker-google-logo" [ref=e4065]
+                    - text: Xem đường đi
+              - generic [ref=e4066] [cursor=pointer]:
+                - paragraph [ref=e4067]: CellphoneS 21 Cao Lỗ, T. Phan Xá, H. Đông Anh, Hà Nội
+                - generic [ref=e4068]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4073]: "02471091021"
+                - generic [ref=e4078]:
+                  - link "Gọi điện |" [ref=e4079]:
+                    - /url: tel:02471091021
+                  - link [ref=e4084]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 21 Cao Lỗ, Phan Xá, Đông Anh, Hà Nội 123
+                    - img "marker-google-logo" [ref=e4085]
+                    - text: Xem đường đi
+              - generic [ref=e4086] [cursor=pointer]:
+                - paragraph [ref=e4087]: CellphoneS 334 Trần Hưng Đạo, Đại Phúc, TP. Bắc Ninh, Bắc Ninh
+                - generic [ref=e4088]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4093]: "02471010334"
+                - generic [ref=e4098]:
+                  - link "Gọi điện |" [ref=e4099]:
+                    - /url: tel:02471010334
+                  - link "Chat Zalo |" [ref=e4104]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4106]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cửa hàng điện thoại CellphoneS - Bắc Ninh, 334 Trần Hưng Đạo, Đại Phúc, Bắc Ni
+                    - img "marker-google-logo" [ref=e4107]
+                    - text: Xem đường đi
+              - generic [ref=e4108] [cursor=pointer]:
+                - paragraph [ref=e4109]: CellphoneS 135 Hùng Vương, P. Hoàng Văn Thụ, TP. Bắc Giang, Bắc Giang
+                - generic [ref=e4110]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4115]: "02471000035"
+                - generic [ref=e4120]:
+                  - link "Gọi điện |" [ref=e4121]:
+                    - /url: tel:02471000035
+                  - link "Chat Zalo |" [ref=e4126]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4128]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Bắc Giang, 135 Hùng Vương, Phường Hoàng Văn Thụ, Bắc Giang, 2300
+                    - img "marker-google-logo" [ref=e4129]
+                    - text: Xem đường đi
+              - generic [ref=e4130] [cursor=pointer]:
+                - paragraph [ref=e4131]: CellphoneS 03 Mê Linh, P. Liên Bảo, TP. Vĩnh Yên, Vĩnh Phúc
+                - generic [ref=e4132]: 8h00 - 20h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4137]: "02471010303"
+                - generic [ref=e4142]:
+                  - link "Gọi điện |" [ref=e4143]:
+                    - /url: tel:02471010303
+                  - link "Chat Zalo |" [ref=e4148]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4150]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone S, 3 Đ. Mê Linh, Liên Bảo, Vĩnh Yên, Vĩnh Ph
+                    - img "marker-google-logo" [ref=e4151]
+                    - text: Xem đường đi
+              - generic [ref=e4152] [cursor=pointer]:
+                - paragraph [ref=e4153]: CellphoneS 2379 Hùng Vương, P. Nông Trang, TP. Việt Trì, Phú Thọ
+                - generic [ref=e4154]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4159]: "02471012379"
+                - generic [ref=e4164]:
+                  - link "Gọi điện |" [ref=e4165]:
+                    - /url: tel:02471012379
+                  - link "Chat Zalo |" [ref=e4170]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4172]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Việt Trì - Phú Thọ, 2379 Đường Hùng Vương, Nông Trang,
+                    - img "marker-google-logo" [ref=e4173]
+                    - text: Xem đường đi
+              - generic [ref=e4174] [cursor=pointer]:
+                - paragraph [ref=e4175]: CellphoneS 200 Hoàng Văn Thụ, P. Phan Đình Phùng, TP. Thái Nguyên, Thái Nguyên
+                - generic [ref=e4176]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4181]: "02471007477"
+                - generic [ref=e4186]:
+                  - link "Gọi điện |" [ref=e4187]:
+                    - /url: tel:02471007477
+                  - link [ref=e4192]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 200 Đường Hoàng Văn Thụ, Hàng Văn Thụ,
+                    - img "marker-google-logo" [ref=e4193]
+                    - text: Xem đường đi
+              - generic [ref=e4194] [cursor=pointer]:
+                - paragraph [ref=e4195]: CellphoneS 9 Trần Đăng Ninh, P. Vĩnh Trại, TP. Lạng Sơn, Lạng Sơn
+                - generic [ref=e4196]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4201]: "02471089009"
+                - generic [ref=e4206]:
+                  - link "Gọi điện |" [ref=e4207]:
+                    - /url: tel:02471089009
+                  - link [ref=e4212]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS Lạng Sơn, 9 Đ. Trần Đăng Ninh, Vĩnh Trại,
+                    - img "marker-google-logo" [ref=e4213]
+                    - text: Xem đường đi
+              - generic [ref=e4214] [cursor=pointer]:
+                - paragraph [ref=e4215]: CellphoneS 585 Điện Biên, P. Minh Tân, TP. Yên Bái, T. Yên Bái
+                - generic [ref=e4216]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4221]: "02471000585"
+                - generic [ref=e4226]:
+                  - link "Gọi điện |" [ref=e4227]:
+                    - /url: tel:02471000585
+                  - link "Chat Zalo |" [ref=e4232]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4234]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, 585 Đ. Điện Biên, Yên Bái, Lào Cai 33123, Vietn
+                    - img "marker-google-logo" [ref=e4235]
+                    - text: Xem đường đi
+              - generic [ref=e4236] [cursor=pointer]:
+                - paragraph [ref=e4237]: CellphoneS Ngã 6 Lý Công Uẩn, Tổ 10, P. Kim Tân, TP. Lào Cai, T. Lào Cai
+                - generic [ref=e4238]: 8h00 - 22h00 (tất cả các ngày trong tuần)
+                - generic [ref=e4243]: "02471200106"
+                - generic [ref=e4248]:
+                  - link "Gọi điện |" [ref=e4249]:
+                    - /url: tel:02471200106
+                  - link "Chat Zalo |" [ref=e4254]:
+                    - /url: https://oa.zalo.me/3894196696036261863
+                  - link [ref=e4256]:
+                    - /url: https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS, Vòng Xuyến Ngã 6 Lý Công Uẩn, Tổ 22,
+                    - img "marker-google-logo" [ref=e4257]
+                    - text: Xem đường đi
+              - generic [ref=e4258] [cursor=pointer]: Hiển thị thông tin tất cả cửa hàng
+            - generic [ref=e4260] [cursor=pointer]:
+              - generic [ref=e4261]:
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+                - generic:
+                  - img "location icon"
+              - link "Map4D Logo" [ref=e4285]:
+                - /url: https://www.map4d.vn/
+        - generic [ref=e4287]:
+          - heading "Dạo online cửa hàng CellphoneS" [level=3] [ref=e4288]
+          - generic [ref=e4290]:
+            - generic [ref=e4291]:
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 1" [ref=e4294]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 2" [ref=e4297]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 3" [ref=e4300]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 4" [ref=e4303]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 5" [ref=e4306]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 7" [ref=e4309]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 9" [ref=e4312]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 10" [ref=e4315]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 11" [ref=e4318]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 12" [ref=e4321]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 13" [ref=e4324]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 15" [ref=e4327]
+              - img "Hình ảnh cửa hàng CellphoneS ảnh 16" [ref=e4330]
+            - generic [ref=e4331]:
+              - button "Go to slide 1" [ref=e4332] [cursor=pointer]
+              - button "Go to slide 2" [ref=e4333] [cursor=pointer]
+              - button "Go to slide 3" [ref=e4334] [cursor=pointer]
+              - button "Go to slide 4" [ref=e4335] [cursor=pointer]
+              - button "Go to slide 5" [ref=e4336] [cursor=pointer]
+            - button "Next slide" [ref=e4337] [cursor=pointer]
+        - generic [ref=e4341]:
+          - heading "Dạo online cửa hàng DTV" [level=3] [ref=e4342]
+          - generic [ref=e4344]:
+            - generic [ref=e4345]:
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 1" [ref=e4348]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 2" [ref=e4351]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 3" [ref=e4354]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 4" [ref=e4357]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 5" [ref=e4360]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 6" [ref=e4363]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 10" [ref=e4366]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 11" [ref=e4369]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 12" [ref=e4372]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 13" [ref=e4375]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ảnh 14" [ref=e4378]
+            - generic [ref=e4379]:
+              - button "Go to slide 1" [ref=e4380] [cursor=pointer]
+              - button "Go to slide 2" [ref=e4381] [cursor=pointer]
+              - button "Go to slide 3" [ref=e4382] [cursor=pointer]
+              - button "Go to slide 4" [ref=e4383] [cursor=pointer]
+            - button "Next slide" [ref=e4384] [cursor=pointer]
+        - generic [ref=e4388]:
+          - heading [level=3] [ref=e4389]:
+            - text: Xem hình ảnh
+            - link "CARES.vn" [ref=e4390] [cursor=pointer]:
+              - /url: https://cares.vn
+            - text: "- Trung tâm bảo hành Apple uỷ quyền chính hãng của CellphoneS"
+          - generic [ref=e4392]:
+            - generic [ref=e4393]:
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ASP ảnh 1" [ref=e4396]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ASP ảnh 2" [ref=e4399]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ASP ảnh 3" [ref=e4402]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ASP ảnh 4" [ref=e4405]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ASP ảnh 5" [ref=e4408]
+              - img "Hình ảnh cửa hàng Điện Thoại Vui ASP ảnh 6" [ref=e4411]
+            - generic [ref=e4412]:
+              - button "Go to slide 1" [ref=e4413] [cursor=pointer]
+              - button "Go to slide 2" [ref=e4414] [cursor=pointer]
+            - button "Next slide" [ref=e4415] [cursor=pointer]
+        - generic [ref=e4419]:
+          - table [ref=e4420]:
+            - rowgroup [ref=e4421]:
+              - row [ref=e4422]:
+                - columnheader "LIÊN HỆ" [ref=e4423]
+                - columnheader "HỢP TÁC KINH DOANH" [ref=e4424]
+            - rowgroup [ref=e4425]:
+              - row [ref=e4426]:
+                - cell [ref=e4427]:
+                  - paragraph [ref=e4428]:
+                    - strong [ref=e4429]: Tổng đài miễn phí
+                  - list [ref=e4430]:
+                    - listitem [ref=e4431]:
+                      - text: "Mua hàng:"
+                      - link "1800.2097" [ref=e4432] [cursor=pointer]:
+                        - /url: tel:18002097
+                      - text: (7h30 - 22h00)
+                    - listitem [ref=e4433]:
+                      - text: "Khiếu nại, góp ý:"
+                      - link "1800.2063" [ref=e4434] [cursor=pointer]:
+                        - /url: tel:18002063
+                      - text: (8h00 - 21h00)
+                    - listitem [ref=e4435]:
+                      - text: "Trung tâm bảo hành:"
+                      - link "1800.2064" [ref=e4436] [cursor=pointer]:
+                        - /url: tel:18002064
+                      - text: (8h00 - 21h30)
+                - cell [ref=e4437]:
+                  - paragraph [ref=e4438]:
+                    - strong [ref=e4439]: "Cho thuê mặt bằng:"
+                    - text: Mr. Toan
+                    - link "toan.nguyen@cellphones.com.vn" [ref=e4440] [cursor=pointer]:
+                      - /url: mailto:toan.nguyen@cellphones.com.vn
+                  - paragraph
+                - cell [ref=e4441]:
+                  - paragraph [ref=e4442]:
+                    - strong [ref=e4443]:
+                      - strong [ref=e4444]:
+                        - strong [ref=e4445]: "Bán hàng doanh nghiệp:"
+                    - text: "Tại Miền Nam:- Phòng Doanh Nghiệp Miền Nam:"
+                    - link "02871009350" [ref=e4446] [cursor=pointer]:
+                      - /url: tel:02871009350
+                    - text: (Line 1351 - 1346) -
+                    - link "phongb2b@cellphones.com.vn" [ref=e4447] [cursor=pointer]:
+                      - /url: mailto:phongb2b@cellphones.com.vn
+                    - text: "Tại Miền Bắc - Trung:- Phòng Doanh Nghiệp Miền Bắc:"
+                    - link "02471037999" [ref=e4448] [cursor=pointer]:
+                      - /url: tel:02471037999
+                    - text: (Line 3013 - 3014 - 3101) -
+                    - link "b2bmienbac@cellphones.com.vn" [ref=e4449] [cursor=pointer]:
+                      - /url: mailto:ecom@cellphones.com.vn
+              - row [ref=e4450]:
+                - cell [ref=e4451]:
+                  - paragraph [ref=e4452]:
+                    - link [ref=e4453] [cursor=pointer]:
+                      - /url: mailto:ecom@cellphones.com.vn
+                      - strong [ref=e4454]: "Xem thêm:"
+                  - list [ref=e4455]:
+                    - listitem [ref=e4456]:
+                      - link "Dịch vụ bán hàng doanh nghiệp B2B" [ref=e4457] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/dich-vu-khach-hang-doanh-nghiep
+                      - text: ": Giá tốt nhất"
+                    - listitem [ref=e4458]:
+                      - link "Thu cũ đổi mới sản phẩm trợ giá tốt nhất" [ref=e4459] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/thu-cu-doi-moi
+                    - listitem [ref=e4460]:
+                      - link "Nhiều ưu đãi thanh toán từ VNPAY-QR, ZaloPay, MPOS,... và các ngân hàng BIDV, Shinhan, Vietcombank,..." [ref=e4461] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/danh-sach-khuyen-mai#gift
+                    - listitem [ref=e4462]: Thanh toán hóa đơn trả góp, điện, nước, internet (thanh toán bằng tiền mặt hoặc cà thẻ ATM)
+                    - listitem [ref=e4463]:
+                      - 'link "Trả góp từ 0% qua thẻ tín dụng quốc tế với trên 20 ngân hàng & công ty tài chính: Home Credit, Fe Credit, HD Saison, Mirae Asset" [ref=e4464] [cursor=pointer]':
+                        - /url: https://cellphones.com.vn/tra-gop-online-the-tin-dung
+                    - listitem [ref=e4465]:
+                      - link:
+                        - /url: https://cellphones.com.vn/tra-gop-online-the-tin-dung
+                      - link "Hướng dẫn hoàn thuế VAT cho khách nước ngoài (VAT Refund Guide for International Customers)" [ref=e4466] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/vat-refund
+          - paragraph
+        - generic [ref=e4467]:
+          - generic [ref=e4468]:
+            - paragraph [ref=e4469]: Hỏi và đáp
+            - generic [ref=e4470]:
+              - img "cps ant icon" [ref=e4471]
+              - generic [ref=e4472]:
+                - paragraph [ref=e4474]: Hãy đặt câu hỏi cho chúng tôi
+                - paragraph [ref=e4475]: CellphoneS sẽ phản hồi trong vòng 1 giờ. Nếu Quý khách gửi câu hỏi sau 22h, chúng tôi sẽ trả lời vào sáng hôm sau. Thông tin có thể thay đổi theo thời gian, vui lòng đặt câu hỏi để nhận được cập nhật mới nhất!
+                - generic [ref=e4477]:
+                  - textbox "Viết câu hỏi của bạn tại đây" [ref=e4478]
+                  - button "Gửi câu hỏi" [ref=e4479] [cursor=pointer]
+          - generic [ref=e4483]:
+            - paragraph: CellphoneS sẽ trả lời trong 1 giờ (sau 22h, phản hồi vào sáng hôm sau). Một số thông tin có thể thay đổi, Quý khách hãy đặt câu hỏi để được cập nhật mới nhất.
+            - generic [ref=e4484]:
+              - generic [ref=e4486]:
+                - generic [ref=e4487]:
+                  - generic [ref=e4488]:
+                    - generic [ref=e4489]: "N"
+                    - paragraph [ref=e4491]: Nguyễn thị thuý
+                  - generic [ref=e4492]: 2 ngày trước
+                - generic [ref=e4496]:
+                  - paragraph [ref=e4498]: Tôi muốn mua hàng ở cơ sở bình hàn hải dương, có ship hàng ngay đc k nhỉ
+                  - button "Phản hồi" [ref=e4499] [cursor=pointer]
+                  - generic [ref=e4503]: Thu gọn phản hồi
+                - generic [ref=e4510]:
+                  - generic [ref=e4511]:
+                    - generic [ref=e4512]:
+                      - paragraph [ref=e4518]: Quản trị viên
+                      - generic [ref=e4519]: QTV
+                    - generic [ref=e4520]: 2 ngày trước
+                  - generic [ref=e4524]:
+                    - generic [ref=e4525]: Chào chị Thuý
+                    - generic [ref=e4527]: Dạ mình có đang quan tâm sản phẩm nào cụ thể không ạ
+                    - generic [ref=e4529]: Mong nhận được phản hồi từ mình ạ.
+                    - button "Phản hồi" [ref=e4531] [cursor=pointer]
+              - generic [ref=e4536]:
+                - generic [ref=e4537]:
+                  - generic [ref=e4538]:
+                    - generic [ref=e4539]: L
+                    - paragraph [ref=e4541]: Lê Thế Hiếu
+                  - generic [ref=e4542]: 4 ngày trước
+                - generic [ref=e4546]:
+                  - paragraph [ref=e4548]: Cho em xin số điện thoại zalo để trao đổi tư vấn mua hàng với ạ
+                  - button "Phản hồi" [ref=e4549] [cursor=pointer]
+                  - generic [ref=e4553]: Thu gọn phản hồi
+                - generic [ref=e4560]:
+                  - generic [ref=e4561]:
+                    - generic [ref=e4562]:
+                      - paragraph [ref=e4568]: Quản trị viên
+                      - generic [ref=e4569]: QTV
+                    - generic [ref=e4570]: 4 ngày trước
+                  - generic [ref=e4574]:
+                    - generic [ref=e4575]: Chào Anh Hiếu !
+                    - generic [ref=e4577]: Dạ mình có thể nhắn qua zalo https://zalo.me/3894196696*****63 nhé
+                    - button "Phản hồi" [ref=e4579] [cursor=pointer]
+              - generic [ref=e4584]:
+                - generic [ref=e4585]:
+                  - generic [ref=e4586]:
+                    - generic [ref=e4587]: D
+                    - paragraph [ref=e4589]: Dinh Thinh
+                  - generic [ref=e4590]: 4 ngày trước
+                - generic [ref=e4594]:
+                  - paragraph [ref=e4596]: A vừa mua Sạc StarGO Powergo Charge có màn hình 2C1A 100W buổi tối 27/11/2026 mà thấy cổng type C số 2 và usb sử dụng được còn cổng type C số 1 không được, đã đổi dây và thiết bị sạc khác nhau, cổng số 1 vẫn không hoạt động. A mua loại 100w, giờ lên làm thế nào? Có được đổi sang cái khác khi đem qua cửa hàng không ? Nhà a gần CellphoneS 361 Ngọc Hồi, X. Văn Điển, H. Thanh Trì, Hà Nội
+                  - button "Phản hồi" [ref=e4597] [cursor=pointer]
+                  - generic [ref=e4601]: Thu gọn phản hồi
+                - generic [ref=e4608]:
+                  - generic [ref=e4609]:
+                    - generic [ref=e4610]:
+                      - paragraph [ref=e4616]: Quản trị viên
+                      - generic [ref=e4617]: QTV
+                    - generic [ref=e4618]: 4 ngày trước
+                  - generic [ref=e4622]:
+                    - generic [ref=e4623]: Chào anh Thinh,
+                    - generic [ref=e4625]: dạ em xin gửi lại thông tin đến cửa hàng kiểm tra và liên hệ thông tin đến mình trước 13h hôm nay qua sdt *****xxx ạ
+                    - button "Phản hồi" [ref=e4627] [cursor=pointer]
+              - generic [ref=e4632]:
+                - generic [ref=e4633]:
+                  - generic [ref=e4634]:
+                    - generic [ref=e4635]: T
+                    - paragraph [ref=e4637]: Tila
+                  - generic [ref=e4638]: 6 ngày trước
+                - generic [ref=e4642]:
+                  - paragraph [ref=e4644]: Iphone 16 pro max mình bị vỡ nhẹ lưng gần camera và kính camera cũng bị nứt 1 phần thì có sửa được không?
+                  - button "Phản hồi" [ref=e4645] [cursor=pointer]
+                  - generic [ref=e4649]: Thu gọn phản hồi
+                - generic [ref=e4656]:
+                  - generic [ref=e4657]:
+                    - generic [ref=e4658]:
+                      - paragraph [ref=e4664]: Quản trị viên
+                      - generic [ref=e4665]: QTV
+                    - generic [ref=e4666]: 6 ngày trước
+                  - generic [ref=e4670]:
+                    - generic [ref=e4671]: Dạ xin chào chị Tila
+                    - generic [ref=e4673]: hiện tại CellphoneS chưa cung cấp dịch vụ sửa chữa. mình có thể tham khảo cửa hàng Điện Thoại Vui – hệ thống sửa chữa, là một thành viên của CellphoneS tại website https://dienthoaivui.com.vn/ hoặc gọi tổng đài miễn phí 18002064 để được tư vấn thêm ạ.
+                    - button "Phản hồi" [ref=e4675] [cursor=pointer]
+              - generic [ref=e4680]:
+                - generic [ref=e4681]:
+                  - generic [ref=e4682]:
+                    - generic [ref=e4683]: "N"
+                    - paragraph [ref=e4685]: Nguyễn Hữu Thái
+                  - generic [ref=e4686]: 6 ngày trước
+                - generic [ref=e4690]:
+                  - paragraph [ref=e4692]: Apad A16 bị lỗi không nhận vân tay bảo hành sử lý sao vậy shop
+                  - button "Phản hồi" [ref=e4693] [cursor=pointer]
+                  - generic [ref=e4697]: Thu gọn phản hồi
+                - generic [ref=e4704]:
+                  - generic [ref=e4705]:
+                    - generic [ref=e4706]:
+                      - paragraph [ref=e4712]: Quản trị viên
+                      - generic [ref=e4713]: QTV
+                    - generic [ref=e4714]: 6 ngày trước
+                  - generic [ref=e4718]:
+                    - generic [ref=e4719]: Dạ xin chào anh Thái
+                    - generic [ref=e4721]: em kiểm tra thì mình có mua sản phẩm APPLE IPAD 11 A16 WIFI 128GB 2025 XANH DƯƠNG CHÍNH HÃNG (MD4A4) 21/05/2026 15:52
+                    - generic [ref=e4723]: Sản phẩm còn bảo hành chính hãng ạ
+                    - generic [ref=e4725]: dạ với tình trạng này thì mình vui lòng mang sản phẩm ra cửa hàng CellphoneS bất kỳ để nhân viên kỹ thuật kiểm tra sản phẩm cho mình ạ
+                    - generic [ref=e4727]: CellphoneS sẽ tiếp nhận, gửi về trung tâm bảo hành hãng bảo hành ạ
+                    - button "Phản hồi" [ref=e4729] [cursor=pointer]
+              - generic [ref=e4734]:
+                - generic [ref=e4735]:
+                  - generic [ref=e4736]:
+                    - generic [ref=e4737]: V
+                    - paragraph [ref=e4739]: Vo quang vinh
+                  - generic [ref=e4740]: 1 tuần trước
+                - generic [ref=e4744]:
+                  - paragraph [ref=e4746]: CellphoneS ở Long An cũng có giảm giá ngày đen tối lúc mấy giờ vậy anh?
+                  - button "Phản hồi" [ref=e4747] [cursor=pointer]
+                  - generic [ref=e4751]: Thu gọn phản hồi
+                - generic [ref=e4758]:
+                  - generic [ref=e4759]:
+                    - generic [ref=e4760]:
+                      - paragraph [ref=e4766]: Quản trị viên
+                      - generic [ref=e4767]: QTV
+                    - generic [ref=e4768]: 1 tuần trước
+                  - generic [ref=e4772]:
+                    - generic [ref=e4773]: Xin chào Anh Vo Quang Vinh ạ
+                    - generic [ref=e4775]: Dạ chương trình Black Friday tại CellphoneS áp dụng từ ngày 27/11 đến hết ngày 30/11/2026 trên toàn hệ thống, bao gồm các cửa hàng tại Long An ạ.
+                    - generic [ref=e4777]: Các sản phẩm Flash Sale sẽ có khung giờ ưu đãi riêng và số lượng giới hạn. Hiện chưa có lịch giờ giảm giá cố định cho từng cửa hàng. Mình có thể theo dõi trên website CellphoneS để cập nhật deal mới nhất nhé ạ!
+                    - generic [ref=e4780]:
+                      - text: "Em gửi mình link chương trình:"
+                      - link "https://cellphones.com.vn/black-friday" [ref=e4781] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/black-friday
+                      - text: ạ.
+                    - generic [ref=e4782]: Thân mến.
+                    - button "Phản hồi" [ref=e4784] [cursor=pointer]
+              - generic [ref=e4789]:
+                - generic [ref=e4790]:
+                  - generic [ref=e4791]:
+                    - generic [ref=e4792]: V
+                    - paragraph [ref=e4794]: Vo quang vinh
+                  - generic [ref=e4795]: 1 tuần trước
+                - generic [ref=e4799]:
+                  - paragraph [ref=e4801]: Vào ngày đen tối 27/11/2026, mua A57 Samsung có giảm giá 50℅ không QTV?
+                  - button "Phản hồi" [ref=e4802] [cursor=pointer]
+                  - generic [ref=e4806]: Thu gọn phản hồi
+                - generic [ref=e4813]:
+                  - generic [ref=e4814]:
+                    - generic [ref=e4815]:
+                      - paragraph [ref=e4821]: Quản trị viên
+                      - generic [ref=e4822]: QTV
+                    - generic [ref=e4823]: 1 tuần trước
+                  - generic [ref=e4827]:
+                    - generic [ref=e4828]: Xin chào Anh Vo Quang Vinh ạ
+                    - generic [ref=e4830]: Dạ chương trình Black Fire-Day tại CellphoneS diễn ra từ ngày 27/11 đến 30/11/2026 với ưu đãi giảm giá lên đến 50% cho một số sản phẩm ạ. Tuy nhiên, hiện chưa có thông tin xác nhận Samsung Galaxy A57 được giảm riêng 50%.
+                    - generic [ref=e4833]:
+                      - text: Mình theo dõi chương trình vào ngày 27/11 để cập nhật giá ưu đãi tốt nhất nhé ạ .
+                      - link "https://cellphones.com.vn/black-friday" [ref=e4834] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/black-friday
+                      - text: a
+                    - generic [ref=e4835]: Xin thông tin tới Anh ạ
+                    - button "Phản hồi" [ref=e4837] [cursor=pointer]
+              - generic [ref=e4842]:
+                - generic [ref=e4843]:
+                  - generic [ref=e4844]:
+                    - generic [ref=e4845]: "n"
+                    - paragraph [ref=e4847]: nguyễn quốc hưng
+                  - generic [ref=e4848]: 1 tuần trước
+                - generic [ref=e4852]:
+                  - paragraph [ref=e4854]: Ad ơi cho mình hỏi là mình mua 1 sản phẩm của cellphones xong mình đem đi bảo hành tại 1 cửa hàng khác của cellphones thì có được ko ạ
+                  - button "Phản hồi" [ref=e4855] [cursor=pointer]
+                  - generic [ref=e4859]: Thu gọn phản hồi
+                - generic [ref=e4866]:
+                  - generic [ref=e4867]:
+                    - generic [ref=e4868]:
+                      - paragraph [ref=e4874]: Quản trị viên
+                      - generic [ref=e4875]: QTV
+                    - generic [ref=e4876]: 1 tuần trước
+                  - generic [ref=e4880]:
+                    - generic [ref=e4881]: Chào anh nguyễn quốc hưng
+                    - generic [ref=e4883]: Dạ mình có thể mang sản phẩm mua tại CellphoneS đến bảo hành ở tất cả chi nhánh toàn quốc ạ, mình đến đọc số điện thoại để bên em kiểm tra hỗ trợ bảo hành cho mình
+                    - generic [ref=e4885]: Thân mến.
+                    - button "Phản hồi" [ref=e4887] [cursor=pointer]
+              - generic [ref=e4892]:
+                - generic [ref=e4893]:
+                  - generic [ref=e4894]:
+                    - generic [ref=e4895]: "n"
+                    - paragraph [ref=e4897]: nguyen the thuc
+                  - generic [ref=e4898]: 1 tuần trước
+                - generic [ref=e4902]:
+                  - paragraph [ref=e4904]: M mới mua máy đt Oppo a6t bjo muốn đổi sang máy khác có đc ko
+                  - button "Phản hồi" [ref=e4905] [cursor=pointer]
+                  - generic [ref=e4909]: Thu gọn phản hồi
+                - generic [ref=e4916]:
+                  - generic [ref=e4917]:
+                    - generic [ref=e4918]:
+                      - paragraph [ref=e4924]: Quản trị viên
+                      - generic [ref=e4925]: QTV
+                    - generic [ref=e4926]: 1 tuần trước
+                  - generic [ref=e4930]:
+                    - generic [ref=e4931]: Chào Anh Thuc
+                    - generic [ref=e4933]: Dạ hiện em kiểm tra SĐT *****315 chưa có thông tin mua hàng sản phẩm điện thoại Oppo a6t. Mình có thể cho em xin SĐT khác để em kiểm tra nhé. Mong nhận được phản hồi từ Anh
+                    - button "Phản hồi" [ref=e4935] [cursor=pointer]
+              - generic [ref=e4940]:
+                - generic [ref=e4941]:
+                  - generic [ref=e4942]:
+                    - generic [ref=e4943]: Đ
+                    - paragraph [ref=e4945]: Đặng Dũng
+                  - generic [ref=e4946]: 2 tuần trước
+                - generic [ref=e4950]:
+                  - paragraph [ref=e4952]: Chỉ nhánh ở tây ninh 855 đường cách mạng tháng 8 còn bán điện thoại gaming black shark 4s không ạ
+                  - button "Phản hồi" [ref=e4953] [cursor=pointer]
+                  - generic [ref=e4957]: Thu gọn phản hồi
+                - generic [ref=e4964]:
+                  - generic [ref=e4965]:
+                    - generic [ref=e4966]:
+                      - paragraph [ref=e4972]: Quản trị viên
+                      - generic [ref=e4973]: QTV
+                    - generic [ref=e4974]: 2 tuần trước
+                  - generic [ref=e4978]:
+                    - generic [ref=e4979]: Chào Anh Dũng!
+                    - generic [ref=e4981]: Dạ rất tiếc hiện bên em chưa có sản phẩm mình quan tâm ạ
+                    - generic [ref=e4984]:
+                      - text: Mình tham khảo
+                      - link "https://cellphones.com.vn/dien-thoai-xiaomi-17t.html" [ref=e4985] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/dien-thoai-xiaomi-17t.html
+                    - link "https://cellphones.com.vn/dien-thoai-xiaomi-redmi-note-17-pro-5g.html" [ref=e4988] [cursor=pointer]:
+                      - /url: https://cellphones.com.vn/dien-thoai-xiaomi-redmi-note-17-pro-5g.html
+                    - generic [ref=e4989]: Mình nhớ chọn khu vực để có giá ưu đãi chính xác nhé
+                    - button "Phản hồi" [ref=e4991] [cursor=pointer]
+                    - generic [ref=e4995]: Xem tất cả 3 phản hồi
+              - button "Xem thêm 7011 bình luận" [ref=e5000] [cursor=pointer]
+      - strong [ref=e5005] [cursor=pointer]: Liên hệ
+    - contentinfo [ref=e5011]:
+      - generic [ref=e5014]:
+        - generic [ref=e5015]:
+          - generic [ref=e5016]:
+            - paragraph [ref=e5018]: Tổng đài hỗ trợ miễn phí
+            - list [ref=e5020]:
+              - listitem [ref=e5021]:
+                - generic [ref=e5022]:
+                  - strong [ref=e5023]: Mua hàng - bảo hành
+                  - text: ":"
+                  - link [ref=e5024] [cursor=pointer]:
+                    - /url: tel:18002097
+                    - strong [ref=e5025]: "1800.2097"
+                  - text: "- phím 1 (7h30 - 22h00)"
+                  - strong [ref=e5026]: Hỗ trợ kỹ thuật
+                  - text: ":"
+                  - link [ref=e5027] [cursor=pointer]:
+                    - /url: tel:18002097
+                    - strong [ref=e5028]: "1800.2097"
+                  - text: "- phím 2 (7h30 - 22h00)"
+              - listitem [ref=e5029]:
+                - generic [ref=e5030]:
+                  - strong [ref=e5031]: Khiếu nại
+                  - text: ":"
+                  - link [ref=e5032] [cursor=pointer]:
+                    - /url: tel:18002063
+                    - strong [ref=e5033]: "1800.2063"
+                  - text: (8h00 - 21h30)
+          - generic [ref=e5034]:
+            - paragraph [ref=e5036]: Phương thức thanh toán
+            - list [ref=e5038]:
+              - listitem [ref=e5039]:
+                - link "Apple Pay":
+                  - /url: https://cellphones.com.vn/sforum/apple-pay-viet-nam
+                  - img "Apple Pay"
+              - listitem [ref=e5040]:
+                - link "Vnpay":
+                  - /url: https://cellphones.com.vn/sforum/vnpay-la-gi-cach-dang-ky-vnpay-thanh-toan-vnpay-chi-tiet
+                  - img "Vnpay"
+              - listitem [ref=e5041]:
+                - link "MoMo":
+                  - /url: https://cellphones.com.vn/huong-dan-thanh-toan-qua-vi-momo-cellphones
+                  - img "MoMo"
+              - listitem [ref=e5042]:
+                - link "Onepay":
+                  - /url: https://cellphones.com.vn/huong-dan-mua-hang-va-thanh-toan-qua-cong-onepay
+                  - img "Onepay"
+              - listitem [ref=e5043]:
+                - link "Kredivo":
+                  - /url: https://cellphones.com.vn/uu-dai-doi-tac/kredivo
+                  - img "Kredivo"
+              - listitem [ref=e5044]:
+                - link "Zalopay":
+                  - /url: https://cellphones.com.vn/sforum/huong-dan-toan-bang-zalopay-khi-mua-hang-tren-website-cellphones
+                  - img "Zalopay"
+              - listitem [ref=e5045]:
+                - link "Fundiin":
+                  - /url: https://cellphones.com.vn/huong-dan-thanh-toan-qua-cong-fundiin-tren-website-cellphones
+                  - img "Fundiin"
+          - generic [ref=e5046]:
+            - paragraph [ref=e5047]: ĐĂNG KÝ NHẬN TIN KHUYẾN MÃI
+            - generic [ref=e5048]:
+              - paragraph [ref=e5049]: Nhận ngay voucher 10%
+              - paragraph [ref=e5050]: Voucher sẽ được gửi sau 24h, chỉ áp dụng cho khách hàng mới
+            - generic [ref=e5051]:
+              - text: Email
+              - textbox "Email" [ref=e5052]:
+                - /placeholder: Nhập email của bạn
+            - generic [ref=e5053]:
+              - text: Số điện thoại
+              - textbox "Số điện thoại" [ref=e5054]:
+                - /placeholder: Nhập số điện thoại của bạn
+            - paragraph [ref=e5055]:
+              - text: Bằng việc đăng ký nhận tin, bạn đã đọc và đồng ý với
+              - link "Chính sách bảo mật của CellphoneS." [ref=e5056] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/tos?part=privacy-policy
+            - button "ĐĂNG KÝ NGAY" [ref=e5058] [cursor=pointer]
+        - generic [ref=e5059]:
+          - paragraph [ref=e5061]: Thông tin và chính sách
+          - list [ref=e5063]:
+            - listitem [ref=e5064]:
+              - link "Mua hàng và thanh toán Online" [ref=e5065] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/chinh-sach-giao-hang
+            - listitem [ref=e5066]:
+              - link "Mua hàng trả góp" [ref=e5067] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/tra-gop
+            - listitem [ref=e5068]:
+              - link "Mua hàng trả góp bằng thẻ tín dụng" [ref=e5069] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/huong-dan-mua-hang-tra-gop-bang-the-tin-dung-tai-cellphones
+            - listitem [ref=e5070]:
+              - link "Chính sách giao hàng" [ref=e5071] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/chinh-sach-giao-hang
+            - listitem [ref=e5072]:
+              - link "Chính sách đổi trả" [ref=e5073] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/tos?part=refund-policy
+            - listitem [ref=e5074]:
+              - link "Tra điểm Smember" [ref=e5075] [cursor=pointer]:
+                - /url: https://smember.com.vn?company_id=cellphones
+            - listitem [ref=e5076]:
+              - link "Xem ưu đãi Smember" [ref=e5077] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/uu-dai-smember
+            - listitem [ref=e5078]:
+              - link "Tra thông tin bảo hành" [ref=e5079] [cursor=pointer]:
+                - /url: https://smember.com.vn/warranty?company_id=cellphones
+            - listitem [ref=e5080]:
+              - link "Tra cứu hoá đơn điện tử" [ref=e5081] [cursor=pointer]:
+                - /url: https://hddt.cellphones.com.vn/
+            - listitem [ref=e5082]:
+              - link "Thông tin hoá đơn mua hàng" [ref=e5083] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/quy-dinh-ve-hoa-don-khi-mua-hang-cellphones
+            - listitem [ref=e5084]:
+              - link "Trung tâm bảo hành chính hãng" [ref=e5085] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/bao-hanh/apple
+            - listitem [ref=e5086]:
+              - link "Quy định về việc sao lưu dữ liệu" [ref=e5087] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/quy-dinh-ve-viec-sao-luu-du-lieu
+            - listitem [ref=e5088]:
+              - link "Chính sách khui hộp sản phẩm Apple" [ref=e5089] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/chinh-sach-khui-hop-apple
+            - listitem [ref=e5090]:
+              - link "VAT Refund" [ref=e5091] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/vat-refund
+        - generic [ref=e5092]:
+          - paragraph [ref=e5094]: Dịch vụ và thông tin khác
+          - generic [ref=e5095]:
+            - list [ref=e5096]:
+              - listitem [ref=e5097]:
+                - link "Khách hàng doanh nghiệp (B2B)" [ref=e5098] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/dich-vu-khach-hang-doanh-nghiep
+              - listitem [ref=e5099]:
+                - link "Ưu đãi thanh toán" [ref=e5100] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/danh-sach-khuyen-mai
+              - listitem [ref=e5101]:
+                - link "Quy chế hoạt động" [ref=e5102] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/tos
+              - listitem [ref=e5103]:
+                - link "Chính sách bảo mật thông tin cá nhân" [ref=e5104] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/tos?part=privacy-policy
+              - listitem [ref=e5105]:
+                - link "Chính sách bảo mật dữ liệu đánh giá trên Zalo mini app" [ref=e5106] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/quy-dinh-dang-tai-danh-gia-tren-zalo-mini-app
+              - listitem [ref=e5107]:
+                - link "Chính sách Bảo hành" [ref=e5108] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/chinh-sach-bao-hanh
+              - listitem [ref=e5109]:
+                - link "Liên hệ hợp tác kinh doanh" [ref=e5110] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/lien-he-hop-tac
+              - listitem [ref=e5111]:
+                - link "Tuyển dụng" [ref=e5112] [cursor=pointer]:
+                  - /url: https://tuyendung.cellphones.com.vn/
+              - listitem [ref=e5113]:
+                - link "Dịch vụ bảo hành mở rộng" [ref=e5114] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/bieu-phi-bao-hanh-mo-rong
+              - listitem [ref=e5115]:
+                - link "YouTube Shopping Affiliate" [ref=e5116] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/youtube-shopping-affiliate
+              - listitem [ref=e5117]:
+                - generic [ref=e5118]:
+                  - paragraph [ref=e5119]: Mua sắm dễ dàng – Ưu đãi ngập tràn cùng app CellphoneS
+                  - generic [ref=e5120]:
+                    - img "QR tải app" [ref=e5121]
+                    - generic [ref=e5122]:
+                      - link "Tải app từ Google Play" [ref=e5123] [cursor=pointer]:
+                        - /url: https://play.google.com/store/apps/details?id=vn.com.cellphones.android.smember
+                        - img "Tải app từ Google Play"
+                      - link "Tải app từ App Store" [ref=e5124] [cursor=pointer]:
+                        - /url: https://apps.apple.com/vn/app/smember/id6502395577?l=vi
+                        - img "Tải app từ App Store"
+            - generic [ref=e5128]:
+              - paragraph [ref=e5129]: Định giá máy chuyên sâu
+              - generic [ref=e5130]:
+                - paragraph [ref=e5131]: Miễn phí • Chỉ 2 phút
+                - button "Định giá ngay" [ref=e5132] [cursor=pointer]
+        - generic [ref=e5133]:
+          - paragraph [ref=e5135]: Kết nối với CellphoneS
+          - generic [ref=e5136]:
+            - generic [ref=e5137]:
+              - link "CellphoneS Youtube Chanel":
+                - /url: https://www.youtube.com/@CellphoneSOfficial
+                - img "CellphoneS Youtube Chanel"
+            - generic [ref=e5138]:
+              - link "CellphoneS Fanpage":
+                - /url: https://www.facebook.com/CellphoneSVietnam
+                - img "CellphoneS Fanpage"
+            - generic [ref=e5139]:
+              - link "CellphoneS Instagram":
+                - /url: https://www.instagram.com/cellphonesvn/
+                - img "CellphoneS Instagram"
+            - generic [ref=e5140]:
+              - link "CellphoneS Tiktok":
+                - /url: https://www.tiktok.com/@cellphones.official
+                - img "CellphoneS Tiktok"
+            - generic [ref=e5141]:
+              - link "CellphoneS Zalo":
+                - /url: https://oa.zalo.me/3894196696036261863
+                - img "CellphoneS Zalo"
+          - paragraph [ref=e5143]: Website thành viên
+          - generic [ref=e5144]:
+            - generic [ref=e5145]:
+              - paragraph [ref=e5146]: Hệ thống bảo hành và chăm sóc Điện thoại - Máy tính
+              - link "Hệ thống bảo hành và chăm sóc Điện thoại - Máy tính" [ref=e5147] [cursor=pointer]:
+                - /url: https://dienthoaivui.com.vn
+                - img "Hệ thống bảo hành và chăm sóc Điện thoại - Máy tính"
+            - generic [ref=e5148]:
+              - paragraph [ref=e5149]: Trung tâm bảo hành uỷ quyền Apple
+              - link "Trung tâm bảo hành uỷ quyền Apple" [ref=e5150] [cursor=pointer]:
+                - /url: https://cares.vn/
+                - img "Trung tâm bảo hành uỷ quyền Apple"
+            - generic [ref=e5151]:
+              - paragraph [ref=e5152]: Kênh thông tin giải trí công nghệ cho giới trẻ
+              - link "Kênh thông tin giải trí công nghệ cho giới trẻ" [ref=e5153] [cursor=pointer]:
+                - /url: https://schannel.vn/
+                - img "Kênh thông tin giải trí công nghệ cho giới trẻ"
+            - generic [ref=e5154]:
+              - paragraph [ref=e5155]: Trang thông tin công nghệ mới nhất
+              - link "Trang thông tin công nghệ mới nhất" [ref=e5156] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/sforum
+                - img "Trang thông tin công nghệ mới nhất"
+      - generic [ref=e5158]:
+        - generic [ref=e5160]:
+          - generic [ref=e5161]:
+            - generic [ref=e5162]:
+              - generic [ref=e5164]:
+                - link "iPhone 18 Pro" [ref=e5165] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/iphone-18-pro.html
+                - generic [ref=e5167]: "|"
+              - link "iPhone 18 Pro Max" [ref=e5170] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/iphone-18-pro-max.html
+            - generic [ref=e5172]:
+              - generic [ref=e5174]:
+                - link "iPhone Duo" [ref=e5175] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/mobile/apple/iphone-duo.html
+                - generic [ref=e5177]: "|"
+              - generic [ref=e5179]:
+                - link "iPhone 17" [ref=e5180] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/mobile/apple/iphone-17.html
+                - generic [ref=e5182]: "|"
+              - link "iPhone 17 Pro Max" [ref=e5185] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/iphone-17-pro-max.html
+            - generic [ref=e5187]:
+              - generic [ref=e5189]:
+                - link "iPhone 16" [ref=e5190] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/mobile/apple/iphone-16.html
+                - generic [ref=e5192]: "|"
+              - generic [ref=e5194]:
+                - link "iPhone cũ" [ref=e5195] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/hang-cu/iphone.html
+                - generic [ref=e5197]: "|"
+              - link "Macbook Neo" [ref=e5200] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/laptop/mac/macbook-neo.html
+          - generic [ref=e5202]:
+            - generic [ref=e5203]:
+              - generic [ref=e5205]:
+                - link "Điện thoại" [ref=e5206] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/mobile.html
+                - generic [ref=e5208]: "|"
+              - generic [ref=e5210]:
+                - link "Điện thoại iPhone" [ref=e5211] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/mobile/apple.html
+                - generic [ref=e5213]: "|"
+              - link "Xiaomi" [ref=e5216] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/mobile/xiaomi.html
+            - generic [ref=e5218]:
+              - generic [ref=e5220]:
+                - link "Điện thoại Samsung Galaxy" [ref=e5221] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/mobile/samsung.html
+                - generic [ref=e5223]: "|"
+              - link "Điện thoại OPPO" [ref=e5226] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/mobile/oppo.html
+            - link "Camera giám sát an ninh" [ref=e5231] [cursor=pointer]:
+              - /url: https://cellphones.com.vn/phu-kien/camera/an-ninh.html
+          - generic [ref=e5233]:
+            - generic [ref=e5234]:
+              - generic [ref=e5236]:
+                - link "Laptop" [ref=e5237] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/laptop.html
+                - generic [ref=e5239]: "|"
+              - generic [ref=e5241]:
+                - link "Laptop Acer" [ref=e5242] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/laptop/acer.html
+                - generic [ref=e5244]: "|"
+              - generic [ref=e5246]:
+                - link "Laptop Dell" [ref=e5247] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/laptop/dell.html
+                - generic [ref=e5249]: "|"
+              - link "Laptop HP" [ref=e5252] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/laptop/hp.html
+            - generic [ref=e5254]:
+              - generic [ref=e5256]:
+                - link "Tivi" [ref=e5257] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/tivi.html
+                - generic [ref=e5259]: "|"
+              - generic [ref=e5261]:
+                - link "Tivi Samsung" [ref=e5262] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/tivi/samsung.html
+                - generic [ref=e5264]: "|"
+              - generic [ref=e5266]:
+                - link "Tivi Xiaomi" [ref=e5267] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/tivi/xiaomi.html
+                - generic [ref=e5269]: "|"
+              - link "Tivi LG" [ref=e5272] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/tivi/lg.html
+            - generic [ref=e5274]:
+              - generic [ref=e5276]:
+                - link "Z Flip 8" [ref=e5277] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-flip-8.html
+                - generic [ref=e5279]: "|"
+              - generic [ref=e5281]:
+                - link "Z Fold 8" [ref=e5282] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-8.html
+                - generic [ref=e5284]: "|"
+              - generic [ref=e5286]:
+                - link "Z Fold 8 Ultra" [ref=e5287] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-8-ultra.html
+                - generic [ref=e5289]: "|"
+              - link "Build PC" [ref=e5292] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/may-tinh-de-ban/build-pc.html
+          - generic [ref=e5294]:
+            - generic [ref=e5295]:
+              - generic [ref=e5297]:
+                - link "Máy hút bụi" [ref=e5298] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/nha-thong-minh/may-hut-bui.html
+                - generic [ref=e5300]: "|"
+              - link "Máy lọc không khí" [ref=e5303] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/nha-thong-minh/may-loc-khong-khi.html
+            - generic [ref=e5305]:
+              - generic [ref=e5307]:
+                - link "Airpods 5" [ref=e5308] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/apple-airpods-5.html
+                - generic [ref=e5310]: "|"
+              - generic [ref=e5312]:
+                - link "Redmi Note 17" [ref=e5313] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/mobile/xiaomi/redmi/note-17-series.html
+                - generic [ref=e5315]: "|"
+              - link "Xiaomi 17T" [ref=e5318] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/dien-thoai-xiaomi-17t.html
+            - generic [ref=e5320]:
+              - generic [ref=e5322]:
+                - link "Apple Watch Series 12" [ref=e5323] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/do-choi-cong-nghe/apple-watch/series-12.html
+                - generic [ref=e5325]: "|"
+              - link "Apple Watch Ultra 4" [ref=e5328] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/do-choi-cong-nghe/apple-watch/ultra-4.html
+        - generic [ref=e5331]:
+          - paragraph [ref=e5333]: "Công ty Cổ phần Thương Mại và Dịch Vụ Kỹ Thuật DIỆU PHÚC - GPĐKKD: 0316172372 cấp tại Sở KH & ĐT TP. HCM. Địa chỉ văn phòng: 350-352 Võ Văn Kiệt, Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh, Việt Nam. Điện thoại: 028.7108.9666."
+          - generic [ref=e5334]:
+            - link "Đã thông báo bộ công thương" [ref=e5335] [cursor=pointer]:
+              - /url: https://online.gov.vn/nen-tang/eda5eb96-7aa4-4fb7-b5e6-3aefd3dd52c8
+              - img "Đã thông báo bộ công thương"
+            - link [ref=e5336] [cursor=pointer]:
+              - /url: https://www.dmca.com/Protection/Status.aspx?ID=158f5667-cce3-4a18-b2d1-826225e6b022&refurl=https://cellphones.com.vn/dia-chi-cua-hang
+              - img "DMCA.com Protection Status" [ref=e5337]
+    - generic [ref=e5341]:
+      - generic [ref=e5342]:
+        - img "Cookie icon" [ref=e5343]
+        - text: Cookie & trải nghiệm CellphoneS
+      - paragraph [ref=e5344]: Cookies được sử dụng nhằm ghi nhận các thiết lập cần thiết để website hoạt động ổn định và hỗ trợ trải nghiệm mua sắm thuận tiện hơn.
+      - generic [ref=e5345]:
+        - generic [ref=e5346]: Danh sách Cookies
+        - paragraph [ref=e5347]: Việc từ chối một số loại cookie sẽ có thể ảnh hưởng đến hoạt động của một số chức năng trên website
+      - generic [ref=e5348]:
+        - generic [ref=e5349]:
+          - generic [ref=e5350]: Ghi nhớ cài đặt và tùy chọn cá nhân
+          - generic [ref=e5352] [cursor=pointer]
+        - generic [ref=e5354]:
+          - generic [ref=e5355]: Nâng cao chất lượng dịch vụ và cá nhân hóa trải nghiệm
+          - generic [ref=e5357] [cursor=pointer]
+        - generic [ref=e5359]:
+          - generic [ref=e5360]: Cung cấp thông tin sản phẩm, dịch vụ, khuyến mại và quảng cáo phù hợp với sở thích của bạn
+          - generic [ref=e5362] [cursor=pointer]
+      - paragraph [ref=e5364]:
+        - text: Tìm hiểu thêm tại
+        - link "Chính sách thu thập và xử lý dữ liệu cá nhân" [ref=e5365] [cursor=pointer]:
+          - /url: /tos?part=privacy-policy
+        - text: .
+      - generic [ref=e5366]:
+        - button "Từ chối" [ref=e5367]
+        - button "Xác nhận tất cả" [ref=e5368]
+  - status
+```
+
+# Test source
+
+```ts
+  174 |   test('ST-015: nhập chuỗi chứa thẻ HTML <b>test</b> vào ô tìm kiếm cửa hàng không render HTML', async ({ page }) => {
+  175 |     await searchInput(page).fill('<b>test</b>');
+  176 |     await searchInput(page).press('Enter');
+  177 |     await page.waitForTimeout(800);
+  178 |     const renderedBold = await page.evaluate(() =>
+  179 |       Array.from(document.querySelectorAll('.boxSearch b, #boxMap b')).some(el => el.textContent?.trim() === 'test')
+  180 |     );
+  181 |     expect(renderedBold).toBe(false);
+  182 |   });
+  183 | 
+  184 |   test('ST-016: nhập chuỗi khoảng trắng vào ô tìm kiếm không gây treo hoặc lộ lỗi backend', async ({ page }) => {
+  185 |     await searchInput(page).fill('     ');
+  186 |     await searchInput(page).press('Enter');
+  187 |     await page.waitForTimeout(800);
+  188 |     const bodyLow = (await page.locator('body').innerText()).toLowerCase();
+  189 |     expect(bodyLow.length).toBeGreaterThan(100);
+  190 |     expect(/sqlstate|traceback|syntax error/.test(bodyLow)).toBe(false);
+  191 |   });
+  192 | 
+  193 |   test('ST-017: nhập ký tự đặc biệt vào ô tìm kiếm không gây crash giao diện', async ({ page }) => {
+  194 |     await searchInput(page).fill('@#$%^&*()[]{}');
+  195 |     await searchInput(page).press('Enter');
+  196 |     await page.waitForTimeout(800);
+  197 |     await expect(cards(page).first()).toBeVisible();
+  198 |   });
+  199 | 
+  200 |   test('ST-018: nhập từ khóa biên tối thiểu (1 ký tự) và dài (255 ký tự) không gây lỗi HTTP 500/trắng trang', async ({ page }) => {
+  201 |     await searchInput(page).fill('a');
+  202 |     await searchInput(page).press('Enter');
+  203 |     await page.waitForTimeout(500);
+  204 |     await searchInput(page).fill('a'.repeat(255));
+  205 |     await searchInput(page).press('Enter');
+  206 |     await page.waitForTimeout(500);
+  207 |     expect((await page.locator('body').innerText()).trim().length).toBeGreaterThan(100);
+  208 |   });
+  209 | 
+  210 |   test('ST-019: toàn bộ liên kết số điện thoại tel: hiển thị trên Hồ Chí Minh có định dạng hợp lệ', async ({ page }) => {
+  211 |     await selectProvince(page, 'Hồ Chí Minh');
+  212 |     const tels = await cards(page).locator('a[href^="tel:"]').evaluateAll(els => els.map(e => e.getAttribute('href')));
+  213 |     expect(tels.length).toBeGreaterThan(0);
+  214 |     expect(tels.every(t => /^tel:0\d{8,10}$/.test(t || ''))).toBe(true);
+  215 |   });
+  216 | 
+  217 |   // Acceptance giữ đúng Expected: khớp Defect G15_23130216_ST_003 (F5 mất bộ lọc tỉnh/quận vì không lưu URL).
+  218 |   test('ST-020: tải lại trang (F5) sau khi chọn Hồ Chí Minh - Quận 1 vẫn giữ bộ lọc khu vực', async ({ page }) => {
+  219 |     await selectProvince(page, 'Hồ Chí Minh');
+  220 |     await expect(distSelect(page).locator('option')).not.toHaveCount(1);
+  221 |     await distSelect(page).selectOption({ label: 'Quận 1' });
+  222 |     await expect(page.locator('.boxMap-store-count')).toContainText('Quận 1');
+  223 |     const filteredCount = await cards(page).count();
+  224 |     await assertAvailable(page, await page.reload({ waitUntil: 'domcontentloaded' }));
+  225 |     await expect(provSelect(page).locator('option')).not.toHaveCount(1, { timeout: 25000 });
+  226 |     await expect(cards(page).first()).toBeVisible({ timeout: 25000 });
+  227 |     expect(await cards(page).count()).toBe(filteredCount);
+  228 |   });
+  229 | 
+  230 |   test('ST-021: điều hướng sang trang chủ rồi Back về Hệ thống cửa hàng vẫn hoạt động bình thường', async ({ page }) => {
+  231 |     await assertAvailable(page, await page.goto('/', { waitUntil: 'domcontentloaded' }));
+  232 |     await page.goBack({ waitUntil: 'domcontentloaded' });
+  233 |     await expect(page).toHaveURL(/\/dia-chi-cua-hang/);
+  234 |     await expect(cards(page).first()).toBeVisible({ timeout: 25000 });
+  235 |   });
+  236 | 
+  237 |   test('ST-022: đổi nhanh liên tiếp 3 tỉnh (Hồ Chí Minh -> Hà Nội -> Đà Nẵng) hiển thị đúng tỉnh cuối', async ({ page }) => {
+  238 |     await selectProvince(page, 'Hồ Chí Minh');
+  239 |     await selectProvince(page, 'Hà Nội');
+  240 |     await selectProvince(page, 'Đà Nẵng');
+  241 |     await expect(page.locator('.boxMap-store-count')).toContainText('Đà Nẵng');
+  242 |     await expect(distSelect(page)).toHaveValue('0');
+  243 |     await expect
+  244 |       .poll(async () => {
+  245 |         const addrs = await cards(page).locator('.boxMap-store-address').allTextContents();
+  246 |         return addrs.length > 0 && addrs.every(a => /Đà Nẵng/i.test(a));
+  247 |       })
+  248 |       .toBe(true);
+  249 |   });
+  250 | 
+  251 |   test('ST-023: mở hai tab Hệ thống cửa hàng lọc hai tỉnh khác nhau độc lập không xung đột', async ({ page, context }) => {
+  252 |     await selectProvince(page, 'Hồ Chí Minh');
+  253 |     const page2 = await context.newPage();
+  254 |     try {
+  255 |       await open(page2);
+  256 |       await selectProvince(page2, 'Đà Nẵng');
+  257 |       await expect(page2.locator('.boxMap-store-count')).toContainText('Đà Nẵng');
+  258 |       await expect(page.locator('.boxMap-store-count')).toContainText('Hồ Chí Minh');
+  259 |     } finally {
+  260 |       await page2.close();
+  261 |     }
+  262 |   });
+  263 | 
+  264 |   // Acceptance giữ đúng Expected: khớp Defect G15_23130216_ST_004 (lỗi JS runtime trên trang tải).
+  265 |   test('ST-024: tải trang Hệ thống cửa hàng không phát sinh lỗi runtime JavaScript chưa bắt', async ({ browser }) => {
+  266 |     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, locale: 'vi-VN' });
+  267 |     const p = await ctx.newPage();
+  268 |     const errors = [];
+  269 |     p.on('pageerror', err => errors.push(String(err)));
+  270 |     try {
+  271 |       await assertAvailable(p, await p.goto(STORE, { waitUntil: 'domcontentloaded' }));
+  272 |       await expect(p.locator('.boxMap-store').first()).toBeVisible({ timeout: 25000 });
+  273 |       await p.waitForTimeout(1000);
+> 274 |       expect(errors).toEqual([]);
+      |                      ^ Error: expect(received).toEqual(expected) // deep equality
+  275 |     } finally {
+  276 |       await ctx.close();
+  277 |     }
+  278 |   });
+  279 | 
+  280 |   test('ST-025: giao diện Hệ thống cửa hàng trên màn hình mobile 390x844 không tràn ngang', async ({ browser }) => {
+  281 |     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'vi-VN' });
+  282 |     const mPage = await ctx.newPage();
+  283 |     try {
+  284 |       await assertAvailable(mPage, await mPage.goto(STORE, { waitUntil: 'domcontentloaded' }));
+  285 |       await expect(mPage.locator('select.button__search-province option')).not.toHaveCount(1, { timeout: 25000 });
+  286 |       const metrics = await mPage.evaluate(() => ({
+  287 |         scrollW: document.documentElement.scrollWidth,
+  288 |         innerW: window.innerWidth,
+  289 |       }));
+  290 |       expect(metrics.scrollW).toBeLessThanOrEqual(metrics.innerW + 2);
+  291 |     } finally {
+  292 |       await ctx.close();
+  293 |     }
+  294 |   });
+  295 | });
+  296 | 
+```

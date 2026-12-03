@@ -1,0 +1,64 @@
+{
+  "runId": "final-20261202231053-13710",
+  "startedAt": "2026-12-02T16:10:53.979Z",
+  "finishedAt": "2026-12-02T16:11:08.273Z",
+  "status": "passed",
+  "durationMs": 14409.715,
+  "discovered": 3,
+  "counts": {
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 3,
+    "notRun": 0,
+    "passedPercent": 100,
+    "failedPercent": 0
+  },
+  "records": [
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-022: điều hướng Back và Forward giữa chi tiết bài viết và kết quả tìm kiếm",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 2828,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts/Sforum-Sforum-Sforum-—-Tra-1a9b4-ài-viết-và-kết-quả-tìm-kiếm-sf/attachments/execution-screenshot-d160d7fe9d834d75139e1c804b1123695266e89b.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-003: lọc Hồ Chí Minh + Quận 1 và đối chiếu địa chỉ",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 5446,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts/Store Locator-StoreLocator-6790f-Quận-1-và-đối-chiếu-địa-chỉ-st/attachments/execution-screenshot-c2c98a4a9c96201f1ebf42e8462be03e82460109.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-012: bấm \"Hiển thị thông tin tất cả cửa hàng\" khôi phục danh sách toàn quốc",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 4546,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "/Users/quachnhan/Downloads/test/Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-20261202231053-13710/artifacts/Store Locator-StoreLocator-4538b-ôi-phục-danh-sách-toàn-quốc-st/attachments/execution-screenshot-3676578ce6d5f6fdcb15f66e9bc0cb1d9a4c23c2.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: Build PC (pc), Sforum (sf), Store Locator (st) — 23130216 Quách Hồng Nhân."
+}
