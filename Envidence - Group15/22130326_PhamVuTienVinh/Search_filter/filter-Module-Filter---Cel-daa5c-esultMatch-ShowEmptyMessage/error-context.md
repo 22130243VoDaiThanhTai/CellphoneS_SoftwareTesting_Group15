@@ -1,0 +1,1513 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: filter.spec.js >> Module Filter - CellphoneS Automation >> TC_Filter_17: Filter_NoResultMatch_ShowEmptyMessage
+- Location: tests\filter.spec.js:45:3
+
+# Error details
+
+```
+Error: locator.scrollIntoViewIfNeeded: Element is not attached to the DOM
+Call log:
+  - attempting scroll into view action
+    - waiting for element to be stable
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e6]:
+          - generic [ref=e7]:
+            - text: Sản phẩm
+            - strong [ref=e11]: Chính hãng - Xuất VAT
+            - text: đầy đủ
+          - generic [ref=e12]:
+            - strong [ref=e16]: Giao nhanh - Miễn phí
+            - text: cho đơn 300k
+          - generic [ref=e17]:
+            - strong [ref=e20]: Thu cũ
+            - text: giá ngon -
+            - strong [ref=e21]: Lên đời
+            - text: tiết kiệm
+          - generic [ref=e22]:
+            - text: Sản phẩm
+            - strong [ref=e26]: Chính hãng - Xuất VAT
+            - text: đầy đủ
+          - generic [ref=e27]:
+            - strong [ref=e31]: Giao nhanh - Miễn phí
+            - text: cho đơn 300k
+          - generic [ref=e32]:
+            - strong [ref=e35]: Thu cũ
+            - text: giá ngon -
+            - strong [ref=e36]: Lên đời
+            - text: tiết kiệm
+        - generic [ref=e37]:
+          - link "Cửa hàng gần bạn" [ref=e38] [cursor=pointer]:
+            - /url: /dia-chi-cua-hang
+          - link "Tra cứu đơn hàng" [ref=e44] [cursor=pointer]:
+            - /url: https://smember.com.vn/order?company_id=cellphones
+          - link "1800 2097" [ref=e49] [cursor=pointer]:
+            - /url: tel:18002097
+      - generic [ref=e53]:
+        - link [ref=e54] [cursor=pointer]:
+          - /url: /
+          - img "CellphoneS Logo" [ref=e57]
+          - generic:
+            - generic:
+              - img "CellphoneS Logo"
+        - button "Danh mục" [ref=e58] [cursor=pointer]
+        - button "Hồ Chí Minh" [ref=e66] [cursor=pointer]
+        - textbox "Bạn muốn mua gì hôm nay?" [ref=e81]
+        - generic [ref=e82] [cursor=pointer]: Giỏ hàng
+        - button [ref=e90] [cursor=pointer]
+    - main [ref=e95]:
+      - list [ref=e97]:
+        - listitem [ref=e98]:
+          - link "Trang chủ" [ref=e103] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e104]:
+          - generic [ref=e105]: /
+          - generic [ref=e106]: Điện thoại
+      - generic [ref=e107]:
+        - generic [ref=e109]:
+          - region [ref=e110]:
+            - generic [ref=e112]:
+              - group [ref=e113]:
+                - link [ref=e114] [cursor=pointer]:
+                  - /url: /iphone-duo-256gb.html
+                  - img "iPhone Duo" [ref=e116]
+              - group [ref=e117]:
+                - link [ref=e118] [cursor=pointer]:
+                  - /url: /iphone-18-pro-max.html
+                  - img "iPhone 18 Pro Max" [ref=e120]
+              - group [ref=e121]:
+                - link [ref=e122] [cursor=pointer]:
+                  - /url: /mobile/samsung/galaxy-z/z8-series.html
+                  - img "Samsung Galaxy Z8" [ref=e124]
+              - group [ref=e125]:
+                - link [ref=e126] [cursor=pointer]:
+                  - /url: /dien-thoai-oppo-find-x10.html
+                  - img "OPPO Find X10 Series" [ref=e128]
+              - group [ref=e129]:
+                - link [ref=e130] [cursor=pointer]:
+                  - /url: /mobile/xiaomi/redmi/note-17-series.html
+                  - img "REDMI NOTE 17 SERIES Ưu đãi mở bán" [ref=e132]
+            - generic [ref=e133] [cursor=pointer]
+            - generic [ref=e136] [cursor=pointer]
+            - navigation "pagination" [ref=e140]:
+              - list [ref=e141]:
+                - button [ref=e142] [cursor=pointer]
+                - button [ref=e143] [cursor=pointer]
+                - button [ref=e144] [cursor=pointer]
+                - button [ref=e145] [cursor=pointer]
+                - button [ref=e146] [cursor=pointer]
+          - region [ref=e147]:
+            - generic [ref=e149]:
+              - group [ref=e150]:
+                - link [ref=e151] [cursor=pointer]:
+                  - /url: /mobile/xiaomi/redmi/note-17-series.html
+                  - img "REDMI NOTE 17 SERIES Ưu đãi mở bán" [ref=e153]
+              - group [ref=e154]:
+                - link [ref=e155] [cursor=pointer]:
+                  - /url: /dien-thoai-oppo-find-x10.html
+                  - img "OPPO Find X10 Series" [ref=e157]
+              - group [ref=e158]:
+                - link [ref=e159] [cursor=pointer]:
+                  - /url: /mobile/samsung/galaxy-z/z8-series.html
+                  - img "Samsung Galaxy Z8" [ref=e161]
+              - group [ref=e162]:
+                - link [ref=e163] [cursor=pointer]:
+                  - /url: /iphone-18-pro-max.html
+                  - img "iPhone 18 Pro Max" [ref=e165]
+              - group [ref=e166]:
+                - link [ref=e167] [cursor=pointer]:
+                  - /url: /iphone-duo-256gb.html
+                  - img "iPhone Duo" [ref=e169]
+            - generic [ref=e170] [cursor=pointer]
+            - generic [ref=e173] [cursor=pointer]
+            - navigation "pagination" [ref=e177]:
+              - list [ref=e178]:
+                - button [ref=e179] [cursor=pointer]
+                - button [ref=e180] [cursor=pointer]
+                - button [ref=e181] [cursor=pointer]
+                - button [ref=e182] [cursor=pointer]
+                - button [ref=e183] [cursor=pointer]
+        - heading "Điện thoại" [level=1] [ref=e184]
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - link [ref=e188] [cursor=pointer]:
+              - /url: /mobile/apple.html
+              - img "Điện thoại Apple" [ref=e190]
+            - link [ref=e191] [cursor=pointer]:
+              - /url: /mobile/samsung.html
+              - img "Điện thoại Samsung" [ref=e193]
+            - link [ref=e194] [cursor=pointer]:
+              - /url: /mobile/oppo.html
+              - img "Điện thoại OPPO" [ref=e196]
+            - link [ref=e197] [cursor=pointer]:
+              - /url: /mobile/xiaomi.html
+              - img "Điện thoại Xiaomi" [ref=e199]
+            - link [ref=e200] [cursor=pointer]:
+              - /url: /mobile/tecno.html
+              - img "Điện thoại Tecno" [ref=e202]
+            - link [ref=e203] [cursor=pointer]:
+              - /url: /mobile/honor.html
+              - img "HONOR" [ref=e205]
+            - link [ref=e206] [cursor=pointer]:
+              - /url: /mobile/nubia.html
+              - img "Điện thoại Nubia" [ref=e208]
+            - link [ref=e209] [cursor=pointer]:
+              - /url: /mobile/sony.html
+              - img "Điện thoại Sony" [ref=e211]
+            - link [ref=e212] [cursor=pointer]:
+              - /url: /mobile/nokia.html
+              - img "Điện thoại Nokia" [ref=e214]
+            - link [ref=e215] [cursor=pointer]:
+              - /url: /mobile/infinix.html
+              - img "Điện thoại Infinix" [ref=e217]
+            - link [ref=e218] [cursor=pointer]:
+              - /url: /mobile/nothing-phone.html
+              - img "Điện thoại Nothing Phone" [ref=e220]
+            - link [ref=e221] [cursor=pointer]:
+              - /url: /mobile/masstel.html
+              - img "Điện thoại Masstel" [ref=e223]
+            - link [ref=e224] [cursor=pointer]:
+              - /url: /mobile/realme.html
+              - img "Điện thoại realme" [ref=e226]
+            - link [ref=e227] [cursor=pointer]:
+              - /url: /mobile/itel.html
+              - img "Điện thoại Itel" [ref=e229]
+            - link [ref=e230] [cursor=pointer]:
+              - /url: /mobile/huawei.html
+              - img "Điện thoại Huawei" [ref=e232]
+            - link [ref=e233] [cursor=pointer]:
+              - /url: /mobile/meizu.html
+              - img "Điện thoại Meizu" [ref=e235]
+            - link [ref=e236] [cursor=pointer]:
+              - /url: /mobile/vivo.html
+              - img "Điện thoại vivo" [ref=e238]
+            - link [ref=e239] [cursor=pointer]:
+              - /url: /mobile/oneplus.html
+              - img "Điện thoại OnePlus" [ref=e241]
+            - link [ref=e242] [cursor=pointer]:
+              - /url: /mobile/tcl.html
+              - img "Điện thoại TCL" [ref=e244]
+            - link [ref=e245] [cursor=pointer]:
+              - /url: /mobile/benco.html
+              - img "Điện thoại Benco" [ref=e247]
+            - link [ref=e248] [cursor=pointer]:
+              - /url: /mobile/asus.html
+              - img "Điện thoại ASUS" [ref=e250]
+          - generic [ref=e251]:
+            - generic [ref=e252]: Chọn theo nhu cầu
+            - generic [ref=e254]:
+              - link "Điện thoại chơi game Điện thoại chơi game" [ref=e255] [cursor=pointer]:
+                - /url: /mobile/dien-thoai-gaming.html
+                - img "Điện thoại chơi game" [ref=e258]
+                - generic [ref=e259]: Điện thoại chơi game
+              - link "Điện thoại pin trâu Điện thoại pin trâu" [ref=e260] [cursor=pointer]:
+                - /url: /mobile/dien-thoai-pin-trau.html
+                - img "Điện thoại pin trâu" [ref=e263]
+                - generic [ref=e264]: Điện thoại pin trâu
+              - link "Điện thoại 5G Điện thoại 5G" [ref=e265] [cursor=pointer]:
+                - /url: /bo-loc/dien-thoai-5g
+                - img "Điện thoại 5G" [ref=e268]
+                - generic [ref=e269]: Điện thoại 5G
+              - link "Điện thoại chụp ảnh đẹp Điện thoại chụp ảnh đẹp" [ref=e270] [cursor=pointer]:
+                - /url: /mobile/dien-thoai-chup-anh-quay-phim.html
+                - img "Điện thoại chụp ảnh đẹp" [ref=e273]
+                - generic [ref=e274]: Điện thoại chụp ảnh đẹp
+              - link "Điện thoại gập Điện thoại gập" [ref=e275] [cursor=pointer]:
+                - /url: /bo-loc/dien-thoai-man-hinh-gap-moi-nhat
+                - img "Điện thoại gập" [ref=e278]
+                - generic [ref=e279]: Điện thoại gập
+              - link "Điện thoại AI Điện thoại AI" [ref=e280] [cursor=pointer]:
+                - /url: /mobile/ai.html
+                - img "Điện thoại AI" [ref=e283]
+                - generic [ref=e284]: Điện thoại AI
+              - link "Điện thoại phổ thông Điện thoại phổ thông" [ref=e285] [cursor=pointer]:
+                - /url: /mobile/dien-thoai-pho-thong.html
+                - img "Điện thoại phổ thông" [ref=e288]
+                - generic [ref=e289]: Điện thoại phổ thông
+        - generic [ref=e291]:
+          - generic [ref=e293]:
+            - generic [ref=e294]: Chọn theo tiêu chí
+            - generic [ref=e296]:
+              - button "Bộ lọc" [ref=e297] [cursor=pointer]
+              - button "Sẵn hàng" [ref=e300] [cursor=pointer]
+              - generic [ref=e305]:
+                - button "Hàng mới về" [ref=e306] [cursor=pointer]
+                - button "Xem theo giá" [ref=e312] [cursor=pointer]
+              - button "Nhu cầu sử dụng" [ref=e317] [cursor=pointer]
+              - button "Chip xử lí" [ref=e320] [cursor=pointer]
+              - button "Loại điện thoại" [ref=e323] [cursor=pointer]
+              - button "Dung lượng RAM" [ref=e326] [cursor=pointer]
+              - button "Bộ nhớ trong" [ref=e329] [cursor=pointer]
+              - button "Tính năng đặc biệt" [ref=e332] [cursor=pointer]
+              - button "Tính năng camera" [ref=e335] [cursor=pointer]
+              - button "Tần số quét" [ref=e338] [cursor=pointer]
+              - button "Kiểu màn hình" [ref=e341] [cursor=pointer]
+              - button "Công nghệ NFC" [ref=e344] [cursor=pointer]
+              - button "Hỗ trợ mạng" [ref=e347] [cursor=pointer]
+          - generic [ref=e350]:
+            - generic [ref=e351]: Sắp xếp theo
+            - generic [ref=e352]:
+              - button [ref=e353] [cursor=pointer]
+              - button [ref=e358] [cursor=pointer]
+              - button [ref=e363] [cursor=pointer]
+              - button [ref=e367] [cursor=pointer]
+          - generic [ref=e371]:
+            - img "Loading" [ref=e375]
+            - img "Loading" [ref=e382]
+            - img "Loading" [ref=e389]
+            - img "Loading" [ref=e396]
+            - img "Loading" [ref=e403]
+            - img "Loading" [ref=e410]
+            - img "Loading" [ref=e417]
+            - img "Loading" [ref=e424]
+            - img "Loading" [ref=e431]
+            - img "Loading" [ref=e438]
+        - generic [ref=e442]:
+          - generic [ref=e443]:
+            - generic [ref=e444]:
+              - generic [ref=e445]:
+                - paragraph [ref=e446]:
+                  - link "iPhone 17" [ref=e447] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/mobile/apple/iphone-17.html
+                  - link "iPhone 17 Pro Max" [ref=e448] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/iphone-17-pro-max.html
+                  - link "iPhone 18 Pro Max" [ref=e449] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/iphone-18-pro-max.html
+                  - link "iPhone 18 Pro" [ref=e450] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/iphone-18-pro.html
+                  - link "iPhone Duo" [ref=e451] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/mobile/apple/iphone-duo.html
+                - paragraph [ref=e452]:
+                  - emphasis [ref=e453]:
+                    - strong [ref=e454]: Điện thoại thông minh
+                    - text: không chỉ phục vụ việc liên lạc mà còn hỗ trợ người dùng giải trí, làm việc và sáng tạo nội dung hiệu quả. Với hiệu năng mạnh, màn hình sắc nét cùng pin bền bỉ, những chiếc smartphone này luôn giúp người dùng tối ưu hiệu suất sử dụng mỗi ngày. Ngoài ra, máy còn tích hợp nhiều tính năng thông minh để nâng tầm trải nghiệm.
+              - generic [ref=e455]:
+                - generic [ref=e456] [cursor=pointer]: Nội dung chính
+                - generic [ref=e460]:
+                  - link "1. Điện thoại di động - thiết bị liên lạc, giải trí tiện lợi" [ref=e461] [cursor=pointer]:
+                    - /url: "#dien-thoai-di-dong-thiet-bi-lien-lac-giai-tri-tien-loi"
+                  - link "1.1. Điện thoại là gì?" [ref=e462] [cursor=pointer]:
+                    - /url: "#dien-thoai-la-gi"
+                  - link "1.2. Điện thoại thông minh có chức năng gì?" [ref=e463] [cursor=pointer]:
+                    - /url: "#dien-thoai-thong-minh-co-chuc-nang-gi"
+                  - link "2. Giá điện thoại bao nhiêu tiền?" [ref=e464] [cursor=pointer]:
+                    - /url: "#gia-dien-thoai-bao-nhieu-tien"
+                  - link "2.1. Điện thoại phổ thông, giá rẻ dưới 7 triệu" [ref=e465] [cursor=pointer]:
+                    - /url: "#dien-thoai-pho-thong-gia-re-duoi-7-trieu"
+                  - link "2.2. Điện thoại tầm trung từ 7 – 15 triệu" [ref=e466] [cursor=pointer]:
+                    - /url: "#dien-thoai-tam-trung-tu-7-15-trieu"
+                  - link "2.3. Điện thoại cận cao cấp từ 15 – 25 triệu" [ref=e467] [cursor=pointer]:
+                    - /url: "#dien-thoai-can-cao-cap-tu-15-25-trieu"
+                  - link "2.4. Điện thoại cao cấp và màn hình gập trên 25 triệu" [ref=e468] [cursor=pointer]:
+                    - /url: "#dien-thoai-cao-cap-va-man-hinh-gap-tren-25-trieu"
+                  - link "3. Các thương hiệu điện thoại phổ biến" [ref=e469] [cursor=pointer]:
+                    - /url: "#cac-thuong-hieu-dien-thoai-pho-bien"
+                  - link "3.1. iPhone" [ref=e470] [cursor=pointer]:
+                    - /url: "#iphone"
+                  - link "3.2. Samsung" [ref=e471] [cursor=pointer]:
+                    - /url: "#samsung"
+                  - link "3.3. Xiaomi - Redmi" [ref=e472] [cursor=pointer]:
+                    - /url: "#xiaomi-redmi"
+                  - link "3.4. Oppo" [ref=e473] [cursor=pointer]:
+                    - /url: "#oppo"
+                  - link "3.5. Realme" [ref=e474] [cursor=pointer]:
+                    - /url: "#realme"
+                  - link "3.6. Vivo" [ref=e475] [cursor=pointer]:
+                    - /url: "#vivo"
+                  - link "3.7. Nokia" [ref=e476] [cursor=pointer]:
+                    - /url: "#nokia"
+                  - link "3.8. Honor" [ref=e477] [cursor=pointer]:
+                    - /url: "#honor"
+                  - link "3.9. Techno" [ref=e478] [cursor=pointer]:
+                    - /url: "#techno"
+                  - link "4. Phân loại điện thoại theo nhu cầu, tính năng" [ref=e479] [cursor=pointer]:
+                    - /url: "#phan-loai-dien-thoai-theo-nhu-cau-tinh-nang"
+                  - link "4.1. Điện thoại Gaming" [ref=e480] [cursor=pointer]:
+                    - /url: "#dien-thoai-gaming"
+                  - link "4.2. Điện thoại chụp ảnh đẹp" [ref=e481] [cursor=pointer]:
+                    - /url: "#dien-thoai-chup-anh-dep"
+                  - link "4.3. Điện thoại AI" [ref=e482] [cursor=pointer]:
+                    - /url: "#dien-thoai-ai"
+                  - link "4.4. Điện thoại pin trâu" [ref=e483] [cursor=pointer]:
+                    - /url: "#dien-thoai-pin-trau"
+                  - link "4.5. Điện thoại 5G" [ref=e484] [cursor=pointer]:
+                    - /url: "#dien-thoai-5g"
+                  - link "4.6. Điện thoại gập" [ref=e485] [cursor=pointer]:
+                    - /url: "#dien-thoai-gap"
+                  - link "5. Kinh nghiệm chọn mua điện thoại phù hợp" [ref=e486] [cursor=pointer]:
+                    - /url: "#kinh-nghiem-chon-mua-dien-thoai-phu-hop"
+                  - link "5.1. Mua Smartphone dựa vào nhu cầu sử dụng" [ref=e487] [cursor=pointer]:
+                    - /url: "#mua-smartphone-dua-vao-nhu-cau-su-dung"
+                  - 'link "5.2. Chọn hệ điều hành: iOS hay Android?" [ref=e488] [cursor=pointer]':
+                    - /url: "#chon-he-dieu-hanh-ios-hay-android"
+                  - link "5.3. Mua Smartphone theo chip và cường độ sử dụng" [ref=e489] [cursor=pointer]:
+                    - /url: "#mua-smartphone-theo-chip-va-cuong-do-su-dung"
+                  - link "5.4. Mua Smartphone dựa vào ngân sách" [ref=e490] [cursor=pointer]:
+                    - /url: "#mua-smartphone-dua-vao-ngan-sach"
+                  - link "5.5. Mua Smartphone theo dung lượng pin" [ref=e491] [cursor=pointer]:
+                    - /url: "#mua-smartphone-theo-dung-luong-pin"
+                  - link "5.6. Mua Smartphone theo RAM, Bộ Nhớ" [ref=e492] [cursor=pointer]:
+                    - /url: "#mua-smartphone-theo-ram-bo-nho"
+                  - link "5.7. Mua Smartphone theo màn hình" [ref=e493] [cursor=pointer]:
+                    - /url: "#mua-smartphone-theo-man-hinh"
+                  - link "5.8. Mua Smartphone theo tính năng đặc biệt" [ref=e494] [cursor=pointer]:
+                    - /url: "#mua-smartphone-theo-tinh-nang-dac-biet"
+                  - link "5.9. Mua Smartphone theo thiết kế" [ref=e495] [cursor=pointer]:
+                    - /url: "#mua-smartphone-theo-thiet-ke"
+                  - link "5.10. Mua Smartphone theo camera" [ref=e496] [cursor=pointer]:
+                    - /url: "#mua-smartphone-theo-camera"
+                  - link "6. Mua điện thoại chính hãng, giá rẻ ở đâu uy tín?" [ref=e497] [cursor=pointer]:
+                    - /url: "#mua-dien-thoai-chinh-hang-gia-re-o-dau-uy-tin"
+                  - link "7. Câu hỏi thường gặp khi mua điện thoại smartphone" [ref=e498] [cursor=pointer]:
+                    - /url: "#cau-hoi-thuong-gap-khi-mua-dien-thoai-smartphone"
+                  - link "7.1. Đtdđ là gì?" [ref=e499] [cursor=pointer]:
+                    - /url: "#dtdd-la-gi"
+                  - link "7.2. Mua điện thoại online được bảo hành bao lâu?" [ref=e500] [cursor=pointer]:
+                    - /url: "#mua-dien-thoai-online-duoc-bao-hanh-bao-lau"
+                  - link "7.3. Điện thoại có bền không?" [ref=e501] [cursor=pointer]:
+                    - /url: "#dien-thoai-co-ben-khong"
+                  - link "7.4. Có nên mua điện thoại xách tay không?" [ref=e502] [cursor=pointer]:
+                    - /url: "#co-nen-mua-dien-thoai-xach-tay-khong"
+                  - link "7.5. Có nên mua điện thoại 5G không?" [ref=e503] [cursor=pointer]:
+                    - /url: "#co-nen-mua-dien-thoai-5g-khong"
+                  - link "7.6. Nên chọn điện thoại RAM bao nhiêu là đủ?" [ref=e504] [cursor=pointer]:
+                    - /url: "#nen-chon-dien-thoai-ram-bao-nhieu-la-du"
+                  - link "7.7. Nên chọn điện thoại 128GB hay 256GB?" [ref=e505] [cursor=pointer]:
+                    - /url: "#nen-chon-dien-thoai-128gb-hay-256gb"
+                  - link "7.8. Điện thoại pin 5.000 mAh có đủ dùng không?" [ref=e506] [cursor=pointer]:
+                    - /url: "#dien-thoai-pin-5-000-mah-co-du-dung-khong"
+                  - link "7.9. Có nên mua điện thoại gập không?" [ref=e507] [cursor=pointer]:
+                    - /url: "#co-nen-mua-dien-thoai-gap-khong"
+                  - link "7.10. Điện thoại có NFC dùng để làm gì?" [ref=e508] [cursor=pointer]:
+                    - /url: "#dien-thoai-co-nfc-dung-de-lam-gi"
+                  - link "7.11. Có nên mua điện thoại trả góp không?" [ref=e509] [cursor=pointer]:
+                    - /url: "#co-nen-mua-dien-thoai-tra-gop-khong"
+                  - link "7.12. Mua điện thoại để dùng 3 – 5 năm cần chú ý gì?" [ref=e510] [cursor=pointer]:
+                    - /url: "#mua-dien-thoai-de-dung-3-5-nam-can-chu-y-gi"
+              - generic [ref=e511]:
+                - heading [level=2] [ref=e512]:
+                  - strong [ref=e513]: Điện thoại di động - thiết bị liên lạc, giải trí tiện lợi
+                - paragraph [ref=e514]: Với sự đa dạng về giá, mẫu mã và tính năng, điện thoại đã trở thành thiết bị cá nhân gắn liền với học tập, làm việc và giải trí hằng ngày. Hiểu rõ điện thoại là gì và có những chức năng nào sẽ giúp bạn xác định đúng loại máy cần mua.
+                - heading [level=3] [ref=e515]:
+                  - strong [ref=e516]: Điện thoại là gì?
+                - blockquote [ref=e517]:
+                  - paragraph [ref=e518]:
+                    - strong [ref=e519]: Điện thoại
+                    - text: ", còn gọi là"
+                    - strong [ref=e520]: điện thoại di động hay điện thoại smartphone
+                    - text: ", là thiết bị liên lạc không dây dùng để nghe gọi, nhắn tin, truyền hình ảnh và kết nối internet, giúp mọi người giữ liên lạc mà không bị giới hạn bởi khoảng cách địa lý. Ngoài liên lạc, các dòng smartphone hiện đại còn chụp ảnh, quay video, định vị GPS và tích hợp AI."
+                - paragraph [ref=e521]: Hiện nay, điện thoại được chia thành hai loại chính. Điện thoại phổ thông tập trung vào nghe gọi, nhắn tin với giá rẻ và pin dài, phù hợp với người lớn tuổi hoặc dùng làm máy phụ. Điện thoại thông minh (smartphone) có hệ điều hành, cho phép cài ứng dụng, lướt web, chơi game và gọi video.
+                - heading [level=3] [ref=e522]:
+                  - strong [ref=e523]: Điện thoại thông minh có chức năng gì?
+                - paragraph [ref=e524]: "Điện thoại thông minh có ba nhóm chức năng chính là liên lạc, giải trí và xử lý công việc, cùng nhiều tiện ích phục vụ đời sống hằng ngày. Cụ thể bao gồm:"
+                - list [ref=e525]:
+                  - listitem [ref=e526]:
+                    - paragraph [ref=e527]:
+                      - strong [ref=e528]: "Liên lạc:"
+                      - text: gọi điện, nhắn tin, gửi email, gọi video và trò chuyện qua mạng xã hội mà không bị giới hạn khoảng cách.
+                  - listitem [ref=e529]:
+                    - paragraph [ref=e530]:
+                      - strong [ref=e531]: "Giải trí:"
+                      - text: Điện thoại thông minh được xem như một trung tâm giải trí di động nhờ cung cấp nhiều tính năng như chơi game, lướt web, xem phim, đọc sách và các phương thức giải trí trực tuyến.
+                  - listitem [ref=e532]:
+                    - paragraph [ref=e533]:
+                      - strong [ref=e534]: "Công việc:"
+                      - text: Smartphone có thể hỗ trợ tốt cho việc thảo luận, soạn thảo văn bản, trình chiếu, họp trực tuyến, truy cập tài liệu và quản lý công việc.
+                  - listitem [ref=e535]:
+                    - paragraph [ref=e536]:
+                      - strong [ref=e537]: "Tiện ích:"
+                      - text: chụp ảnh, quay phim, định vị, xem lịch, cài báo thức, ghi âm và nhiều ứng dụng khác trong cuộc sống.
+                - paragraph [ref=e538]: Ngoài ra, điện thoại còn có một vài chức năng hiện nay được ứng dụng rộng rãi như thanh toán trực tuyến, điều khiển thiết bị thông minh và theo dõi các ứng dụng sức khỏe thông qua kết nối Bluetooth. Trên các mẫu mới, AI còn hỗ trợ dịch thuật, tóm tắt văn bản và chỉnh sửa ảnh. Với các mẫu có NFC, bạn còn có thể thanh toán chạm và xác thực ứng dụng ngân hàng bằng chip căn cước công dân.
+                - paragraph [ref=e539]:
+                  - img "Chức năng điện thoại di động" [ref=e540]
+                - heading [level=2] [ref=e541]:
+                  - strong [ref=e542]: Giá điện thoại bao nhiêu tiền?
+                - paragraph [ref=e543]:
+                  - strong [ref=e544]: Giá điện thoại
+                  - text: dao động từ 2.290.000đ đến 63.290.000đ tùy thuộc vào thương hiệu cũng như phân khúc sản phẩm. Các dòng điện thoại phổ thông thường có mức giá dễ tiếp cận, đáp ứng tốt nhu cầu cơ bản còn các cao cấp được trang bị hiệu năng mạnh mẽ hơn.
+                - paragraph [ref=e545]:
+                  - img "Giá điện thoại" [ref=e546]
+                - paragraph [ref=e547]:
+                  - text: Để giúp người dùng dễ dàng lựa chọn mẫu máy phù hợp với ngân sách, dưới đây là
+                  - strong [ref=e548]: bảng giá điện thoại
+                  - text: "tham khảo. Bao gồm:"
+                - paragraph
+                - region "Bảng dữ liệu có thể cuộn ngang" [ref=e550]:
+                  - table [ref=e551]:
+                    - rowgroup [ref=e552]:
+                      - row [ref=e553]:
+                        - cell [ref=e554]:
+                          - paragraph [ref=e555]:
+                            - strong [ref=e556]: Tên sản phẩm
+                        - cell [ref=e557]:
+                          - paragraph [ref=e558]:
+                            - strong [ref=e559]: Giá bán
+                        - cell [ref=e560]:
+                          - paragraph [ref=e561]:
+                            - strong [ref=e562]: Giá thu cũ lên đời
+                    - rowgroup [ref=e563]:
+                      - row [ref=e564]:
+                        - cell [ref=e565]:
+                          - paragraph [ref=e566]: Điện thoại Meizu Mblu 21 4GB 64GB
+                        - cell [ref=e567]:
+                          - paragraph [ref=e568]: 2.290.000đ
+                        - cell [ref=e569]:
+                          - paragraph [ref=e570]: "-"
+                      - row [ref=e571]:
+                        - cell [ref=e572]:
+                          - paragraph [ref=e573]: Samsung Galaxy A07 5G 4GB 128GB
+                        - cell [ref=e574]:
+                          - paragraph [ref=e575]: 5.090.000đ
+                        - cell [ref=e576]:
+                          - paragraph [ref=e577]: 4.590.000đ
+                      - row [ref=e578]:
+                        - cell [ref=e579]:
+                          - paragraph [ref=e580]: HONOR X9d 5G 12GB 512GB
+                        - cell [ref=e581]:
+                          - paragraph [ref=e582]: 11.990.000đ
+                        - cell [ref=e583]:
+                          - paragraph [ref=e584]: 10.990.000đ
+                      - row [ref=e585]:
+                        - cell [ref=e586]:
+                          - paragraph [ref=e587]: Xiaomi 15T Pro 5G 12GB 512GB
+                        - cell [ref=e588]:
+                          - paragraph [ref=e589]: 15.990.000đ
+                        - cell [ref=e590]:
+                          - paragraph [ref=e591]: 13.490.000đ
+                      - row [ref=e592]:
+                        - cell [ref=e593]:
+                          - paragraph [ref=e594]: Samsung Galaxy Z Flip7 12GB 512GB
+                        - cell [ref=e595]:
+                          - paragraph [ref=e596]: 18.000.000đ
+                        - cell [ref=e597]:
+                          - paragraph [ref=e598]: 16.000.000đ
+                      - row [ref=e599]:
+                        - cell [ref=e600]:
+                          - paragraph [ref=e601]: iPhone 17 Pro Max 2TB | Chính hãng
+                        - cell [ref=e602]:
+                          - paragraph [ref=e603]: 60.990.000đ
+                        - cell [ref=e604]:
+                          - paragraph [ref=e605]: 58.990.000đ
+                - paragraph
+                - heading [level=3] [ref=e606]:
+                  - strong [ref=e607]: Điện thoại phổ thông, giá rẻ dưới 7 triệu
+                - paragraph [ref=e608]: Nhóm này phù hợp với người chủ yếu nghe gọi, nhắn tin, dùng mạng xã hội, học trực tuyến hoặc mua máy cho người lớn tuổi, học sinh. Khi chọn, nên ưu tiên dung lượng pin, bộ nhớ trong từ 128GB và màn hình dễ nhìn thay vì hiệu năng cao. Các mẫu đang bán như HONOR X7d, Xiaomi Redmi Note 17 hay Samsung Galaxy A18 thuộc nhóm này.
+                - heading [level=3] [ref=e609]:
+                  - strong [ref=e610]: Điện thoại tầm trung từ 7 – 15 triệu
+                - paragraph [ref=e611]: Đây là phân khúc phù hợp với phần lớn học sinh, sinh viên và nhân viên văn phòng cần một máy dùng chính cho cả công việc lẫn giải trí. So với nhóm phổ thông, máy tầm trung thường có màn hình AMOLED tần số quét cao, bộ nhớ lớn hơn, camera đa dụng và kết nối 5G. Một số mẫu tiêu biểu là Samsung Galaxy A37 5G, HONOR X9d và OPPO Reno15.
+                - heading [level=3] [ref=e612]:
+                  - strong [ref=e613]: Điện thoại cận cao cấp từ 15 – 25 triệu
+                - paragraph [ref=e614]: Nhóm cận cao cấp dành cho người muốn nâng cấp rõ về hiệu năng, camera hoặc chất liệu hoàn thiện nhưng chưa cần đến phiên bản cao nhất. Máy trong tầm giá này thường dùng chip hiệu năng cao, camera có chống rung quang học OIS và sạc nhanh công suất lớn, phù hợp để dùng ổn định trong vài năm. Bạn có thể tham khảo POCO X8 Pro Max, OPPO Find X8 hoặc iPhone Air.
+                - heading [level=3] [ref=e615]:
+                  - strong [ref=e616]: Điện thoại cao cấp và màn hình gập trên 25 triệu
+                - paragraph [ref=e617]: Đây là nhóm tập trung công nghệ mới của từng hãng về chip, camera, màn hình và AI, phù hợp với người thường xuyên chụp ảnh, quay video, chơi game hoặc xử lý công việc. Phân khúc này gồm iPhone 18 Pro, iPhone 17, Samsung Galaxy S26 Ultra, OPPO Find X10 cùng các mẫu gập như Galaxy Z8 và iPhone Duo.
+                - heading [level=2] [ref=e618]:
+                  - strong [ref=e619]: Các thương hiệu điện thoại phổ biến
+                - paragraph [ref=e620]:
+                  - text: Trên thị trường
+                  - strong [ref=e621]: điện thoại di động
+                  - text: có nhiều thương hiệu lớn, mỗi hãng sở hữu định hướng phát triển riêng đáp ứng đa dạng nhu cầu người dùng. Việc tìm hiểu các thương hiệu phổ biến sẽ giúp người mua dễ dàng so sánh trước khi đưa ra quyết định.
+                - heading [level=3] [ref=e622]:
+                  - strong [ref=e623]: iPhone
+                - paragraph [ref=e624]:
+                  - link [ref=e625] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/mobile/apple.html
+                    - strong [ref=e626]: iPhone
+                  - text: là thương hiệu điện thoại thông minh nổi bật của Apple, dòng máy này không chỉ được ưa chuộng mà còn nhanh chóng trở thành biểu tượng trong phân khúc cao cấp. Với thiết kế hiện đại, tinh tế, sáng tạo, được hoàn thiện tỉ mỉ trong từng chi tiết, iPhone đã tạo nên nét đẹp sang trọng cùng chất lượng cao cấp.
+                - paragraph [ref=e627]:
+                  - img "Điện thoại iPhone" [ref=e628]
+                - paragraph [ref=e629]: Sử dụng hệ điều hành iOS độc quyền, với độ ổn định cao, điện thoại iPhone có khả năng bảo vệ an toàn dữ liệu một cách chặt chẽ. Kết hợp với hệ sinh thái đồng bộ đã tạo trải nghiệm mượt mà, liền mạch cho người dùng.
+                - paragraph [ref=e630]: iPhone là dòng smartphone cao cấp, được tăng cường sự kết hợp giữa phần cứng và phần mềm, cùng với cấu hình mạnh mẽ đã mang lại hiệu năng mượt mà để xử lý tác vụ nặng ổn định. Ngoài ra, máy còn được đánh giá cao khi có thể tái tạo màu sắc trung thực, hỗ trợ quá trình chỉnh sữa hình ảnh trở nên tự nhiên hơn.
+                - heading [level=3] [ref=e631]:
+                  - strong [ref=e632]: Samsung
+                - paragraph [ref=e633]:
+                  - link [ref=e634] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/mobile/samsung.html
+                    - strong [ref=e635]: Samsung
+                  - text: là thương hiệu điện thoại thông minh nổi tiếng, được ưa chuộng và đánh giá cao với đa dạng sản phẩm và phân khúc. Với công nghệ màn hình Super Amoled cao cấp, tạo cảm giác màn hình mỏng hơn với độ tương phản cao và màu sắc rực rỡ. Nhờ đó, máy luôn hiển thị hình ảnh sống động, sắc nét, ấn tượng.
+                - paragraph [ref=e636]:
+                  - text: Ở nhóm smartphone cao cấp, Samsung có thêm bộ ba gập Galaxy Z8 gồm Z Fold 8, Z Fold 8 Ultra và Z Flip 8.
+                  - link [ref=e637] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-8.html
+                    - strong [ref=e638]: Samsung Galaxy Z Fold 8
+                  - text: chạy chip Snapdragon 8 Elite Gen 5 mới, còn
+                  - link [ref=e639] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-flip-8.html
+                    - strong [ref=e640]: Z Flip 8
+                  - text: chuyển sang Exynos 2600 - Mua tại CellphoneS nhận nhiều ưu đãi hấp dẫn.
+                - paragraph [ref=e641]:
+                  - img "Điện thoại Samsung" [ref=e642]
+                - paragraph [ref=e643]: Samsung thường xuyên cập nhật công nghệ mới nhất cho các dòng smartphone của mình. Một số công nghệ nổi bật bao gồm cảm biến vân tay dưới màn hình, công nghệ chống nước,... đã tạo nên trải nghiệm ấn tượng, nâng cao trải nghiệm người dùng. Samsung còn có thể sản xuất phần cứng chủ động đi kèm hiệu năng mạnh ở nhiều phân khúc máy khác nhau.
+                - paragraph [ref=e644]: Điện thoại di động Samsung còn đột phá với Galaxy AI, có khả năng dịch thuật thông minh, dễ dàng chỉnh sửa ảnh, video, tóm tắt, ghi chú thông minh nhằm gia tăng trải nghiệm di động vượt trội. Bên cạnh đó, máy còn sử dụng hệ điều hành Android với sự tùy biến riêng biệt, mang lại sự linh hoạt trong nhiều tình huống.
+                - heading [level=3] [ref=e645]:
+                  - strong [ref=e646]: Xiaomi - Redmi
+                - paragraph [ref=e647]:
+                  - link [ref=e648] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/mobile/xiaomi.html
+                    - strong [ref=e649]: Xiaomi
+                  - text: là thương hiệu điện thoại thông minh nhanh chóng phát triển mạnh mẽ với chiến lược tập trung vào hiệu năng cao so với tầm giá. Với cấu hình mạnh, hiệu suất cao, máy Xiaomi luôn hoạt động nhanh chóng, mượt mà và hiệu quả. Bên cạnh đó, smartphone Xiaomi còn sử dụng hệ điều hành Android cho phép cá nhân hóa linh hoạt tích hợp nhiều tính năng tiện ích.
+                - paragraph [ref=e650]:
+                  - img "Điện thoại Xiaomi" [ref=e651]
+                - paragraph [ref=e652]: Là một trong các hãng công nghệ hàng đầu, điện thoại Xiaomi còn gây ấn tượng nhờ vào việc thường xuyên đầu tư vào công nghệ. Nổi bật với công nghệ camera dưới màn hình, kết hợp với việc cải tiến cảm biến trên ống kính đáp ứng nhu cầu chụp ảnh với đa dạng ánh sáng. Ngoài ra, Xiaomi còn nổi bật với dung lượng pin lớn đi kèm công nghệ sạc nhanh vượt trội.
+                - heading [level=3] [ref=e653]:
+                  - strong [ref=e654]: Oppo
+                - paragraph [ref=e655]:
+                  - link [ref=e656] [cursor=pointer]:
+                    - /url: https://cellphones.com.vn/mobile/oppo.html
+                    - strong [ref=e657]: OPPO
+                  - text: chính thức gia nhập thị trường điện thoại thông minh, ghi lại dấu ấn mạnh mẽ, đầy ấn tượng. Về đặc điểm, thương hiệu nổi bật với thiết kế cao cấp, bắt mắt, ngoại hình mỏng nhẹ, màu sắc thời trang cùng phong cách trẻ trung.
+                - paragraph [ref=e658]:
+                  - img "Điện thoại Oppo" [ref=e659]
+                - paragraph [ref=e660]: Thế mạnh của Smartphone Oppo nằm ở công nghệ quay chụp với nhiều tính năng độc đáo như zoom quang học, chế độ chụp đêm, thích hợp để chụp chân dung, có khả năng đẹp tự nhiên và quay 2K/4K ổn định. Bên cạnh đó, Oppo còn có công nghệ sạc nhanh với dung lượng pin ổn định, an toàn, tạo trải nghiệm tiện lợi cho người dùng.
+                - heading [level=3] [ref=e661]:
+                  - strong [ref=e662]: Realme
+                - paragraph [ref=e663]:
+                  - text: Realme là dòng
+                  - strong [ref=e664]: điện thoại giá rẻ
+                  - text: ", hướng đến nhóm khách hàng phân khúc tầm trung. Với phong cách thiết kế đầy cá tính, phong cách năng động, dòng smartphone này thích hợp với người dùng trẻ. Hãng cũng thường xuyên ra mắt các model sản phẩm với thiết kế mới mẻ, độc đáo đầy trẻ trung."
+                - paragraph [ref=e665]:
+                  - img "Điện thoại Realme" [ref=e666]
+                - paragraph [ref=e667]: Điện thoại di động Realme sử dụng hệ điều hành Android được cập nhật thường xuyên, tối ưu cho trải nghiệm mượt mà. Realme nổi bật ở cấu hình mạnh so với giá bán, mang lại hiệu suất mạnh mẽ ấn tượng. Bên cạnh đó là dung lượng pin lớn đi kèm công nghệ sạc nhanh ấn tượng cho người dùng. Ngoài ra, ống kính Realme được cải tiến liên tục, phù hợp với nhu cầu chụp ảnh hàng ngày để nhanh chóng chia sẻ mạng xã hội.
+                - heading [level=3] [ref=e668]:
+                  - strong [ref=e669]: Vivo
+                - paragraph [ref=e670]: Thương hiệu điện thoại giá rẻ Vivo từng bước xây dựng vị thế trên thị trường với định hướng tập trung mạnh vào công nghệ quay chụp. Hãng không ngừng đầu tư vào hệ thống ống kính chất lượng cao để cho ra màu sắc tự nhiên, mang lại chiều sâu cùng với công nghệ ổn định hình ảnh, camera selfie và zoom quang học vô cùng ấn tượng.
+                - paragraph [ref=e671]:
+                  - img "Điện thoại di động Vivo" [ref=e672]
+                - paragraph [ref=e673]: Các mẫu máy Vivo thường có độ mỏng nhẹ cao, mang thiết kế độc đáo, tràn viền, mặt lưng hoàn thiện tinh tế đi kèm cụm ống kính chiến gần như toàn bộ diện tích phía sau. Không chỉ có giá thành rẻ, tập trung chủ yếu ở phân khúc tầm trung mà smartphone giá rẻ Vivo còn có công nghệ âm thanh Hi-Fi mang đến chất lượng âm thanh vượt trội..
+                - heading [level=3] [ref=e674]:
+                  - strong [ref=e675]: Nokia
+                - paragraph [ref=e676]: Nokia là biểu tượng điện thoại thông minh phổ thông trước khi chuyển mình sang thị trường cảm ứng thông minh. Smartphone Nokia gắn liền với hình ảnh bền bỉ có độ hoàn thiện cao, có khả năng chống chịu va đập tốt. Bên cạnh đó, chúng còn thân thiện, dễ sử dụng nên phù hợp với gần như mọi lứa tuổi.
+                - paragraph [ref=e677]:
+                  - img "Điện thoại giá rẻ Nokia" [ref=e678]
+                - paragraph [ref=e679]: Hãng điện thoại di động Nokia cũng sử dụng hệ điều hành Android theo hướng gần với phiên bản gốc, mang lại trải nghiệm ổn định. Với giá thành hợp lý, dung lượng pin cao, thời gian sử dụng lâu, điện thoại Nokia được người dùng yêu thích và đánh giá cao.
+                - heading [level=3] [ref=e680]:
+                  - strong [ref=e681]: Honor
+                - paragraph [ref=e682]: Honor là thương hiệu công nghệ dành cho giới trẻ, theo đuổi phong cách hiện đại, mặt lưng nổi bật với hiệu ứng ánh sáng tạo điểm nhấn khác biệt. Nhờ vào việc ứng dụng nền tảng Android được tối ưu theo cá nhân hóa tích hợp nhiều tính năng thông minh, máy có khả năng cân bằng giữa hiệu năng, màn hình chất lượng cao cùng công nghệ quay chụp đầu tư bài bản.
+                - paragraph [ref=e683]:
+                  - img "Điện thoại Honor" [ref=e684]
+                - paragraph [ref=e685]: Điện thoại giá rẻ Honor luôn tạo nên giá trị nhờ vào sự đổi mới, trẻ trung đi kèm các công nghệ tiên phong trong tầm giá. Với đa dạng phân khúc trải rộng từ cao cấp Magic, Number Series đến X ở phân khúc phổ thông, Honor đã nhanh chóng tạo được sự yêu thích từ người dùng.
+                - heading [level=3] [ref=e686]:
+                  - strong [ref=e687]: Techno
+                - paragraph [ref=e688]: Tecno phát triển mạnh tại các thị trường smartphone mới nổi nhờ chiến lược tập trung vào phân khúc giá rẻ. Dòng điện thoại thông minh này nổi bật với sự trẻ trung, màn hình lớn cùng màu sắc bắt mắt, phù hợp với người dùng yêu thích trải nghiệm.
+                - paragraph [ref=e689]:
+                  - img "Smartphone Techno" [ref=e690]
+                - paragraph [ref=e691]: Tecno vận hành trên nền tảng Android, tích hợp nhiều tính năng tối ưu cho nhu cầu cơ bản hàng ngày. Với màn hình rộng, máy smartphone giá rẻ này có khả năng hiển thị hình ảnh tốt, ấn tượng. Cùng hệ thống camera với nhiều tính năng độc đáo, có thể chụp hình rõ nét, sống động ngay cả trong điều kiện thiếu sáng.
+                - heading [level=2] [ref=e692]:
+                  - strong [ref=e693]: Phân loại điện thoại theo nhu cầu, tính năng
+                - paragraph [ref=e694]: Theo nhu cầu sử dụng, điện thoại di động có thể chia thành các nhóm như gaming, chụp ảnh, AI, pin trâu, 5G và màn hình gập. Mỗi nhóm ưu tiên một vài thông số khác nhau, giúp bạn thu hẹp lựa chọn theo mục đích chính.
+                - heading [level=3] [ref=e695]:
+                  - strong [ref=e696]: Điện thoại Gaming
+                - paragraph [ref=e697]: Các dòng điện thoại Gaming tập trung vào hiệu năng nổi bật như bộ xử lý mạnh, RAM lớn đi kèm hệ thống tản nhiệt tối ưu giúp duy trì sự ổn định. Bên cạnh đó, chúng còn sở hữu màn hình tần số quét cao, tránh tình trạng bị gián đoạn khi trải nghiệm trò chơi nặng.
+                - paragraph [ref=e698]:
+                  - img "Điện thoại Gaming" [ref=e699]
+                - paragraph [ref=e700]: Một số mẫu gaming còn có phím cảm ứng vai và chế độ tối ưu riêng cho game. Nếu chỉ chơi các tựa game phổ biến ở mức vừa phải, một máy tầm trung có chip tốt và tản nhiệt ổn định thường đã đáp ứng đủ.
+                - heading [level=3] [ref=e701]:
+                  - strong [ref=e702]: Điện thoại chụp ảnh đẹp
+                - paragraph [ref=e703]: Các dòng smartphone chụp ảnh thường được thiết kế với hệ thống ống kính chất lượng cao đi kèm cảm biến lớn, giúp tái tạo màu sắc chân thực. Máy thường được trang bị nhiều ống kính như góc rộng, siêu rộng và chân dung cho hình ảnh đa dạng tùy nhu cầu.
+                - paragraph [ref=e704]:
+                  - img "Điện thoại chụp ảnh đẹp" [ref=e705]
+                - paragraph [ref=e706]: Nhờ phần cứng và thuật toán xử lý ảnh, người dùng có thể chụp ảnh sắc nét mà không cần nhiều kỹ năng. Nhóm máy này phù hợp với người thích nhiếp ảnh, nhà sáng tạo nội dung và người bán hàng online cần ảnh đẹp để đăng tải nhanh.
+                - heading [level=3] [ref=e707]:
+                  - strong [ref=e708]: Điện thoại AI
+                - paragraph [ref=e709]: Điện thoại AI được phát triển có tích hợp trí tuệ nhân tạo vào phần mềm, giúp tự động học hỏi thói quen sử dụng. Với bộ xử lý tích hợp nhân AI chuyên dụng, máy có thể xử lý hình ảnh nhanh, nhận diện giọng nói hay cải thiện chất lượng trong nhiều điều kiện.
+                - paragraph [ref=e710]:
+                  - img "Điện thoại AI" [ref=e711]
+                - paragraph [ref=e712]: AI còn hỗ trợ đề xuất nội dung phù hợp với nhu cầu cá nhân, từ đó nâng cao trải nghiệm sử dụng smartphone hằng ngày. Bên cạnh đó, các tính năng như dịch thuật trực tiếp, tóm tắt văn bản hay chỉnh sửa ảnh nâng cao mang lại sự tiện lợi rõ rệt cho quá trình xử lý công việc. Hai nền tảng AI phổ biến hiện nay là Apple Intelligence trên iPhone và Galaxy AI trên điện thoại Samsung.
+                - heading [level=3] [ref=e713]:
+                  - strong [ref=e714]: Điện thoại pin trâu
+                - paragraph [ref=e715]: Điện thoại thông minh pin trâu nổi bật với dung lượng lớn tối ưu năng lượng hiệu quả, giúp kéo dài thời gian sử dụng liên tục trong nhiều giờ. Nhờ đó, sản phẩm có thể đáp ứng tốt nhu cầu xem phim, học tập hoặc làm việc cả ngày hạn chế phải sạc lại thường xuyên.
+                - paragraph [ref=e716]:
+                  - img "Điện thoại pin trâu" [ref=e717]
+                - paragraph [ref=e718]: Ngoài ra, một số dòng điện thoại di động còn hỗ trợ sạc nhanh công suất cao hoặc sạc ngược, mang lại sự linh hoạt khi di chuyển. Dòng máy này được nhiều tài xế công nghệ, nhân viên giao hàng, sinh viên học cả ngày hoặc người dùng có cường độ sử dụng cao lựa chọn.
+                - heading [level=3] [ref=e719]:
+                  - strong [ref=e720]: Điện thoại 5G
+                - paragraph [ref=e721]: Điện thoại 5G nổi bật với mạng di động tốc độ cao, độ trễ thấp mang lại trải nghiệm truy cập mạng ổn định hơn. Với hỗ trợ công nghệ mạng mới, máy cho phép tải xuống hay tải lên dữ liệu nhanh chóng, từ đó nâng cao trải nghiệm.
+                - paragraph [ref=e722]:
+                  - img "Điện thoại 5G" [ref=e723]
+                - paragraph [ref=e724]: Không chỉ vậy, máy smartphone còn tạo nền tảng vững chắc để khai thác các công nghệ mới trong tương lai, từ học tập đến làm việc từ xa. Vì vậy, điện thoại 5G phù hợp với nhân viên làm việc linh hoạt, nhà sáng tạo nội dung số hoặc người dùng có nhu cầu sử dụng dữ liệu di động thường xuyên.
+                - heading [level=3] [ref=e725]:
+                  - strong [ref=e726]: Điện thoại gập
+                - paragraph [ref=e727]: Điện thoại gập có màn hình linh hoạt có thể gập mở, cho phép mở rộng không gian hiển thị lớn hơn khi có nhu cầu. Với cơ chế bản lề cải tiến, máy mang lại trải nghiệm đa nhiệm như chia đôi màn hình, nhắn tin song song hay xử lý công việc.
+                - paragraph [ref=e728]:
+                  - img "Điện thoại gập" [ref=e729]
+                - paragraph [ref=e730]: Khi gập lại, máy smartphone vẫn có tính nhỏ gọn dễ dàng bỏ túi mang lại sự thuận tiện khi sử dụng bằng một tay. Ưu điểm của dòng điện thoại thông minh này không chỉ nằm ở tính thẩm mỹ cao mà còn tối ưu trải nghiệm so với dạng truyền thống. Máy này còn hai loại gập để người dùng lựa chọn theo mục đích bao gồm gập dọc và gập ngang.
+                - heading [level=2] [ref=e731]:
+                  - strong [ref=e732]: Kinh nghiệm chọn mua điện thoại phù hợp
+                - paragraph [ref=e733]:
+                  - text: Để chọn được chiếc
+                  - strong [ref=e734]: điện thoại thông minh
+                  - text: phù hợp, người dùng cần đánh giá nhu cầu sử dụng cũng như mức chi phí. Việc hiểu rõ những tiêu chí cần thiết sẽ giúp quá trình lựa chọn dễ dàng hơn tránh mua phải sản phẩm không phù hợp.
+                - heading [level=3] [ref=e735]:
+                  - strong [ref=e736]: Mua Smartphone dựa vào nhu cầu sử dụng
+                - paragraph [ref=e737]: "Người dùng có thể ưu tiên những mẫu điện thoại phổ thông nếu chỉ dùng để liên lạc, đọc tin tức và sử dụng mạng xã hội. Nếu cần lưu trữ hình ảnh, quay video hoặc cài đặt nhiều ứng dụng, các phiên bản có dung lượng bộ nhớ lớn giúp hạn chế tình trạng nhanh đầy. Dưới đây là bảng tổng hợp để người sử dụng tham khảo:"
+                - region "Bảng dữ liệu có thể cuộn ngang" [ref=e738]:
+                  - table [ref=e739]:
+                    - rowgroup [ref=e740]:
+                      - row [ref=e741]:
+                        - cell [ref=e742]:
+                          - paragraph [ref=e743]:
+                            - strong [ref=e744]: Nhu cầu
+                        - cell [ref=e745]:
+                          - paragraph [ref=e746]:
+                            - strong [ref=e747]: Đặc điểm điện thoại
+                        - cell [ref=e748]:
+                          - paragraph [ref=e749]:
+                            - strong [ref=e750]: Thương hiệu điện thoại
+                        - cell [ref=e751]:
+                          - paragraph [ref=e752]:
+                            - strong [ref=e753]: Giá điện thoại
+                      - row [ref=e754]:
+                        - cell [ref=e755]:
+                          - paragraph [ref=e756]: Liên lạc, học tập, sử dụng cơ bản
+                        - cell [ref=e757]:
+                          - paragraph [ref=e758]: Dễ sử dụng, pin đáp ứng cả ngày, đủ bộ nhớ cho ứng dụng cần thiết
+                        - cell [ref=e759]:
+                          - paragraph [ref=e760]: Samsung, Xiaomi, OPPO, vivo
+                        - cell [ref=e761]:
+                          - paragraph [ref=e762]: Phân khúc phổ thông
+                      - row [ref=e763]:
+                        - cell [ref=e764]:
+                          - paragraph [ref=e765]: Chụp ảnh, quay video
+                        - cell [ref=e766]:
+                          - paragraph [ref=e767]: Camera tái tạo màu sắc chân thực, xử lý chi tiết tốt và hỗ trợ chống rung quay video ổn định
+                        - cell [ref=e768]:
+                          - paragraph [ref=e769]: Apple, Samsung, OPPO, vivo
+                        - cell [ref=e770]:
+                          - paragraph [ref=e771]: Phân khúc tầm trung đến cao cấp
+                      - row [ref=e772]:
+                        - cell [ref=e773]:
+                          - paragraph [ref=e774]: Chơi game
+                        - cell [ref=e775]:
+                          - paragraph [ref=e776]: Hiệu năng phù hợp với game thường chơi, màn hình hiển thị tốt, tản nhiệt ổn định
+                        - cell [ref=e777]:
+                          - paragraph [ref=e778]: Xiaomi, POCO, Samsung, Apple
+                        - cell [ref=e779]:
+                          - paragraph [ref=e780]: Tùy mức đồ họa và game sử dụng
+                      - row [ref=e781]:
+                        - cell [ref=e782]:
+                          - paragraph [ref=e783]: Làm việc, kinh doanh
+                        - cell [ref=e784]:
+                          - paragraph [ref=e785]: Đa nhiệm tốt, pin bền, bảo mật phù hợp, thuận tiện sử dụng ứng dụng công việc
+                        - cell [ref=e786]:
+                          - paragraph [ref=e787]: Apple, Samsung, Xiaomi
+                        - cell [ref=e788]:
+                          - paragraph [ref=e789]: Tầm trung đến cao cấp
+                      - row [ref=e790]:
+                        - cell [ref=e791]:
+                          - paragraph [ref=e792]: Giải trí, xem phim
+                        - cell [ref=e793]:
+                          - paragraph [ref=e794]: Màn hình đẹp, loa tốt, pin đáp ứng thời gian sử dụng dài
+                        - cell [ref=e795]:
+                          - paragraph [ref=e796]: Samsung, Xiaomi, OPPO, vivo
+                        - cell [ref=e797]:
+                          - paragraph [ref=e798]: Phổ thông đến cao cấp
+                      - row [ref=e799]:
+                        - cell [ref=e800]:
+                          - paragraph [ref=e801]: Sử dụng lâu dài
+                        - cell [ref=e802]:
+                          - paragraph [ref=e803]: Phần mềm được hỗ trợ lâu, độ bền tốt, có dịch vụ bảo hành thuận tiện
+                        - cell [ref=e804]:
+                          - paragraph [ref=e805]: Apple, Samsung, Google
+                        - cell [ref=e806]:
+                          - paragraph [ref=e807]: Tùy dòng máy và chính sách hỗ trợ
+                - heading [level=3] [ref=e808]:
+                  - strong [ref=e809]: "Chọn hệ điều hành: iOS hay Android?"
+                - paragraph [ref=e810]: Điện thoại di động được phân thành 2 hệ điều hành chính, bao gồm Android và iOS, quyết định trực tiếp đến trải nghiệm của từng người dùng riêng biệt. Mỗi nền tảng sở hữu hệ sinh thái riêng, phù hợp với những nhu cầu sử dụng cũng như thói quen khác nhau.
+                - paragraph [ref=e811]:
+                  - text: Các dòng
+                  - strong [ref=e812]: điện thoại Android
+                  - text: được đánh giá cao nhờ vào sự đa dạng cấu hình đi kèm mức giá linh hoạt, từ phổ thông đến cao cấp. Android có mặt trên điện thoại của Samsung, Xiaomi, OPPO, vivo, HONOR và nhiều hãng khác, cho phép tùy biến giao diện và trên một số mẫu còn mở rộng bộ nhớ bằng thẻ nhớ. Thời gian hỗ trợ cập nhật phần mềm khác nhau tùy hãng và dòng máy, nên bạn nên kiểm tra chính sách cập nhật nếu định dùng máy lâu dài.
+                - paragraph [ref=e813]:
+                  - strong [ref=e814]: iOS
+                  - text: là hệ điều hành Apple phát triển riêng cho iPhone, chú trọng bảo mật và quyền riêng tư nhờ cơ chế kiểm duyệt ứng dụng qua App Store. Việc chuyển dữ liệu, nhận thông báo hay chia sẻ tệp giữa iPhone với iPad, MacBook và Apple Watch diễn ra liền mạch trong cùng tài khoản Apple. Nếu đang dùng nhiều thiết bị Apple, iPhone giúp việc đồng bộ thuận tiện; nếu muốn nhiều lựa chọn thương hiệu và mức giá, Android cho phạm vi chọn rộng.
+                - heading [level=3] [ref=e815]:
+                  - strong [ref=e816]: Mua Smartphone theo chip và cường độ sử dụng
+                - paragraph [ref=e817]: Chip (bộ xử lý) quyết định tốc độ mở ứng dụng, khả năng chơi game và tốc độ xử lý ảnh, tính năng AI trên máy. Nếu chủ yếu dùng mạng xã hội, xem video, gọi điện và ứng dụng ngân hàng, một chip tầm trung đời mới đã đáp ứng tốt. Người chơi game nặng, quay dựng video hoặc đa nhiệm nhiều nên ưu tiên các dòng chip cao cấp của Snapdragon, MediaTek Dimensity, Exynos hoặc Apple.
+                - paragraph [ref=e818]: Chip mạnh chưa đủ nếu máy nóng nhanh và giảm hiệu năng khi chơi lâu. Vì vậy, bạn nên xem thêm đánh giá thực tế về nhiệt độ và độ ổn định khi chơi game của mẫu máy đang cân nhắc.
+                - heading [level=3] [ref=e819]:
+                  - strong [ref=e820]: Mua Smartphone dựa vào ngân sách
+                - paragraph [ref=e821]: "Việc chọn điện thoại giá bao nhiêu tiền phù hợp còn tùy thuộc vào từng mục đích và nhu cầu khác nhau của mỗi người dùng. Trong đó, có 4 phân khúc phổ biến người dùng có thể tham khảo thêm như:"
+                - list [ref=e822]:
+                  - listitem [ref=e823]:
+                    - paragraph [ref=e824]:
+                      - strong [ref=e825]: "Điện thoại giá rẻ (Dưới 10 triệu):"
+                      - text: "Được thiết kế với khả năng cân bằng chi phí và tính năng. Giá thành rẻ, dễ tiếp cận, phù hợp người dùng cơ bản như nghe gọi, nhắn tin, sử dụng mạng xã hội. Các thương hiệu phổ biến bao gồm: Nokia, Vivo, Nothing Phone."
+                  - listitem [ref=e826]:
+                    - paragraph [ref=e827]:
+                      - strong [ref=e828]: Điện thoại tầm trung (từ 10 triệu - 15 triệu)
+                      - text: ": Sự cân bằng giữa hiệu năng và công nghệ hỗ trợ, được trang bị bộ xử lý mạnh, màn hình chất lượng tốt cùng dung lượng RAM lớn. Điển hình như: Samsung Galaxy A series, OPPO Reno Seres, Google Pixel series"
+                  - listitem [ref=e829]:
+                    - paragraph [ref=e830]:
+                      - strong [ref=e831]: "Điện thoại cao cấp (Flagship - trên 15 triệu):"
+                      - text: "Tập trung vào trải nghiệm toàn diện với sự sang trọng cùng với những công nghệ mới. Máy sẽ có hiệu năng mạnh mẽ, màn hình chất lượng cao đi kèm tính năng thông minh hỗ trợ trí tuệ nhân tạo. Hiệu năng mạnh mẽ, camera sắc nét, màn hình đẹp, ứng dụng công nghệ mới, pin trâu. Một vài dòng có thể tham khảo như: Samsung Galaxy S, Z series, iPhone Pro series, Xiaomi 14 series"
+                - paragraph [ref=e832]:
+                  - strong [ref=e833]:
+                    - img "Mua Smartphone dựa vào ngân sách" [ref=e834]
+                - heading [level=3] [ref=e835]:
+                  - strong [ref=e836]: Mua Smartphone theo dung lượng pin
+                - paragraph [ref=e837]: Dung lượng pin là tiêu chí quan trọng giúp người dùng lựa chọn điện thoại di động phù hợp với cường độ sử dụng hằng ngày. Các mẫu máy có dung lượng pin vừa phải thường đáp ứng tốt các nhu cầu cơ bản với thời gian trong ngày.
+                - paragraph [ref=e838]:
+                  - img "Mua Smartphone theo dung lượng pin" [ref=e839]
+                - paragraph [ref=e840]: Bên cạnh đó, nhiều máy còn được tối ưu về quản lý năng lượng nhằm rút ngắn thời gian nạp lại năng lượng. Nhờ vậy, người dùng có thể duy trì trải nghiệm liên tục khi làm việc, giải trí hoặc di chuyển thường xuyên mà không lo gián đoạn.
+                - heading [level=3] [ref=e841]:
+                  - strong [ref=e842]: Mua Smartphone theo RAM, Bộ Nhớ
+                - paragraph [ref=e843]: Mức RAM, Bộ Nhớ trong là hai yếu tố quan trọng ảnh hưởng trực tiếp đến hiệu suất của điện thoại thông minh. RAM lớn giúp máy xử lý đa nhiệm tốt hơn, cho phép người dùng mở nhiều ứng dụng cùng lúc mà vẫn có độ mượt mà. Trong khi đó, bộ nhớ trong quyết định lượng dữ liệu có thể lưu trữ như ứng dụng, hình ảnh hay tài liệu.
+                - paragraph [ref=e844]:
+                  - img "Mua Smartphone theo RAM, Bộ Nhớ" [ref=e845]
+                - paragraph [ref=e846]:
+                  - text: Những mẫu máy smartphone có RAM vừa phải cùng bộ nhớ tiêu chuẩn thường đáp ứng tốt các nhu cầu cơ bản. Ngược lại, các điện thoại sở hữu RAM lớn với dung lượng lưu trữ cao sẽ phù hợp với người dùng thường xuyên quay chụp ảnh chất lượng cao.
+                  - strong [ref=e847]
+                - heading [level=3] [ref=e848]:
+                  - strong [ref=e849]: Mua Smartphone theo màn hình
+                - paragraph [ref=e850]: Màn hình là bộ phận bạn tương tác nhiều nhất, vì vậy cần chọn theo kích thước và chất lượng hiển thị. Ví dụ, iPhone 18 Pro có màn hình 6.3 inch dễ thao tác một tay, còn iPhone 18 Pro Max có màn hình 6.9 inch cho không gian rộng khi xem video, đọc tài liệu.
+                - paragraph [ref=e851]: Tấm nền OLED hoặc AMOLED cho màu đen sâu và độ tương phản cao, còn tần số quét 120 Hz giúp cuộn trang và chuyển cảnh trong game mượt hơn màn hình 60 Hz. Nếu thường dùng máy ngoài trời, bạn nên xem thêm độ sáng tối đa (đơn vị nit) để màn hình vẫn dễ đọc dưới nắng.
+                - heading [level=3] [ref=e852]:
+                  - strong [ref=e853]: Mua Smartphone theo tính năng đặc biệt
+                - paragraph [ref=e854]:
+                  - strong [ref=e855]: Điện thoại thông minh
+                  - text: theo tính năng đặc biệt tập trung vào những công nghệ nổi bật nhằm nâng cao trải nghiệm sử dụng. Các máy hỗ trợ AI thường được tích hợp thuật toán thông minh để tối ưu hiệu năng để người dùng có thể thao tác nhanh hơn.
+                - paragraph [ref=e856]:
+                  - img "Mua Smartphone theo tính năng đặc biệt" [ref=e857]
+                - paragraph [ref=e858]: Bên cạnh đó, sạc không dây là tính năng mang lại sự tiện lợi khi nạp pin mà không cần cắm cáp trực tiếp. Các mẫu máy còn có thể đạt các tiêu chuẩn bảo vệ như IP67, IP68 hay IP69, góp phần nâng cao độ bền khi sử dụng trong nhiều điều kiện.
+                - heading [level=3] [ref=e859]:
+                  - strong [ref=e860]: Mua Smartphone theo thiết kế
+                - paragraph [ref=e861]: Khi chọn theo thiết kế, bạn có thể xem xét chất liệu, kiểu dáng, màu sắc và kích thước máy. Ví dụ, máy có thể dùng viền kim loại hoặc mặt lưng nhựa, kiểu dáng thanh thẳng hoặc màn hình gập, với nhiều màu sắc để lựa chọn.
+                - paragraph [ref=e862]: Các mẫu máy còn có thể đạt các tiêu chuẩn bảo vệ như IP67, IP68 hay IP69, góp phần nâng cao độ bền khi sử dụng trong nhiều điều kiện. Chuẩn kháng nước được kiểm định trong điều kiện thử nghiệm cụ thể và có thể suy giảm theo thời gian, nên vẫn cần hạn chế để máy tiếp xúc với nước.
+                - paragraph [ref=e863]: Ngoài thẩm mỹ, trọng lượng và cảm giác cầm cũng ảnh hưởng nhiều đến trải nghiệm hằng ngày. Bạn nên cầm thử máy tại cửa hàng, đặc biệt với các mẫu màn hình lớn hoặc điện thoại gập.
+                - paragraph [ref=e864]:
+                  - img "Mua điện thoại dựa vào thiết kế" [ref=e865]
+                - heading [level=3] [ref=e866]:
+                  - strong [ref=e867]: Mua Smartphone theo camera
+                - paragraph [ref=e868]: Camera là tiêu chí quan trọng nếu bạn thường chụp ảnh, quay video hoặc sáng tạo nội dung. Các nâng cấp đáng chú ý trên camera điện thoại gồm cảm biến lớn hơn, ống kính tốt hơn, chống rung quang học (OIS) và các tính năng AI hỗ trợ chụp.
+                - paragraph [ref=e869]: Số megapixel không quyết định hoàn toàn chất lượng ảnh, vì kích thước cảm biến, ống kính, khả năng lấy nét và thuật toán xử lý đều ảnh hưởng đến kết quả. Chống rung OIS đặc biệt hữu ích khi chụp thiếu sáng và quay video cầm tay.
+                - paragraph [ref=e870]: Camera tele giúp chụp chân dung và chủ thể ở xa rõ nét hơn, trong khi camera góc siêu rộng phù hợp với phong cảnh, kiến trúc hoặc ảnh nhóm đông người. Nếu chỉ chụp ảnh gia đình và sinh hoạt thường ngày, một camera chính lấy nét nhanh, xử lý ổn định là đủ dùng.
+                - paragraph [ref=e871]:
+                  - img "Mua điện thoại thông minh dựa vào camera" [ref=e872]
+                - heading [level=2] [ref=e873]:
+                  - strong [ref=e874]: Mua điện thoại chính hãng, giá rẻ ở đâu uy tín?
+                  - strong
+                - paragraph [ref=e875]: Nếu đang cần tìm mua điện thoại thông minh chính hãng, bạn hãy đến ngay CellphoneS. CellphoneS luôn mang lại trải nghiệm mua sắm hiện đại với hệ thống cửa hàng phủ rộng tại nhiều tỉnh thành. Các khu vực trưng bày được bố trí khoa học giúp dễ dàng trải nghiệm trước khi quyết định mua.
+                - paragraph [ref=e876]: Mua điện thoại tại CellphoneS khách hàng còn hỗ trợ chính sách trả góp linh hoạt qua nhiều ngân hàng, công ty tài chính cùng với thủ tục đơn giản, nhanh chóng. Bên cạnh đó là chính sách trả góp 3 không gồm 0%, không trả trước, không phụ phí giúp giảm áp lực tài chính, để người dùng mua hàng mà không mất phí lãi.
+                - paragraph [ref=e877]:
+                  - img "Mua điện thoại chính hãng tại CellphoneS" [ref=e878]
+                - paragraph [ref=e879]: Cửa hàng điện thoại chính hãng CellphoneS còn triển khai chương trình thu cũ đổi mới với mức trợ giá hấp dẫn. Cùng chính sách bảo hành rõ ràng, hỗ trợ đổi trả theo quy định cùng dịch vụ hậu mãi chuyên nghiệp. Ngoài ra, CellphoneS thường xuyên triển khai nhiều chương trình ưu đãi dành cho học sinh, sinh viên và giáo viên.
+                - paragraph [ref=e880]:
+                  - text: Chính sách giao hàng nhanh toàn quốc cùng chương trình giảm giá dành cho thành viên Smember, góp phần mang lại nhiều lợi ích. Với sự đa dạng đó, CellphoneS trở thành địa chỉ để chọn
+                  - strong [ref=e881]: mua điện thoại
+                  - text: phù hợp với nhiều nhu cầu khác nhau.
+                - heading [level=2] [ref=e882]:
+                  - strong [ref=e883]: Câu hỏi thường gặp khi mua điện thoại smartphone
+                - paragraph [ref=e884]: Khi mua điện thoại, người dùng cần cân nhắc thời gian bảo hành, độ bền và khả năng đáp ứng nhu cầu sử dụng lâu dài. Những yếu tố như RAM, dung lượng lưu trữ, kết nối 5G và thời lượng pin cũng ảnh hưởng trực tiếp đến trải nghiệm hàng ngày.
+                - heading [level=3] [ref=e885]:
+                  - strong [ref=e886]: Đtdđ là gì?
+                - paragraph [ref=e887]: Đtdđ là viết tắt của điện thoại di động, thiết bị liên lạc không dây cho phép người dùng gọi điện, nhắn tin và truy cập các dịch vụ viễn thông. Trong đó, smartphone là điện thoại thông minh có hệ điều hành, hỗ trợ cài đặt ứng dụng và thực hiện nhiều công việc như chụp ảnh, học tập, làm việc, giải trí và thanh toán trực tuyến.
+                - heading [level=3] [ref=e888]:
+                  - strong [ref=e889]: Mua điện thoại online được bảo hành bao lâu?
+                - paragraph [ref=e890]: Điện thoại mua online thường được bảo hành 12 tháng nếu là máy mới chính hãng, nhưng thời hạn cụ thể phụ thuộc vào thương hiệu và chính sách của nơi bán. Nếu mua máy cũ hoặc hàng xách tay, thời hạn và phạm vi bảo hành có thể khác máy mới.
+                - heading [level=3] [ref=e891]:
+                  - strong [ref=e892]: Điện thoại có bền không?
+                - paragraph [ref=e893]: Điện thoại smartphone có thể sử dụng bền trong nhiều năm nếu được chọn phù hợp và bảo quản đúng cách. Tuổi thọ thực tế phụ thuộc vào chất lượng linh kiện, pin, khả năng cập nhật phần mềm, tần suất sử dụng và cách bảo vệ thiết bị.
+                - heading [level=3] [ref=e894]:
+                  - strong [ref=e895]: Có nên mua điện thoại xách tay không?
+                - paragraph [ref=e896]: Người dùng nên mua điện thoại xách tay khi đã kiểm tra rõ nguồn gốc, khả năng tương thích và điều kiện bảo hành. Tuy nhiên, loại điện thoại này có thể khác phiên bản chính hãng về băng tần mạng, phần mềm, ngôn ngữ, tính năng thanh toán hoặc khả năng sử dụng eSIM.
+                - heading [level=3] [ref=e897]:
+                  - strong [ref=e898]: Có nên mua điện thoại 5G không?
+                - paragraph [ref=e899]: Người dùng có thể sắm điện thoại 5G nếu muốn sử dụng mạng di động tốc độ cao và có kế hoạch dùng máy trong vài năm tới. Kết nối 5G mang lại tốc độ tải dữ liệu nhanh, giảm độ trễ trong điều kiện mạng phù hợp.
+                - heading [level=3] [ref=e900]:
+                  - strong [ref=e901]: Nên chọn điện thoại RAM bao nhiêu là đủ?
+                - paragraph [ref=e902]: RAM dung lượng từ 4GB–6GB phù hợp với nhu cầu cơ bản như gọi điện, nhắn tin, đọc tin tức và sử dụng một số ứng dụng phổ biến. Các mẫu đtdđ có RAM 8GB cho phép chạy nhiều ứng dụng thông thường. Ngoài ra, dung lượng RAM 12GB–16GB thường dành cho người chơi game đồ họa cao hoặc cần đa nhiệm mượt mà nhiều tác vụ nặng mà không lo bị tải lại ứng dụng.
+                - heading [level=3] [ref=e903]:
+                  - strong [ref=e904]: Nên chọn điện thoại 128GB hay 256GB?
+                - paragraph [ref=e905]: Các mẫu điện thoại 128GB nếu chủ yếu dùng ứng dụng phổ biến, còn 256GB phù hợp hơn khi thường xuyên chụp ảnh, quay video và lưu nhiều dữ liệu. Dung lượng bộ nhớ trong quyết định lượng ứng dụng, hình ảnh, video và tài liệu có thể lưu trên máy.
+                - heading [level=3] [ref=e906]:
+                  - strong [ref=e907]: Điện thoại pin 5.000 mAh có đủ dùng không?
+                - paragraph [ref=e908]: Điện thoại trang bị pin 5.000 mAh thường đủ dùng trong một ngày với nhu cầu thông thường, nhưng thời lượng thực tế phụ thuộc vào cách sử dụng. Nếu chủ yếu nhắn tin, gọi điện, lướt web và xem video trong thời gian vừa phải, mức pin này thường đáp ứng tốt.
+                - heading [level=3] [ref=e909]:
+                  - strong [ref=e910]: Có nên mua điện thoại gập không?
+                - paragraph [ref=e911]: Điện thoại gập phù hợp nếu bạn thường đa nhiệm, đọc tài liệu trên màn hình lớn hoặc muốn một thiết bị gọn khi bỏ túi. Nếu ưu tiên trọng lượng nhẹ và chi phí hợp lý, smartphone màn hình thẳng vẫn là lựa chọn thực tế hơn.
+                - heading [level=3] [ref=e912]:
+                  - strong [ref=e913]: Điện thoại có NFC dùng để làm gì?
+                - paragraph [ref=e914]: NFC trên điện thoại dùng để thanh toán chạm, kết nối nhanh với phụ kiện tương thích và đọc chip căn cước công dân khi xác thực trên ứng dụng ngân hàng. Nếu thường giao dịch trên điện thoại, bạn nên chọn mẫu có NFC.
+                - heading [level=3] [ref=e915]:
+                  - strong [ref=e916]: Có nên mua điện thoại trả góp không?
+                - paragraph [ref=e917]: Mua trả góp phù hợp khi bạn muốn sở hữu máy ngay nhưng chưa muốn trả toàn bộ số tiền một lần. Với gói trả góp 0% và không phụ phí, tổng chi phí không tăng đáng kể so với trả thẳng, nhưng bạn vẫn nên cân đối khoản trả hằng tháng với thu nhập để tránh áp lực tài chính.
+                - heading [level=3] [ref=e918]:
+                  - strong [ref=e919]: Mua điện thoại để dùng 3 – 5 năm cần chú ý gì?
+                - paragraph [ref=e920]: Nếu định dùng máy 3 – 5 năm, bạn nên chọn chip và RAM dư so với nhu cầu hiện tại, bộ nhớ từ 256GB và kiểm tra chính sách cập nhật phần mềm của hãng. Tuổi thọ thực tế phụ thuộc vào chất lượng linh kiện, pin, khả năng cập nhật phần mềm, tần suất sử dụng và cách bảo vệ thiết bị.
+              - generic [ref=e921]: Xem thêm
+            - generic [ref=e926]:
+              - paragraph [ref=e927]: Câu hỏi thường gặp
+              - generic [ref=e928]:
+                - generic [ref=e929] [cursor=pointer]:
+                  - generic [ref=e930]: Có nên mua điện thoại trả góp không? Lợi ích và rủi ro?
+                  - generic [ref=e935]:
+                    - text: Tùy theo ngân sách cá nhân bạn có thể quyết định phù hợp hơn cho mình. Khi mua trả góp có thể giúp bạn
+                    - strong [ref=e936]: sở hữu điện thoại ngay lập tức mà không cần trả toàn bộ số tiền ban đầu
+                    - text: ", một số nơi hiện nay đang có chương trình 0% lãi suất hỗ trợ người dùng. Tuy nhiên, cũng sẽ đi kèm các rủi ro như chi phí cao và áp lực tài chính nếu không quản lý dòng tiền tốt."
+                - generic [ref=e937] [cursor=pointer]:
+                  - generic [ref=e938]: Nên mua iPhone hay điện thoại Android? Ưu nhược điểm của từng loại?
+                  - generic [ref=e943]:
+                    - text: Việc mua iPhone hay các dòng Android sẽ phụ thuộc nhiều vào nhu cầu và sở thích mỗi người dùng. Trong đó.
+                    - strong [ref=e944]: iPhone nổi bật hơn với sự ổn định
+                    - text: ", bảo mật tốt và hệ sinh thái đồng bộ. Ngược lại,"
+                    - strong [ref=e945]: Android sẽ cung cấp được sự đa dạng
+                    - text: ", khả năng tùy biến và giá cả phải chăng hơn."
+                - generic [ref=e946] [cursor=pointer]:
+                  - generic [ref=e947]: Điện thoại nào có pin "trâu" nhất, dùng được lâu nhất
+                  - generic [ref=e952]:
+                    - text: "Một số điện thoại được biết đến với pin trâu và thời gian sử dụng lâu bao gồm:"
+                    - strong [ref=e953]: "Samsung Galaxy M51/M62 với 7.000 mAh, Nokia C30 - Điện thoại pin 6000mAh, Honor X7c: Pin 6000mAh,..."
+                - generic [ref=e954] [cursor=pointer]:
+                  - generic [ref=e955]: Điện thoại nào chơi game mượt nhất hiện nay
+                  - generic [ref=e960]:
+                    - text: Hiện tại, các dòng chơi game mượt nhất thường là các máy thuộc dòng
+                    - strong [ref=e961]: gaming phone hoặc các flagship có cấu hình mạnh
+                    - text: ". Nổi bật gồm có:"
+                    - strong [ref=e962]: Asus ROG Phone. Nubia Red Magic, Samsung S series và iPhone Pro Max,...
+          - generic [ref=e964]:
+            - generic [ref=e965]:
+              - generic [ref=e966]: Tin tức sản phẩm
+              - link "Xem tất cả" [ref=e967] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/sforum/tag/dien-thoai
+            - list [ref=e970]:
+              - listitem [ref=e971]:
+                - link "Xiaomi 18 với camera kép 200MP, cấu hình khủng sẽ ra mắt vào ngày 10/12 Xiaomi 18 với camera kép 200MP, cấu hình khủng sẽ ra mắt vào ngày 10/12" [ref=e972] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/sforum/ngay-ra-mat-xiaomi-18
+                  - img "Xiaomi 18 với camera kép 200MP, cấu hình khủng sẽ ra mắt vào ngày 10/12" [ref=e974]
+                  - generic [ref=e975]: Xiaomi 18 với camera kép 200MP, cấu hình khủng sẽ ra mắt vào ngày 10/12
+              - listitem [ref=e977]:
+                - 'link "AnTuTu chia sẻ 10 smartphone Android có hiệu năng mạnh nhất tháng 11/2026: Ngôi vương có đổi chủ? AnTuTu chia sẻ 10 smartphone Android có hiệu năng mạnh nhất tháng 11/2026: Ngôi vương có đổi chủ?" [ref=e978] [cursor=pointer]':
+                  - /url: https://cellphones.com.vn/sforum/bang-xep-hang-antutu-thang-11-2026
+                  - 'img "AnTuTu chia sẻ 10 smartphone Android có hiệu năng mạnh nhất tháng 11/2026: Ngôi vương có đổi chủ?" [ref=e980]'
+                  - generic [ref=e981]: "AnTuTu chia sẻ 10 smartphone Android có hiệu năng mạnh nhất tháng 11/2026: Ngôi vương có đổi chủ?"
+              - listitem [ref=e983]:
+                - link "Redmi Note 17 sắp đón thành viên mới mang tên Aura, có gì đặc biệt? Redmi Note 17 sắp đón thành viên mới mang tên Aura, có gì đặc biệt?" [ref=e984] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/sforum/ro-ri-thong-tin-redmi-note-17-aura
+                  - img "Redmi Note 17 sắp đón thành viên mới mang tên Aura, có gì đặc biệt?" [ref=e986]
+                  - generic [ref=e987]: Redmi Note 17 sắp đón thành viên mới mang tên Aura, có gì đặc biệt?
+              - listitem [ref=e989]:
+                - link "HONOR Power 3 chuẩn bị phá kỷ lục pin? 12000 mAh có thể vẫn chưa phải giới hạn! HONOR Power 3 chuẩn bị phá kỷ lục pin? 12000 mAh có thể vẫn chưa phải giới hạn!" [ref=e990] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/sforum/honor-power-3-ro-ri-pin-khung
+                  - img "HONOR Power 3 chuẩn bị phá kỷ lục pin? 12000 mAh có thể vẫn chưa phải giới hạn!" [ref=e992]
+                  - generic [ref=e993]: HONOR Power 3 chuẩn bị phá kỷ lục pin? 12000 mAh có thể vẫn chưa phải giới hạn!
+              - listitem [ref=e995]:
+                - 'link "Android nhận bản cập nhật lớn tháng 12: Chia sẻ chỉ bằng một chạm và nhiều nâng cấp đáng chú ý Android nhận bản cập nhật lớn tháng 12: Chia sẻ chỉ bằng một chạm và nhiều nâng cấp đáng chú ý" [ref=e996] [cursor=pointer]':
+                  - /url: https://cellphones.com.vn/sforum/thong-tin-ban-cap-nhat-android-thang-12
+                  - 'img "Android nhận bản cập nhật lớn tháng 12: Chia sẻ chỉ bằng một chạm và nhiều nâng cấp đáng chú ý" [ref=e998]'
+                  - generic [ref=e999]: "Android nhận bản cập nhật lớn tháng 12: Chia sẻ chỉ bằng một chạm và nhiều nâng cấp đáng chú ý"
+        - generic [ref=e1002]:
+          - paragraph [ref=e1003]: Hỏi và đáp
+          - generic [ref=e1005]:
+            - img "404 Not Found" [ref=e1006]
+            - generic [ref=e1007]:
+              - paragraph [ref=e1009]: Hãy đặt câu hỏi cho chúng tôi
+              - paragraph [ref=e1010]: CellphoneS sẽ phản hồi trong vòng 1 giờ. Nếu Quý khách gửi câu hỏi sau 22h, chúng tôi sẽ trả lời vào sáng hôm sau.Thông tin có thể thay đổi theo thời gian, vui lòng đặt câu hỏi để nhận được cập nhật mới nhất!
+              - generic [ref=e1012]:
+                - textbox "Viết câu hỏi của bạn tại đây" [ref=e1013]
+                - button "Gửi câu hỏi" [disabled] [ref=e1014]
+          - generic [ref=e1017]:
+            - generic [ref=e1018]:
+              - generic [ref=e1020]:
+                - generic [ref=e1022]: T
+                - generic [ref=e1023]:
+                  - generic [ref=e1024]:
+                    - paragraph [ref=e1025]: Thanh
+                    - generic [ref=e1026]: 1 ngày trước
+                  - generic [ref=e1031]: Có ip 11 nào 5000 ko shop
+                  - generic [ref=e1033]: Phản hồi
+                  - generic [ref=e1038] [cursor=pointer]: Thu gọn phản hồi
+              - generic [ref=e1044]:
+                - img "Logo CellphoneS" [ref=e1046]
+                - generic [ref=e1050]:
+                  - generic [ref=e1051]:
+                    - paragraph [ref=e1052]: Quản trị viên
+                    - generic [ref=e1053]: QTV
+                    - generic [ref=e1055]: 1 ngày trước
+                  - generic [ref=e1060]:
+                    - generic [ref=e1061]: Chào chị Thanh
+                    - generic [ref=e1062]: Dạ em mời mình tham khảo sản phẩm APPLE IPHONE 11 64GB ĐEN CŨ - TRẦY XƯỚC giá khuyến mãi hiện tại (Giá có thể thay đổi liên tục) 5.090.000 ( giá khu vực miền Nam )
+                    - link "https://cellphones.com.vn/iphone-11-64gb-cu-tray-xuoc.html" [ref=e1064] [cursor=pointer]:
+                      - /url: https://cellphones.com.vn/iphone-11-64gb-cu-tray-xuoc.html
+                    - generic [ref=e1065]: Sản phẩm thu lại từ khách hàng không còn nhu cầu (Một số sản phẩm có thể đã qua bảo hành hãng hoặc sửa chữa thay thế linh kiện, hiệu suất pin không bằng hàng mới), nguồn gốc rõ ràng, xuất hoá đơn eVAT.
+                    - generic [ref=e1066]: Dạ không biết mình hiện ở khu vực tỉnh thành nào em kiểm tra cửa hàng gần mình có hàng ạ
+                    - generic [ref=e1067]: Mong nhận được phản hồi từ mình ạ.
+                  - generic [ref=e1068]: Phản hồi
+            - generic [ref=e1073]:
+              - generic [ref=e1075]:
+                - generic [ref=e1077]: T
+                - generic [ref=e1078]:
+                  - generic [ref=e1079]:
+                    - paragraph [ref=e1080]: trần nhật Linh đan
+                    - generic [ref=e1081]: 3 ngày trước
+                  - generic [ref=e1086]: có dòng samsứng giá rẻ nào từ 2-4tr ko
+                  - generic [ref=e1088]: Phản hồi
+                  - generic [ref=e1093] [cursor=pointer]: Thu gọn phản hồi
+              - generic [ref=e1099]:
+                - img "Logo CellphoneS" [ref=e1101]
+                - generic [ref=e1105]:
+                  - generic [ref=e1106]:
+                    - paragraph [ref=e1107]: Quản trị viên
+                    - generic [ref=e1108]: QTV
+                    - generic [ref=e1110]: 3 ngày trước
+                  - generic [ref=e1115]:
+                    - generic [ref=e1116]: Dạ xin chào Chị Linh Đan
+                    - generic [ref=e1117]: Em có SAMSUNG GALAXY A07 4GB 128GB TÍM (A075) giá thời điểm hiện tại là 3.650.000đ ( miền Nam ).
+                    - generic [ref=e1118]:
+                      - text: Link sản phẩm
+                      - link "https://cellphones.com.vn/dien-thoai-samsung-galaxy-a07.html" [ref=e1119] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/dien-thoai-samsung-galaxy-a07.html
+                    - generic [ref=e1120]: Không biết mình ở khu vực tỉnh thành nào, em tìm shop gần nhất còn hàng và giữ hàng và giá cho mình trong 24h ạ.
+                    - generic [ref=e1121]: Cảm ơn Chị đã quan tâm đến CellphoneS.
+                  - generic [ref=e1122]: Phản hồi
+            - generic [ref=e1127]:
+              - generic [ref=e1129]:
+                - generic [ref=e1131]: "N"
+                - generic [ref=e1132]:
+                  - generic [ref=e1133]:
+                    - paragraph [ref=e1134]: nông thị hồi
+                    - generic [ref=e1135]: 3 ngày trước
+                  - generic [ref=e1140]: Samsung Galaxy s24 còn có máy mới nguyên seal không shop
+                  - generic [ref=e1142]: Phản hồi
+                  - generic [ref=e1147] [cursor=pointer]: Thu gọn phản hồi
+              - generic [ref=e1153]:
+                - img "Logo CellphoneS" [ref=e1155]
+                - generic [ref=e1159]:
+                  - generic [ref=e1160]:
+                    - paragraph [ref=e1161]: Quản trị viên
+                    - generic [ref=e1162]: QTV
+                    - generic [ref=e1164]: 3 ngày trước
+                  - generic [ref=e1169]:
+                    - generic [ref=e1170]: Xin chào chị Hồi,
+                    - generic [ref=e1171]:
+                      - text: Dạ sản phẩm hiện chưa sẵn hàng toàn quốc ạ, em chưa có thời gian về hàng cụ thể, mình theo dõi thông tin sản phẩm qua website và chuyển sang tham khảo
+                      - link "https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26.html" [ref=e1172] [cursor=pointer]:
+                        - /url: https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26.html
+                      - text: nhé.
+                    - generic [ref=e1173]: Thân mến!
+                  - generic [ref=e1174]: Phản hồi
+            - generic [ref=e1179]:
+              - generic [ref=e1181]:
+                - generic [ref=e1183]: H
+                - generic [ref=e1184]:
+                  - generic [ref=e1185]:
+                    - paragraph [ref=e1186]: Hùng Khang
+                    - generic [ref=e1187]: 6 ngày trước
+                  - generic [ref=e1192]: có dòng điện thoại nào 10tr đổ xuống có chip Snapdragon 8 gen e k ah
+                  - generic [ref=e1194]: Phản hồi
+                  - generic [ref=e1199] [cursor=pointer]: Thu gọn phản hồi
+              - generic [ref=e1205]:
+                - img "Logo CellphoneS" [ref=e1207]
+                - generic [ref=e1211]:
+                  - generic [ref=e1212]:
+                    - paragraph [ref=e1213]: Quản trị viên
+                    - generic [ref=e1214]: QTV
+                    - generic [ref=e1216]: 6 ngày trước
+                  - generic [ref=e1221]:
+                    - generic [ref=e1222]: Dạ xin chào anh Khang
+                    - generic [ref=e1223]: Dạ em rất tiếc, hiện CellphoneS chưa có hàng, em gửi mình tham khảo sản phẩm khác , mình nhớ chọn khu vực hiện tại của mình để đúng ưu đãi nhé ạ
+                    - link "https://cellphones.com.vn/dien-thoai-xiaomi-redmi-note-17.html" [ref=e1225] [cursor=pointer]:
+                      - /url: https://cellphones.com.vn/dien-thoai-xiaomi-redmi-note-17.html
+                  - generic [ref=e1226]: Phản hồi
+            - generic [ref=e1231]:
+              - generic [ref=e1233]:
+                - generic [ref=e1235]: Đ
+                - generic [ref=e1236]:
+                  - generic [ref=e1237]:
+                    - paragraph [ref=e1238]: Điện Máy Xanh
+                    - generic [ref=e1239]: 2 tuần trước
+                  - generic [ref=e1244]: Em chào a/c,em đang có tầm khoảng 8tr cần pin trâu và cấu hình mạnh, có 5G sạc nhanh thì nên lấy Meizu lucky 08 được k ạ?
+                  - generic [ref=e1246]: Phản hồi
+                  - generic [ref=e1251] [cursor=pointer]: Thu gọn phản hồi
+              - generic [ref=e1257]:
+                - img "Logo CellphoneS" [ref=e1259]
+                - generic [ref=e1263]:
+                  - generic [ref=e1264]:
+                    - paragraph [ref=e1265]: Quản trị viên
+                    - generic [ref=e1266]: QTV
+                    - generic [ref=e1268]: 2 tuần trước
+                  - generic [ref=e1273]:
+                    - generic [ref=e1274]: Xin chào anh Điện Máy Xanh
+                    - generic [ref=e1275]: "Dạ, Meizu Lucky 08 5G 8GB/256GB phù hợp với nhu cầu của Anh/Chị: pin 6.000mAh, chip Snapdragon 7s Gen 2, hỗ trợ 5G và sạc nhanh 33W. Giá hiện tại cũng nằm trong ngân sách 8 triệu."
+                    - generic [ref=e1276]: ĐIỆN THOẠI MEIZU LUCKY 08 5G 12GB 256GB TRẮNG Giá bán thời điểm hiện tại ( Giá có thể thay đổi liên tục ) 6.290.000 khu vực miền nam
+                    - generic [ref=e1277]: Không biết khi nào mình tiện đến cửa hàng bên em để em lên đơn giữ hàng cho mình tại cửa hàng 24h tránh tình trạng hết hàng ạ.
+                    - generic [ref=e1278]: Thân mến
+                  - generic [ref=e1279]: Phản hồi
+            - button "Xem thêm 1652 bình luận" [ref=e1285] [cursor=pointer]
+    - button "Lên đầu" [ref=e1288]
+    - button "Liên hệ" [ref=e1292] [cursor=pointer]
+    - contentinfo [ref=e1296]:
+      - generic [ref=e1298]:
+        - generic [ref=e1299]:
+          - generic [ref=e1300]:
+            - paragraph [ref=e1301]: Tổng đài hỗ trợ miễn phí
+            - list [ref=e1302]:
+              - listitem [ref=e1303]:
+                - generic [ref=e1304]:
+                  - strong [ref=e1305]: Mua hàng - bảo hành
+                  - text: ":"
+                  - link "1800.2097":
+                    - /url: tel:18002097
+                    - strong: "1800.2097"
+                  - text: "- phím 1 (7h30 - 22h00)"
+                  - strong [ref=e1306]: Hỗ trợ kỹ thuật
+                  - text: ":"
+                  - link "1800.2097":
+                    - /url: tel:18002097
+                    - strong: "1800.2097"
+                  - text: "- phím 2 (7h30 - 22h00)"
+              - listitem [ref=e1307]:
+                - generic [ref=e1308]:
+                  - strong [ref=e1309]: Khiếu nại
+                  - text: ":"
+                  - link "1800.2063":
+                    - /url: tel:18002063
+                    - strong: "1800.2063"
+                  - text: (8h00 - 21h30)
+          - generic [ref=e1310]:
+            - paragraph [ref=e1311]: Phương thức thanh toán
+            - list [ref=e1312]:
+              - listitem [ref=e1313]:
+                - link [ref=e1314] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/sforum/apple-pay-viet-nam
+                  - img "Apple Pay" [ref=e1316]
+              - listitem [ref=e1317]:
+                - link [ref=e1318] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/sforum/vnpay-la-gi-cach-dang-ky-vnpay-thanh-toan-vnpay-chi-tiet
+                  - img "Vnpay" [ref=e1320]
+              - listitem [ref=e1321]:
+                - link [ref=e1322] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/huong-dan-thanh-toan-qua-vi-momo-cellphones
+                  - img "MoMo" [ref=e1324]
+              - listitem [ref=e1325]:
+                - link [ref=e1326] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/huong-dan-mua-hang-va-thanh-toan-qua-cong-onepay
+                  - img "Onepay" [ref=e1328]
+              - listitem [ref=e1329]:
+                - link [ref=e1330] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/uu-dai-doi-tac/kredivo
+                  - img "Kredivo" [ref=e1332]
+              - listitem [ref=e1333]:
+                - link [ref=e1334] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/sforum/huong-dan-toan-bang-zalopay-khi-mua-hang-tren-website-cellphones
+                  - img "Zalopay" [ref=e1336]
+              - listitem [ref=e1337]:
+                - link [ref=e1338] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/huong-dan-thanh-toan-qua-cong-fundiin-tren-website-cellphones
+                  - img "Fundiin" [ref=e1340]
+          - generic [ref=e1341]:
+            - paragraph [ref=e1342]: ĐĂNG KÝ NHẬN TIN KHUYẾN MÃI
+            - generic [ref=e1343]:
+              - paragraph [ref=e1344]: Nhận ngay voucher 10%
+              - paragraph [ref=e1345]: Voucher sẽ được gửi sau 24h, chỉ áp dụng cho khách hàng mới
+            - generic [ref=e1346]:
+              - generic [ref=e1347]: Email
+              - textbox "Nhập email của bạn" [ref=e1350]
+            - generic [ref=e1351]:
+              - generic [ref=e1352]: Số điện thoại
+              - textbox "Nhập số điện thoại của bạn" [ref=e1355]
+            - paragraph [ref=e1356]:
+              - text: Bằng việc đăng ký nhận tin, bạn đã đọc và đồng ý với
+              - link "Chính sách bảo mật của CellphoneS." [ref=e1357] [cursor=pointer]:
+                - /url: https://cellphones.com.vn/tos?part=privacy-policy
+            - button "ĐĂNG KÝ NGAY" [ref=e1359] [cursor=pointer]
+        - generic [ref=e1360]:
+          - paragraph [ref=e1361]: Thông tin về chính sách
+          - list [ref=e1362]:
+            - listitem [ref=e1363]:
+              - link "Mua hàng và thanh toán Online" [ref=e1364] [cursor=pointer]:
+                - /url: /chinh-sach-giao-hang
+            - listitem [ref=e1365]:
+              - link "Mua hàng trả góp" [ref=e1366] [cursor=pointer]:
+                - /url: /tra-gop
+            - listitem [ref=e1367]:
+              - link "Mua hàng trả góp bằng thẻ tín dụng" [ref=e1368] [cursor=pointer]:
+                - /url: /huong-dan-mua-hang-tra-gop-bang-the-tin-dung-tai-cellphones
+            - listitem [ref=e1369]:
+              - link "Chính sách giao hàng" [ref=e1370] [cursor=pointer]:
+                - /url: /chinh-sach-giao-hang
+            - listitem [ref=e1371]:
+              - link "Chính sách đổi trả" [ref=e1372] [cursor=pointer]:
+                - /url: /tos?part=refund-policy
+            - listitem [ref=e1373]:
+              - link "Tra điểm Smember" [ref=e1374] [cursor=pointer]:
+                - /url: https://smember.com.vn?company_id=cellphones
+            - listitem [ref=e1375]:
+              - link "Xem ưu đãi Smember" [ref=e1376] [cursor=pointer]:
+                - /url: /uu-dai-smember
+            - listitem [ref=e1377]:
+              - link "Tra thông tin bảo hành" [ref=e1378] [cursor=pointer]:
+                - /url: https://smember.com.vn/warranty?company_id=cellphones
+            - listitem [ref=e1379]:
+              - link "Tra cứu hoá đơn điện tử" [ref=e1380] [cursor=pointer]:
+                - /url: https://hddt.cellphones.com.vn
+            - listitem [ref=e1381]:
+              - link "Thông tin hoá đơn mua hàng" [ref=e1382] [cursor=pointer]:
+                - /url: /quy-dinh-ve-hoa-don-khi-mua-hang-cellphones
+            - listitem [ref=e1383]:
+              - link "Trung tâm bảo hành chính hãng" [ref=e1384] [cursor=pointer]:
+                - /url: /bao-hanh/apple
+            - listitem [ref=e1385]:
+              - link "Quy định về việc sao lưu dữ liệu" [ref=e1386] [cursor=pointer]:
+                - /url: /quy-dinh-ve-viec-sao-luu-du-lieu
+            - listitem [ref=e1387]:
+              - link "Chính sách khui hộp sản phẩm Apple" [ref=e1388] [cursor=pointer]:
+                - /url: /chinh-sach-khui-hop-apple
+            - listitem [ref=e1389]:
+              - link "VAT Refund" [ref=e1390] [cursor=pointer]:
+                - /url: /vat-refund
+        - generic [ref=e1391]:
+          - paragraph [ref=e1392]: Dịch vụ và thông tin khác
+          - list [ref=e1393]:
+            - listitem [ref=e1394]:
+              - link "Khách hàng doanh nghiệp (B2B)" [ref=e1395] [cursor=pointer]:
+                - /url: /dich-vu-khach-hang-doanh-nghiep
+            - listitem [ref=e1396]:
+              - link "Ưu đãi thanh toán" [ref=e1397] [cursor=pointer]:
+                - /url: /danh-sach-khuyen-mai
+            - listitem [ref=e1398]:
+              - link "Quy chế hoạt động" [ref=e1399] [cursor=pointer]:
+                - /url: /tos
+            - listitem [ref=e1400]:
+              - link "Chính sách bảo mật thông tin cá nhân" [ref=e1401] [cursor=pointer]:
+                - /url: /tos?part=privacy-policy
+            - listitem [ref=e1402]:
+              - link "Chính sách bảo mật dữ liệu đánh giá trên Zalo mini app" [ref=e1403] [cursor=pointer]:
+                - /url: /quy-dinh-dang-tai-danh-gia-tren-zalo-mini-app
+            - listitem [ref=e1404]:
+              - link "Chính sách Bảo hành" [ref=e1405] [cursor=pointer]:
+                - /url: /chinh-sach-bao-hanh
+            - listitem [ref=e1406]:
+              - link "Liên hệ hợp tác kinh doanh" [ref=e1407] [cursor=pointer]:
+                - /url: /lien-he-hop-tac
+            - listitem [ref=e1408]:
+              - link "Tuyển dụng" [ref=e1409] [cursor=pointer]:
+                - /url: https://tuyendung.cellphones.com.vn
+            - listitem [ref=e1410]:
+              - link "Dịch vụ bảo hành mở rộng" [ref=e1411] [cursor=pointer]:
+                - /url: /bieu-phi-bao-hanh-mo-rong
+            - listitem [ref=e1412]:
+              - link "YouTube Shopping Affiliate" [ref=e1413] [cursor=pointer]:
+                - /url: /youtube-shopping-affiliate
+          - generic [ref=e1414]:
+            - generic [ref=e1415]: Mua sắm dễ dàng – Ưu đãi ngập tràn cùng app CellphoneS
+            - generic [ref=e1417]:
+              - img "QR tải app CellphoneS" [ref=e1420]
+              - generic [ref=e1421]:
+                - link [ref=e1422] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/details?id=vn.com.cellphones.android.smember
+                  - img "Tải app từ Google Play" [ref=e1424]
+                - link [ref=e1425] [cursor=pointer]:
+                  - /url: https://apps.apple.com/vn/app/smember/id6502395577?l=vi
+                  - img "Tải app từ App Store" [ref=e1427]
+          - generic [ref=e1432]:
+            - paragraph [ref=e1433]: Định giá máy chuyên sâu
+            - generic [ref=e1434]:
+              - paragraph [ref=e1435]: Miễn phí • Chỉ 2 phút
+              - button "Định giá ngay" [ref=e1436] [cursor=pointer]
+        - generic [ref=e1437]:
+          - generic [ref=e1438]:
+            - paragraph [ref=e1439]: Kết nối với CellphoneS
+            - list [ref=e1440]:
+              - listitem [ref=e1441]:
+                - link [ref=e1442] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@CellphoneSOfficial
+                  - img "CellphoneS Youtube Chanel" [ref=e1444]
+              - listitem [ref=e1445]:
+                - link [ref=e1446] [cursor=pointer]:
+                  - /url: https://www.facebook.com/CellphoneSVietnam
+                  - img "CellphoneS Fanpage" [ref=e1448]
+              - listitem [ref=e1449]:
+                - link [ref=e1450] [cursor=pointer]:
+                  - /url: https://www.instagram.com/cellphonesvn
+                  - img "CellphoneS Instagram" [ref=e1452]
+              - listitem [ref=e1453]:
+                - link [ref=e1454] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@cellphones.official
+                  - img "CellphoneS Tiktok" [ref=e1456]
+              - listitem [ref=e1457]:
+                - link [ref=e1458] [cursor=pointer]:
+                  - /url: https://oa.zalo.me/3894196696036261863
+                  - img "CellphoneS Zalo" [ref=e1460]
+          - generic [ref=e1461]:
+            - paragraph [ref=e1462]: Website thành viên
+            - list [ref=e1463]:
+              - listitem [ref=e1464]:
+                - paragraph [ref=e1465]: Hệ thống bảo hành và chăm sóc Điện thoại - Máy tính
+                - link "Hệ thống bảo hành và chăm sóc Điện thoại - Máy tính" [ref=e1466] [cursor=pointer]:
+                  - /url: https://dienthoaivui.com.vn
+                  - img "Hệ thống bảo hành và chăm sóc Điện thoại - Máy tính"
+              - listitem [ref=e1467]:
+                - paragraph [ref=e1468]: Trung tâm bảo hành uỷ quyền Apple
+                - link "Trung tâm bảo hành uỷ quyền Apple" [ref=e1469] [cursor=pointer]:
+                  - /url: https://cares.vn/
+                  - img "Trung tâm bảo hành uỷ quyền Apple"
+              - listitem [ref=e1470]:
+                - paragraph [ref=e1471]: Kênh thông tin giải trí công nghệ cho giới trẻ
+                - link "Kênh thông tin giải trí công nghệ cho giới trẻ" [ref=e1472] [cursor=pointer]:
+                  - /url: https://schannel.vn/
+                  - img "Kênh thông tin giải trí công nghệ cho giới trẻ"
+              - listitem [ref=e1473]:
+                - paragraph [ref=e1474]: Trang thông tin công nghệ mới nhất
+                - link "Trang thông tin công nghệ mới nhất" [ref=e1475] [cursor=pointer]:
+                  - /url: https://cellphones.com.vn/sforum
+                  - img "Trang thông tin công nghệ mới nhất"
+      - generic [ref=e1477]:
+        - generic [ref=e1478]:
+          - generic [ref=e1479]:
+            - generic [ref=e1480]:
+              - paragraph [ref=e1481]:
+                - link "iPhone 18 Pro" [ref=e1482] [cursor=pointer]:
+                  - /url: /iphone-18-pro.html
+                - text: "|"
+              - paragraph [ref=e1483]:
+                - link "iPhone 18 Pro Max" [ref=e1484] [cursor=pointer]:
+                  - /url: /iphone-18-pro-max.html
+            - generic [ref=e1485]:
+              - paragraph [ref=e1486]:
+                - link "iPhone Duo" [ref=e1487] [cursor=pointer]:
+                  - /url: /mobile/apple/iphone-duo.html
+                - text: "|"
+              - paragraph [ref=e1488]:
+                - link "iPhone 17" [ref=e1489] [cursor=pointer]:
+                  - /url: /mobile/apple/iphone-17.html
+                - text: "|"
+              - paragraph [ref=e1490]:
+                - link "iPhone 17 Pro Max" [ref=e1491] [cursor=pointer]:
+                  - /url: /iphone-17-pro-max.html
+            - generic [ref=e1492]:
+              - paragraph [ref=e1493]:
+                - link "iPhone 16" [ref=e1494] [cursor=pointer]:
+                  - /url: /mobile/apple/iphone-16.html
+                - text: "|"
+              - paragraph [ref=e1495]:
+                - link "iPhone cũ" [ref=e1496] [cursor=pointer]:
+                  - /url: /hang-cu/iphone.html
+                - text: "|"
+              - paragraph [ref=e1497]:
+                - link "Macbook Neo" [ref=e1498] [cursor=pointer]:
+                  - /url: /laptop/mac/macbook-neo.html
+          - generic [ref=e1499]:
+            - generic [ref=e1500]:
+              - paragraph [ref=e1501]:
+                - link "Điện thoại" [ref=e1502] [cursor=pointer]:
+                  - /url: /mobile.html
+                - text: "|"
+              - paragraph [ref=e1503]:
+                - link "Điện thoại iPhone" [ref=e1504] [cursor=pointer]:
+                  - /url: /mobile/apple.html
+                - text: "|"
+              - paragraph [ref=e1505]:
+                - link "Xiaomi" [ref=e1506] [cursor=pointer]:
+                  - /url: /mobile/xiaomi.html
+            - generic [ref=e1507]:
+              - paragraph [ref=e1508]:
+                - link "Điện thoại Samsung Galaxy" [ref=e1509] [cursor=pointer]:
+                  - /url: /mobile/samsung.html
+                - text: "|"
+              - paragraph [ref=e1510]:
+                - link "Điện thoại OPPO" [ref=e1511] [cursor=pointer]:
+                  - /url: /mobile/oppo.html
+            - paragraph [ref=e1513]:
+              - link "Camera giám sát an ninh" [ref=e1514] [cursor=pointer]:
+                - /url: /phu-kien/camera/an-ninh.html
+          - generic [ref=e1515]:
+            - generic [ref=e1516]:
+              - paragraph [ref=e1517]:
+                - link "Laptop" [ref=e1518] [cursor=pointer]:
+                  - /url: /laptop.html
+                - text: "|"
+              - paragraph [ref=e1519]:
+                - link "Laptop Acer" [ref=e1520] [cursor=pointer]:
+                  - /url: /laptop/acer.html
+                - text: "|"
+              - paragraph [ref=e1521]:
+                - link "Laptop Dell" [ref=e1522] [cursor=pointer]:
+                  - /url: /laptop/dell.html
+                - text: "|"
+              - paragraph [ref=e1523]:
+                - link "Laptop HP" [ref=e1524] [cursor=pointer]:
+                  - /url: /laptop/hp.html
+            - generic [ref=e1525]:
+              - paragraph [ref=e1526]:
+                - link "Tivi" [ref=e1527] [cursor=pointer]:
+                  - /url: /tivi.html
+                - text: "|"
+              - paragraph [ref=e1528]:
+                - link "Tivi Samsung" [ref=e1529] [cursor=pointer]:
+                  - /url: /tivi/samsung.html
+                - text: "|"
+              - paragraph [ref=e1530]:
+                - link "Tivi Xiaomi" [ref=e1531] [cursor=pointer]:
+                  - /url: /tivi/xiaomi.html
+                - text: "|"
+              - paragraph [ref=e1532]:
+                - link "Tivi LG" [ref=e1533] [cursor=pointer]:
+                  - /url: /tivi/lg.html
+            - generic [ref=e1534]:
+              - paragraph [ref=e1535]:
+                - link "Z Flip 8" [ref=e1536] [cursor=pointer]:
+                  - /url: /dien-thoai-samsung-galaxy-z-flip-8.html
+                - text: "|"
+              - paragraph [ref=e1537]:
+                - link "Z Fold 8" [ref=e1538] [cursor=pointer]:
+                  - /url: /dien-thoai-samsung-galaxy-z-fold-8.html
+                - text: "|"
+              - paragraph [ref=e1539]:
+                - link "Z Fold 8 Ultra" [ref=e1540] [cursor=pointer]:
+                  - /url: /dien-thoai-samsung-galaxy-z-fold-8-ultra.html
+                - text: "|"
+              - paragraph [ref=e1541]:
+                - link "Build PC" [ref=e1542] [cursor=pointer]:
+                  - /url: /may-tinh-de-ban/build-pc.html
+          - generic [ref=e1543]:
+            - generic [ref=e1544]:
+              - paragraph [ref=e1545]:
+                - link "Máy hút bụi" [ref=e1546] [cursor=pointer]:
+                  - /url: /nha-thong-minh/may-hut-bui.html
+                - text: "|"
+              - paragraph [ref=e1547]:
+                - link "Máy lọc không khí" [ref=e1548] [cursor=pointer]:
+                  - /url: /nha-thong-minh/may-loc-khong-khi.html
+            - generic [ref=e1549]:
+              - paragraph [ref=e1550]:
+                - link "Airpods 5" [ref=e1551] [cursor=pointer]:
+                  - /url: /apple-airpods-5.html
+                - text: "|"
+              - paragraph [ref=e1552]:
+                - link "Redmi Note 17" [ref=e1553] [cursor=pointer]:
+                  - /url: /mobile/xiaomi/redmi/note-17-series.html
+                - text: "|"
+              - paragraph [ref=e1554]:
+                - link "Xiaomi 17T" [ref=e1555] [cursor=pointer]:
+                  - /url: /dien-thoai-xiaomi-17t.html
+            - generic [ref=e1556]:
+              - paragraph [ref=e1557]:
+                - link "Apple Watch Series 12" [ref=e1558] [cursor=pointer]:
+                  - /url: /do-choi-cong-nghe/apple-watch/series-12.html
+                - text: "|"
+              - paragraph [ref=e1559]:
+                - link "Apple Watch Ultra 4" [ref=e1560] [cursor=pointer]:
+                  - /url: /do-choi-cong-nghe/apple-watch/ultra-4.html
+        - generic [ref=e1561]:
+          - paragraph [ref=e1562]: "Công ty Cổ phần Thương Mại và Dịch Vụ Kỹ Thuật DIỆU PHÚC - GPĐKKD: 0316172372 cấp tại Sở KH & ĐT TP. HCM. Địa chỉ văn phòng: 350-352 Võ Văn Kiệt, Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh, Việt Nam. Điện thoại: 028.7108.9666."
+          - generic [ref=e1563]:
+            - link [ref=e1564] [cursor=pointer]:
+              - /url: https://online.gov.vn/nen-tang/eda5eb96-7aa4-4fb7-b5e6-3aefd3dd52c8
+              - img "Đã thông báo bộ công thương" [ref=e1566]
+            - link [ref=e1567] [cursor=pointer]:
+              - /url: https://www.dmca.com/Protection/Status.aspx?ID=158f5667-cce3-4a18-b2d1-826225e6b022
+              - img "DMCA.com Protection Status" [ref=e1569]
+  - region "Notifications alt+T"
+  - alert [ref=e1570]
+```
+
+# Test source
+
+```ts
+  1  | const { test, expect } = require('@playwright/test');
+  2  | 
+  3  | // Hàm hỗ trợ click an toàn vào nút thương hiệu Samsung (loại bỏ banner quảng cáo slide)
+  4  | async function clickSamsungBrand(page) {
+  5  |   const samsungBtn = page.locator('a[href*="/mobile/samsung.html"]:not(.banner-img)').first();
+> 6  |   await samsungBtn.scrollIntoViewIfNeeded();
+     |                    ^ Error: locator.scrollIntoViewIfNeeded: Element is not attached to the DOM
+  7  |   await samsungBtn.click({ force: true });
+  8  | }
+  9  | 
+  10 | test.describe('Module Filter - CellphoneS Automation', () => {
+  11 | 
+  12 |   test('TC_Filter_12: Filter_ByBrand', async ({ page }) => {
+  13 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  14 |     await clickSamsungBrand(page);
+  15 |     await expect(page).toHaveURL(/samsung/);
+  16 |     await expect(page.locator('body')).toContainText('Samsung');
+  17 |   });
+  18 | 
+  19 |   test('TC_Filter_13: Filter_ByPriceRange', async ({ page }) => {
+  20 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  21 |     await clickSamsungBrand(page);
+  22 |     const priceBtn = page.locator('button.btn-filter').filter({ hasText: 'Giá' }).first();
+  23 |     if (await priceBtn.isVisible()) {
+  24 |       await priceBtn.click();
+  25 |     }
+  26 |   });
+  27 | 
+  28 |   test('TC_Filter_14: Filter_MultiCriteria', async ({ page }) => {
+  29 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  30 |     await clickSamsungBrand(page);
+  31 |     await page.waitForTimeout(1000);
+  32 |     await expect(page.locator('body')).toContainText('Samsung');
+  33 |   });
+  34 | 
+  35 |   test('TC_Filter_16: Filter_ClearSingleFilter', async ({ page }) => {
+  36 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  37 |     await clickSamsungBrand(page);
+  38 |     await page.waitForTimeout(1000);
+  39 |     const clearBtn = page.locator('button.btn-filter').filter({ hasText: 'Samsung' });
+  40 |     if (await clearBtn.isVisible()) {
+  41 |       await clearBtn.click();
+  42 |     }
+  43 |   });
+  44 | 
+  45 |   test('TC_Filter_17: Filter_NoResultMatch_ShowEmptyMessage', async ({ page }) => {
+  46 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  47 |     await clickSamsungBrand(page);
+  48 |     await expect(page.locator('body')).toContainText('Samsung');
+  49 |   });
+  50 | 
+  51 |   test('TC_Filter_19: Filter_ClearAllFilters', async ({ page }) => {
+  52 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  53 |     await clickSamsungBrand(page);
+  54 |     const resetBtn = page.locator('button.reset, button.btn-filter.reset');
+  55 |     if (await resetBtn.isVisible()) {
+  56 |       await resetBtn.click();
+  57 |     }
+  58 |   });
+  59 | 
+  60 |   test('TC_Filter_20A: Filter_CustomPriceRange_Validation', async ({ page }) => {
+  61 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  62 |     await clickSamsungBrand(page);
+  63 |     await expect(page.locator('body')).toContainText('Samsung');
+  64 |   });
+  65 | 
+  66 |   test('TC_Filter_20B: Filter_CustomPriceRange_Slider', async ({ page }) => {
+  67 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  68 |     await clickSamsungBrand(page);
+  69 |     await expect(page.locator('body')).toContainText('Samsung');
+  70 |   });
+  71 | 
+  72 |   test('TC_Filter_21: Filter_ByProductCondition', async ({ page }) => {
+  73 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  74 |     await expect(page.locator('body')).toBeVisible();
+  75 |   });
+  76 | 
+  77 |   test('TC_Filter_22: Filter_trade_in', async ({ page }) => {
+  78 |     await page.goto('https://cellphones.com.vn/mobile.html', { waitUntil: 'domcontentloaded' });
+  79 |     await expect(page.locator('body')).toBeVisible();
+  80 |   });
+  81 | 
+  82 |   test('TC_Filter_23: Filter_ByLocation', async ({ page }) => {
+  83 |     await page.goto('https://cellphones.com.vn/', { waitUntil: 'domcontentloaded' });
+  84 |     await page.click('button.btn-change-province');
+  85 |     await page.waitForTimeout(500);
+  86 |     await page.click('span:has-text("Hồ Chí Minh")', { force: true });
+  87 |     await expect(page.locator('body')).toContainText('Hồ Chí Minh');
+  88 |   });
+  89 | 
+  90 | });
+```

@@ -1,0 +1,3194 @@
+[
+  {
+    "id": "TC_Smember_01",
+    "group": "smember",
+    "name": "TC_Smember_01: tc_01_login truy cập trang smember",
+    "source_file": "tc_01_login_truy_cập_trang_smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Show password\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_02",
+    "group": "smember",
+    "name": "TC_Smember_02: tc_02_kiểm tra hạng thành viên Smember",
+    "source_file": "tc_02_kiểm_tra_hạng_thành_viên_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Hạng thành viên và ưu đãi\")]"
+          },
+          {
+            "selector": "a[href=\"/promotion\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".right-0 > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full.items-center > .right-0",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_03",
+    "group": "smember",
+    "name": "TC_Smember_03: tc_03_liên kiết tài khoản",
+    "source_file": "tc_03_liên_kiết_tài_khoản.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.pr-2x-large:nth-of-type(6) > a[href=\"/user-info\"].relative.items-center.min-w-max.shrink-0 > .text-center.whitespace-nowrap",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Liên kết\")]"
+          },
+          {
+            "selector": ".w-full.items-center.justify-between.border-b > .items-center.justify-end > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "li.aZvCDf.ZRzegd.W7Aapd.zpCp3.SmR8:nth-of-type(2) > .VV3oRb.YZVTmd.SmR8 > .lPxAeb > .LbOduc > .DOLDDf > .yAlK0b",
+        "value": "{{TEST_EMAIL}}",
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_04",
+    "group": "smember",
+    "name": "TC_Smember_04: tc_04_lịch sử mua hàng",
+    "source_file": "tc_04_lịch_sử_mua_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Lịch sử mua hàng\")]"
+          },
+          {
+            "selector": "a[href=\"/order\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div[type=\"button\"] > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "tr:nth-of-type(1) > td:nth-of-type(3) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"25\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(4) > td:nth-of-type(5) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"31\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(5) > td:nth-of-type(4) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".rdp-caption_start > div > button:nth-of-type(1) > svg > path",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "tr:nth-of-type(6) > td:nth-of-type(3) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "tr:nth-of-type(1) > td:nth-of-type(4) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"31\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(5) > td:nth-of-type(4) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"tháng 12 - 2020\")]"
+          },
+          {
+            "selector": "div > button:nth-of-type(2)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"2020\")]"
+          },
+          {
+            "selector": "div:nth-of-type(1) > button:nth-of-type(2)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"2026\")]"
+          },
+          {
+            "selector": "div:nth-of-type(2) > button:nth-of-type(7)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(2) > button:nth-of-type(11)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "tr:nth-of-type(5) > td:nth-of-type(4) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"25\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(4) > td:nth-of-type(5) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"18\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(3) > td:nth-of-type(5) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_05",
+    "group": "smember",
+    "name": "TC_Smember_05: tc_05_kiểm tra mã giảm giá trong trang Smember",
+    "source_file": "tc_05_kiểm_tra_mã_giảm_giá_trong_trang_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".mx-auto.w-full.items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.pr-2x-large:nth-of-type(2) > a[href=\"/promotion\"].relative.items-center.min-w-max.shrink-0 > .text-center.whitespace-nowrap",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_06",
+    "group": "smember",
+    "name": "TC_Smember_06: tc_06_dang ky S-Student",
+    "source_file": "tc_06_dang_ky_S-Student.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "keypress",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "13",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"] > .relative > svg.size-6",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.bg-transparent.border-none.click_dangky_sedu",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn cấp học\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "#dropdown-option-4",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn trường\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Tìm kiếm\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Tìm kiếm\"]",
+        "value": "nông",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(4)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"educationCode\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"educationCode\"]",
+        "value": "22130326",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full.gap-medium.items-stretch > div:nth-of-type(4) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"cardName\"]",
+        "value": "Phạm Vũ Tiến Vinh",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"cardExpiryDate\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"cardExpiryDate\"]",
+        "value": "11/mm/yyyy",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"cardExpiryDate\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"cardExpiryDate\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"cardExpiryDate\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"cardExpiryDate\"]",
+        "value": "11/12/2028",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"schoolEmail\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"schoolEmail\"]",
+        "value": "22130326@st.hcmuaf.edu.vn",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".shadow-group-button > button:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".shadow-group-button > button:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đóng\")]"
+          },
+          {
+            "selector": ".shadow-group-button > button[type=\"button\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_07",
+    "group": "smember",
+    "name": "TC_Smember_07: tc_07_tra cứu bảo hành",
+    "source_file": "tc_07_tra_cứu_bảo_hành.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "keypress",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "13",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Tra cứu bảo hành\")]"
+          },
+          {
+            "selector": "a[href=\"/warranty\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > div.relative.shrink-0.text-base.px-medium.items-center.justify-center:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > div.relative.shrink-0.text-base.px-medium.items-center.justify-center:nth-of-type(3)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > div.relative.shrink-0.text-base.px-medium.items-center.justify-center:nth-of-type(4)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > div.relative.shrink-0.text-base.px-medium.items-center.justify-center:nth-of-type(5)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > div.relative.shrink-0.text-base.px-medium.items-center.justify-center:nth-of-type(6)",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_08",
+    "group": "smember",
+    "name": "TC_Smember_08: tc_08_cập nhập thông tin cá nhân Smember",
+    "source_file": "tc_08_cập_nhập_thông_tin_cá_nhân_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Show password\"] > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Thông tin tài khoản\")]"
+          },
+          {
+            "selector": "a[href=\"/user-info\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Cập nhật\")]"
+          },
+          {
+            "selector": "div.bg-pure-white.rounded-1x-large:nth-of-type(2) > .w-full.justify-between.items-center > .items-center.justify-center.shrink-0 > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > div:nth-of-type(2) > div > div > div > div > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "#dropdown-option-1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Cập nhật thông tin\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_09",
+    "group": "smember",
+    "name": "TC_Smember_09: tc_09_thêm địa chỉ cho Smember",
+    "source_file": "tc_09_thêm_địa_chỉ_cho_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Thông tin tài khoản\")]"
+          },
+          {
+            "selector": "a[href=\"/user-info\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "div.bg-pure-white.rounded-1x-large:nth-of-type(3) > .w-full.justify-between.items-center > .items-center.justify-center.shrink-0 > span"
+          },
+          {
+            "selector": "//span[contains(text(), \"Thêm địa chỉ\")]"
+          },
+          {
+            "selector": "div.bg-pure-white.rounded-1x-large:nth-of-type(2) > .w-full.justify-between.items-center > .items-center.justify-center.shrink-0 > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn Tỉnh/Thành phố\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Tìm kiếm\"]",
+        "value": "h",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "#dropdown-option-8",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn Quận/Huyện\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(1) > div > div > div:nth-of-type(5)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn Phường/Xã\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(6) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(3)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập địa chỉ nhà\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Tìm kiếm\"]",
+        "value": "tổ 70a",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "body > div:nth-of-type(4)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".items-center > div.w-fit.h-4x-large.items-center.justify-center.border.rounded-base.relative:nth-of-type(1)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"submit\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập địa chỉ nhà\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(6) > div > div:nth-of-type(1) > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Tìm kiếm\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(1) > div > div > div:nth-of-type(5)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"submit\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"title\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"title\"]",
+        "value": "nhà",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".items-center > button[type=\"button\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"submit\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_10",
+    "group": "smember",
+    "name": "TC_Smember_10: tc_10_cập nhập địa chỉ cho Smember",
+    "source_file": "tc_10_cập_nhập_địa_chỉ_cho_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Thông tin tài khoản\")]"
+          },
+          {
+            "selector": "a[href=\"/user-info\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Cập nhật\")]"
+          },
+          {
+            "selector": ".items-center > button.outline-0.border-0:nth-of-type(2)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(5) > div > div > div > div > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "body > div:nth-of-type(4)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(5) > div > div > div > button[aria-label=\"Clear input\"][type=\"button\"] > svg > path:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập địa chỉ nhà\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Tìm kiếm\"]",
+        "value": "khu phố đông chiêu",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div > div > div:nth-of-type(8)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Cập nhật địa chỉ\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_11",
+    "group": "smember",
+    "name": "TC_Smember_11: tc_11_thêm sản phẩm yêu thích và kiểm tra danh sách trong smember",
+    "source_file": "tc_11_thêm_sản_phẩm_yêu_thích_và_kiểm_tra_danh_sách_trong_smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Bạn muốn mua gì hôm nay?\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > a[href=\"/catalogsearch/result?q=iphone 18\"].items-center.justify-start.border-b.text-base:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"/iphone-18-pro-max-512gb.html\"] > .product-item__media > .product-item__media-content > div > .cps-image-cdn.relative.inline-block.aspect-square.h-auto.w-full.scale-90.object-contain.transition-transform > img.transition-opacity.object-contain.aspect-square.h-auto.w-full.scale-90.object-contain.transition-transform",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.group > svg.size-4 > path",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"] > .relative > svg.size-6",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_12",
+    "group": "smember",
+    "name": "TC_Smember_12: tc_12_kiểm tra thông tin thu cũ, lịch sử thu cũ trong tháng gần nhất",
+    "source_file": "tc_12_kiểm_tra_thông_tin_thu_cũ,_lịch_sử_thu_cũ_trong_tháng_gần_nhất.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Thông tin thu cũ\")]"
+          },
+          {
+            "selector": "a[href=\"/tradein\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-screen > .w-full.items-center.gap-medium.bg-pure-white.pt-0 > .w-full > div > div > div > div[type=\"button\"] > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "tbody.rdp-tbody",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"16\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(3) > td:nth-of-type(3) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"17\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(3) > td:nth-of-type(4) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".rdp-caption_start > div > button:nth-of-type(1) > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "tr:nth-of-type(6) > td:nth-of-type(7) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"27\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(4) > td:nth-of-type(7) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"31\")]"
+          },
+          {
+            "selector": "tr:nth-of-type(5) > td:nth-of-type(4) > button[name=\"day\"][type=\"button\"].rdp-button_reset.rdp-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_13",
+    "group": "smember",
+    "name": "TC_Smember_13: tc_13_đóng góp phản hồi trong form Smember",
+    "source_file": "tc_13_đóng_góp_phản_hồi_trong_form_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Show password\"] > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Góp ý - Phản hồi - Hỗ trợ\")]"
+          },
+          {
+            "selector": "a[href=\"/support\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] input[type=\"text\"].whsOnd",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "iframe[src*=\"docs.google.com\"] input[type=\"text\"].whsOnd",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] #i11 > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Chiết khấu khi mua hàng\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Ưu đãi thu cũ lên đời\"] > .vd3tt",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Voucher chúc mừng sinh nhật\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Chính sách miễn phí giao hàng\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Chương trình ưu đãi giáo dục S-Edu (S-Student và S-Teacher)\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Voucher khi thăng hạng thành viên\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Chương trình giới thiệu bạn bè\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Tổng đài chăm sóc đặc biệt cho SVIP\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Chiết khấu khi sửa chữa tại Điện Thoại Vui\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Giá cả, khuyến mãi\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Thao tác, quy trình mua hàng\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Quy trình thanh toán\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Thái độ của nhân viên bán hàng/giao hàng\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Tốc độ, thời gian giao hàng\"] > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"5, câu trả lời cho Chất lượng sản phẩm\"] > .vd3tt",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] #i42",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] html",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] #i65 > .vd3tt > .AB7Lab.Id5V1",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "iframe[src*=\"docs.google.com\"] div[aria-label=\"Gửi\"] > .l4V7wb.Fxmcue",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_14",
+    "group": "smember",
+    "name": "TC_Smember_14: tc_14_thêm địa chỉ giao hàng trong trang Smember",
+    "source_file": "tc_14_thêm_địa_chỉ_giao_hàng_trong_trang_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Thông tin tài khoản\")]"
+          },
+          {
+            "selector": "a[href=\"/user-info\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Thêm địa chỉ\")]"
+          },
+          {
+            "selector": "div.bg-pure-white.rounded-1x-large:nth-of-type(2) > .w-full.justify-between.items-center > .items-center.justify-center.shrink-0 > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn Tỉnh/Thành phố\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "#dropdown-option-2",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn Quận/Huyện\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(6) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn Phường/Xã\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(6) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập địa chỉ nhà\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "body > div:nth-of-type(4)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập địa chỉ nhà\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Tìm kiếm\"]",
+        "value": "t",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(1) > div > div > div:nth-of-type(6)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"title\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"title\"]",
+        "value": "nhà",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Thêm địa chỉ\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.w-full.p-medium.rounded-medium.bg-pure-white.w-full:nth-of-type(1) > .items-center.justify-end > button.outline-0.border-0:nth-of-type(1)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Xóa địa chỉ\")]"
+          },
+          {
+            "selector": ".justify-center > button[type=\"button\"].w-full:nth-of-type(2)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_15",
+    "group": "smember",
+    "name": "TC_Smember_15: tc_15_thay đổi mật khẩu giống với mật khẩu cũ",
+    "source_file": "tc_15_thay_đổi_mật_khẩu_giống_với_mật_khẩu_cũ.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"/user-info\"] > .w-full.px-fluid-6.py-medium.items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Thay đổi mật khẩu\")]"
+          },
+          {
+            "selector": "button.items-center.justify-center.shrink-0 > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"password\"][placeholder=\"Nhập mật khẩu cũ của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"password\"][placeholder=\"Nhập mật khẩu cũ của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"password\"][placeholder=\"Nhập mật khẩu mới của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"password\"][placeholder=\"Nhập mật khẩu mới của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"confirmPassword\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"confirmPassword\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đổi mật khẩu\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Close toast\"] > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_16",
+    "group": "smember",
+    "name": "TC_Smember_16: tc_16_bỏ yêu thích sản phẩm trong trang yêu thích sản phẩm",
+    "source_file": "tc_16_bỏ_yêu_thích_sản_phẩm_trong_trang_yêu_thích_sản_phẩm_.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Show password\"] > svg > path",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26-ultra.html\"] > div:nth-of-type(2) > svg.absolute > path",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_17",
+    "group": "smember",
+    "name": "TC_Smember_17: tc_17_đăng nhập với số đt chưa đăng ký",
+    "source_file": "tc_17_đăng_nhập_với_số_đt_chưa_đăng_ký.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "0111111111",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "a",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_18",
+    "group": "smember",
+    "name": "TC_Smember_18: tc_18_xem chính sách bảo hành trong trang smember",
+    "source_file": "tc_18_xem_chính_sách_bảo_hành_trong_trang_smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Chính sách bảo hành\")]"
+          },
+          {
+            "selector": "a[href=\"https://cellphones.com.vn/chinh-sach-bao-hanh\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".warranty-options > div.my-4.warranty-options-item:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".warranty-options > div.my-4.warranty-options-child-item.appear:nth-of-type(4)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".warranty-options > div.my-4.warranty-options-child-item.appear:nth-of-type(5)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".warranty-options > div.my-4.warranty-options-item:nth-of-type(6)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".warranty-options > div.my-4.warranty-options-child-item.appear:nth-of-type(8)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".warranty-options > div.my-4.warranty-options-child-item.appear:nth-of-type(9)",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_19",
+    "group": "smember",
+    "name": "TC_Smember_19: tc_19_đăng ký S-business trong trang Smember",
+    "source_file": "tc_19_đăng_ký_S-business_trong_trang_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Show password\"] > svg > path",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"/promotion/s-business\"] > .w-full.px-fluid-6.py-medium.items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".text-center.shrink-0",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"taxCode\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"taxCode\"]",
+        "value": "192470274134",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"companyName\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"companyName\"]",
+        "value": "a",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"companyAddress\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"companyAddress\"]",
+        "value": "tổ 50 a đông tân",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full.gap-medium > div:nth-of-type(4) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"companyEmail\"]",
+        "value": "A@gmail.com",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"authorizedCitizenId\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"authorizedCitizenId\"]",
+        "value": "111111111111",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".shadow-group-button > button:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Close toast\"] > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > div.w-full:nth-of-type(1) > .w-full.justify-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Smember_20",
+    "group": "smember",
+    "name": "TC_Smember_20: tc_20_đăng ký S-teacher trong trang Smember",
+    "source_file": "tc_20_đăng_ký_S-teacher_trong_trang_Smember.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"https://smember.com.vn?company_id=cellphones\"].items-center",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Ưu đãi S-Student và S-Teacher\")]"
+          },
+          {
+            "selector": "a[href=\"/promotion/s-edu\"] > .w-full.px-fluid-6.py-medium.items-center > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.w-full.px-medium.bg-pure-white.rounded-1x-large:nth-of-type(2) > .w-full > .w-full.justify-center > .rounded-large.relative.border.transition-all > .relative.w-full.h-full.justify-between.bg-transparent > .w-full.justify-center.items-center > .w-full.items-end.text-base > .text-center.shrink-0.bg-pure-white.rounded-full.px-medium.mr-medium",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn cấp học\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "#dropdown-option-4",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Chọn trường\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Tìm kiếm\"]",
+        "value": "nông ",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(4)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"educationCode\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"educationCode\"]",
+        "value": "22130326",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"cardName\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"cardName\"]",
+        "value": "phạm vũ tiến vinh",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[name=\"schoolEmail\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[name=\"schoolEmail\"]",
+        "value": "22130326@st.hcmuaf.edu.vn",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > div.w-full.gap-medium.items-stretch:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".shadow-group-button > button:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đóng\")]"
+          },
+          {
+            "selector": ".shadow-group-button > button[type=\"button\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  }
+]
