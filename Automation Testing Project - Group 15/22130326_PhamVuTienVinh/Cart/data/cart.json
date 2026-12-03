@@ -1,0 +1,2159 @@
+[
+  {
+    "id": "TC_Cart_01",
+    "group": "cart",
+    "name": "TC_Cart_01: tc01_login",
+    "source_file": "tc01_login.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Show password\"] > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_02",
+    "group": "cart",
+    "name": "TC_Cart_02: tc_cart_02_thêm vào giỏ hàng sản phẩm ip18",
+    "source_file": "tc_cart_02_thêm_vào_giỏ_hàng_sản_phẩm_ip18.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Bạn muốn mua gì hôm nay?\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > a[href=\"/catalogsearch/result?q=iphone 18\"].items-center.justify-start.border-b.text-base:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"/iphone-18-pro-max-512gb.html\"] > .product-item__media > .product-item__media-content > div > .cps-image-cdn.relative.inline-block.aspect-square.h-auto.w-full.scale-90.object-contain.transition-transform > img.transition-opacity.object-contain.aspect-square.h-auto.w-full.scale-90.object-contain.transition-transform",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".h-15 > button.h-full.text-base.whitespace-nowrap:nth-of-type(3)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_03",
+    "group": "cart",
+    "name": "TC_Cart_03: tc03_tăng giảm số lượng",
+    "source_file": "tc03_tăng_giảm_số_lượng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Bạn muốn mua gì hôm nay?\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".w-full > a[href=\"/catalogsearch/result?q=iphone 18\"].items-center.justify-start.border-b.text-base:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "a[href=\"/iphone-18-pro-max-512gb.html\"] > .product-item__media > .product-item__media-content > div > .cps-image-cdn.relative.inline-block.aspect-square.h-auto.w-full.scale-90.object-contain.transition-transform > img.transition-opacity.object-contain.aspect-square.h-auto.w-full.scale-90.object-contain.transition-transform",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".h-15 > button.h-full.text-base.whitespace-nowrap:nth-of-type(3)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "button.add-item > svg > path:nth-of-type(2)"
+          },
+          {
+            "selector": "button.add-item > svg"
+          },
+          {
+            "selector": "button.add-item"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_04",
+    "group": "cart",
+    "name": "TC_Cart_04: tc04_xóa giỏ hàng có sẵn",
+    "source_file": "tc04_xóa_giỏ_hàng_có_sẵn.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "label.custom-control-label",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "label.custom-control-label",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.remove-item > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.remove-item > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.remove-item > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_05",
+    "group": "cart",
+    "name": "TC_Cart_05: tc_05_ thay đổi lựa chọn trong giỏ hàng",
+    "source_file": "tc_05__thay_đổi_lựa_chọn_trong_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//a[contains(text(), \"iPhone 18 Pro Max 512GB-Đỏ Burgundy\")]"
+          },
+          {
+            "selector": "a[href*=\"/iphone-18-pro-max-512gb.html?product_id=141673\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".my-4 > div > .gap-3 > li:nth-of-type(1) > a[href=\"iphone-18-pro-max.html\"].relative.h-full.items-center.justify-center.border.px-2.py-1.outline.outline-transparent > .text-center.text-base",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_06",
+    "group": "cart",
+    "name": "TC_Cart_06: tc06_mua kèm ở giỏ hàng",
+    "source_file": "tc06_mua_kèm_ở_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".button__cart > .relative > svg.size-6",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.list-option__item:nth-of-type(1) > .info > .info__price > .action > button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.combo-item:nth-of-type(1) > .item-info > .action > button[type=\"button\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Thêm vào giỏ\")]"
+          },
+          {
+            "selector": ".modalCombo > .wrapper > .footer > button[type=\"button\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "em > svg > path:nth-of-type(1)",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_07",
+    "group": "cart",
+    "name": "TC_Cart_07: tc07_giảm số lượng sản phẩm mua kèm ở giỏ hàng",
+    "source_file": "tc07_giảm_số_lượng_sản_phẩm_mua_kèm_ở_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"−\")]"
+          },
+          {
+            "selector": "button.remove-item > span"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_08",
+    "group": "cart",
+    "name": "TC_Cart_08: tc_08_xóa sản phẩm đi kèm trong giỏ hàng",
+    "source_file": "tc_08_xóa_sản_phẩm_đi_kèm_trong_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".action__quantity > .minus.justify-content-center.align-items-center > button.remove-item > svg > path:nth-of-type(4)",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_09",
+    "group": "cart",
+    "name": "TC_Cart_09: tc_09_ nút mua ngay trong giỏ hàng",
+    "source_file": "tc_09__nút_mua_ngay_trong_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Show password\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.list-option__item:nth-of-type(1) > .info > .info__price > .action > button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.combo-item:nth-of-type(1) > .item-info > .action > button[type=\"button\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Thêm vào giỏ\")]"
+          },
+          {
+            "selector": ".modalCombo > .wrapper > .footer > button[type=\"button\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "em > svg > path:nth-of-type(1)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".summary-action > .cart-action-button > button.btn-buy-now.btn-buy-now--normal > .btn-buy-now__main",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_10",
+    "group": "cart",
+    "name": "TC_Cart_10: tc_10_các lựa chọn có thêm ở giỏ hàng giành cho sản phẩm",
+    "source_file": "tc_10_các_lựa_chọn_có_thêm_ở_giỏ_hàng_giành_cho_sản_phẩm.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div[aria-label=\"Loai gio hang\"] > div:nth-of-type(1) > label.cuscom-checkbox.cuscom-checkbox--box > .cuscom-checkbox__radio",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Mua ngay\")]"
+          },
+          {
+            "selector": "button[type=\"button\"].tab-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div[aria-label=\"Loai gio hang\"] > div:nth-of-type(1) > label.cuscom-checkbox.cuscom-checkbox--box > .cuscom-checkbox__radio",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Mua ngay\")]"
+          },
+          {
+            "selector": "button[type=\"button\"].tab-button"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div[aria-label=\"Loai gio hang\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "#extendedWarranty-v3 > button[type=\"button\"].btn",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".list-warranty > label.warranty-item:nth-of-type(1)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Xác nhận\")]"
+          },
+          {
+            "selector": "button.cps-modal__confirm"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_11",
+    "group": "cart",
+    "name": "TC_Cart_11: tc_11_áp mã giảm giá ở giỏ hàng",
+    "source_file": "tc_11_áp_mã_giảm_giá_ở_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".button__cart > .relative > svg.size-6",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".order-summary > .voucher-row > .voucher > button[type=\"button\"].voucher__action-btn",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Xem giỏ hàng\")]"
+          },
+          {
+            "selector": "button[type=\"button\"].apply-btn"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_12",
+    "group": "cart",
+    "name": "TC_Cart_12: tc_12_chọn nhiều lựa chọn mua sản phẩm đi kèm",
+    "source_file": "tc_12_chọn_nhiều_lựa_chọn_mua_sản_phẩm_đi_kèm_.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.block__product-item__outer-v3:nth-of-type(1) > .product-extras > .combo-sale > .combo-sale > .combo-sale__wrapper.list-option > .list-option__body > div.list-option__item:nth-of-type(1) > .info > .info__price > .action > button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.combo-item:nth-of-type(1) > .item-info > .action > button[type=\"button\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Thêm vào giỏ\")]"
+          },
+          {
+            "selector": ".modalCombo > .wrapper > .footer > button[type=\"button\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "em > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.block__product-item__outer-v3:nth-of-type(1) > .product-extras > .combo-sale > .combo-sale > .combo-sale__wrapper.list-option > .list-option__body > div.list-option__item:nth-of-type(2) > .info > .info__price > .action > button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.combo-item:nth-of-type(1) > .item-info > .action > button[type=\"button\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Thêm vào giỏ\")]"
+          },
+          {
+            "selector": ".modalCombo > .wrapper > .footer > button[type=\"button\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "em > svg > path:nth-of-type(1)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.block__product-item__outer-v3:nth-of-type(1) > .product-extras > .combo-sale > .combo-sale > .combo-sale__wrapper.list-option > .list-option__body > div.list-option__item:nth-of-type(3) > .info > .info__price > .action > button",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.combo-item:nth-of-type(1) > .item-info > .action > button[type=\"button\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Thêm vào giỏ\")]"
+          },
+          {
+            "selector": ".modalCombo > .wrapper > .footer > button[type=\"button\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "em > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_13",
+    "group": "cart",
+    "name": "TC_Cart_13: tc_13_áp các áp dụng bảo hành cho nhiều sản phẩm ở giỏ hàng",
+    "source_file": "tc_13_áp_các_áp_dụng_bảo_hành_cho_nhiều_sản_phẩm_ở_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.block__product-item__outer-v3:nth-of-type(1) > .product-extras > div[id=\"extendedWarranty-v3\"] > button[type=\"button\"].btn > .align-items-center.title > span",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".list-warranty > label.warranty-item:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Xác nhận\")]"
+          },
+          {
+            "selector": "button.cps-modal__confirm"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.block__product-item__outer-v3:nth-of-type(2) > .product-extras > div[id=\"extendedWarranty-v3\"] > button[type=\"button\"].btn",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".list-warranty > label.warranty-item:nth-of-type(2)",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Xác nhận\")]"
+          },
+          {
+            "selector": "button.cps-modal__confirm"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_14",
+    "group": "cart",
+    "name": "TC_Cart_14: tc_14_giảm số lượng giỏ hàng",
+    "source_file": "tc_14_giảm_số_lượng_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.block__product-item__outer-v3:nth-of-type(1) > .block__product-item > .product-info > .price-and-action > .action > .minus.justify-content-center.align-items-center > button.remove-item > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_15",
+    "group": "cart",
+    "name": "TC_Cart_15: tc_15_tăng số lượng sản phẩm đi kèm",
+    "source_file": "tc_15_tăng_số_lượng_sản_phẩm_đi_kèm_.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".plus__icon",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_16",
+    "group": "cart",
+    "name": "TC_Cart_16: tc_16_lựa chọn thu cũ trong giỏ hàng",
+    "source_file": "tc_16_lựa_chọn_thu_cũ_trong_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(1) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Show password\"] > svg > path",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".cta-left > span",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.product-item:nth-of-type(1) > button.btn-thu-cu-len-doi",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Thu cũ và lên đời\")]"
+          },
+          {
+            "selector": "button[type=\"button\"].btn.btn-default"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Xác nhận\")]"
+          },
+          {
+            "selector": "#modal-trade-info___BV_modal_footer_ > button.btn-buy-now"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_17",
+    "group": "cart",
+    "name": "TC_Cart_17: tc_17_thay đổi lựa chọn thu cũ trong giỏ hàng",
+    "source_file": "tc_17_thay_đổi_lựa_chọn_thu_cũ_trong_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "form.w-full > div:nth-of-type(2) > div > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Chọn lại\")]"
+          },
+          {
+            "selector": ".trade-in-actions > button[type=\"button\"]:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "div.product-item:nth-of-type(1) > button.btn-thu-cu-len-doi",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "label[for=\"optLoai1\"] > div",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Thu cũ và lên đời\")]"
+          },
+          {
+            "selector": "button[type=\"button\"].btn.btn-default"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Xác nhận\")]"
+          },
+          {
+            "selector": "#modal-trade-info___BV_modal_footer_ > button.btn-buy-now"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_18",
+    "group": "cart",
+    "name": "TC_Cart_18: tc_18_xóa lựa chọn thu cũ mục sản phẩm trong giỏ hàng",
+    "source_file": "tc_18_xóa_lựa_chọn_thu_cũ_mục_sản_phẩm_trong_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "keypress",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "13",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": ".button__cart",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Xóa thu cũ\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_19",
+    "group": "cart",
+    "name": "TC_Cart_19: tc_19_kiểm tra tính tổng tự động trong giỏ hàng",
+    "source_file": "tc_19_kiểm_tra_tính_tổng_tự_động_trong_giỏ_hàng.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": false,
+    "steps": [
+      {
+        "command": "click",
+        "target": "button[type=\"button\"].border-none",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.items-center.justify-center.border-0.bg-gradient-to-r",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập số điện thoại của bạn\"]",
+        "value": "{{TEST_PHONE}}",
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "assign",
+        "target": "input[placeholder=\"Nhập mật khẩu của bạn\"]",
+        "value": "{{TEST_PASSWORD}}",
+        "optional": false,
+        "private": true
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//button[contains(text(), \"Đăng nhập\")]"
+          },
+          {
+            "selector": "button[type=\"submit\"]"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": [
+          {
+            "selector": "//span[contains(text(), \"Giỏ hàng\")]"
+          },
+          {
+            "selector": ".button__cart > span:nth-of-type(1)"
+          }
+        ],
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.add-item > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "label.custom-control-label",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.add-item > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.add-item > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button.qty-btn:nth-of-type(1) > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      },
+      {
+        "command": "click",
+        "target": "button[aria-label=\"Close\"] > span:nth-of-type(2) > svg",
+        "value": null,
+        "optional": false,
+        "private": false
+      }
+    ]
+  },
+  {
+    "id": "TC_Cart_20",
+    "group": "cart",
+    "name": "TC_Cart_20: tc_20_vào giỏ hàng khi không thể đăng nhập bằng cách nhập vào đường dẫn thay vì click",
+    "source_file": "tc_20_vào_giỏ_hàng_khi_không_thể_đăng_nhập_bằng_cách_nhập_vào_đường_dẫn_thay_vì_click.json",
+    "startUrl": "https://cellphones.com.vn/",
+    "source_steps_empty": true,
+    "steps": [
+      {
+        "command": "goto",
+        "target": "https://cellphones.com.vn/cart",
+        "value": null,
+        "optional": false,
+        "private": false,
+        "note": "File JSON gốc của Ghost Inspector có steps rỗng vì Ghost Inspector không ghi lại thao tác nhập URL trực tiếp trên thanh địa chỉ; đã bổ sung bước điều hướng thẳng tới /cart."
+      }
+    ]
+  }
+]
