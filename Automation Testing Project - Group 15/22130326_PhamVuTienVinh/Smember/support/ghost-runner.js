@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { expect } = require('@playwright/test');
 
-const EVIDENCE_ROOT = path.resolve(__dirname, '../../evidence');
+const EVIDENCE_ROOT = process.env.GROUP15_EVIDENCE_DIR || path.resolve(__dirname, '../../evidence');
 
 /**
  * Thay thế biến môi trường dạng {{TEN_BIEN}} trong dữ liệu test case.

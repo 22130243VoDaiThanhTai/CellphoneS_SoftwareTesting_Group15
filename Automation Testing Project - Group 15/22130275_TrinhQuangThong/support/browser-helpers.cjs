@@ -36,8 +36,7 @@ async function openProduct(page, path = PRODUCT_256) {
 }
 
 async function dismissNotice(page) {
-  const rejectCookies = page.getByRole('button', { name: 'Từ chối', exact: true });
-  if (await rejectCookies.isVisible()) await rejectCookies.click();
+  // Cookie chỉ do locator handler trong openProduct xử lý, tránh click trùng sau khi nút đã đóng.
   const noticeHeading = page.getByText('THÔNG BÁO', { exact: true });
   if (await noticeHeading.count()) {
     const closeButton = page.getByRole('button', { name: 'close', exact: true });

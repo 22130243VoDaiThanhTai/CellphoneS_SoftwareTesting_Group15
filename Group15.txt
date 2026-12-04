@@ -1,1 +1,13 @@
-https://github.com/22130243VoDaiThanhTai/CellphoneS_SoftwareTesting_Group15
+1. GitHub Repository: https://github.com/22130243VoDaiThanhTai/CellphoneS_SoftwareTesting_Group15
+2. Test Cases / Function Analysis / Test Design: https://docs.google.com/spreadsheets/d/1loCHoRaOCQDtbsCn3u30H7P3ARAAy8X-/edit
+3. Task Assignment & Progress: https://docs.google.com/spreadsheets/d/1ycy8e1IEe7xyn_JPid-_nfJJTvUDIB1m/edit
+4. Defect List: https://docs.google.com/spreadsheets/d/1dIOwaKVRU26xVzoKEIkVsbcBFoH4Su5j/edit
+5. Google Slides Final Presentation: CHƯA CÓ LINK CHUNG — cần nhóm cập nhật.
+6. Google Drive Test Report & Evidence: https://drive.google.com/drive/folders/1ABUV_lJd-87G-ur02A34yuqMmXy8Reds
+7. Website: https://cellphones.com.vn
+8. Thành viên / GitHub Username:
+   22130100 - Lê Quang Huy - LeQuangHuy-22130100
+   22130243 - Võ Đại Thành Tài - 22130243VoDaiThanhTai
+   22130275 - Trịnh Quang Thông - qthong206
+   22130326 - Phạm Vũ Tiến Vinh - phamvutienvinh22130326
+   23130216 - Quách Hồng Nhân - nhanQuachHong

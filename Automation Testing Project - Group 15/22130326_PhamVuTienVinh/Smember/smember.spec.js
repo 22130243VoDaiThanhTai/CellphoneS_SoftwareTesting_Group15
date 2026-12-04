@@ -2,6 +2,7 @@ const { test, expect } = require('@playwright/test');
 const cases = require('./data/smember.json');
 const { runGhostInspectorCase, saveVideoEvidence } = require('./support/ghost-runner');
 
+if (process.env.GROUP15_RESULT_FILE) require('../../../integration/preconditions.cjs').register(test, cases);
 test.describe('CellphoneS - Chức năng Smember (20 Test Cases)', () => {
   for (const testCase of cases) {
     test(`${testCase.name} @smember`, async ({ page }, testInfo) => {

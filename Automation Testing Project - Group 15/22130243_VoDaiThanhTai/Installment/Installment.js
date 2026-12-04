@@ -35,10 +35,10 @@ const BASE_URL    = 'https://cellphones.com.vn';
 const PDP_256_URL = `${BASE_URL}/iphone-18-pro-max.html`;       // 256 GB
 const PDP_512_URL = `${BASE_URL}/iphone-18-pro-max-512gb.html`; // 512 GB
 
-const HEADLESS       = false;
+const HEADLESS = process.env.GROUP15_HEADLESS === '1';
 const SLOW_MO_MS     = 80;
 const ACTION_TIMEOUT = 15000;
-const OUTPUT_DIR     = path.join(__dirname, 'installment-test-results');
+const OUTPUT_DIR = process.env.GROUP15_OUTPUT_DIR || path.join(__dirname, 'installment-test-results');
 const VIDEOS_DIR     = path.join(OUTPUT_DIR, 'videos');
 // ===================================================================
 
@@ -321,6 +321,12 @@ function compactReason(value, maxLength = 88) {
 // ─── runCase wrapper ────────────────────────────────────────────────
 
 async function runCase(page, id, name, fn) {
+  const groupBlock = process.env.GROUP15_BLOCK_FILE;
+  if (groupBlock && fs.existsSync(groupBlock)) return { id, name, status:'SKIPPED', durationMs:0, reason:'HTTP403/CAPTCHA đã chặn lượt nhóm.' };
+  if (groupBlock) page.on('response', response => {
+    if (response.status() === 403 && response.request().isNavigationRequest() && new URL(response.url()).hostname === 'cellphones.com.vn')
+      fs.writeFileSync(groupBlock, JSON.stringify({reason:'HTTP403',url:response.url()}));
+  });
   const started = Date.now();
   console.log(`\n[${id}] ${name}`);
   try {
@@ -1027,7 +1033,7 @@ async function main() {
   ];
 
   try {
-    for (const [id, name, fn] of cases) {
+    for (const [id, name, fn] of (process.env.GROUP15_CASE_LIMIT ? cases.slice(0, Number(process.env.GROUP15_CASE_LIMIT)) : cases)) {
       const page = await context.newPage();
       page.setDefaultTimeout(ACTION_TIMEOUT);
       page.setDefaultNavigationTimeout(60000);
