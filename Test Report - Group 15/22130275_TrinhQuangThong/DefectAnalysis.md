@@ -14,16 +14,16 @@ Cập nhật liên kết Testcase ID ngày14/11/2026: bảng online đã ghi và
 
 | ID | Nhóm lỗi | Ảnh chính | Log |
 |---|---|---|---|
-| G15_22130275_PD_001 | Functional / State | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_001) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_001) |
-| G15_22130275_CP_001 | Integration / State | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_001) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_001) |
-| G15_22130275_PD_002 | State / Data consistency | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_002) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_002) |
-| G15_22130275_PD_003 | Functional / Keyboard focus | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_003) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_003) |
-| G15_22130275_CP_002 | Functional / Keyboard accessibility | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_002) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_002) |
-| G15_22130275_RV_001 | Functional / Keyboard accessibility | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_001) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_001) |
-| G15_22130275_PD_004 | State / Gallery data | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_004) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_004) |
-| G15_22130275_CP_003 | Exception handling / Integration | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_003) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_003) |
-| G15_22130275_RV_002 | Input validation / Boundary | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_002) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_002) |
-| G15_22130275_RV_003 | State / Pagination | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_003) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_003) |
+| DEF-PD-001 | Functional / State | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_001) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_001) |
+| DEF-CP-001 | Integration / State | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_001) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_001) |
+| DEF-PD-002 | State / Data consistency | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_002) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_002) |
+| DEF-PD-003 | Functional / Keyboard focus | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_003) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_003) |
+| DEF-CP-002 | Functional / Keyboard accessibility | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_002) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_002) |
+| DEF-RV-001 | Functional / Keyboard accessibility | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_001) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_001) |
+| DEF-PD-004 | State / Gallery data | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_004) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Detail/defects/G15_22130275_PD_004) |
+| DEF-CP-003 | Exception handling / Integration | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_003) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Comparison/defects/G15_22130275_CP_003) |
+| DEF-RV-002 | Input validation / Boundary | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_002) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_002) |
+| DEF-RV-003 | State / Pagination | [Ảnh](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_003) | [JSON](../../Envidence%20-%20Group15/22130275_TrinhQuangThong/Product%20Review/defects/G15_22130275_RV_003) |
 
 Nhóm lỗi chỉ phân loại theo hành vi. CP_002/RV_001 cần nhóm rà component/fix chung trước tổng hợp; chưa khẳng định root cause khác nhau. PD_005 cắt thông số Pro không tính vào10 vì mức ảnh hưởng chưa đủ rõ; lịch sử giữ ngoài repo, không suy site đã sửa hoặc developer Rejected.
 
@@ -60,3 +60,7 @@ Nhóm lỗi chỉ phân loại theo hành vi. CP_002/RV_001 cần nhóm rà comp
 ## Cấu trúc theo main ngày01/12/2026
 
 Script đã chia thành Product Detail/ProductDetail.spec.js, Product Comparison/ProductComparison.spec.js và Product Review/ProductReview.spec.js trong thư mục thành viên của Automation Testing Project - Group 15. Cấu hình và helper ở cùng thư mục thành viên. Báo cáo/Excel ở Test Report - Group 15; ảnh/log ở Envidence - Group15, chia theo chức năng. Các lượt hỗn hợp ở Integration để không nhân bản JSON hoặc cộng nhầm kết quả. Đây là thay đổi tổ chức, không phải lượt chạy website mới.
+
+## Quy ước Defect ID
+
+Từ ngày 04/12/2026, mã hiển thị dùng DEF-PD-nnn, DEF-CP-nnn và DEF-RV-nnn theo mẫu DEF-module-số của nhóm. MSSV và người phát hiện nằm trong thông tin thành viên. Tên thư mục minh chứng và log gốc giữ định danh lịch sử để bảo toàn đường dẫn, dấu thời gian và nội dung đã ghi nhận. Đối chiếu theo module và số thứ tự, không tính các tên lịch sử thành defect mới.

@@ -165,7 +165,7 @@ test.describe('Trang chi tiết sản phẩm', () => {
       await test.info().attach('unexpected-video-after-escape',{path:evidence,contentType:'image/png'});
     }
     try {
-      await expect(close, 'Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001').toBeHidden();
+      await expect(close, 'Escape không được tự mở video khi đang xem ảnh tĩnh — DEF-PD-001').toBeHidden();
     } finally {
       // Dọn hộp video sau khi ghi nhận, không bắt hoặc đổi assertion lỗi thành Passed.
       if (await close.isVisible()) await close.click();

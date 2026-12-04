@@ -21,7 +21,7 @@ Suite cá nhân khai báo 28 PD, 25 CP, 29 RV; xem discovered và module thực 
 ### pd: PRODUCT_DETAIL_GALLERY_Open_01 - Escape đóng ảnh, không tự mở video
 
 ```text
-Error: Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001
+Error: Escape không được tự mở video khi đang xem ảnh tĩnh — DEF-PD-001
 
 [2mexpect([22m[31mlocator[39m[2m).[22mtoBeHidden[2m([22m[2m)[22m failed
 
@@ -31,7 +31,7 @@ Received: visible
 Timeout:  8000ms
 
 Call log:
-[2m  - Escape không được tự mở video khi đang xem ảnh tĩnh — G15_22130275_PD_001 locator('.teleport-modal-boxProductTvc button[aria-label="close"]') with timeout 8000ms[22m
+[2m  - Escape không được tự mở video khi đang xem ảnh tĩnh — DEF-PD-001 locator('.teleport-modal-boxProductTvc button[aria-label="close"]') with timeout 8000ms[22m
 [2m  - waiting for locator('.teleport-modal-boxProductTvc button[aria-label="close"]')[22m
 [2m    18 × locator resolved to <button aria-label="close" class="modal-close modal__button is-large">X</button>[22m
 [2m       - unexpected value "visible"[22m
