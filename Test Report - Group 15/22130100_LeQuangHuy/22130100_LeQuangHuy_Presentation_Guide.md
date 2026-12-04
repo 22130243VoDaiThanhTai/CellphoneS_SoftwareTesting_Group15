@@ -47,7 +47,7 @@ Tài liệu này tổng hợp sẵn nội dung cô đọng cho **đúng 12 mục
 - **Chiến lược chọn tool & tổ chức dữ liệu:**
   - Dùng `.env` tách thông tin nhạy cảm (`CELLPHONES_PHONE`, `CELLPHONES_PASSWORD`), `.gitignore` chặn đẩy lên Git, mask toàn bộ dữ liệu tài khoản trong `.json` thành `${CELLPHONES_PHONE}` / `${CELLPHONES_PASSWORD}`.
   - Quy tắc an toàn trên web thật: Chỉ dùng tài khoản cá nhân, không đặt đơn thật (`SL-28` dừng ở giỏ và dọn giỏ), không brute-force hay tấn công chủ động.
-  - Tự động thu thập ảnh theo từng TC (`SL_01.png`..`SL_31.png`), log & ảnh preview cho Defect (`DEF-01`..`DEF-11`), xuất HTML/CSV/JSON report.
+  - Tự động thu thập ảnh theo từng TC (`STORE_LOCATOR_OpenPage_01.png`..`STORE_LOCATOR_NoDuplicate_31.png`), log & ảnh preview cho Defect (`DEF-01`..`DEF-11`), xuất HTML/CSV/JSON report.
 - *File chi tiết:* [22130100_LeQuangHuy_AutomationPlan.md](22130100_LeQuangHuy_AutomationPlan.md)
 
 ## Mục 8. Automation Test Implementation

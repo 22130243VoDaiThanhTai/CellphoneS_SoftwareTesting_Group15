@@ -58,4 +58,4 @@ Chi tiết xem tại [22130100_LeQuangHuy_Defects.xlsx](22130100_LeQuangHuy_Defe
 ## 4. Liên Kết Minh Chứng (Envidence - Group15)
 - `AccountManagement`: [Ảnh & DEF](../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement)
 - `AddressBook`: [Ảnh & DEF](../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook)
-- `StoreLocator`: [31 ảnh SL_01..SL_31](../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot)
+- `StoreLocator`: [31 ảnh STORE_LOCATOR_<Action>_01..31](../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot)
