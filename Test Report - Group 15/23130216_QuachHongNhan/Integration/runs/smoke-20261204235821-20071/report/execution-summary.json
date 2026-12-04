@@ -1,0 +1,77 @@
+{
+  "runId": "smoke-20261204235821-20071",
+  "startedAt": "2026-12-04T16:58:23.022Z",
+  "finishedAt": "2026-12-04T16:58:34.639Z",
+  "status": "passed",
+  "durationMs": 11630.758,
+  "discovered": 4,
+  "counts": {
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "metrics": {
+    "denominator": "Passed + Failed + timedOut; excludes skipped, interrupted and not run",
+    "executed": 4,
+    "notRun": 0,
+    "passedPercent": 100,
+    "failedPercent": 0
+  },
+  "records": [
+    {
+      "module": "pc",
+      "project": "pc",
+      "title": "PC-001 PC-002 PC-023: trang và trạng thái rỗng",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1661,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts/Build PC-BuildPC-Build-PC--6fa7e-23-trang-và-trạng-thái-rỗng-pc/attachments/execution-screenshot-d4bb0a70dd1350195335d370a32feab9f1196bf7.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-001: trang chủ có logo và danh sách bài viết",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1839,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts/Sforum-Sforum-Sforum-—-Tra-e6531--logo-và-danh-sách-bài-viết-sf/attachments/execution-screenshot-bf4a5994f05d412004c724e67cb90ebcb1c36ce3.png"
+      ]
+    },
+    {
+      "module": "sf",
+      "project": "sf",
+      "title": "SF-005: điều hướng danh mục chuyên mục (Đánh giá / Tư vấn)",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 1008,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts/Sforum-Sforum-Sforum-—-Tra-35bb9-chuyên-mục-Đánh-giá-Tư-vấn--sf/attachments/execution-screenshot-5f437838b4392ea5415e61ab54a7fd62494eac3b.png"
+      ]
+    },
+    {
+      "module": "st",
+      "project": "st",
+      "title": "ST-001: mở trang và đối chiếu số cửa hàng hiển thị",
+      "status": "passed",
+      "retry": 0,
+      "durationMs": 5665,
+      "errors": [],
+      "annotations": [],
+      "screenshots": [
+        "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts/Store Locator-StoreLocator-dce26--chiếu-số-cửa-hàng-hiển-thị-st/attachments/execution-screenshot-376a4dd6876a2cce2a1f3f18d26861e66dc5708f.png"
+      ]
+    }
+  ],
+  "scope": "Personal scope: Build PC (pc), Sforum (sf), Store Locator (st) — 23130216 Quách Hồng Nhân."
+}

@@ -1,0 +1,449 @@
+{
+  "config": {
+    "argv": [
+      "/opt/homebrew/Cellar/node@22/22.23.5_1/bin/node",
+      "Automation Testing Project - Group 15/23130216_QuachHongNhan/node_modules/@playwright/test/cli.js",
+      "test",
+      "-g",
+      "PC-001|SF-001|SF-005|ST-001"
+    ],
+    "configFile": "Automation Testing Project - Group 15/23130216_QuachHongNhan/playwright.config.js",
+    "rootDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "pc",
+        "name": "pc",
+        "testDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": [
+          "/Build PC\\/.*\\.spec\\.(js|cjs|mjs)$/"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "sf",
+        "name": "sf",
+        "testDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": [
+          "/Sforum\\/.*\\.spec\\.(js|cjs|mjs)$/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "st",
+        "name": "st",
+        "testDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": [
+          "/Store Locator\\/.*\\.spec\\.(js|cjs|mjs)$/"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "pc",
+        "testDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "snapshotDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "headless": true,
+          "launchOptions": {
+            "slowMo": 0
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "pc"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "sf",
+        "testDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "snapshotDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "headless": true,
+          "launchOptions": {
+            "slowMo": 0
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "sf"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "st",
+        "testDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "snapshotDir": "Automation Testing Project - Group 15/23130216_QuachHongNhan",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "https://cellphones.com.vn",
+          "browserName": "chromium",
+          "headless": true,
+          "launchOptions": {
+            "slowMo": 0
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "locale": "vi-VN",
+          "actionTimeout": 20000,
+          "navigationTimeout": 30000,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "st"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "Test Report - Group 15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "Test Report - Group 15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/results.json"
+        }
+      ],
+      [
+        "Automation Testing Project - Group 15/23130216_QuachHongNhan/support/summary-reporter.cjs",
+        {
+          "reportDir": "Test Report - Group 15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/report",
+          "runId": "smoke-20261204235821-20071"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Build PC/BuildPC.spec.mjs",
+      "file": "Build PC/BuildPC.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Build PC — Xây dựng và quản lý cấu hình PC",
+          "file": "Build PC/BuildPC.spec.mjs",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "PC-001 PC-002 PC-023: trang và trạng thái rỗng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "pc",
+                  "projectName": "pc",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1661,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:23.304Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts/Build PC-BuildPC-Build-PC--6fa7e-23-trang-và-trạng-thái-rỗng-pc/attachments/execution-screenshot-d4bb0a70dd1350195335d370a32feab9f1196bf7.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c63e8ed68523ac7cafde-6668edbe50437b3bf0b1",
+              "file": "Build PC/BuildPC.spec.mjs",
+              "line": 10,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sforum/Sforum.spec.cjs",
+      "file": "Sforum/Sforum.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Sforum — Trang tin tức công nghệ",
+          "file": "Sforum/Sforum.spec.cjs",
+          "line": 27,
+          "column": 6,
+          "specs": [
+            {
+              "title": "SF-001: trang chủ có logo và danh sách bài viết",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "sf",
+                  "projectName": "sf",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1839,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:25.531Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts/Sforum-Sforum-Sforum-—-Tra-e6531--logo-và-danh-sách-bài-viết-sf/attachments/execution-screenshot-bf4a5994f05d412004c724e67cb90ebcb1c36ce3.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1f62daf3fe5d56efe119-941c9c903c8b25538779",
+              "file": "Sforum/Sforum.spec.cjs",
+              "line": 30,
+              "column": 3
+            },
+            {
+              "title": "SF-005: điều hướng danh mục chuyên mục (Đánh giá / Tư vấn)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "sf",
+                  "projectName": "sf",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1008,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:27.482Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts/Sforum-Sforum-Sforum-—-Tra-35bb9-chuyên-mục-Đánh-giá-Tư-vấn--sf/attachments/execution-screenshot-5f437838b4392ea5415e61ab54a7fd62494eac3b.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1f62daf3fe5d56efe119-55b683cac70da912d0b7",
+              "file": "Sforum/Sforum.spec.cjs",
+              "line": 62,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Store Locator/StoreLocator.spec.cjs",
+      "file": "Store Locator/StoreLocator.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Store Locator — Hệ thống cửa hàng CellphoneS",
+          "file": "Store Locator/StoreLocator.spec.cjs",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "ST-001: mở trang và đối chiếu số cửa hàng hiển thị",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "st",
+                  "projectName": "st",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5665,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:28.805Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "execution-screenshot",
+                          "contentType": "image/png",
+                          "path": "Envidence - Group15/23130216_QuachHongNhan/Integration/runs/smoke-20261204235821-20071/artifacts/Store Locator-StoreLocator-dce26--chiếu-số-cửa-hàng-hiển-thị-st/attachments/execution-screenshot-376a4dd6876a2cce2a1f3f18d26861e66dc5708f.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a655c2a7774d8e7ef3cd-3695628dcd9b945ee484",
+              "file": "Store Locator/StoreLocator.spec.cjs",
+              "line": 23,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-04T16:58:22.991Z",
+    "duration": 11630.758,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
