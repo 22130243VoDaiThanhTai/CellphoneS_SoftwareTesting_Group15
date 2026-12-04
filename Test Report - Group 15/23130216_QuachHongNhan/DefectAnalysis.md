@@ -58,3 +58,7 @@ Lưu ý đối chứng loại bỏ: hai ứng viên lỗi ban đầu đã đư�
 ## Cấu trúc theo main ngày 02/12/2026
 
 Tài liệu defect và phân tích đặt tại `Test Report - Group 15/23130216_QuachHongNhan/` (`DefectAnalysis.md`, `23130216_QuachHongNhan_Defects.xlsx`). Toàn bộ ảnh và log tái hiện từng defect nằm trong `Envidence - Group15/23130216_QuachHongNhan/` theo đúng 3 thư mục chức năng `Build PC/defects/`, `Sforum/defects/`, `Store Locator/defects/`, cùng thư mục demo bảo vệ `Build PC/defect-demo/`.
+
+## Quy ước Defect ID
+
+Từ ngày 04/12/2026, mã hiển thị dùng `DEF-PC-nnn`, `DEF-SF-nnn` và `DEF-ST-nnn` theo mẫu `DEF-module-số` của nhóm (đồng bộ với `DEF-PD/CP/RV-nnn` và `DEF-CHK/INS/TRI-nnn`). MSSV `23130216` và người phát hiện `Quách Hồng Nhân` nằm trong thông tin thành viên và tiêu đề sheet `23130216_QuachHongNhan` trên file dùng chung `Group15_Defects.xlsm` (`https://docs.google.com/spreadsheets/d/1dIOwaKVRU26xVzoKEIkVsbcBFoH4Su5j/edit`). Tên thư mục minh chứng và log gốc (`G15_23130216_*`) giữ định danh lịch sử để bảo toàn đường dẫn, dấu thời gian và nội dung đã ghi nhận. Đối chiếu theo module và số thứ tự, không tính các tên lịch sử thành defect mới. Bản lưu Google Drive minh chứng đặt tại `https://drive.google.com/drive/folders/1p5FU-0mUDFVY5X3w3062FPIvfkfenEuy`.

@@ -79,7 +79,7 @@ Workbook [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xl
 
 - Toàn bộ lượt chạy thực thi trên phiên khách sạch của `https://cellphones.com.vn`, không lưu thông tin đăng nhập, không đặt hàng/thanh toán và không làm ảnh hưởng dữ liệu người dùng khác.
 - Guard HTTP 403/CAPTCHA hoạt động xuyên suốt các lượt chạy; chỉ tách ngoại lệ có kiểm soát cho `SF-017` để ghi nhận chính xác defect biên độ dài 300 ký tự mà không chặn 33 test hợp lệ phía sau.
-- Công việc còn lại ở cấp nhóm: ghép phần kiểm thử cá nhân vào nhánh `main` qua Pull Request, thống nhất phạm vi chức năng trùng (`Store Locator`), đồng bộ sheet cá nhân vào file online `Group15_Defects` và chạy Full Suite tích hợp toàn nhóm.
+- Công việc còn lại ở cấp nhóm: gộp PR mới nhất của nhánh `HongNhan` và nhánh tích hợp nhóm vào `main`, hoàn thiện bản thuyết trình Google Slides chung của Group 15.
 
 ## Cấu trúc theo main ngày 02/12/2026
 
@@ -89,3 +89,4 @@ Mã nguồn lưu trong `Automation Testing Project - Group 15/23130216_QuachHong
 
 - **Thống nhất mã Defect ID theo quy ước nhóm:** chuẩn hóa 12 mã lỗi sang `DEF-PC-001..004`, `DEF-SF-001..004`, `DEF-ST-001..004` (đồng bộ với `DEF-PD/CP/RV-*` và `DEF-CHK/INS/TRI-*`); giữ nguyên tên thư mục minh chứng `G15_23130216_*` để không làm đứt liên kết lịch sử.
 - **Ổn định selector động trên Sforum sau lượt tích hợp ngày 04/12:** ở lượt chạy tích hợp toàn nhóm (`g261204084616-21328`, bộ cá nhân đạt `55 Passed / 13 Failed / 3 Skipped`), phát sinh 1 lỗi selector do bài đầu trang chủ Sforum đổi chuyên mục từ `Đánh giá` sang `Trên tay` (`SF-005`) và thẻ mùa `#Black Friday` hết đợt (`SF-024`). Đã cập nhật `SF-005` dùng selector chuyên mục `a[href="/sforum/danh-gia"], a[href="/sforum/tu-van"]` và `SF-024` chọn động thẻ đầu tiên `main a[href^="/sforum/tag/"]`. Kiểm chứng trực tiếp ngày 04/12: `SF-005` **Passed** (`1,5s`), `SF-024` tiếp tục **Failed** đúng lỗi thật `DEF-SF-004` (`"Không có bài viết nào."` trên `#ĐTCL mùa 19`).
+- **Đồng bộ Google Drive dùng chung của Group 15:** đã đồng bộ đủ dữ liệu cá nhân lên 3 bảng chính thức (`Group15_FunctionAnalysis_TestDesign_TestCases.xlsm`, `Group15_Task_Assignment_Progress.xlsm`, `Group15_Defects.xlsm`) và thư mục minh chứng `23130216_QuachHongNhan` tại `https://drive.google.com/drive/folders/1p5FU-0mUDFVY5X3w3062FPIvfkfenEuy`.
