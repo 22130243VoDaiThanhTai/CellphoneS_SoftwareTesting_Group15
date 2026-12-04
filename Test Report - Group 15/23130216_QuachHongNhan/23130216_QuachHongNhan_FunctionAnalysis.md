@@ -84,7 +84,7 @@ Phạm vi: ba chức năng cá nhân **Build PC (PC)**, **Sforum (SF)** và **St
 - Toàn bộ Test Scenarios (`TestDesign`), điều kiện đầu vào (`Preconditions`, `Test Data / Input`), các bước (`Test procedure`), `Expected Result`, `Actual Result`, `Evidence` và cột `Automation` của cả **86 Test Case ID (PC 36 / SF 25 / ST 25)** được quản lý tập trung trong workbook chính [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xlsx) theo đúng mẫu 7 sheet, 14 cột A–N của nhóm; không tạo bảng test case Markdown trùng lặp.
 - Cả **12 defect thực tế** đều được liên kết hai chiều tới Test Case ID trong [23130216_QuachHongNhan_Defects.xlsx](23130216_QuachHongNhan_Defects.xlsx) (đúng mẫu 7 cột, 2 dòng/defect) và [DefectAnalysis.md](DefectAnalysis.md).
 - Về phạm vi chức năng nhóm: `Store Locator` hiện có trùng tên chức năng với thành viên Lê Quang Huy trên nhánh `main`; trong phạm vi cá nhân, bộ kịch bản vẫn giữ đủ 3 chức năng từ ASM8 theo quyết định đã thống nhất và cần nhóm lưu ý khi tổng hợp báo cáo cấp nhóm.
-- Đây là tài liệu phân tích cá nhân; khi tích hợp cuối kỳ, cần đồng bộ trực tiếp lên bộ tài liệu online chung và bảng `Group15_Defects` của nhóm.
+- Tài liệu phân tích cá nhân này đã được đồng bộ trực tiếp ngày 04/12/2026 lên bộ tài liệu trực tuyến dùng chung của Group 15 (sheet `Function Analysis`, `TestDesign`, `PC_23130216`, `SF_23130216`, `ST_23130216` trên `Group15_FunctionAnalysis_TestDesign_TestCases.xlsm` và sheet `23130216_QuachHongNhan` trên `Group15_Defects.xlsm`).
 
 ## Cấu trúc theo main ngày 02/12/2026
 
