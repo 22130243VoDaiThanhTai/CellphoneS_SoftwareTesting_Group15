@@ -1,0 +1,17 @@
+{
+  "name": "cellphones-group15-22130243",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Final Project: Payment Installment, Trade-in, Checkout Form — 22130243 Võ Đại Thành Tài",
+  "scripts": {
+    "test": "node run-suite.cjs",
+    "test:list": "node run-suite.cjs --list",
+    "test:summary": "node run-suite.cjs --summary-only",
+    "test:installment": "node run-suite.cjs --module=installment",
+    "test:tradein": "node run-suite.cjs --module=tradein",
+    "test:checkout": "node run-suite.cjs --module=checkout"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}
