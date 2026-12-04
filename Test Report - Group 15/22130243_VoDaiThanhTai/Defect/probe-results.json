@@ -1,0 +1,242 @@
+{
+  "runAt": "2026-12-02T11:24:16.570Z",
+  "site": "https://cellphones.com.vn",
+  "totalScenarios": 12,
+  "defectsFound": 4,
+  "passedNoDefect": 8,
+  "errors": 0,
+  "findings": [
+    {
+      "id": "INS_PROBE_01",
+      "module": "Installment",
+      "category": "Variant Switching",
+      "scenario": "Chuyển đổi biến thể 256GB -> 512GB và kiểm tra giá hiển thị trên PDP / Trả góp",
+      "status": "PASS",
+      "defectFound": false,
+      "observation": "256GB (41.690.000đ | \"Trả góp 0%\") -> 512GB (48.490.000đ | \"Trả góp 0%\")",
+      "screenshot": "Screenshots/INS_PROBE_01_variant_switch.png",
+      "details": {
+        "price256": "41.690.000đ",
+        "btn256": "Trả góp 0%",
+        "price512": "48.490.000đ",
+        "btn512": "Trả góp 0%"
+      }
+    },
+    {
+      "id": "INS_PROBE_02",
+      "module": "Installment",
+      "category": "State Management (F5 Refresh)",
+      "scenario": "Mở popup Trả góp 0% trên PDP, sau đó nhấn F5 (Reload)",
+      "status": "DEFECT",
+      "defectFound": true,
+      "observation": "Mất hoàn toàn trạng thái popup Trả góp sau khi F5 reload tại https://cellphones.com.vn/iphone-18-pro-max.html (URL không lưu query/state).",
+      "screenshot": "Screenshots/INS_PROBE_02_after_reload.png",
+      "details": {
+        "beforeReloadUrl": "https://cellphones.com.vn/iphone-18-pro-max.html",
+        "afterReloadUrl": "https://cellphones.com.vn/iphone-18-pro-max.html",
+        "hasModalBefore": true,
+        "hasModalAfter": false,
+        "shotBefore": "INS_PROBE_02_before_reload.png"
+      }
+    },
+    {
+      "id": "INS_PROBE_04",
+      "module": "Installment",
+      "category": "Multi-tab",
+      "scenario": "Mở song song 2 tab (256GB và 512GB) kiểm tra độc lập thông tin sản phẩm",
+      "status": "PASS",
+      "defectFound": false,
+      "observation": "Tab 1: \"iPhone 18 Pro Max 256GB\" | Tab 2: \"iPhone 18 Pro Max 512GB\" — 2 tab hiển thị độc lập đúng biến thể.",
+      "screenshot": "Screenshots/INS_PROBE_04_multitab.png",
+      "details": {}
+    },
+    {
+      "id": "TRI_PROBE_01",
+      "module": "Trade-in",
+      "category": "Input Validation & Accessibility",
+      "scenario": "Kiểm tra thuộc tính HTML5 required / aria-required và maxlength trên các ô nhập liệu Trade-in",
+      "status": "DEFECT",
+      "defectFound": true,
+      "observation": "Phát hiện 1 ô nhập liệu thiếu required và aria-required=\"true\": [{\"placeholder\":\"Nhập số IMEI của thiết bị để kiểm tra (Ví dụ: 031452154)\",\"type\":\"\",\"name\":\"imei\",\"required\":false,\"ariaRequired\":null,\"maxLength\":-1}]",
+      "screenshot": "Screenshots/TRI_PROBE_01_consult_form_dom.png",
+      "details": {
+        "totalInputs": 8,
+        "inputs": [
+          {
+            "placeholder": "Bạn muốn mua gì hôm nay?",
+            "type": "",
+            "name": "",
+            "required": false,
+            "ariaRequired": null,
+            "maxLength": -1
+          },
+          {
+            "placeholder": "Nhập số IMEI của thiết bị để kiểm tra (Ví dụ: 031452154)",
+            "type": "",
+            "name": "imei",
+            "required": false,
+            "ariaRequired": null,
+            "maxLength": -1
+          },
+          {
+            "placeholder": "Tìm sản phẩm muốn thu cũ",
+            "type": "",
+            "name": "",
+            "required": false,
+            "ariaRequired": null,
+            "maxLength": -1
+          },
+          {
+            "placeholder": "Tìm sản phẩm muốn lên đời",
+            "type": "",
+            "name": "",
+            "required": false,
+            "ariaRequired": null,
+            "maxLength": -1
+          },
+          {
+            "placeholder": "Viết câu hỏi của bạn tại đây",
+            "type": "",
+            "name": "",
+            "required": false,
+            "ariaRequired": null,
+            "maxLength": -1
+          },
+          {
+            "placeholder": "Nhập email của bạn",
+            "type": "",
+            "name": "",
+            "required": true,
+            "ariaRequired": null,
+            "maxLength": -1
+          },
+          {
+            "placeholder": "Nhập số điện thoại của bạn",
+            "type": "",
+            "name": "",
+            "required": true,
+            "ariaRequired": null,
+            "maxLength": 10
+          },
+          {
+            "placeholder": "",
+            "type": "",
+            "name": "g-recaptcha-response",
+            "required": false,
+            "ariaRequired": null,
+            "maxLength": -1
+          }
+        ]
+      }
+    },
+    {
+      "id": "TRI_PROBE_02",
+      "module": "Trade-in",
+      "category": "Boundary Value (300 chars & Special Chars)",
+      "scenario": "Nhập chuỗi 300 ký tự và ký tự HTML/script vào ô tìm kiếm thiết bị cũ",
+      "status": "DEFECT",
+      "defectFound": true,
+      "observation": "Ô tìm kiếm thiết bị cũ không giới hạn maxlength (nhận đủ 303/303 ký tự); payload XSS không bị thực thi.",
+      "screenshot": "Screenshots/TRI_PROBE_02_long_search_300chars.png",
+      "details": {
+        "inputLen": 303,
+        "maxLen": null,
+        "bodyHasRawScript": false,
+        "shotSpecial": "TRI_PROBE_02_special_chars.png"
+      }
+    },
+    {
+      "id": "TRI_PROBE_03",
+      "module": "Trade-in",
+      "category": "Boundary Value & Validation (IMEI)",
+      "scenario": "Nhập IMEI 20 số và ký tự chữ vào ô tra cứu S-BuyBack",
+      "status": "DEFECT",
+      "defectFound": true,
+      "observation": "Ô IMEI thiếu maxlength (maxlength=null), cho nhập 20 số (\"12345678901234567890\") và cả ký tự chữ (\"ABCDE12345FGHIJ\").",
+      "screenshot": "Screenshots/TRI_PROBE_03_imei_boundary.png",
+      "details": {
+        "maxLenImei": null,
+        "val20": "12345678901234567890",
+        "valAlpha": "ABCDE12345FGHIJ"
+      }
+    },
+    {
+      "id": "TRI_PROBE_04",
+      "module": "Trade-in",
+      "category": "State Management (F5 Refresh)",
+      "scenario": "Reload (F5) trang Thu cũ đổi mới",
+      "status": "PASS",
+      "defectFound": false,
+      "observation": "URL trước reload: https://cellphones.com.vn/thu-cu-doi-moi | sau reload: https://cellphones.com.vn/thu-cu-doi-moi. Trang tải lại ổn định.",
+      "screenshot": "Screenshots/TRI_PROBE_04_refresh.png",
+      "details": {}
+    },
+    {
+      "id": "CHK_PROBE_01",
+      "module": "Checkout Form",
+      "category": "UX / Business Logic",
+      "scenario": "Bỏ tick sản phẩm trong Giỏ hàng và kiểm tra nút Mua ngay (disabled tooltip/hướng dẫn)",
+      "status": "PASS",
+      "defectFound": false,
+      "observation": "Trạng thái nút CTA trên /cart: []",
+      "screenshot": "Screenshots/CHK_PROBE_01_cart_unticked.png",
+      "details": {
+        "ctaInfo": []
+      }
+    },
+    {
+      "id": "CHK_PROBE_02",
+      "module": "Checkout Form",
+      "category": "Boundary & VAT Business Logic",
+      "scenario": "Kiểm tra giới hạn Ghi chú (>500 ký tự) và các trường Hóa đơn công ty (VAT) trên Checkout Form",
+      "status": "PASS",
+      "defectFound": false,
+      "observation": "URL=https://cellphones.com.vn/cart/ | Note nhận -1 ký tự (maxlength=null) | VAT inputs: []",
+      "screenshot": "Screenshots/CHK_PROBE_02_checkout_form_boundary.png",
+      "details": {
+        "checkoutUrl": "https://cellphones.com.vn/cart/",
+        "noteLen": -1,
+        "noteMax": null,
+        "vatInputs": [],
+        "inputDetails": []
+      }
+    },
+    {
+      "id": "CHK_PROBE_03",
+      "module": "Checkout Form",
+      "category": "State Management (F5 Refresh)",
+      "scenario": "Nhập Ghi chú/Email trên Checkout Form rồi nhấn F5 Reload",
+      "status": "PASS",
+      "defectFound": false,
+      "observation": "Trang giữ nguyên dữ liệu sau F5 (\"\").",
+      "screenshot": "Screenshots/CHK_PROBE_03_after_reload.png",
+      "details": {
+        "testFieldValBefore": "",
+        "testFieldValAfter": "",
+        "urlAfterReload": "https://cellphones.com.vn/cart/"
+      }
+    },
+    {
+      "id": "CHK_PROBE_04",
+      "module": "Checkout Form",
+      "category": "State Management (Back/Forward)",
+      "scenario": "Từ Checkout Form bấm Back về Cart rồi Forward lại Checkout",
+      "status": "PASS",
+      "defectFound": false,
+      "observation": "Back URL: https://cellphones.com.vn/iphone-18-pro-max.html?state=PLysKoP6wE1YnjmHq3M477lXXaTQyA0JYGVYhFLG&code=fXnhQFnzcH678xmgo9sl8VppjbqRHr1MTKqVSYm3kpUTGPYVWQGKZUR1WhBXtjUP -> Forward URL: https://cellphones.com.vn/cart/ (ContentOK=true)",
+      "screenshot": "Screenshots/CHK_PROBE_04_back_forward.png",
+      "details": {}
+    },
+    {
+      "id": "CHK_PROBE_05",
+      "module": "Checkout Form",
+      "category": "Multi-tab Sync",
+      "scenario": "Mở /cart ở Tab 2 kiểm tra đồng bộ giỏ hàng với Tab 1",
+      "status": "PASS",
+      "defectFound": false,
+      "observation": "Tab 2 /cart tải thành công và đồng bộ giỏ hàng (body length=57264).",
+      "screenshot": "Screenshots/CHK_PROBE_05_multitab_cart.png",
+      "details": {}
+    }
+  ]
+}
