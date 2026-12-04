@@ -49,6 +49,8 @@ npm run test:integration
 
 Runner Python StoreLocator hiện giữ chế độ headless theo source thành viên. Các runner Node nhận tùy chọn `--headless` của bộ điều phối.
 
+Lượt nhóm mặc định lưu screenshot/log; đặt `GROUP15_VIDEO=1` nếu cần video của ba module Node độc lập. Kết quả các module này được checkpoint sau từng case để không mất toàn bộ lượt nếu bước đóng browser hoặc xuất video bị lỗi. Khi Checkout đã xác nhận cần đăng nhập nhưng chưa cấu hình tài khoản, các case Checkout tiếp theo giữ Blocked theo cùng tiền điều kiện, tránh lặp lại thời gian chờ đăng nhập.
+
 Lỗi thật giữ Failed. Process hỏng hoặc không trả kết quả mới giữ NotRun, không lấy JSON cũ để tính Pass. HTTP403/CAPTCHA được ghi rõ và dừng phần tiếp theo của lượt, không vượt chặn. Test gộp nhiều ID vẫn là một khai báo thực thi; các ID liên quan được ghi riêng.
 
 ## Tài khoản và giới hạn
@@ -74,6 +76,8 @@ Envidence - Group15/Integration/runs/<run-id>/
 Mở đường dẫn `GROUP REPORT` in trong Terminal. `npm run report` in đường dẫn báo cáo mới nhất. HTML nhóm mở trực tiếp bằng browser; HTML Playwright gốc dùng `npx playwright show-report "<đường-dẫn-html>"`. Tỷ lệ tính trên Passed+Failed; Skipped, Blocked, NotRun, Interrupted hiển thị riêng. Báo cáo cá nhân lịch sử vẫn giữ nguyên, không cộng các lượt cũ thành một Full Suite mới.
 
 Các link chung nằm trong [Group15.txt](Group15.txt). Google Slides Final chung còn chờ nhóm cung cấp link.
+
+Kết quả tích hợp ngày 04/12/2026 nằm trong [Test Execution Report](<Test Report - Group 15/Integration/TestExecutionReport.md>), [Defect Analysis](<Test Report - Group 15/Integration/DefectAnalysis.md>) và [Drive minh chứng nhóm](https://drive.google.com/drive/folders/11mdkYwh0mz4vWY9UN_GHfXgNzPyTUvuL). Đây là snapshot có Failed/Skipped/Blocked, không phải tuyên bố mọi case của nhóm đã đạt.
 
 ## Phạm vi tích hợp theo ASM10
 

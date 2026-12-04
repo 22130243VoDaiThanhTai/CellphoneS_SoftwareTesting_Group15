@@ -429,7 +429,11 @@ function compactReason(value, maxLength = 88) {
 
 // ─── runCase wrapper ────────────────────────────────────────────────
 
+let groupCheckoutAuthBlock = '';
 async function runCase(page, id, name, fn) {
+  if (process.env.GROUP15_RUN_ID && groupCheckoutAuthBlock && id !== 'CHECKOUT_PDP_01') {
+    return { id, name, status:'SKIPPED', durationMs:0, reason:groupCheckoutAuthBlock };
+  }
   const groupBlock = process.env.GROUP15_BLOCK_FILE;
   if (groupBlock && fs.existsSync(groupBlock)) return { id, name, status:'SKIPPED', durationMs:0, reason:'HTTP403/CAPTCHA đã chặn lượt nhóm.' };
   if (groupBlock) page.on('response', response => {
@@ -446,6 +450,9 @@ async function runCase(page, id, name, fn) {
     await page.screenshot({ path: screenshotPath, fullPage: true, timeout: 20000 }).catch(() => {});
     return { id, name, status: 'PASS', durationMs: ms, reason: '', screenshot: screenshotPath };
   } catch (error) {
+    if (process.env.GROUP15_RUN_ID && error instanceof SkipCase && /LOGIN_USERNAME\/LOGIN_PASSWORD.*chưa.*cấu hình/.test(error.message)) {
+      groupCheckoutAuthBlock = error.message;
+    }
     const ms = Date.now() - started;
     const status = error instanceof SkipCase ? 'SKIPPED' : 'FAILED';
     const reason = error && error.message ? error.message : String(error);
@@ -563,7 +570,9 @@ function writeReports(summary) {
   console.log(`CSV report  : ${csvPath}`);
   console.log(`JSON detail : ${jsonPath}`);
   console.log(`Screenshots : ${OUTPUT_DIR}`);
-  console.log(`Videos      : ${VIDEOS_DIR} (video toàn bộ phiên được lưu tại đây)`);
+  console.log(process.env.GROUP15_RUN_ID && process.env.GROUP15_VIDEO !== '1'
+    ? 'Videos      : Tắt trong lượt nhóm; đã lưu screenshot/log.'
+    : `Videos      : ${VIDEOS_DIR}`);
 }
 
 // ─── Main ────────────────────────────────────────────────────────────
@@ -577,7 +586,8 @@ async function main() {
   const context = await browser.newContext({
     viewport: { width: 1440, height: 900 },
     locale: 'vi-VN',
-    recordVideo: { dir: VIDEOS_DIR, size: { width: 1440, height: 900 } }
+    recordVideo: process.env.GROUP15_RUN_ID && process.env.GROUP15_VIDEO !== '1'
+      ? undefined : { dir: VIDEOS_DIR, size: { width: 1440, height: 900 } }
   });
 
   const results = [];
@@ -1119,6 +1129,12 @@ async function main() {
       page.setDefaultNavigationTimeout(60000);
       const result = await runCase(page, id, name, fn);
       results.push(result);
+      // Lưu ngay kết quả đã chạy, không chờ đóng browser/video.
+      if (process.env.GROUP15_RESULT_FILE) {
+        fs.writeFileSync(process.env.GROUP15_RESULT_FILE, JSON.stringify({
+          checkpoint: true, results, updatedAt: new Date().toISOString()
+        }, null, 2));
+      }
       await page.close().catch(() => {});
     }
   } finally {

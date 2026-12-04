@@ -30,7 +30,7 @@ const members = [
     expected: 64,
     functions: ["Search & Filter", "Cart", "Smember"],
     limitations: [
-      "Dữ liệu có64 ID nhưng source nhận diện63, thiếu TC_Filter_15.",
+      "Dữ liệu có 64 ID nhưng source nhận diện 63, thiếu TC_Filter_15.",
       "Các export Ghost Inspector chủ yếu kiểm tra thao tác/trang còn mở, chưa có đủ assertion nghiệp vụ theo Expected.",
     ],
   },

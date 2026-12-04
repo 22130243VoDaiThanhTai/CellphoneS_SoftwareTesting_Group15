@@ -454,7 +454,9 @@ function writeReports(summary) {
   console.log(`CSV report  : ${csvPath}`);
   console.log(`JSON detail : ${jsonPath}`);
   console.log(`Screenshots : ${OUTPUT_DIR}`);
-  console.log(`Videos      : ${VIDEOS_DIR} (video toàn bộ phiên được lưu tại đây)`);
+  console.log(process.env.GROUP15_RUN_ID && process.env.GROUP15_VIDEO !== '1'
+    ? 'Videos      : Tắt trong lượt nhóm; đã lưu screenshot/log.'
+    : `Videos      : ${VIDEOS_DIR}`);
 }
 
 // Helper tái sử dụng để chuyển từ modal Công ty tài chính sang Checkout
@@ -495,7 +497,8 @@ async function main() {
   const context = await browser.newContext({
     viewport: { width: 1440, height: 900 },
     locale: 'vi-VN',
-    recordVideo: { dir: VIDEOS_DIR, size: { width: 1440, height: 900 } }
+    recordVideo: process.env.GROUP15_RUN_ID && process.env.GROUP15_VIDEO !== '1'
+      ? undefined : { dir: VIDEOS_DIR, size: { width: 1440, height: 900 } }
   });
 
   const results = [];
@@ -1039,6 +1042,12 @@ async function main() {
       page.setDefaultNavigationTimeout(60000);
       const result = await runCase(page, id, name, fn);
       results.push(result);
+      // Lưu ngay kết quả đã chạy, không chờ đóng browser/video.
+      if (process.env.GROUP15_RESULT_FILE) {
+        fs.writeFileSync(process.env.GROUP15_RESULT_FILE, JSON.stringify({
+          checkpoint: true, results, updatedAt: new Date().toISOString()
+        }, null, 2));
+      }
       await page.close().catch(() => {});
     }
   } finally {

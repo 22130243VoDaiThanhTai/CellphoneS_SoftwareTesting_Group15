@@ -6,6 +6,7 @@ const { spawn, spawnSync } = require("node:child_process");
 const { root, members } = require("./manifest.cjs");
 const { caseIds, status } = require("./ids.cjs");
 const { writeReport } = require("./report.cjs");
+const { readCurrentResults } = require("./current-results.cjs");
 const args = process.argv.slice(2);
 const value = (k) =>
   args.find((a) => a.startsWith(k + "="))?.slice(k.length + 1);
@@ -75,7 +76,7 @@ const limitations = selected.flatMap((m) =>
   (m.limitations || []).map((x) => m.id + ": " + x),
 );
 limitations.push(
-  "Khai báo automation và Test Case ID là hai thước đo riêng: Nhân có71 khai báo ánh xạ86 ID. Không coi mỗi ID trong một test gộp là một lần thực thi độc lập.",
+  "Khai báo automation và Test Case ID là hai thước đo riêng: Nhân có 71 khai báo ánh xạ 86 ID. Không coi mỗi ID trong một test gộp là một lần thực thi độc lập.",
   "Thiếu dữ liệu tài khoản/phiên đăng nhập được ghi Blocked hoặc Skipped kèm lý do, không tự chuyển Passed.",
   "Đây là kết quả chạy script, không xác nhận tự động mọi thất bại là defect website.",
 );
@@ -206,6 +207,22 @@ function normalizeNative(data, inventory) {
   return records;
 }
 async function main() {
+  if (args.includes("--help")) {
+    console.log(
+      "npm test -- [--headless] [--member=MSSV] [--smoke]\nKiểm kê: npm run test:list\nMôi trường: npm run doctor\nBáo cáo mới nhất: npm run report",
+    );
+    return;
+  }
+  const invalid = args.filter(
+    (a) =>
+      !/^(--headless|--smoke|--list|--doctor|--report|--member=\d+)$/.test(a),
+  );
+  if (invalid.length)
+    throw new Error(
+      "Tham số không hỗ trợ: " +
+        invalid.join(", ") +
+        ". Dùng --help để xem bộ chạy nhóm.",
+    );
   if (args.includes("--report")) {
     const base = path.join(
       root,
@@ -223,13 +240,39 @@ async function main() {
     return;
   }
   if (args.includes("--doctor")) {
+    const browserPath = require("playwright").chromium.executablePath();
+    const pythonCheck = fs.existsSync(python)
+      ? spawnSync(
+          python,
+          [
+            "-c",
+            "import sys; from playwright.sync_api import sync_playwright; print(sys.version.split()[0])",
+          ],
+          { encoding: "utf8" },
+        )
+      : null;
+    let valid =
+      Number(process.versions.node.split(".")[0]) >= 20 &&
+      fs.existsSync(browserPath) &&
+      pythonCheck?.status === 0;
     console.log(
       "Node:",
       process.version,
       "Python venv:",
       fs.existsSync(python) ? "có" : "CHƯA CÓ — chạy npm run setup",
     );
-    for (const m of selected)
+    console.log(
+      "Chromium:",
+      fs.existsSync(browserPath) ? "đã cài" : "CHƯA CÀI — chạy npm run setup",
+    );
+    console.log(
+      "Python Playwright:",
+      pythonCheck?.status === 0
+        ? pythonCheck.stdout.trim()
+        : "CHƯA SẴN SÀNG — chạy npm run setup",
+    );
+    for (const m of selected) {
+      valid = valid && fs.existsSync(m.path);
       console.log(
         m.id,
         m.name,
@@ -239,7 +282,9 @@ async function main() {
         "TC tài liệu:",
         m.expected,
       );
+    }
     limitations.forEach((x) => console.log("LƯU Ý:", x));
+    if (!valid) process.exitCode = 1;
     return;
   }
   const inventory = [];
@@ -301,6 +346,7 @@ async function main() {
     limitations,
     modules: [],
   };
+  writeReport(run);
   for (const job of jobs) {
     const dir = path.join(
       reportDir,
@@ -355,13 +401,23 @@ async function main() {
       env.GROUP15_CASE_LIMIT = smoke ? "1" : "";
       result = await execute(process.execPath, [job.file], env, log);
       const output = path.join(env.GROUP15_OUTPUT_DIR, job.output);
-      const data = fs.existsSync(output)
-        ? JSON.parse(fs.readFileSync(output))
-        : {};
+      const current = readCurrentResults(output, env.GROUP15_RESULT_FILE);
+      const data = current.data;
+      if (!current.complete) {
+        result.code = result.code || 1;
+        result.error =
+          "Chưa hoàn tất xuất báo cáo gốc; chỉ giữ checkpoint của lượt hiện tại.";
+      }
+      result.resultSource = current.source;
+      result.readErrors = current.errors;
       records = (data.results || []).map((r) => ({
         title: r.name,
         caseIds: [r.id],
-        status: status(r.status),
+        status:
+          r.status === "SKIPPED" &&
+          /LOGIN_USERNAME\/LOGIN_PASSWORD.*chưa.*cấu hình/.test(r.reason || "")
+            ? "Blocked"
+            : status(r.status),
         reason: redact(r.reason || ""),
         durationMs: r.durationMs,
         attachments: r.screenshot
@@ -417,7 +473,17 @@ async function main() {
       records,
       exit: result,
       log,
-      html: path.join(dir, "html", "index.html"),
+      html:
+        job.member.kind === "standalone"
+          ? path.join(
+              env.GROUP15_EVIDENCE_DIR,
+              {
+                Installment: "Installment",
+                TradeIn: "TradeIn",
+                "Checkout Form": "CheckoutForm",
+              }[job.module] + "_Test_Report.html",
+            )
+          : path.join(dir, "html", "index.html"),
     });
     writeReport(run);
     console.log(

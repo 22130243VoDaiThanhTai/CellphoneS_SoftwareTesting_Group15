@@ -30,14 +30,12 @@ class Reporter {
     this.started = Date.now();
     this.errors = [];
     this.records = [];
-    this.inventory = suite
-      .allTests()
-      .map((t) => ({
-        key: t.id,
-        title: t.title,
-        project: t.parent.project().name,
-        caseIds: ids(t),
-      }));
+    this.inventory = suite.allTests().map((t) => ({
+      key: t.id,
+      title: t.title,
+      project: t.parent.project().name,
+      caseIds: ids(t),
+    }));
     this.save();
   }
   onError(error) {
