@@ -1,0 +1,30 @@
+Drive tổng quát chứa nội dung mục 2, 3, 4, 5, 6
+https://drive.google.com/drive/folders/1vTty8OcFkzB3P87xd7xh8nOUE1OeolP4?usp=sharing
+
+1. GitHub Repository URL.
+https://github.com/22130243VoDaiThanhTai/CellphoneS_SoftwareTesting_Group15
+
+2. Google Sheets – Test Cases URL.
+https://drive.google.com/file/d/1loCHoRaOCQDtbsCn3u30H7P3ARAAy8X-/view?usp=sharing
+
+3. Google Sheets – Task Assignment & Progress URL.
+https://drive.google.com/file/d/1ycy8e1IEe7xyn_JPid-_nfJJTvUDIB1m/view?usp=sharing
+
+4. Google Sheets – Defect List URL.
+https://drive.google.com/file/d/1dIOwaKVRU26xVzoKEIkVsbcBFoH4Su5j/view?usp=sharing
+
+5. Google Slides – Final Presentation URL.
+https://docs.google.com/presentation/d/1AcKZAf_Rc4xcEE3mQoUlqasUHjtaUiPW/edit?usp=sharing
+6. Google Drive – Test Report & Evidence URL.
+https://drive.google.com/drive/folders/1ABUV_lJd-87G-ur02A34yuqMmXy8Reds?usp=sharing
+
+7. Website URL được lựa chọn để kiểm thử.
+https://cellphones.com.vn
+
+8. Danh sách thành viên và GitHub Username.
+MSSV -  Họ và tên -  Github Username
+22130243 - Võ Đại Thành Tài - 22130243VoDaiThanhTai
+22130275 - Trịnh Quang Thông - qthong206
+23130216 - Quách Hồng Nhân - nhanQuachHong
+22130100 - Lê Quang Huy - LeQuangHuy-22130100
+22130326 - Phạm Vũ Tiến Vinh - phamvutienvinh22130326
