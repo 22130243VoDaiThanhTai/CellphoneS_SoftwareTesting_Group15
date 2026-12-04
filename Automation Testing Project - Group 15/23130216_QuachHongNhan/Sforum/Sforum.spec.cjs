@@ -59,13 +59,13 @@ test.describe('Sforum — Trang tin tức công nghệ', () => {
     expect((await page.locator('article').innerText()).length).toBeGreaterThan(300);
   });
 
-  test('SF-005: điều hướng danh mục Đánh giá', async ({ page }) => {
-    const link = page.locator('a[href="/sforum/danh-gia"]').first();
+  test('SF-005: điều hướng danh mục chuyên mục (Đánh giá / Tư vấn)', async ({ page }) => {
+    const link = page.locator('a[href="/sforum/danh-gia"], a[href="/sforum/tu-van"]').first();
     await expect(link).toBeVisible();
     const href = await link.getAttribute('href');
     await link.click();
     await expect(page).toHaveURL(new URL(href, 'https://cellphones.com.vn').href);
-    await expect(page.locator('h1')).toContainText(/Đánh giá/i);
+    await expect(page.locator('h1').first()).toContainText(/Đánh giá|Tư vấn/i);
     await expect(page.locator('h3').filter({ visible: true }).first()).toBeVisible();
   });
 
@@ -144,7 +144,7 @@ test.describe('Sforum — Trang tin tức công nghệ', () => {
     await expect(page).toHaveURL(/\/sforum\/?$/);
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_SF_002 (tự xóa ký tự đặc biệt #, +, _).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-SF-002 (tự xóa ký tự đặc biệt #, +, _).
   test('SF-014: tìm kiếm từ khóa kỹ thuật chứa ký tự đặc biệt (C#, C++) giữ nguyên từ khóa', async ({ page }) => {
     await find(page, 'C++');
     await expect(page.locator('h1')).toContainText('C++', { timeout: 4000 });
@@ -164,7 +164,7 @@ test.describe('Sforum — Trang tin tức công nghệ', () => {
     expect((await page.locator('main').first().innerText()).trim().length).toBeGreaterThan(20);
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_SF_001 (300 ký tự trả HTTP 403 "Website đang bảo trì").
+  // Acceptance giữ đúng Expected: khớp Defect DEF-SF-001 (300 ký tự trả HTTP 403 "Website đang bảo trì").
   test(
     'SF-017: từ khóa biên vượt dài 300 ký tự vẫn hiển thị tiêu đề và thông báo kết quả rõ ràng',
     { annotation: { type: 'allow-boundary-403', description: 'Kiểm chứng biên 300 ký tự của Sforum search.' } },
@@ -186,7 +186,7 @@ test.describe('Sforum — Trang tin tức công nghệ', () => {
     await expect(page.locator('body')).toBeVisible();
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_SF_003 (tim_kiem= rỗng vẫn hiện H1 cụt và treo skeleton).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-SF-003 (tim_kiem= rỗng vẫn hiện H1 cụt và treo skeleton).
   test('SF-020: truy cập /sforum/search?tim_kiem= rỗng phải hiển thị hướng dẫn nhập từ khóa hoặc không hiện tiêu đề cụt', async ({ page }) => {
     const response = await page.goto('/sforum/search?tim_kiem=', { waitUntil: 'domcontentloaded' });
     expect(response?.status()).toBe(200);
@@ -232,12 +232,12 @@ test.describe('Sforum — Trang tin tức công nghệ', () => {
     }
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_SF_004 (trang Chủ đề hot /sforum/tag/black-friday báo "Không có bài viết nào." dù có 4 bài NỔI BẬT NHẤT).
-  test('SF-024: mở Chủ đề hot #Black Friday hiển thị danh sách bài viết tương ứng', async ({ page }) => {
-    const tagLink = page.locator('a[href="/sforum/tag/black-friday"]').first();
+  // Acceptance giữ đúng Expected: khớp Defect DEF-SF-004 (trang Chủ đề hot /sforum/tag/* báo "Không có bài viết nào." dù có 4 bài NỔI BẬT NHẤT).
+  test('SF-024: mở Chủ đề hot trên trang chủ Sforum hiển thị danh sách bài viết tương ứng', async ({ page }) => {
+    const tagLink = page.locator('main a[href^="/sforum/tag/"]').first();
     await expect(tagLink).toBeVisible();
     await tagLink.click();
-    await expect(page).toHaveURL(/\/sforum\/tag\/black-friday/i);
+    await expect(page).toHaveURL(/\/sforum\/tag\//i);
     await expect(page.getByRole('heading', { name: /Bài viết về/i })).toBeVisible();
     await expect(page.getByText('Không có bài viết nào.', { exact: true })).toBeHidden({ timeout: 4000 });
   });

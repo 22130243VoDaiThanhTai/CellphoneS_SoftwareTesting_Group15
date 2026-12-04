@@ -122,7 +122,7 @@ test.describe('Store Locator — Hệ thống cửa hàng CellphoneS', () => {
       .toEqual({ spinnerVisible: false, hasMap: true });
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_ST_001 (Kho nội bộ thiếu SĐT/Google Maps lẫn trong danh sách Hà Nội).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-ST-001 (Kho nội bộ thiếu SĐT/Google Maps lẫn trong danh sách Hà Nội).
   test('ST-010: mọi cửa hàng hiển thị khu vực Hà Nội đều có đủ liên kết SĐT tel: và Google Maps', async ({ page }) => {
     await selectProvince(page, 'Hà Nội');
     await expect(page.locator('.boxMap-store-count')).toContainText('Hà Nội');
@@ -165,7 +165,7 @@ test.describe('Store Locator — Hệ thống cửa hàng CellphoneS', () => {
     expect(hcmDists).toBeGreaterThan(dnDists);
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_ST_002 (ô tìm kiếm không lọc danh sách cửa hàng).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-ST-002 (ô tìm kiếm không lọc danh sách cửa hàng).
   test('ST-014: nhập từ khóa không tồn tại vào ô tìm kiếm cửa hàng phải lọc rỗng danh sách', async ({ page }) => {
     await selectProvince(page, 'Hồ Chí Minh');
     const before = await cards(page).count();
@@ -218,7 +218,7 @@ test.describe('Store Locator — Hệ thống cửa hàng CellphoneS', () => {
     expect(tels.every(t => /^tel:0\d{8,10}$/.test(t || ''))).toBe(true);
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_ST_003 (F5 mất bộ lọc tỉnh/quận vì không lưu URL).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-ST-003 (F5 mất bộ lọc tỉnh/quận vì không lưu URL).
   test('ST-020: tải lại trang (F5) sau khi chọn Hồ Chí Minh - Quận 1 vẫn giữ bộ lọc khu vực', async ({ page }) => {
     await selectProvince(page, 'Hồ Chí Minh');
     await expect(distSelect(page).locator('option')).not.toHaveCount(1);
@@ -265,7 +265,7 @@ test.describe('Store Locator — Hệ thống cửa hàng CellphoneS', () => {
     }
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_ST_004 (lỗi JS runtime trên trang tải).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-ST-004 (lỗi JS runtime trên trang tải).
   test('ST-024: tải trang Hệ thống cửa hàng không phát sinh lỗi runtime JavaScript chưa bắt', async ({ browser }) => {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, locale: 'vi-VN' });
     const p = await ctx.newPage();

@@ -93,7 +93,7 @@ test.describe('Build PC — Xây dựng và quản lý cấu hình PC', () => {
     await pc.reset();
   });
 
-  // Acceptance giữ đúng Expected (không hạ tiêu chuẩn để ép Pass): khớp Defect G15_23130216_PC_001.
+  // Acceptance giữ đúng Expected (không hạ tiêu chuẩn để ép Pass): khớp Defect DEF-PC-001.
   test('PC-025: tìm chính xác tên CPU trong popup trả về sản phẩm khớp ở kết quả đầu', async ({ page }) => {
     const pc = new BuildPcPage(page);
     await pc.openGroup('CPU');
@@ -178,7 +178,7 @@ test.describe('Build PC — Xây dựng và quản lý cấu hình PC', () => {
     expect(await pc.total()).toBe(cpu.price);
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_PC_002 (mất đồng bộ multi-tab khi Reset).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-PC-002 (mất đồng bộ multi-tab khi Reset).
   test('PC-033: đồng bộ trạng thái cấu hình khi mở hai tab và Reset ở tab A', async ({ page, context }) => {
     const pcA = new BuildPcPage(page);
     await pcA.choose('CPU');
@@ -198,7 +198,7 @@ test.describe('Build PC — Xây dựng và quản lý cấu hình PC', () => {
     }
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_PC_003 (Escape không đóng popup chọn linh kiện).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-PC-003 (Escape không đóng popup chọn linh kiện).
   test('PC-034: nhấn phím Escape đóng popup chọn linh kiện', async ({ page }) => {
     const pc = new BuildPcPage(page);
     await pc.openGroup('CPU');
@@ -206,7 +206,7 @@ test.describe('Build PC — Xây dựng và quản lý cấu hình PC', () => {
     await expect(pc.search).toBeHidden({ timeout: 4000 });
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect G15_23130216_PC_004 (nhập khoảng trắng làm rỗng danh sách CPU).
+  // Acceptance giữ đúng Expected: khớp Defect DEF-PC-004 (nhập khoảng trắng làm rỗng danh sách CPU).
   test('PC-035: tìm kiếm chỉ chứa khoảng trắng trong popup vẫn giữ danh sách sản phẩm', async ({ page }) => {
     const pc = new BuildPcPage(page);
     await pc.openGroup('CPU');
