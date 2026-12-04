@@ -27,7 +27,7 @@ npm test
 - Toàn bộ 3 chức năng chỉ kiểm thử luồng khách công khai trên `https://cellphones.com.vn`; không lưu mật khẩu, không xuất cookie/`storageState`, không đặt hàng hay thanh toán.
 - Ba case thiếu tiền đề trên UI online hiện hành (`PC-024`, `PC-027`, `PC-028`) được đánh dấu `test.skip` có lý do tường minh.
 - Guard tự động trong `support/fixtures.cjs` dừng các test còn lại khi trang thông thường gặp HTTP 403/CAPTCHA; không tự động thử lại hay vượt chặn.
-- Mười hai acceptance test tương ứng 12 defect thực tế (`G15_23130216_PC_001..004`, `SF_001..004`, `ST_001..004`) giữ nguyên kỳ vọng chuẩn nên báo `Failed` trung thực; không hạ assertion để ép `Pass`.
+- Mười hai acceptance test tương ứng 12 defect thực tế (`DEF-PC-001..004`, `SF_001..004`, `ST_001..004`) giữ nguyên kỳ vọng chuẩn nên báo `Failed` trung thực; không hạ assertion để ép `Pass`.
 
 ## Báo cáo và demo
 
@@ -37,4 +37,4 @@ npm test
 - [Kế hoạch Automation](<../../Test Report - Group 15/23130216_QuachHongNhan/23130216_QuachHongNhan_AutomationPlan.md>)
 - Báo cáo HTML di động theo từng chức năng: [Build PC](<../../Test Report - Group 15/23130216_QuachHongNhan/Build PC/index.html>), [Sforum](<../../Test Report - Group 15/23130216_QuachHongNhan/Sforum/index.html>), [Store Locator](<../../Test Report - Group 15/23130216_QuachHongNhan/Store Locator/index.html>)
 - Lượt chạy mới sinh HTML/JSON tại `../../Test Report - Group 15/23130216_QuachHongNhan/Integration/runs/final-<run-id>/` và ảnh chụp tại `../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/final-<run-id>/`.
-- Demo tái hiện defect khi bảo vệ: chạy `npm run demo:defect` (hoặc `PW_HEADLESS=1 npm run demo:defect`) để tái hiện trực tiếp lỗi `G15_23130216_PC_001` (tìm kiếm tên CPU chính xác trong Build PC). Kết quả và ảnh chụp lưu tại `../../Envidence - Group15/23130216_QuachHongNhan/Build PC/defect-demo/`. Demo in `REPRODUCED` không làm thay đổi trạng thái `Failed` của acceptance case `PC-025`.
+- Demo tái hiện defect khi bảo vệ: chạy `npm run demo:defect` (hoặc `PW_HEADLESS=1 npm run demo:defect`) để tái hiện trực tiếp lỗi `DEF-PC-001` (tìm kiếm tên CPU chính xác trong Build PC). Kết quả và ảnh chụp lưu tại `../../Envidence - Group15/23130216_QuachHongNhan/Build PC/defect-demo/`. Demo in `REPRODUCED` không làm thay đổi trạng thái `Failed` của acceptance case `PC-025`.

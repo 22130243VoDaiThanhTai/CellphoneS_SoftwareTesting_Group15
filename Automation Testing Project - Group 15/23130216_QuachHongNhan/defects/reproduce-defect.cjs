@@ -1,5 +1,5 @@
 // Script demo tái hiện 01 Defect an toàn khi bảo vệ (mô phỏng chuẩn reproduce-gallery.cjs của QuangThông).
-// Defect G15_23130216_PC_001: Tìm kiếm đúng tên CPU đang hiển thị trong modal Build PC trả về các CPU sai dòng/khác hãng.
+// Defect DEF-PC-001: Tìm kiếm đúng tên CPU đang hiển thị trong modal Build PC trả về các CPU sai dòng/khác hãng.
 // An toàn: chỉ thao tác UI khách trên Build PC, không đăng nhập, không thêm giỏ, không đặt hàng.
 const fs = require('node:fs/promises');
 const path = require('node:path');
@@ -22,7 +22,7 @@ async function verifyBuildPcSearchDefect(browser, attempt) {
   page.setDefaultTimeout(15000);
 
   const observation = {
-    defectId: 'G15_23130216_PC_001',
+    defectId: 'DEF-PC-001',
     attempt,
     startedAt: new Date().toISOString(),
     viewport: '1280x800',
@@ -105,7 +105,7 @@ if (require.main === module) {
     try {
       const result = await verifyBuildPcSearchDefect(browser, runId);
       console.log(
-        'Defect reproduction (G15_23130216_PC_001), NOT acceptance Passed:',
+        'Defect reproduction (DEF-PC-001), NOT acceptance Passed:',
         result.reproduced ? 'REPRODUCED' : 'NOT REPRODUCED'
       );
       console.log('Searched:', result.searchedExactName);
