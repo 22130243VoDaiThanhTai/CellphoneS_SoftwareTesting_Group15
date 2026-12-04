@@ -1,19 +1,5 @@
 # Test Execution Report — Trịnh Quang Thông, 22130275
 
-## Chạy lại 20 case sau khi cập nhật giao diện — 05/12/2026
-
-Đã sửa helper và assertion theo DOM CellphoneS hiện tại, rồi chạy lại đúng20 case theo ba nhóm độc lập (không gộp thành một lượt suite): **19 Passed, 1 Failed, 0 Skipped**. Ảnh, trace và log mới nằm trong từng thư mục `Integration/runs` theo Run ID.
-
-| Run ID | Phạm vi | Passed | Failed | Báo cáo |
-|---|---|---:|---:|---|
-| `final-20261205000156-55872` | Compare: thêm từ PDP, giới hạn ba sản phẩm, mở lại không trùng | 3 | 0 | [HTML](Integration/runs/final-20261205000156-55872/report/index.html) |
-| `final-20261205000300-56169` | PDP: chọn màu xanh lá và khuyến mãi đi kèm | 2 | 0 | [HTML](Integration/runs/final-20261205000300-56169/report/index.html) |
-| `final-20261205000329-56450` | Review: khách chưa đăng nhập, summary, lọc và mở danh sách | 14 | 1 | [HTML](Integration/runs/final-20261205000329-56450/report/index.html) |
-
-**Failed còn lại — `PRODUCT_REVIEW_AUTH_Open_01`:** popup Smember hiện thông báo yêu cầu đăng nhập và không hiện trường nhập review; tuy nhiên giao diện hiện tại không có link “Đăng ký” với href `https://smember.com.vn/` như Expected trong workbook (hiện là nút/luồng giao diện khác). Giữ Failed vì chưa đáp ứng Expected; không gửi review. Ảnh popup được đính kèm trong HTML report và thư mục `screenshots` của Run ID trên.
-
-Các sửa đổi khác thay selector cũ bằng DOM đang dùng: header vùng giá, gallery ảnh màu (alt mới là mô tả sản phẩm chung, nên xác minh cả URL ảnh `sage` và màu đã chọn), khu vực khuyến mãi, review lazy-load và thanh compare cố định. Không đổi Expected để làm xanh case. Hai lần chạy thử trước khi cập nhật cuối được giữ trong thư mục runs riêng, không tính vào thống kê cuối này.
-
 Cập nhật ngày **16/11/2026**; có baseline ngày14/11 và kiểm tra lại các case Failed ngày16/11, ba chức năng cá nhân PD/CP/RV trên CellphoneS online. Không phải lượt chạy toàn nhóm. Không cộng các lượt hoặc kết quả thủ công thành một run.
 
 ## Bổ sung nhánh khách và chạy demo defect ngày16/11
