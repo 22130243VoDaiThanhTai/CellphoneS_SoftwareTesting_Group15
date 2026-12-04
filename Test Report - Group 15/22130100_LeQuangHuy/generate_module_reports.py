@@ -24,8 +24,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 4210,
             "reason": "",
-            "screenshot": "PI_01.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_01.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Profile_View_01.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_View_01.png"
         },
         {
             "id": "PI-02",
@@ -33,8 +33,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3150,
             "reason": "",
-            "screenshot": "PI_02.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_02.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Profile_AuthRedirect_02.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_AuthRedirect_02.png"
         },
         {
             "id": "PI-03",
@@ -42,8 +42,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3890,
             "reason": "",
-            "screenshot": "PI_03.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_03.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Profile_ReadOnly_03.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_ReadOnly_03.png"
         },
         {
             "id": "PI-04",
@@ -60,8 +60,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 5120,
             "reason": "",
-            "screenshot": "PI_05.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_05.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Name_Vietnamese_05.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_Vietnamese_05.png"
         },
         {
             "id": "PI-06",
@@ -69,8 +69,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3450,
             "reason": "",
-            "screenshot": "PI_06.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_06.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Name_Empty_06.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_Empty_06.png"
         },
         {
             "id": "PI-07",
@@ -78,8 +78,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3610,
             "reason": "",
-            "screenshot": "PI_07.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_07.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Name_Numbers_07.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_Numbers_07.png"
         },
         {
             "id": "PI-08",
@@ -87,8 +87,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3720,
             "reason": "",
-            "screenshot": "PI_08.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_08.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Name_SpecialChars_08.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_SpecialChars_08.png"
         },
         {
             "id": "PI-09",
@@ -96,8 +96,8 @@ acc_data = {
             "status": "FAIL",
             "durationMs": 6240,
             "reason": "Defect DEF-01: Website vẫn chấp nhận lưu chuỗi họ tên 101 ký tự 'A' mà không có cảnh báo hoặc cắt ngắn chuỗi.",
-            "screenshot": "PI_09.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_09.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Name_MaxLength_09.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_MaxLength_09.png"
         },
         {
             "id": "PI-10",
@@ -123,8 +123,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 4830,
             "reason": "",
-            "screenshot": "PI_12.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_12.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Gender_Update_12.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Gender_Update_12.png"
         },
         {
             "id": "PI-13",
@@ -132,8 +132,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 7650,
             "reason": "",
-            "screenshot": "PI_13.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_13.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Profile_Relogin_13.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_Relogin_13.png"
         },
         {
             "id": "PI-14",
@@ -141,8 +141,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 5920,
             "reason": "",
-            "screenshot": "PI_14.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_14.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Profile_MultiUpdate_14.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_MultiUpdate_14.png"
         },
         {
             "id": "PI-15",
@@ -159,8 +159,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3120,
             "reason": "",
-            "screenshot": "CP_01.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_01.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Password_Open_01.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Open_01.png"
         },
         {
             "id": "CP-02",
@@ -168,8 +168,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 4980,
             "reason": "",
-            "screenshot": "CP_02.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_02.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Password_Change_02.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Change_02.png"
         },
         {
             "id": "CP-03",
@@ -204,8 +204,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 6840,
             "reason": "",
-            "screenshot": "CP_02.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_02.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Password_Change_02.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Change_02.png"
         },
         {
             "id": "CP-07",
@@ -213,8 +213,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3520,
             "reason": "",
-            "screenshot": "CP_07.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_07.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Password_Empty_07.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Empty_07.png"
         },
         {
             "id": "CP-08",
@@ -222,8 +222,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3710,
             "reason": "",
-            "screenshot": "CP_08.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_08.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Password_Weak_08.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Weak_08.png"
         },
         {
             "id": "CP-09",
@@ -231,8 +231,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 3660,
             "reason": "",
-            "screenshot": "CP_09.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_09.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Password_Mismatch_09.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Mismatch_09.png"
         },
         {
             "id": "CP-10",
@@ -240,8 +240,8 @@ acc_data = {
             "status": "PASS",
             "durationMs": 4120,
             "reason": "",
-            "screenshot": "CP_10.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_10.png"
+            "screenshot": "ACCOUNT_MANAGEMENT_Password_SameOld_10.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_SameOld_10.png"
         },
         {
             "id": "CP-11",
@@ -271,8 +271,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 3940,
             "reason": "",
-            "screenshot": "ADDR_01.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_01.png"
+            "screenshot": "ADDRESS_BOOK_ViewEmpty_01.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_ViewEmpty_01.png"
         },
         {
             "id": "ADDR-2",
@@ -280,8 +280,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 4210,
             "reason": "",
-            "screenshot": "ADDR_02.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_02.png"
+            "screenshot": "ADDRESS_BOOK_ViewList_02.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_ViewList_02.png"
         },
         {
             "id": "ADDR-3",
@@ -289,8 +289,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 3120,
             "reason": "",
-            "screenshot": "ADDR_03.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_03.png"
+            "screenshot": "ADDRESS_BOOK_AuthRedirect_03.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_AuthRedirect_03.png"
         },
         {
             "id": "ADDR-4",
@@ -298,8 +298,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 3480,
             "reason": "",
-            "screenshot": "ADDR_04.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_04.png"
+            "screenshot": "ADDRESS_BOOK_OpenForm_04.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_OpenForm_04.png"
         },
         {
             "id": "ADDR-5",
@@ -307,8 +307,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 6850,
             "reason": "",
-            "screenshot": "ADDR_05.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_05.png"
+            "screenshot": "ADDRESS_BOOK_AddValid_05.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_AddValid_05.png"
         },
         {
             "id": "ADDR-6",
@@ -316,8 +316,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 5120,
             "reason": "",
-            "screenshot": "ADDR_05.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_05.png"
+            "screenshot": "ADDRESS_BOOK_AddValid_05.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_AddValid_05.png"
         },
         {
             "id": "ADDR-7",
@@ -334,8 +334,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 3610,
             "reason": "",
-            "screenshot": "ADDR_08.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_08.png"
+            "screenshot": "ADDRESS_BOOK_EmptyAll_08.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_EmptyAll_08.png"
         },
         {
             "id": "ADDR-9",
@@ -343,8 +343,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 3580,
             "reason": "",
-            "screenshot": "ADDR_09.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_09.png"
+            "screenshot": "ADDRESS_BOOK_MissingField_09.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_MissingField_09.png"
         },
         {
             "id": "ADDR-10",
@@ -361,8 +361,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 4890,
             "reason": "",
-            "screenshot": "ADDR_11.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_11.png"
+            "screenshot": "ADDRESS_BOOK_SwitchProvince_11.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_SwitchProvince_11.png"
         },
         {
             "id": "ADDR-12",
@@ -370,8 +370,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 3970,
             "reason": "",
-            "screenshot": "ADDR_12.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_12.png"
+            "screenshot": "ADDRESS_BOOK_InvalidStreet_12.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_InvalidStreet_12.png"
         },
         {
             "id": "ADDR-13",
@@ -379,8 +379,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 4120,
             "reason": "",
-            "screenshot": "ADDR_13.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_13.png"
+            "screenshot": "ADDRESS_BOOK_TrimSpace_13.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_TrimSpace_13.png"
         },
         {
             "id": "ADDR-14",
@@ -388,8 +388,8 @@ addr_data = {
             "status": "FAIL",
             "durationMs": 6840,
             "reason": "Defect DEF-08: Hệ thống cho phép thêm 2 địa chỉ trùng lặp hoàn toàn mà không có cảnh báo hoặc chặn trùng.",
-            "screenshot": "ADDR_14.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_14.png"
+            "screenshot": "ADDRESS_BOOK_Duplicate_14.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_Duplicate_14.png"
         },
         {
             "id": "ADDR-15",
@@ -406,8 +406,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 4350,
             "reason": "",
-            "screenshot": "ADDR_16.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_16.png"
+            "screenshot": "ADDRESS_BOOK_EditLoad_16.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_EditLoad_16.png"
         },
         {
             "id": "ADDR-17",
@@ -415,8 +415,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 5920,
             "reason": "",
-            "screenshot": "ADDR_17.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_17.png"
+            "screenshot": "ADDRESS_BOOK_EditValid_17.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_EditValid_17.png"
         },
         {
             "id": "ADDR-18",
@@ -424,8 +424,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 4110,
             "reason": "",
-            "screenshot": "ADDR_18.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_18.png"
+            "screenshot": "ADDRESS_BOOK_EditInvalid_18.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_EditInvalid_18.png"
         },
         {
             "id": "ADDR-19",
@@ -433,8 +433,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 3810,
             "reason": "",
-            "screenshot": "ADDR_19.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_19.png"
+            "screenshot": "ADDRESS_BOOK_CancelEdit_19.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_CancelEdit_19.png"
         },
         {
             "id": "ADDR-20",
@@ -442,8 +442,8 @@ addr_data = {
             "status": "FAIL",
             "durationMs": 6120,
             "reason": "Defect DEF-09: Phần tử checkbox/radio chuyển đổi địa chỉ mặc định không render trigger click được khi automation điều khiển.",
-            "screenshot": "ADDR_20.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_20.png"
+            "screenshot": "ADDRESS_BOOK_SetDefault_20.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_SetDefault_20.png"
         },
         {
             "id": "ADDR-21",
@@ -451,8 +451,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 5210,
             "reason": "",
-            "screenshot": "ADDR_21.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_21.png"
+            "screenshot": "ADDRESS_BOOK_DeleteConfirm_21.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_DeleteConfirm_21.png"
         },
         {
             "id": "ADDR-22",
@@ -460,8 +460,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 3950,
             "reason": "",
-            "screenshot": "ADDR_22.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_22.png"
+            "screenshot": "ADDRESS_BOOK_DeleteCancel_22.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_DeleteCancel_22.png"
         },
         {
             "id": "ADDR-23",
@@ -469,8 +469,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 4150,
             "reason": "",
-            "screenshot": "ADDR_23.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_23.png"
+            "screenshot": "ADDRESS_BOOK_DeleteDefaultBlocked_23.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_DeleteDefaultBlocked_23.png"
         },
         {
             "id": "ADDR-24",
@@ -478,8 +478,8 @@ addr_data = {
             "status": "PASS",
             "durationMs": 7890,
             "reason": "",
-            "screenshot": "ADDR_24.png",
-            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDR_24.png"
+            "screenshot": "ADDRESS_BOOK_ReloginPersist_24.png",
+            "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook/Screenshot/ADDRESS_BOOK_ReloginPersist_24.png"
         }
     ]
 }

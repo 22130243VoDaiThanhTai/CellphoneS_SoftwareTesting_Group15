@@ -15,8 +15,8 @@
       "durationMs": 29390,
       "actual": "Trang trả về HTTP 200, tiêu đề hiển thị 'Có 186 cửa hàng gần vị trí hiện tại của bạn', nhưng danh sách cửa hàng bị treo spinner (.lds-ring=True, cards=0) và bản đồ trống (mapHasContent=False). Nguyên nhân thực tế: SDK Map4D (api.map4d.vn) timeout gây lỗi JS 'ReferenceError: map4d is not defined' trong 0ce44b1.js làm gián đoạn mounted().",
       "reason": "Trang trả về HTTP 200, tiêu đề hiển thị 'Có 186 cửa hàng gần vị trí hiện tại của bạn', nhưng danh sách cửa hàng bị treo spinner (.lds-ring=True, cards=0) và bản đồ trống (mapHasContent=False). Nguyên nhân thực tế: SDK Map4D (api.map4d.vn) timeout gây lỗi JS 'ReferenceError: map4d is not defined' trong 0ce44b1.js làm gián đoạn mounted().",
-      "screenshot": "SL_01.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_01.png"
+      "screenshot": "STORE_LOCATOR_OpenPage_01.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_OpenPage_01.png"
     },
     {
       "id": "SL-02",
@@ -25,8 +25,8 @@
       "durationMs": 236,
       "actual": "Không thể thực hiện Chọn tỉnh TP. Hồ Chí Minh trên #boxSearchProvince: dropdown #boxSearchProvince chỉ có 1 option ('Chọn tỉnh/thành phố'), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().",
       "reason": "Không thể thực hiện Chọn tỉnh TP. Hồ Chí Minh trên #boxSearchProvince: dropdown #boxSearchProvince chỉ có 1 option ('Chọn tỉnh/thành phố'), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().",
-      "screenshot": "SL_02.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_02.png"
+      "screenshot": "STORE_LOCATOR_FilterProvince_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_FilterProvince_02.png"
     },
     {
       "id": "SL-03",
@@ -35,8 +35,8 @@
       "durationMs": 285,
       "actual": "Không thể thực hiện Chọn tỉnh + quận/huyện trên #boxSearchDistrict: dropdown #boxSearchProvince chỉ có 1 option ('Chọn tỉnh/thành phố'), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().",
       "reason": "Không thể thực hiện Chọn tỉnh + quận/huyện trên #boxSearchDistrict: dropdown #boxSearchProvince chỉ có 1 option ('Chọn tỉnh/thành phố'), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().",
-      "screenshot": "SL_03.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_03.png"
+      "screenshot": "STORE_LOCATOR_FilterDistrict_03.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_FilterDistrict_03.png"
     },
     {
       "id": "SL-04",
@@ -45,8 +45,8 @@
       "durationMs": 344,
       "actual": "Không thể thực hiện Đổi từ Tỉnh A sang Tỉnh B để kiểm tra reset #boxSearchDistrict: dropdown #boxSearchProvince chỉ có 1 option ('Chọn tỉnh/thành phố'), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().",
       "reason": "Không thể thực hiện Đổi từ Tỉnh A sang Tỉnh B để kiểm tra reset #boxSearchDistrict: dropdown #boxSearchProvince chỉ có 1 option ('Chọn tỉnh/thành phố'), #boxSearchDistrict có 1 option do lỗi mounted() từ Map4D chưa gọi getListProvince().",
-      "screenshot": "SL_04.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_04.png"
+      "screenshot": "STORE_LOCATOR_SwitchProvince_04.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SwitchProvince_04.png"
     },
     {
       "id": "SL-05",
@@ -55,8 +55,8 @@
       "durationMs": 1582,
       "actual": "Khi tìm kiếm 'Nguyễn Huệ', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
       "reason": "Khi tìm kiếm 'Nguyễn Huệ', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
-      "screenshot": "SL_05.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_05.png"
+      "screenshot": "STORE_LOCATOR_SearchStreet_05.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SearchStreet_05.png"
     },
     {
       "id": "SL-06",
@@ -65,8 +65,8 @@
       "durationMs": 2477,
       "actual": "Khi tìm kiếm 'Quận 1', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
       "reason": "Khi tìm kiếm 'Quận 1', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
-      "screenshot": "SL_06.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_06.png"
+      "screenshot": "STORE_LOCATOR_SearchAccent_06.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SearchAccent_06.png"
     },
     {
       "id": "SL-07",
@@ -75,8 +75,8 @@
       "durationMs": 2396,
       "actual": "Khi tìm kiếm 'NGUYEN HUE', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
       "reason": "Khi tìm kiếm 'NGUYEN HUE', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
-      "screenshot": "SL_07.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_07.png"
+      "screenshot": "STORE_LOCATOR_SearchCase_07.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SearchCase_07.png"
     },
     {
       "id": "SL-08",
@@ -85,8 +85,8 @@
       "durationMs": 1418,
       "actual": "Khi tìm kiếm '', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
       "reason": "Khi tìm kiếm '', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
-      "screenshot": "SL_08.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_08.png"
+      "screenshot": "STORE_LOCATOR_SearchEmpty_08.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SearchEmpty_08.png"
     },
     {
       "id": "SL-09",
@@ -95,8 +95,8 @@
       "durationMs": 1365,
       "actual": "Nhập '     ' không gây lỗi trang trắng, không lộ thông tin kỹ thuật backend.",
       "reason": "",
-      "screenshot": "SL_09.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_09.png"
+      "screenshot": "STORE_LOCATOR_SearchSpaces_09.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SearchSpaces_09.png"
     },
     {
       "id": "SL-10",
@@ -105,8 +105,8 @@
       "durationMs": 1363,
       "actual": "Nhập '@#$%^&*()[]{}' không gây lỗi trang trắng, không lộ thông tin kỹ thuật backend.",
       "reason": "",
-      "screenshot": "SL_10.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_10.png"
+      "screenshot": "STORE_LOCATOR_SearchSpecialChars_10.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SearchSpecialChars_10.png"
     },
     {
       "id": "SL-11",
@@ -115,8 +115,8 @@
       "durationMs": 1409,
       "actual": "Chuỗi '<b>test</b>' được giữ nguyên dạng text thường trong ô input, không bị render thành thẻ HTML <b>.",
       "reason": "",
-      "screenshot": "SL_11.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_11.png"
+      "screenshot": "STORE_LOCATOR_SearchHtmlText_11.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SearchHtmlText_11.png"
     },
     {
       "id": "SL-12",
@@ -125,8 +125,8 @@
       "durationMs": 1663,
       "actual": "Khi tìm kiếm 'a', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
       "reason": "Khi tìm kiếm 'a', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
-      "screenshot": "SL_12.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_12.png"
+      "screenshot": "STORE_LOCATOR_BoundaryMin1_12.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_BoundaryMin1_12.png"
     },
     {
       "id": "SL-13",
@@ -135,8 +135,8 @@
       "durationMs": 2608,
       "actual": "Đã nhập lần lượt 255 và 1000 ký tự 'a'; trang không bị treo/HTTP 500 (độ dài nhận trên DOM: 1000 ký tự).",
       "reason": "",
-      "screenshot": "SL_13.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_13.png"
+      "screenshot": "STORE_LOCATOR_BoundaryMax1000_13.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_BoundaryMax1000_13.png"
     },
     {
       "id": "SL-14",
@@ -145,8 +145,8 @@
       "durationMs": 1404,
       "actual": "Khi tìm kiếm 'zzzzqqq', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
       "reason": "Khi tìm kiếm 'zzzzqqq', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
-      "screenshot": "SL_14.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_14.png"
+      "screenshot": "STORE_LOCATOR_SearchNotFound_14.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_SearchNotFound_14.png"
     },
     {
       "id": "SL-15",
@@ -155,8 +155,8 @@
       "durationMs": 1400,
       "actual": "Khi tìm kiếm 'Nguyễn Huệ', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
       "reason": "Khi tìm kiếm 'Nguyễn Huệ', vùng #boxMap-stores vẫn kẹt ở biểu tượng tải (.lds-ring=True) với cards=0 và bộ lọc tỉnh rỗng (1 option) do lỗi Map4D SDK timeout.",
-      "screenshot": "SL_15.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_15.png"
+      "screenshot": "STORE_LOCATOR_ConflictProvinceSearch_15.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_ConflictProvinceSearch_15.png"
     },
     {
       "id": "SL-16",
@@ -165,8 +165,8 @@
       "durationMs": 132,
       "actual": "Khối đếm ghi 'Có 186 cửa hàng gần vị trí hiện tại của bạn' nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.",
       "reason": "Khối đếm ghi 'Có 186 cửa hàng gần vị trí hiện tại của bạn' nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.",
-      "screenshot": "SL_16.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_16.png"
+      "screenshot": "STORE_LOCATOR_CountMatch_16.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_CountMatch_16.png"
     },
     {
       "id": "SL-17",
@@ -175,8 +175,8 @@
       "durationMs": 115,
       "actual": "Khối đếm ghi 'Có 186 cửa hàng gần vị trí hiện tại của bạn' nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.",
       "reason": "Khối đếm ghi 'Có 186 cửa hàng gần vị trí hiện tại của bạn' nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.",
-      "screenshot": "SL_17.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_17.png"
+      "screenshot": "STORE_LOCATOR_StoreDetail_17.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_StoreDetail_17.png"
     },
     {
       "id": "SL-18",
@@ -185,8 +185,8 @@
       "durationMs": 99,
       "actual": "Khối đếm ghi 'Có 186 cửa hàng gần vị trí hiện tại của bạn' nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.",
       "reason": "Khối đếm ghi 'Có 186 cửa hàng gần vị trí hiện tại của bạn' nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.",
-      "screenshot": "SL_18.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_18.png"
+      "screenshot": "STORE_LOCATOR_MapMarker_18.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_MapMarker_18.png"
     },
     {
       "id": "SL-19",
@@ -195,8 +195,8 @@
       "durationMs": 105,
       "actual": "Khối đếm ghi 'Có 186 cửa hàng gần vị trí hiện tại của bạn' nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.",
       "reason": "Khối đếm ghi 'Có 186 cửa hàng gần vị trí hiện tại của bạn' nhưng danh sách thực tế chỉ render 0 thẻ cửa hàng (.lds-ring=True) và #boxMap-map trống hoàn toàn (mapHasContent=False), nên không thể chọn chi tiết hay đối chiếu marker/Chỉ đường.",
-      "screenshot": "SL_19.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_19.png"
+      "screenshot": "STORE_LOCATOR_Directions_19.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_Directions_19.png"
     },
     {
       "id": "SL-20",
@@ -205,8 +205,8 @@
       "durationMs": 90,
       "actual": "Trang hiển thị 16 liên kết tổng đài/cửa hàng định dạng tel: hợp lệ (ví dụ: tel:18002097, tel:18002063).",
       "reason": "",
-      "screenshot": "SL_20.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_20.png"
+      "screenshot": "STORE_LOCATOR_PhoneTelLink_20.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_PhoneTelLink_20.png"
     },
     {
       "id": "SL-21",
@@ -215,8 +215,8 @@
       "durationMs": 24466,
       "actual": "Sau khi tải lại trang (F5), bộ lọc tỉnh vẫn rỗng (1 option) và danh sách cửa hàng vẫn treo spinner do lỗi Map4D SDK.",
       "reason": "Sau khi tải lại trang (F5), bộ lọc tỉnh vẫn rỗng (1 option) và danh sách cửa hàng vẫn treo spinner do lỗi Map4D SDK.",
-      "screenshot": "SL_21.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_21.png"
+      "screenshot": "STORE_LOCATOR_RefreshState_21.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_RefreshState_21.png"
     },
     {
       "id": "SL-22",
@@ -225,8 +225,8 @@
       "durationMs": 52029,
       "actual": "Điều hướng Back/Forward quay lại đúng URL /dia-chi-cua-hang không gặp lỗi chuyển trang.",
       "reason": "",
-      "screenshot": "SL_22.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_22.png"
+      "screenshot": "STORE_LOCATOR_BackForward_22.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_BackForward_22.png"
     },
     {
       "id": "SL-23",
@@ -235,8 +235,8 @@
       "durationMs": 2865,
       "actual": "Không thể xác nhận danh sách kết quả cuối khi đổi bộ lọc nhanh vì #boxSearchProvince rỗng và danh sách cửa hàng treo spinner.",
       "reason": "Không thể xác nhận danh sách kết quả cuối khi đổi bộ lọc nhanh vì #boxSearchProvince rỗng và danh sách cửa hàng treo spinner.",
-      "screenshot": "SL_23.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_23.png"
+      "screenshot": "STORE_LOCATOR_RapidFilterSwitch_23.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_RapidFilterSwitch_23.png"
     },
     {
       "id": "SL-24",
@@ -245,8 +245,8 @@
       "durationMs": 25981,
       "actual": "Hai tab giữ từ khóa/trạng thái độc lập (Tab 1: 'Quận 1', Tab 2: 'Cầu Giấy'), không ghi đè lẫn nhau.",
       "reason": "",
-      "screenshot": "SL_24.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_24.png"
+      "screenshot": "STORE_LOCATOR_MultiTab_24.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_MultiTab_24.png"
     },
     {
       "id": "SL-25",
@@ -255,8 +255,8 @@
       "durationMs": 28182,
       "actual": "Trang hoạt động đồng nhất trước và sau khi đăng nhập tài khoản cá nhân ('Có 186 cửa hàng gần vị trí hiện tại của bạn').",
       "reason": "",
-      "screenshot": "SL_25.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_25.png"
+      "screenshot": "STORE_LOCATOR_AuthConsistency_25.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_AuthConsistency_25.png"
     },
     {
       "id": "SL-26",
@@ -265,8 +265,8 @@
       "durationMs": 3540,
       "actual": "Sau khi đăng xuất ở tab khác, tab cửa hàng vẫn tiếp tục nhập tìm kiếm không bị văng hay vòng lặp redirect.",
       "reason": "",
-      "screenshot": "SL_26.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_26.png"
+      "screenshot": "STORE_LOCATOR_LogoutOtherTab_26.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_LogoutOtherTab_26.png"
     },
     {
       "id": "SL-27",
@@ -275,8 +275,8 @@
       "durationMs": 52770,
       "actual": "Cho phép định vị (TP.HCM): trang chỉ hiện text 'Có 186 cửa hàng gần vị trí hiện tại của bạn', không render được danh sách sắp xếp theo khoảng cách (.lds-ring=True); Từ chối định vị: 'Có 186 cửa hàng gần vị trí hiện tại của bạn', trang không hiển thị thông báo hướng dẫn từ chối vị trí.",
       "reason": "Cho phép định vị (TP.HCM): trang chỉ hiện text 'Có 186 cửa hàng gần vị trí hiện tại của bạn', không render được danh sách sắp xếp theo khoảng cách (.lds-ring=True); Từ chối định vị: 'Có 186 cửa hàng gần vị trí hiện tại của bạn', trang không hiển thị thông báo hướng dẫn từ chối vị trí.",
-      "screenshot": "SL_27.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_27.png"
+      "screenshot": "STORE_LOCATOR_Geolocation_27.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_Geolocation_27.png"
     },
     {
       "id": "SL-28",
@@ -285,8 +285,8 @@
       "durationMs": 14402,
       "actual": "Đã vào trang giỏ hàng (https://cellphones.com.vn/cart/), kiểm tra không thực hiện đặt đơn; lưu ý trang /dia-chi-cua-hang gốc không tải được danh sách để đối chiếu.",
       "reason": "Trang /dia-chi-cua-hang bị treo spinner bởi Map4D nên không có danh sách gốc để đối chiếu với giỏ hàng; giỏ hàng thử nghiệm đã dọn sạch.",
-      "screenshot": "SL_28.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_28.png"
+      "screenshot": "STORE_LOCATOR_CartPickup_28.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_CartPickup_28.png"
     },
     {
       "id": "SL-29",
@@ -295,8 +295,8 @@
       "durationMs": 26449,
       "actual": "Giao diện mobile 390x844 hiển thị vừa khung (scrollWidth=390), ô tìm kiếm và dropdown không bị che khuất.",
       "reason": "",
-      "screenshot": "SL_29.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_29.png"
+      "screenshot": "STORE_LOCATOR_MobileResponsive_29.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_MobileResponsive_29.png"
     },
     {
       "id": "SL-30",
@@ -305,8 +305,8 @@
       "durationMs": 139,
       "actual": "Không chọn được tỉnh và không tải được danh sách cửa hàng thực tế (.lds-ring=True, provOptions=1) do lỗi khởi tạo Map4D.",
       "reason": "Không chọn được tỉnh và không tải được danh sách cửa hàng thực tế (.lds-ring=True, provOptions=1) do lỗi khởi tạo Map4D.",
-      "screenshot": "SL_30.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_30.png"
+      "screenshot": "STORE_LOCATOR_BoundaryZeroStore_30.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_BoundaryZeroStore_30.png"
     },
     {
       "id": "SL-31",
@@ -315,8 +315,8 @@
       "durationMs": 139,
       "actual": "Không chọn được tỉnh và không tải được danh sách cửa hàng thực tế (.lds-ring=True, provOptions=1) do lỗi khởi tạo Map4D.",
       "reason": "Không chọn được tỉnh và không tải được danh sách cửa hàng thực tế (.lds-ring=True, provOptions=1) do lỗi khởi tạo Map4D.",
-      "screenshot": "SL_31.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/SL_31.png"
+      "screenshot": "STORE_LOCATOR_NoDuplicate_31.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/STORE_LOCATOR_NoDuplicate_31.png"
     }
   ]
 }

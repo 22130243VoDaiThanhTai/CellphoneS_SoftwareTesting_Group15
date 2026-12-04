@@ -8,8 +8,13 @@ Kế hoạch Automation Testing cho **03 chức năng cá nhân (81 Test Cases)*
 
 ---
 
-## 2. Công cụ, Môi trường & Tổ chức Thư mục
-- **Ngôn ngữ & Framework:** Python 3.13 + Playwright (`playwright.sync_api`), `openpyxl`, `Pillow`.
+## 2. Công cụ, Chiến lược Triển khai (Ghost Inspector → Playwright) & Thư mục
+- **Giai đoạn 1 (`AccountManagement` & `AddressBook`):**
+  - Thiết kế và chạy bộ Test Case bằng **Ghost Inspector** (xuất 17 kịch bản `.json` ở `AccountManagement_Json/` và 20 kịch bản `.json` ở `AddressBook_Json/`, đã thay thế thông tin tài khoản bằng placeholder `${CELLPHONES_PHONE}`, `${CELLPHONES_PASSWORD}`).
+  - Xây dựng thêm script **Python + Playwright** (`test_account_management.py`, `test_address_book.py`) để tự động tái hiện chuyên sâu 10 Defect (`DEF-01`..`DEF-10`), chụp ảnh bước thực thi và sinh log ảnh.
+- **Giai đoạn 2 (`StoreLocator` – Chức năng thứ 3):**
+  - Do **Ghost Inspector hết hạn dùng thử (trial expired)**, toàn bộ 31 Test Cases `SL-01`..`SL-31` được triển khai trực tiếp bằng **Python 3.13 + Playwright (`playwright.sync_api`)** trong `StoreLocator/test_store_locator.py`.
+- **Công cụ hỗ trợ báo cáo:** `openpyxl`, `Pillow` (sinh báo cáo HTML/CSV/JSON, cập nhật Excel 81 cases, nhúng ảnh preview minh chứng).
 - **Trình duyệt:** Chromium (viewport mặc định `1280x800`; riêng các case responsive/mobile như `SL-29` chạy trên `390x844`).
 - **Tổ chức Test Scripts & Output (tuân thủ cấu trúc Group 15):**
   - Scripts chạy tự động: `Automation Testing Project - Group 15/22130100_LeQuangHuy/<ChucNang>/`

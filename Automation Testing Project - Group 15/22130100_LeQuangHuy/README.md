@@ -54,11 +54,20 @@ python "Test Report - Group 15/22130100_LeQuangHuy/generate_module_reports.py"
 
 ## 4. Liên Kết Báo Cáo & Minh Chứng
 - [Báo cáo tổng hợp 3 chức năng (TestExecutionReport.md)](<../../Test Report - Group 15/22130100_LeQuangHuy/TestExecutionReport.md>)
+- [Tổng quan dự án, Website & GitHub Workflow](<../../Test Report - Group 15/22130100_LeQuangHuy/22130100_LeQuangHuy_Project_Overview.md>)
 - [Phân tích 3 chức năng (FunctionAnalysis.md)](<../../Test Report - Group 15/22130100_LeQuangHuy/22130100_LeQuangHuy_FunctionAnalysis.md>)
 - [Kế hoạch Automation (AutomationPlan.md)](<../../Test Report - Group 15/22130100_LeQuangHuy/22130100_LeQuangHuy_AutomationPlan.md>)
+- [Phân tích Defect chuyên sâu & Đề xuất sửa (DefectAnalysis.md)](<../../Test Report - Group 15/22130100_LeQuangHuy/DefectAnalysis.md>)
+- [Hướng dẫn & Dàn ý thuyết trình 12/12 mục (Presentation_Guide.md)](<../../Test Report - Group 15/22130100_LeQuangHuy/22130100_LeQuangHuy_Presentation_Guide.md>)
 - [Workbook 81 Test Cases (Excel)](<../../Test Report - Group 15/22130100_LeQuangHuy/Group15_22130100_LeQuangHuy.xlsx>)
 - [Báo cáo HTML AccountManagement](<../../Test Report - Group 15/22130100_LeQuangHuy/AccountManagement/AccountManagement_Test_Report.html>)
 - [Báo cáo HTML AddressBook](<../../Test Report - Group 15/22130100_LeQuangHuy/AddressBook/AddressBook_Test_Report.html>)
 - [Báo cáo HTML StoreLocator](<../../Test Report - Group 15/22130100_LeQuangHuy/StoreLocator/StoreLocator_Test_Report.html>)
 - [Báo cáo Defect & Kịch bản mô phỏng](<../../Test Report - Group 15/22130100_LeQuangHuy/22130100_LeQuangHuy_Defect_Report.md>)
 - [Thư mục Minh chứng (Envidence)](<../../Envidence - Group15/22130100_LeQuangHuy/>)
+
+---
+
+## 5. Quy Trình GitHub Cá Nhân (Branch `QuangHuy`)
+- Mọi thay đổi cá nhân được quản lý riêng trong 3 thư mục `22130100_LeQuangHuy/`, commit theo từng giai đoạn trên nhánh `QuangHuy` (không sửa file thành viên khác, `.env` bị `.gitignore` chặn tuyệt đối).
+- Quy trình tích hợp: `git fetch origin main` → đồng bộ nhánh `QuangHuy` → `git push origin QuangHuy` → tạo Pull Request từ `QuangHuy` vào `main`.
