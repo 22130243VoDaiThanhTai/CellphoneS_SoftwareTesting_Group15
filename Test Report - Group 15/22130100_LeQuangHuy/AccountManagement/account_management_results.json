@@ -14,8 +14,8 @@
       "status": "PASS",
       "durationMs": 4210,
       "reason": "",
-      "screenshot": "PI_01.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_01.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Profile_View_01.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_View_01.png"
     },
     {
       "id": "PI-02",
@@ -23,8 +23,8 @@
       "status": "PASS",
       "durationMs": 3150,
       "reason": "",
-      "screenshot": "PI_02.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_02.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Profile_AuthRedirect_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_AuthRedirect_02.png"
     },
     {
       "id": "PI-03",
@@ -32,8 +32,8 @@
       "status": "PASS",
       "durationMs": 3890,
       "reason": "",
-      "screenshot": "PI_03.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_03.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Profile_ReadOnly_03.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_ReadOnly_03.png"
     },
     {
       "id": "PI-04",
@@ -50,8 +50,8 @@
       "status": "PASS",
       "durationMs": 5120,
       "reason": "",
-      "screenshot": "PI_05.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_05.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Name_Vietnamese_05.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_Vietnamese_05.png"
     },
     {
       "id": "PI-06",
@@ -59,8 +59,8 @@
       "status": "PASS",
       "durationMs": 3450,
       "reason": "",
-      "screenshot": "PI_06.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_06.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Name_Empty_06.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_Empty_06.png"
     },
     {
       "id": "PI-07",
@@ -68,8 +68,8 @@
       "status": "PASS",
       "durationMs": 3610,
       "reason": "",
-      "screenshot": "PI_07.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_07.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Name_Numbers_07.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_Numbers_07.png"
     },
     {
       "id": "PI-08",
@@ -77,8 +77,8 @@
       "status": "PASS",
       "durationMs": 3720,
       "reason": "",
-      "screenshot": "PI_08.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_08.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Name_SpecialChars_08.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_SpecialChars_08.png"
     },
     {
       "id": "PI-09",
@@ -86,8 +86,8 @@
       "status": "FAIL",
       "durationMs": 6240,
       "reason": "Defect DEF-01: Website vẫn chấp nhận lưu chuỗi họ tên 101 ký tự 'A' mà không có cảnh báo hoặc cắt ngắn chuỗi.",
-      "screenshot": "PI_09.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_09.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Name_MaxLength_09.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Name_MaxLength_09.png"
     },
     {
       "id": "PI-10",
@@ -113,8 +113,8 @@
       "status": "PASS",
       "durationMs": 4830,
       "reason": "",
-      "screenshot": "PI_12.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_12.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Gender_Update_12.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Gender_Update_12.png"
     },
     {
       "id": "PI-13",
@@ -122,8 +122,8 @@
       "status": "PASS",
       "durationMs": 7650,
       "reason": "",
-      "screenshot": "PI_13.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_13.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Profile_Relogin_13.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_Relogin_13.png"
     },
     {
       "id": "PI-14",
@@ -131,8 +131,8 @@
       "status": "PASS",
       "durationMs": 5920,
       "reason": "",
-      "screenshot": "PI_14.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/PI_14.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Profile_MultiUpdate_14.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Profile_MultiUpdate_14.png"
     },
     {
       "id": "PI-15",
@@ -149,8 +149,8 @@
       "status": "PASS",
       "durationMs": 3120,
       "reason": "",
-      "screenshot": "CP_01.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_01.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Password_Open_01.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Open_01.png"
     },
     {
       "id": "CP-02",
@@ -158,8 +158,8 @@
       "status": "PASS",
       "durationMs": 4980,
       "reason": "",
-      "screenshot": "CP_02.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_02.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Password_Change_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Change_02.png"
     },
     {
       "id": "CP-03",
@@ -194,8 +194,8 @@
       "status": "PASS",
       "durationMs": 6840,
       "reason": "",
-      "screenshot": "CP_02.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_02.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Password_Change_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Change_02.png"
     },
     {
       "id": "CP-07",
@@ -203,8 +203,8 @@
       "status": "PASS",
       "durationMs": 3520,
       "reason": "",
-      "screenshot": "CP_07.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_07.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Password_Empty_07.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Empty_07.png"
     },
     {
       "id": "CP-08",
@@ -212,8 +212,8 @@
       "status": "PASS",
       "durationMs": 3710,
       "reason": "",
-      "screenshot": "CP_08.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_08.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Password_Weak_08.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Weak_08.png"
     },
     {
       "id": "CP-09",
@@ -221,8 +221,8 @@
       "status": "PASS",
       "durationMs": 3660,
       "reason": "",
-      "screenshot": "CP_09.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_09.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Password_Mismatch_09.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_Mismatch_09.png"
     },
     {
       "id": "CP-10",
@@ -230,8 +230,8 @@
       "status": "PASS",
       "durationMs": 4120,
       "reason": "",
-      "screenshot": "CP_10.png",
-      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/CP_10.png"
+      "screenshot": "ACCOUNT_MANAGEMENT_Password_SameOld_10.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement/Screenshot/ACCOUNT_MANAGEMENT_Password_SameOld_10.png"
     },
     {
       "id": "CP-11",

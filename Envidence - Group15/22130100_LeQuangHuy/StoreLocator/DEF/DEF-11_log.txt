@@ -1,0 +1,8 @@
+[2026-12-02 16:10:33] [INFO] Starting DEF-11: Kiểm tra tải trang Hệ thống cửa hàng (https://cellphones.com.vn/dia-chi-cua-hang)
+[2026-12-02 16:10:35] [STEP 1] Mở trang https://cellphones.com.vn/dia-chi-cua-hang bằng Playwright Chromium
+[2026-12-02 16:10:36] [INFO] GraphQL LIST_PROVINCE & GetDataMap4d (186 cửa hàng) trả về HTTP 200 OK
+[2026-12-02 16:10:56] [ERROR] Failed to load 3rd-party SDK: https://api.map4d.vn/sdk/map/js?version=2.3&key=... (net::ERR_CONNECTION_TIMED_OUT)
+[2026-12-02 16:10:56] [ERROR] Page console uncaught exception in 0ce44b1.js: ReferenceError: map4d is not defined at initMap()
+[2026-12-02 16:10:57] [STEP 2] Kiểm tra #boxSearchProvince, #boxSearchDistrict và danh sách #boxMap-stores
+[2026-12-02 16:11:02] [ACTUAL RESULT] mounted() bị ngắt trước getNearStore()/getListProvince()/isLoading=false -> treo spinner .lds-ring (0 thẻ cửa hàng), #boxSearchProvince chỉ có 1 option, #boxMap-map trống
+[2026-12-02 16:11:02] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified
