@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Deep Exploratory Defect Probe Report</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; color: #1f2937; }
+  h1 { margin-bottom: 4px; }
+  .meta { color: #6b7280; margin-bottom: 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid #d1d5db; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; }
+  .badge { padding: 2px 8px; border-radius: 999px; font-weight: 600; font-size: 11px; }
+  .badge.defect { background: #fee2e2; color: #991b1b; }
+  .badge.pass { background: #dcfce7; color: #166534; }
+  .badge.error { background: #fef3c7; color: #92400e; }
+</style></head>
+<body>
+  <h1>Báo cáo Thăm dò Lỗi Nâng cao (Mục 3.6)</h1>
+  <div class="meta">Run at: 2026-12-02T11:24:16.570Z | Tổng kịch bản: 12 | Defect thực tế: <b>4</b> | Pass (không lỗi): 8</div>
+  <table>
+    <thead><tr><th>#</th><th>ID</th><th>Module</th><th>Nhóm kiểm thử</th><th>Kịch bản</th><th>Kết quả</th><th>Ghi nhận thực tế</th><th>Bằng chứng</th></tr></thead>
+    <tbody>
+    <tr class="pass">
+      <td>1</td>
+      <td><code>INS_PROBE_01</code></td>
+      <td>Installment</td>
+      <td>Variant Switching</td>
+      <td>Chuyển đổi biến thể 256GB -> 512GB và kiểm tra giá hiển thị trên PDP / Trả góp</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td>256GB (41.690.000đ | "Trả góp 0%") -> 512GB (48.490.000đ | "Trả góp 0%")</td>
+      <td><a href="./Screenshots/INS_PROBE_01_variant_switch.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="defect">
+      <td>2</td>
+      <td><code>INS_PROBE_02</code></td>
+      <td>Installment</td>
+      <td>State Management (F5 Refresh)</td>
+      <td>Mở popup Trả góp 0% trên PDP, sau đó nhấn F5 (Reload)</td>
+      <td><span class="badge defect">DEFECT</span></td>
+      <td>Mất hoàn toàn trạng thái popup Trả góp sau khi F5 reload tại https://cellphones.com.vn/iphone-18-pro-max.html (URL không lưu query/state).</td>
+      <td><a href="./Screenshots/INS_PROBE_02_after_reload.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="pass">
+      <td>3</td>
+      <td><code>INS_PROBE_04</code></td>
+      <td>Installment</td>
+      <td>Multi-tab</td>
+      <td>Mở song song 2 tab (256GB và 512GB) kiểm tra độc lập thông tin sản phẩm</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td>Tab 1: "iPhone 18 Pro Max 256GB" | Tab 2: "iPhone 18 Pro Max 512GB" — 2 tab hiển thị độc lập đúng biến thể.</td>
+      <td><a href="./Screenshots/INS_PROBE_04_multitab.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="defect">
+      <td>4</td>
+      <td><code>TRI_PROBE_01</code></td>
+      <td>Trade-in</td>
+      <td>Input Validation & Accessibility</td>
+      <td>Kiểm tra thuộc tính HTML5 required / aria-required và maxlength trên các ô nhập liệu Trade-in</td>
+      <td><span class="badge defect">DEFECT</span></td>
+      <td>Phát hiện 1 ô nhập liệu thiếu required và aria-required="true": [{"placeholder":"Nhập số IMEI của thiết bị để kiểm tra (Ví dụ: 031452154)","type":"","name":"imei","required":false,"ariaRequired":null,"maxLength":-1}]</td>
+      <td><a href="./Screenshots/TRI_PROBE_01_consult_form_dom.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="defect">
+      <td>5</td>
+      <td><code>TRI_PROBE_02</code></td>
+      <td>Trade-in</td>
+      <td>Boundary Value (300 chars & Special Chars)</td>
+      <td>Nhập chuỗi 300 ký tự và ký tự HTML/script vào ô tìm kiếm thiết bị cũ</td>
+      <td><span class="badge defect">DEFECT</span></td>
+      <td>Ô tìm kiếm thiết bị cũ không giới hạn maxlength (nhận đủ 303/303 ký tự); payload XSS không bị thực thi.</td>
+      <td><a href="./Screenshots/TRI_PROBE_02_long_search_300chars.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="defect">
+      <td>6</td>
+      <td><code>TRI_PROBE_03</code></td>
+      <td>Trade-in</td>
+      <td>Boundary Value & Validation (IMEI)</td>
+      <td>Nhập IMEI 20 số và ký tự chữ vào ô tra cứu S-BuyBack</td>
+      <td><span class="badge defect">DEFECT</span></td>
+      <td>Ô IMEI thiếu maxlength (maxlength=null), cho nhập 20 số ("12345678901234567890") và cả ký tự chữ ("ABCDE12345FGHIJ").</td>
+      <td><a href="./Screenshots/TRI_PROBE_03_imei_boundary.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="pass">
+      <td>7</td>
+      <td><code>TRI_PROBE_04</code></td>
+      <td>Trade-in</td>
+      <td>State Management (F5 Refresh)</td>
+      <td>Reload (F5) trang Thu cũ đổi mới</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td>URL trước reload: https://cellphones.com.vn/thu-cu-doi-moi | sau reload: https://cellphones.com.vn/thu-cu-doi-moi. Trang tải lại ổn định.</td>
+      <td><a href="./Screenshots/TRI_PROBE_04_refresh.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="pass">
+      <td>8</td>
+      <td><code>CHK_PROBE_01</code></td>
+      <td>Checkout Form</td>
+      <td>UX / Business Logic</td>
+      <td>Bỏ tick sản phẩm trong Giỏ hàng và kiểm tra nút Mua ngay (disabled tooltip/hướng dẫn)</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td>Trạng thái nút CTA trên /cart: []</td>
+      <td><a href="./Screenshots/CHK_PROBE_01_cart_unticked.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="pass">
+      <td>9</td>
+      <td><code>CHK_PROBE_02</code></td>
+      <td>Checkout Form</td>
+      <td>Boundary & VAT Business Logic</td>
+      <td>Kiểm tra giới hạn Ghi chú (>500 ký tự) và các trường Hóa đơn công ty (VAT) trên Checkout Form</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td>URL=https://cellphones.com.vn/cart/ | Note nhận -1 ký tự (maxlength=null) | VAT inputs: []</td>
+      <td><a href="./Screenshots/CHK_PROBE_02_checkout_form_boundary.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="pass">
+      <td>10</td>
+      <td><code>CHK_PROBE_03</code></td>
+      <td>Checkout Form</td>
+      <td>State Management (F5 Refresh)</td>
+      <td>Nhập Ghi chú/Email trên Checkout Form rồi nhấn F5 Reload</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td>Trang giữ nguyên dữ liệu sau F5 ("").</td>
+      <td><a href="./Screenshots/CHK_PROBE_03_after_reload.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="pass">
+      <td>11</td>
+      <td><code>CHK_PROBE_04</code></td>
+      <td>Checkout Form</td>
+      <td>State Management (Back/Forward)</td>
+      <td>Từ Checkout Form bấm Back về Cart rồi Forward lại Checkout</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td>Back URL: https://cellphones.com.vn/iphone-18-pro-max.html?state=PLysKoP6wE1YnjmHq3M477lXXaTQyA0JYGVYhFLG&code=fXnhQFnzcH678xmgo9sl8VppjbqRHr1MTKqVSYm3kpUTGPYVWQGKZUR1WhBXtjUP -> Forward URL: https://cellphones.com.vn/cart/ (ContentOK=true)</td>
+      <td><a href="./Screenshots/CHK_PROBE_04_back_forward.png">Xem ảnh</a></td>
+    </tr>
+    <tr class="pass">
+      <td>12</td>
+      <td><code>CHK_PROBE_05</code></td>
+      <td>Checkout Form</td>
+      <td>Multi-tab Sync</td>
+      <td>Mở /cart ở Tab 2 kiểm tra đồng bộ giỏ hàng với Tab 1</td>
+      <td><span class="badge pass">PASS</span></td>
+      <td>Tab 2 /cart tải thành công và đồng bộ giỏ hàng (body length=57264).</td>
+      <td><a href="./Screenshots/CHK_PROBE_05_multitab_cart.png">Xem ảnh</a></td>
+    </tr></tbody>
+  </table>
+</body></html>

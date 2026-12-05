@@ -11,6 +11,40 @@ STORE_URL = "https://cellphones.com.vn/dia-chi-cua-hang"
 LOGIN_URL = "https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2Fdia-chi-cua-hang"
 PDP_URL = "https://cellphones.com.vn/iphone-17-256gb.html"
 
+SHOT_NAMES = {
+    "SL-01": "STORE_LOCATOR_OpenPage_01.png",
+    "SL-02": "STORE_LOCATOR_FilterProvince_02.png",
+    "SL-03": "STORE_LOCATOR_FilterDistrict_03.png",
+    "SL-04": "STORE_LOCATOR_SwitchProvince_04.png",
+    "SL-05": "STORE_LOCATOR_SearchStreet_05.png",
+    "SL-06": "STORE_LOCATOR_SearchAccent_06.png",
+    "SL-07": "STORE_LOCATOR_SearchCase_07.png",
+    "SL-08": "STORE_LOCATOR_SearchEmpty_08.png",
+    "SL-09": "STORE_LOCATOR_SearchSpaces_09.png",
+    "SL-10": "STORE_LOCATOR_SearchSpecialChars_10.png",
+    "SL-11": "STORE_LOCATOR_SearchHtmlText_11.png",
+    "SL-12": "STORE_LOCATOR_BoundaryMin1_12.png",
+    "SL-13": "STORE_LOCATOR_BoundaryMax1000_13.png",
+    "SL-14": "STORE_LOCATOR_SearchNotFound_14.png",
+    "SL-15": "STORE_LOCATOR_ConflictProvinceSearch_15.png",
+    "SL-16": "STORE_LOCATOR_CountMatch_16.png",
+    "SL-17": "STORE_LOCATOR_StoreDetail_17.png",
+    "SL-18": "STORE_LOCATOR_MapMarker_18.png",
+    "SL-19": "STORE_LOCATOR_Directions_19.png",
+    "SL-20": "STORE_LOCATOR_PhoneTelLink_20.png",
+    "SL-21": "STORE_LOCATOR_RefreshState_21.png",
+    "SL-22": "STORE_LOCATOR_BackForward_22.png",
+    "SL-23": "STORE_LOCATOR_RapidFilterSwitch_23.png",
+    "SL-24": "STORE_LOCATOR_MultiTab_24.png",
+    "SL-25": "STORE_LOCATOR_AuthConsistency_25.png",
+    "SL-26": "STORE_LOCATOR_LogoutOtherTab_26.png",
+    "SL-27": "STORE_LOCATOR_Geolocation_27.png",
+    "SL-28": "STORE_LOCATOR_CartPickup_28.png",
+    "SL-29": "STORE_LOCATOR_MobileResponsive_29.png",
+    "SL-30": "STORE_LOCATOR_BoundaryZeroStore_30.png",
+    "SL-31": "STORE_LOCATOR_NoDuplicate_31.png",
+}
+
 
 def load_env(env_path):
     env = {}
@@ -91,8 +125,7 @@ class StoreLocatorTester:
         }""")
 
     def _save_shot(self, page, tc_id):
-        fname = tc_id.replace("-", "_") + ".png"
-        # Normalize SL-01 -> SL_01.png
+        fname = SHOT_NAMES.get(tc_id, tc_id.replace("-", "_") + ".png")
         path = os.path.join(self.screenshot_dir, fname)
         try:
             page.screenshot(path=path, full_page=False)

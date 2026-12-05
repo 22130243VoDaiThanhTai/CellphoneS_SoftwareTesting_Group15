@@ -36,7 +36,7 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 | PC-022 | Yes | Kiểm tra giảm tổng tiền khi xóa RAM | Yes (ASM8) |
 | PC-023 | Yes | Kiểm tra giá trị tạm tính 0đ khi cấu hình rỗng | Yes (ASM8) |
 | PC-024 | No | Chủ động skip: catalog online hiện tại không có SKU hết hàng khả dụng | No (ASM8) |
-| PC-025 | Yes | Acceptance giữ đúng Expected (tìm đúng tên CPU); khớp `G15_23130216_PC_001` | Yes (ASM8) |
+| PC-025 | Yes | Acceptance giữ đúng Expected (tìm đúng tên CPU); khớp `DEF-PC-001` | Yes (ASM8) |
 | PC-026 | Yes | Tìm chuỗi không khớp hiện rỗng và xóa từ khóa khôi phục danh sách | Yes (ASM8) |
 | PC-027 | No | Chủ động skip: UI Build PC hiện hành chưa hỗ trợ Lưu cấu hình vào tài khoản | No (ASM8) |
 | PC-028 | No | Chủ động skip: phụ thuộc PC-027 (chưa có chức năng Mở lại cấu hình đã lưu) | No (ASM8) |
@@ -44,9 +44,9 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 | PC-030 | Yes | Nhấp đúp nút chọn không thêm trùng CPU hoặc sai số lượng | Yes (ASM8) |
 | PC-031 | Yes | Tăng/giảm số lượng (+ / -) và hủy xác nhận xóa tại SL = 1 | Case mới Final |
 | PC-032 | Yes | F5 Reload vẫn giữ nguyên cấu hình từ `localStorage.buildPc` | Case mới Final |
-| PC-033 | Yes | Acceptance đồng bộ đa tab khi Reset; khớp `G15_23130216_PC_002` | Case mới Final |
-| PC-034 | Yes | Acceptance nhấn phím Escape đóng popup; khớp `G15_23130216_PC_003` | Case mới Final |
-| PC-035 | Yes | Acceptance tìm chuỗi 5 khoảng trắng; khớp `G15_23130216_PC_004` | Case mới Final |
+| PC-033 | Yes | Acceptance đồng bộ đa tab khi Reset; khớp `DEF-PC-002` | Case mới Final |
+| PC-034 | Yes | Acceptance nhấn phím Escape đóng popup; khớp `DEF-PC-003` | Case mới Final |
+| PC-035 | Yes | Acceptance tìm chuỗi 5 khoảng trắng; khớp `DEF-PC-004` | Case mới Final |
 | PC-036 | Yes | Responsive mobile 390×844 không tràn ngang | Case mới Final |
 | SF-001 | Yes | Smoke trang chủ Sforum: logo `#logo-header` và danh sách bài viết | Yes (ASM8) |
 | SF-002 | Yes | Tìm kiếm `'iPhone'` bằng Enter, kiểm tra URL, H1 và bài liên quan | Yes (ASM8) |
@@ -61,17 +61,17 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 | SF-011 | Yes | Tìm kiếm không phân biệt hoa/thường (`IPHONE`) | Case mới Final |
 | SF-012 | Yes | Nhấn Enter khi ô tìm kiếm rỗng giữ nguyên trang chủ | Case mới Final |
 | SF-013 | Yes | Nhập chuỗi 5 khoảng trắng và Enter không điều hướng lỗi | Case mới Final |
-| SF-014 | Yes | Acceptance từ khóa kỹ thuật `C++`; khớp `G15_23130216_SF_002` | Case mới Final |
+| SF-014 | Yes | Acceptance từ khóa kỹ thuật `C++`; khớp `DEF-SF-002` | Case mới Final |
 | SF-015 | Yes | Nhập thẻ HTML `<b>test</b>` không render HTML (an toàn XSS) | Case mới Final |
 | SF-016 | Yes | Từ khóa biên tối thiểu 1 ký tự (`a`) hoạt động không lỗi | Case mới Final |
-| SF-017 | Yes | Acceptance từ khóa biên 300 ký tự `'a'`; khớp `G15_23130216_SF_001` | Case mới Final |
+| SF-017 | Yes | Acceptance từ khóa biên 300 ký tự `'a'`; khớp `DEF-SF-001` | Case mới Final |
 | SF-018 | Yes | URL bài viết không tồn tại trả về HTTP 404 và trang thông báo rõ ràng | Case mới Final |
 | SF-019 | Yes | Truy cập trực tiếp `/sforum/search` thiếu tham số không lỗi 5xx | Case mới Final |
-| SF-020 | Yes | Acceptance `/sforum/search?tim_kiem=` rỗng; khớp `G15_23130216_SF_003` | Case mới Final |
+| SF-020 | Yes | Acceptance `/sforum/search?tim_kiem=` rỗng; khớp `DEF-SF-003` | Case mới Final |
 | SF-021 | Yes | Tải lại trang (`F5`) tại kết quả tìm kiếm giữ nguyên từ khóa và danh sách | Case mới Final |
 | SF-022 | Yes | Điều hướng `Back`/`Forward` giữa chi tiết bài viết và kết quả tìm kiếm | Case mới Final |
 | SF-023 | Yes | Mở 2 tab Sforum độc lập tìm `'iPhone'` và `'Samsung'` không xung đột | Case mới Final |
-| SF-024 | Yes | Acceptance trang Chủ đề hot `#Black Friday`; khớp `G15_23130216_SF_004` | Case mới Final |
+| SF-024 | Yes | Acceptance trang Chủ đề hot (chọn động thẻ đầu tiên trên `CHỦ ĐỀ HOT`, ví dụ `#Black Friday` / `#ĐTCL mùa 19`); khớp `DEF-SF-004` | Case mới Final |
 | SF-025 | Yes | Responsive mobile 390×844 không tràn ngang | Case mới Final |
 | ST-001 | Yes | Smoke Store Locator: số thẻ `.boxMap-store` khớp `.boxMap-store-count` | Yes (ASM8) |
 | ST-002 | Yes | Lọc `Hồ Chí Minh` kiểm tra địa chỉ cửa hàng vật lý cùng tỉnh | Yes (ASM8) |
@@ -82,21 +82,21 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 | ST-007 | Yes | Lọc tỉnh miền Trung (`Đà Nẵng`) khớp số lượng và địa chỉ | Case mới Final |
 | ST-008 | Yes | Lọc tỉnh miền Tây (`Cần Thơ`) hiển thị cửa hàng thuộc Cần Thơ | Case mới Final |
 | ST-009 | Yes | Bản đồ Map4D hiển thị `canvas`/`iframe` và tắt spinner `.lds-ring` | Case mới Final |
-| ST-010 | Yes | Acceptance mọi cửa hàng Hà Nội có đủ `tel:` và Maps; khớp `G15_23130216_ST_001` | Case mới Final |
+| ST-010 | Yes | Acceptance mọi cửa hàng Hà Nội có đủ `tel:` và Maps; khớp `DEF-ST-001` | Case mới Final |
 | ST-011 | Yes | Không có bản ghi địa chỉ cửa hàng trùng lặp trong `Hồ Chí Minh` | Case mới Final |
 | ST-012 | Yes | Bấm `"Hiển thị thông tin tất cả cửa hàng"` khôi phục danh sách toàn quốc | Case mới Final |
 | ST-013 | Yes | Dropdown có `>50` tỉnh/thành và danh sách quận cập nhật theo tỉnh | Case mới Final |
-| ST-014 | Yes | Acceptance ô tìm kiếm cửa hàng với `'zzzzqqq999'`; khớp `G15_23130216_ST_002` | Case mới Final |
+| ST-014 | Yes | Acceptance ô tìm kiếm cửa hàng với `'zzzzqqq999'`; khớp `DEF-ST-002` | Case mới Final |
 | ST-015 | Yes | Nhập `<b>test</b>` vào ô tìm kiếm cửa hàng không render HTML (XSS) | Case mới Final |
 | ST-016 | Yes | Nhập chuỗi 5 khoảng trắng không gây treo hay lộ lỗi backend | Case mới Final |
 | ST-017 | Yes | Nhập ký tự đặc biệt `@#$%^&*()[]{}` không gây crash giao diện | Case mới Final |
 | ST-018 | Yes | Nhập biên 1 ký tự và 255 ký tự không gây HTTP 500/trắng trang | Case mới Final |
 | ST-019 | Yes | 100% liên kết `a[href^="tel:"]` tại Hồ Chí Minh đúng định dạng `tel:0...` | Case mới Final |
-| ST-020 | Yes | Acceptance `F5` sau khi lọc `HCM/Quận 1` giữ bộ lọc; khớp `G15_23130216_ST_003` | Case mới Final |
+| ST-020 | Yes | Acceptance `F5` sau khi lọc `HCM/Quận 1` giữ bộ lọc; khớp `DEF-ST-003` | Case mới Final |
 | ST-021 | Yes | Điều hướng sang trang chủ `/` rồi `Back` về `/dia-chi-cua-hang` | Case mới Final |
 | ST-022 | Yes | Đổi nhanh liên tiếp 3 tỉnh (`HCM -> Hà Nội -> Đà Nẵng`) đúng tỉnh cuối | Case mới Final |
 | ST-023 | Yes | Mở 2 tab Store Locator lọc 2 tỉnh khác nhau độc lập không xung đột | Case mới Final |
-| ST-024 | Yes | Acceptance không phát sinh `pageerror` JS khi tải trang; khớp `G15_23130216_ST_004` | Case mới Final |
+| ST-024 | Yes | Acceptance không phát sinh `pageerror` JS khi tải trang; khớp `DEF-ST-004` | Case mới Final |
 | ST-025 | Yes | Responsive mobile 390×844 không tràn ngang | Case mới Final |
 
 ## Tổ chức, thực thi và thu kết quả
@@ -122,8 +122,8 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 - [x] Thực thi baseline toàn bộ 71 test (`final-20261202225613-13186`: 53 Passed, 15 Failed, 3 Skipped, 437,55s).
 - [x] Triage 3 lỗi script/selector (`SF-022`, `ST-003`, `ST-012`), sửa đúng theo DOM thực và chạy targeted rerun (`final-20261202231053-13710`: 3/3 Passed, 14,41s).
 - [x] Xác minh 12 defect thực tế (4 Build PC, 4 Sforum, 4 Store Locator) với đầy đủ ảnh chụp, log JSON và giữ 12 acceptance test ở trạng thái `Failed`.
-- [x] Chạy kiểm chứng script demo bảo vệ `npm run demo:defect` cho `G15_23130216_PC_001` (`REPRODUCED`, exit code `0`).
-- [ ] Đồng bộ sheet cá nhân lên bảng online `Group15_Defects`, tạo Pull Request vào `main` và tham gia chạy Full Suite tích hợp toàn nhóm.
+- [x] Chạy kiểm chứng script demo bảo vệ `npm run demo:defect` cho `DEF-PC-001` (`REPRODUCED`, exit code `0`).
+- [x] Đã đồng bộ dữ liệu cá nhân lên cả 3 bảng dùng chung Google Drive (`Group15_Defects.xlsm`, `Group15_FunctionAnalysis_TestDesign_TestCases.xlsm`, `Group15_Task_Assignment_Progress.xlsm`), tải báo cáo/minh chứng lên thư mục Drive chung, tạo Pull Request (`PR #16`, `PR #22`) vào `main` và tham gia chạy tích hợp toàn nhóm ngày 04/12/2026.
 
 ## Đối chiếu Final ngày 02/12/2026
 

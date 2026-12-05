@@ -1,14 +1,14 @@
 # Test Execution Report — Quách Hồng Nhân, 23130216
 
-Cập nhật ngày **02/12/2026** cho ba chức năng cá nhân **Build PC (PC)**, **Sforum (SF)** và **Store Locator (ST)** trên website thực tế CellphoneS (`https://cellphones.com.vn`). Bao gồm lượt chạy baseline đầy đủ 71 khai báo test (`final-20261202225613-13186`), lượt chạy kiểm chứng lại 3 case lỗi script/DOM (`final-20261202231053-13710`) và lượt chạy demo bảo vệ `G15_23130216_PC_001`. Không phải lượt chạy Full Suite toàn nhóm; không gộp nhiều lượt thành một lượt chạy đơn lẻ.
+Cập nhật ngày **02/12/2026** cho ba chức năng cá nhân **Build PC (PC)**, **Sforum (SF)** và **Store Locator (ST)** trên website thực tế CellphoneS (`https://cellphones.com.vn`). Bao gồm lượt chạy baseline đầy đủ 71 khai báo test (`final-20261202225613-13186`), lượt chạy kiểm chứng lại 3 case lỗi script/DOM (`final-20261202231053-13710`) và lượt chạy demo bảo vệ `DEF-PC-001`. Không phải lượt chạy Full Suite toàn nhóm; không gộp nhiều lượt thành một lượt chạy đơn lẻ.
 
 ## Kiểm chứng lại 3 case lỗi script/selector và chạy demo defect ngày 02/12/2026
 
 - **Targeted rerun `final-20261202231053-13710`**: chạy lại đúng 3 case (`SF-022`, `ST-003`, `ST-012`) từng thất bại ở baseline do hydration/selector không khớp DOM thật (không phải lỗi nghiệp vụ riêng). Kết quả đạt **3 Passed / 0 Failed / 0 Skipped**, tổng thời gian **14,41 giây**: [HTML](Integration/runs/final-20261202231053-13710/report/index.html), [JSON](Integration/runs/final-20261202231053-13710/report/execution-summary.json).
   - `SF-022` (`2,8s`, Passed): ở baseline, thao tác `fill('iPhone')` + `Enter` chạy ngay sau `domcontentloaded` trước khi input tìm kiếm hoàn tất hydrate sự kiện bàn phím. Bổ sung click focus và retry `Enter` 1 lần trong helper `find()` giúp điều hướng `Back`/`Forward` đạt ổn định.
-  - `ST-003` (`5,4s`, Passed): ở baseline, lọc `Hồ Chí Minh → Quận 1` trả về 4 cửa hàng bán lẻ đúng Quận 1 kèm 1 bản ghi kho nội bộ `CellphoneS Kho tổng Hồ Chí Minh` (cùng nguyên nhân dữ liệu kho lẫn vào danh sách bán lẻ như `G15_23130216_ST_001` đã kiểm chứng ở `ST-010`). Đồng bộ bộ lọc bỏ tiền tố `CellphoneS Kho` cho `ST-003` giống `ST-002`/`ST-004` để tách bạch kiểm tra lọc địa chỉ với kiểm tra dữ liệu kho ở `ST-010`.
+  - `ST-003` (`5,4s`, Passed): ở baseline, lọc `Hồ Chí Minh → Quận 1` trả về 4 cửa hàng bán lẻ đúng Quận 1 kèm 1 bản ghi kho nội bộ `CellphoneS Kho tổng Hồ Chí Minh` (cùng nguyên nhân dữ liệu kho lẫn vào danh sách bán lẻ như `DEF-ST-001` đã kiểm chứng ở `ST-010`). Đồng bộ bộ lọc bỏ tiền tố `CellphoneS Kho` cho `ST-003` giống `ST-002`/`ST-004` để tách bạch kiểm tra lọc địa chỉ với kiểm tra dữ liệu kho ở `ST-010`.
   - `ST-012` (`4,5s`, Passed): ở baseline, script gọi `selectOption({ index: 0 })` lên `<option disabled>Chọn tỉnh/thành phố</option>` nên bị timeout 20s. Trên DOM thực tế của CellphoneS, thao tác khôi phục toàn quốc là bấm nút `"Hiển thị thông tin tất cả cửa hàng"`; đã cập nhật đúng selector và bước kiểm thử tương ứng.
-- **Demo tái hiện defect `G15_23130216_PC_001`**: chạy lệnh `PW_HEADLESS=1 npm run demo:defect` (`defects/reproduce-defect.cjs`), exit code `0`, in kết quả **`REPRODUCED`**. Payload GraphQL `ProductBuildPC` ghi nhận truy vấn gửi `filter_price: { from: 0, to: 0 }` kèm tên CPU chính xác `"CPU Intel Core i5 12400F"`, làm danh sách trả về rỗng/sai dòng. Bằng chứng gồm 2 ảnh chụp trước/sau và tệp quan sát tại [JSON demo](../../Envidence%20-%20Group15/23130216_QuachHongNhan/Build%20PC/defect-demo/buildpc-search-1796224914941/attempt-buildpc-search-1796224914941.json). Demo báo `REPRODUCED` chỉ xác nhận tái hiện lỗi; acceptance test `PC-025` vẫn giữ trạng thái `Failed`.
+- **Demo tái hiện defect `DEF-PC-001`**: chạy lệnh `PW_HEADLESS=1 npm run demo:defect` (`defects/reproduce-defect.cjs`), exit code `0`, in kết quả **`REPRODUCED`**. Payload GraphQL `ProductBuildPC` ghi nhận truy vấn gửi `filter_price: { from: 0, to: 0 }` kèm tên CPU chính xác `"CPU Intel Core i5 12400F"`, làm danh sách trả về rỗng/sai dòng. Bằng chứng gồm 2 ảnh chụp trước/sau và tệp quan sát tại [JSON demo](../../Envidence%20-%20Group15/23130216_QuachHongNhan/Build%20PC/defect-demo/buildpc-search-1796224914941/attempt-buildpc-search-1796224914941.json). Demo báo `REPRODUCED` chỉ xác nhận tái hiện lỗi; acceptance test `PC-025` vẫn giữ trạng thái `Failed`.
 
 ## Kết quả runner thực tế ngày 02/12/2026
 
@@ -51,21 +51,21 @@ Workbook [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xl
 
 | Test Case ID | Quan sát thực tế ở baseline | Phân loại | Trạng thái sau triage | Liên kết Defect |
 |---|---|---|---|---|
-| `PC-025` | Tìm `"CPU Intel Core i5 12400F"` nhưng kết quả đầu trả `"CPU Intel Core i9 14900KF (Tray)"` và các CPU AMD Ryzen | Lỗi website (tìm kiếm) | Giữ `Failed` | `G15_23130216_PC_001` |
-| `PC-033` | Reset ở Tab A còn 0 linh kiện nhưng Tab B vẫn hiển thị `1` linh kiện (`.build-component-complete` count = `1`) | Lỗi website (đồng bộ đa tab) | Giữ `Failed` | `G15_23130216_PC_002` |
-| `PC-034` | Nhấn `Escape` khi mở modal CPU nhưng ô tìm kiếm trong modal vẫn `visible` | Lỗi website (bàn phím/modal) | Giữ `Failed` | `G15_23130216_PC_003` |
-| `PC-035` | Nhập 5 dấu cách `'     '` vào ô tìm kiếm CPU làm danh sách tụt về `0` sản phẩm | Lỗi website (không trim input) | Giữ `Failed` | `G15_23130216_PC_004` |
-| `SF-014` | Tìm `"C++"` nhưng H1 hiển thị `"Bạn đang tìm kiếm: C"` (bị xóa dấu `+`) | Lỗi website (validation/strip ký tự) | Giữ `Failed` | `G15_23130216_SF_002` |
-| `SF-017` | Tìm 300 ký tự `'a'` trả HTTP 403 `"Website đang bảo trì"`, mất toàn bộ H1 và giao diện Sforum | Lỗi website (biên độ dài / 403) | Giữ `Failed` | `G15_23130216_SF_001` |
-| `SF-020` | Mở `/sforum/search?tim_kiem=` trả HTTP 200 với H1 cụt `"Bạn đang tìm kiếm:"` và treo skeleton vô hạn | Lỗi website (ngoại lệ tham số rỗng) | Giữ `Failed` | `G15_23130216_SF_003` |
+| `PC-025` | Tìm `"CPU Intel Core i5 12400F"` nhưng kết quả đầu trả `"CPU Intel Core i9 14900KF (Tray)"` và các CPU AMD Ryzen | Lỗi website (tìm kiếm) | Giữ `Failed` | `DEF-PC-001` |
+| `PC-033` | Reset ở Tab A còn 0 linh kiện nhưng Tab B vẫn hiển thị `1` linh kiện (`.build-component-complete` count = `1`) | Lỗi website (đồng bộ đa tab) | Giữ `Failed` | `DEF-PC-002` |
+| `PC-034` | Nhấn `Escape` khi mở modal CPU nhưng ô tìm kiếm trong modal vẫn `visible` | Lỗi website (bàn phím/modal) | Giữ `Failed` | `DEF-PC-003` |
+| `PC-035` | Nhập 5 dấu cách `'     '` vào ô tìm kiếm CPU làm danh sách tụt về `0` sản phẩm | Lỗi website (không trim input) | Giữ `Failed` | `DEF-PC-004` |
+| `SF-014` | Tìm `"C++"` nhưng H1 hiển thị `"Bạn đang tìm kiếm: C"` (bị xóa dấu `+`) | Lỗi website (validation/strip ký tự) | Giữ `Failed` | `DEF-SF-002` |
+| `SF-017` | Tìm 300 ký tự `'a'` trả HTTP 403 `"Website đang bảo trì"`, mất toàn bộ H1 và giao diện Sforum | Lỗi website (biên độ dài / 403) | Giữ `Failed` | `DEF-SF-001` |
+| `SF-020` | Mở `/sforum/search?tim_kiem=` trả HTTP 200 với H1 cụt `"Bạn đang tìm kiếm:"` và treo skeleton vô hạn | Lỗi website (ngoại lệ tham số rỗng) | Giữ `Failed` | `DEF-SF-003` |
 | `SF-022` | `fill('iPhone')` + `Enter` chạy trước khi input kịp hydrate nên URL vẫn ở `/sforum` | Lỗi timing script | **Passed** tại rerun `final-20261202231053-13710` | Không phải defect |
-| `SF-024` | Mở Chủ đề hot `#Black Friday` (`/sforum/tag/black-friday`) hiển thị `"Không có bài viết nào."` dù có 4 bài `NỔI BẬT NHẤT` | Lỗi website (dữ liệu tag mâu thuẫn) | Giữ `Failed` | `G15_23130216_SF_004` |
-| `ST-003` | Danh sách `HCM / Quận 1` lẫn thêm 1 kho `CellphoneS Kho tổng Hồ Chí Minh` không ghi Quận 1 | Khớp mẫu kho nội bộ (`ST_001`) + lọc kiểm chứng địa chỉ | **Passed** tại rerun `final-20261202231053-13710` | Ghi nhận bổ sung vào `G15_23130216_ST_001` |
-| `ST-010` | Danh sách Hà Nội chứa 2 kho nội bộ (`Kho tổng Hà Nội`, `Kho giao hàng Online`) thiếu `tel:` và Google Maps | Lỗi website (dữ liệu kho lẫn bán lẻ) | Giữ `Failed` | `G15_23130216_ST_001` |
+| `SF-024` | Mở Chủ đề hot `#Black Friday` (`/sforum/tag/black-friday`) hiển thị `"Không có bài viết nào."` dù có 4 bài `NỔI BẬT NHẤT` | Lỗi website (dữ liệu tag mâu thuẫn) | Giữ `Failed` | `DEF-SF-004` |
+| `ST-003` | Danh sách `HCM / Quận 1` lẫn thêm 1 kho `CellphoneS Kho tổng Hồ Chí Minh` không ghi Quận 1 | Khớp mẫu kho nội bộ (`ST_001`) + lọc kiểm chứng địa chỉ | **Passed** tại rerun `final-20261202231053-13710` | Ghi nhận bổ sung vào `DEF-ST-001` |
+| `ST-010` | Danh sách Hà Nội chứa 2 kho nội bộ (`Kho tổng Hà Nội`, `Kho giao hàng Online`) thiếu `tel:` và Google Maps | Lỗi website (dữ liệu kho lẫn bán lẻ) | Giữ `Failed` | `DEF-ST-001` |
 | `ST-012` | Script chọn `<option disabled>Chọn tỉnh/thành phố</option>` thay vì bấm nút `"Hiển thị thông tin tất cả cửa hàng"` | Lỗi selector script | **Passed** tại rerun `final-20261202231053-13710` | Không phải defect |
-| `ST-014` | Nhập `'zzzzqqq999'` + `Enter` tại `Hồ Chí Minh` vẫn giữ nguyên toàn bộ `51` cửa hàng | Lỗi website (ô tìm kiếm không lọc) | Giữ `Failed` | `G15_23130216_ST_002` |
-| `ST-020` | Nhấn `F5` sau khi lọc `HCM/Quận 1` (5 cửa hàng) làm mất bộ lọc và quay về `186` cửa hàng | Lỗi website (không lưu state URL) | Giữ `Failed` | `G15_23130216_ST_003` |
-| `ST-024` | Tải trang `/dia-chi-cua-hang` phát sinh 2 lỗi `Uncaught TypeError` (`clientWidth`, `unshift`) | Lỗi website (runtime JS) | Giữ `Failed` | `G15_23130216_ST_004` |
+| `ST-014` | Nhập `'zzzzqqq999'` + `Enter` tại `Hồ Chí Minh` vẫn giữ nguyên toàn bộ `51` cửa hàng | Lỗi website (ô tìm kiếm không lọc) | Giữ `Failed` | `DEF-ST-002` |
+| `ST-020` | Nhấn `F5` sau khi lọc `HCM/Quận 1` (5 cửa hàng) làm mất bộ lọc và quay về `186` cửa hàng | Lỗi website (không lưu state URL) | Giữ `Failed` | `DEF-ST-003` |
+| `ST-024` | Tải trang `/dia-chi-cua-hang` phát sinh 2 lỗi `Uncaught TypeError` (`clientWidth`, `unshift`) | Lỗi website (runtime JS) | Giữ `Failed` | `DEF-ST-004` |
 
 ## Lịch sử được giữ để đối chiếu
 
@@ -79,8 +79,14 @@ Workbook [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xl
 
 - Toàn bộ lượt chạy thực thi trên phiên khách sạch của `https://cellphones.com.vn`, không lưu thông tin đăng nhập, không đặt hàng/thanh toán và không làm ảnh hưởng dữ liệu người dùng khác.
 - Guard HTTP 403/CAPTCHA hoạt động xuyên suốt các lượt chạy; chỉ tách ngoại lệ có kiểm soát cho `SF-017` để ghi nhận chính xác defect biên độ dài 300 ký tự mà không chặn 33 test hợp lệ phía sau.
-- Công việc còn lại ở cấp nhóm: ghép phần kiểm thử cá nhân vào nhánh `main` qua Pull Request, thống nhất phạm vi chức năng trùng (`Store Locator`), đồng bộ sheet cá nhân vào file online `Group15_Defects` và chạy Full Suite tích hợp toàn nhóm.
+- Công việc còn lại ở cấp nhóm: gộp PR mới nhất của nhánh `HongNhan` và nhánh tích hợp nhóm vào `main`, hoàn thiện bản thuyết trình Google Slides chung của Group 15.
 
 ## Cấu trúc theo main ngày 02/12/2026
 
 Mã nguồn lưu trong `Automation Testing Project - Group 15/23130216_QuachHongNhan/` (`Build PC/BuildPC.spec.mjs`, `Sforum/Sforum.spec.cjs`, `Store Locator/StoreLocator.spec.cjs`). Báo cáo tổng hợp, hai file Excel chuẩn mẫu nhóm và ba trang HTML di động lưu tại `Test Report - Group 15/23130216_QuachHongNhan/`; ảnh chụp và log lưu tại `Envidence - Group15/23130216_QuachHongNhan/` theo từng chức năng và `Integration/runs/`.
+
+## Cập nhật đồng bộ nhóm ngày 04/12/2026
+
+- **Thống nhất mã Defect ID theo quy ước nhóm:** chuẩn hóa 12 mã lỗi sang `DEF-PC-001..004`, `DEF-SF-001..004`, `DEF-ST-001..004` (đồng bộ với `DEF-PD/CP/RV-*` và `DEF-CHK/INS/TRI-*`); giữ nguyên tên thư mục minh chứng `G15_23130216_*` để không làm đứt liên kết lịch sử.
+- **Ổn định selector động trên Sforum sau lượt tích hợp ngày 04/12:** ở lượt chạy tích hợp toàn nhóm (`g261204084616-21328`, bộ cá nhân đạt `55 Passed / 13 Failed / 3 Skipped`), phát sinh 1 lỗi selector do bài đầu trang chủ Sforum đổi chuyên mục từ `Đánh giá` sang `Trên tay` (`SF-005`) và thẻ mùa `#Black Friday` hết đợt (`SF-024`). Đã cập nhật `SF-005` dùng selector chuyên mục `a[href="/sforum/danh-gia"], a[href="/sforum/tu-van"]` và `SF-024` chọn động thẻ đầu tiên `main a[href^="/sforum/tag/"]`. Kiểm chứng trực tiếp ngày 04/12: `SF-005` **Passed** (`1,5s`), `SF-024` tiếp tục **Failed** đúng lỗi thật `DEF-SF-004` (`"Không có bài viết nào."` trên `#ĐTCL mùa 19`).
+- **Đồng bộ Google Drive dùng chung của Group 15:** đã đồng bộ đủ dữ liệu cá nhân lên 3 bảng chính thức (`Group15_FunctionAnalysis_TestDesign_TestCases.xlsm`, `Group15_Task_Assignment_Progress.xlsm`, `Group15_Defects.xlsm`) và thư mục minh chứng `23130216_QuachHongNhan` tại `https://drive.google.com/drive/folders/1p5FU-0mUDFVY5X3w3062FPIvfkfenEuy`.

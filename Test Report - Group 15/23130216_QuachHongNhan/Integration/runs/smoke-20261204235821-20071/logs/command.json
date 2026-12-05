@@ -1,0 +1,12 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "-g",
+    "PC-001|SF-001|SF-005|ST-001"
+  ],
+  "runId": "smoke-20261204235821-20071",
+  "startedAt": "2026-12-04T16:58:22.648Z",
+  "node": "v22.23.5"
+}

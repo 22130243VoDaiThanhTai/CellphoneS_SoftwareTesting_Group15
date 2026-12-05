@@ -24,15 +24,18 @@
 ## 2. Phân Tích Chi Tiết Kết Quả Theo Từng Module
 
 ### 2.1. AccountManagement (17 Passed, 1 Failed, 8 Skipped)
+- **Phương thức triển khai:** Bộ Test Case ghi nhận qua **Ghost Inspector** (`AccountManagement_Json/` — 17 file `.json`, ảnh minh chứng tại `Envidence/.../AccountManagement/Screenshot/`) kết hợp **Python Playwright** (`test_account_management.py`) tái hiện 7 Defect (`DEF-01`..`DEF-07`).
 - **Failed (`PI-09` → `DEF-01`):** Ô Họ và tên chấp nhận chuỗi vượt quá 100 ký tự mà không chặn hoặc báo lỗi validation.
 - **Skipped (8 cases):** 3 case OTP (`CP-03..05`) do đổi mật khẩu khi đã đăng nhập thực tế không yêu cầu OTP SMS; 5 case còn lại (`PI-04`, `PI-10`, `PI-11`, `PI-15`, `CP-11`) gộp chung kiểm chứng qua các kịch bản tương ứng.
 
 ### 2.2. AddressBook (19 Passed, 2 Failed, 3 Skipped)
+- **Phương thức triển khai:** Bộ Test Case ghi nhận qua **Ghost Inspector** (`AddressBook_Json/` — 20 file `.json`, ảnh minh chứng tại `Envidence/.../AddressBook/Screenshot/`) kết hợp **Python Playwright** (`test_address_book.py`) tái hiện 3 Defect (`DEF-08`..`DEF-10`).
 - **Failed (`ADDR-14` → `DEF-08`):** Hệ thống cho phép thêm mới 2 bản ghi địa chỉ trùng lặp hoàn toàn mà không cảnh báo.
 - **Failed (`ADDR-20` → `DEF-09`):** Nút thiết lập địa chỉ mặc định không cập nhật ngay DOM hoặc bị trễ đồng bộ khi reload.
 - **Skipped (3 cases):** `ADDR-7`, `ADDR-10`, `ADDR-15` đã gộp chung luồng hoặc kiểm tra tuần tự dropdown.
 
 ### 2.3. StoreLocator – Thực thi ngày 02/12/2026 (10 Passed, 20 Failed, 1 Skipped | Thời gian: 283.6s)
+- **Phương thức triển khai:** Chuyển sang viết code **Python Playwright (`test_store_locator.py`)** chạy toàn bộ 31 kịch bản do **Ghost Inspector hết hạn trial**. Tự động mở trình duyệt, kiểm thử đa tab, đăng nhập/đăng xuất Smember bằng `.env`, giả lập Geolocation, kiểm tra giỏ hàng (không đặt đơn, tự dọn giỏ), kiểm tra mobile `390x844` và chụp đủ 31 ảnh minh chứng.
 - **10 Passed:**
   - An toàn nhập liệu & biên chuỗi dài (`SL-09` khoảng trắng, `SL-10` ký tự đặc biệt, `SL-11` giữ nguyên text `<b>test</b>` không render HTML, `SL-13` nhập 255 & 1000 ký tự `'a'` không gây HTTP 500/trắng trang).
   - Liên kết số điện thoại `tel:` (`SL-20`: 16 liên kết hợp lệ).
@@ -55,4 +58,4 @@ Chi tiết xem tại [22130100_LeQuangHuy_Defects.xlsx](22130100_LeQuangHuy_Defe
 ## 4. Liên Kết Minh Chứng (Envidence - Group15)
 - `AccountManagement`: [Ảnh & DEF](../../Envidence%20-%20Group15/22130100_LeQuangHuy/AccountManagement)
 - `AddressBook`: [Ảnh & DEF](../../Envidence%20-%20Group15/22130100_LeQuangHuy/AddressBook)
-- `StoreLocator`: [31 ảnh SL_01..SL_31](../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot)
+- `StoreLocator`: [31 ảnh STORE_LOCATOR_<Action>_01..31](../../Envidence%20-%20Group15/22130100_LeQuangHuy/StoreLocator/Screenshot)

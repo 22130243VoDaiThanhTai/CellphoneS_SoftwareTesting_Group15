@@ -1,0 +1,24 @@
+{
+  "defectId": "DEF-PC-001",
+  "attempt": "buildpc-search-1796403514907",
+  "startedAt": "2026-12-04T16:58:35.066Z",
+  "viewport": "1280x800",
+  "url": "https://cellphones.com.vn/may-tinh-de-ban/build-pc.html",
+  "reproduced": true,
+  "httpStatus": 200,
+  "searchedExactName": "CPU Intel Core i5 12400F",
+  "beforeImage": "attempt-buildpc-search-1796403514907-before.png",
+  "graphqlStatus": 200,
+  "returnedTop5": [
+    "CPU AMD Ryzen 7 7700X (WOF)",
+    "CPU Intel Core i7 14700K",
+    "CPU Intel Core Ultra 5 225F (Tray)",
+    "CPU AMD Ryzen 7 9700X",
+    "CPU Intel Core i3 14100 (Tray)"
+  ],
+  "graphqlQuery": " query ProductBuildPC{ products( filter: { static: { name:\"CPU Intel Core i5 12400F\", categories: [\"1010\"], province_id: 30, stock: { from: 1 }, stock_available_id: [46, 4920], }, dynamic: { } }, page: 1, size: 10, ) { general{ product_id name url_path attributes child_product product_components product_component_detai",
+  "afterImage": "attempt-buildpc-search-1796403514907-after-search.png",
+  "firstMatchesSearchedName": false,
+  "cleanup": "Không chọn linh kiện, không thêm giỏ, không gửi đơn hàng.",
+  "finishedAt": "2026-12-04T16:58:39.392Z"
+}

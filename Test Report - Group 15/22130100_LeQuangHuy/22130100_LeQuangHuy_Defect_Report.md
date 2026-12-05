@@ -103,7 +103,7 @@
 - **Mô tả:** Khi truy cập `https://cellphones.com.vn/dia-chi-cua-hang`, API GraphQL (`LIST_PROVINCE`, `GetDataMap4d` trả 186 cửa hàng) phản hồi HTTP 200 OK. Tuy nhiên script `0ce44b1.js` gọi `initMap()` dùng `new map4d.Map(...)` không kiểm tra ngoại lệ. Khi `api.map4d.vn` timeout (`net::ERR_CONNECTION_TIMED_OUT`), `mounted()` ném `ReferenceError: map4d is not defined` và bị ngắt trước khi gọi `getNearStore()`, `getListProvince()` và đặt `isLoading = false`.
 - **Kết quả thực tế:** Danh sách `#boxMap-stores` kẹt vĩnh viễn ở spinner `.lds-ring` (0 thẻ cửa hàng), dropdown `#boxSearchProvince` chỉ có 1 option mặc định, vùng `#boxMap-map` trống.
 - **Tần suất tái hiện:** Always (3/3 lần kiểm tra ngày 02/12/2026)
-- **Minh chứng:** `SL_01.png`, `SL_02.png`, `SL_16.png` trong `Envidence - Group15/22130100_LeQuangHuy/StoreLocator/Screenshot/`
+- **Minh chứng:** `DEF-11_step1_ui.png`, `DEF-11_step2_ui.png`, `DEF-11_result_ui.png`, `DEF-11_log.png`, `DEF-11_log.txt` (tại `Envidence - Group15/22130100_LeQuangHuy/StoreLocator/DEF/` — chụp từ `STORE_LOCATOR_OpenPage_01.png`, `STORE_LOCATOR_FilterProvince_02.png`, `STORE_LOCATOR_CountMatch_16.png`)
 
 ---
 
