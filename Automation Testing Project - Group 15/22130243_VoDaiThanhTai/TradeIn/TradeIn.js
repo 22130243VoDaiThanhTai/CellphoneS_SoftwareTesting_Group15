@@ -37,11 +37,11 @@ const IMEI_TEST_FIXTURE = '';
 
 const BASE_URL = 'https://cellphones.com.vn';
 const TRADE_IN_URL = `${BASE_URL}/thu-cu-doi-moi`;
-const HEADLESS = false;           // false: nhìn thấy trình duyệt; true: chạy nền
+const HEADLESS = process.env.GROUP15_HEADLESS === '1';           // false: nhìn thấy trình duyệt; true: chạy nền
 const SLOW_MO_MS = 80;            // Tăng lên 150-300 nếu muốn quan sát thao tác chậm hơn
 const ACTION_TIMEOUT = 15000;
 const SEARCH_WAIT_MS = 1400;      // Chờ AJAX/autocomplete cập nhật
-const OUTPUT_DIR = path.join(__dirname, 'tradein-test-results');
+const OUTPUT_DIR = process.env.GROUP15_OUTPUT_DIR || path.join(__dirname, 'tradein-test-results');
 const VIDEOS_DIR = path.join(OUTPUT_DIR, 'videos');
 // ===================================================================
 
@@ -654,6 +654,12 @@ async function openConsultForm(page) {
 }
 
 async function runCase(page, id, name, fn) {
+  const groupBlock = process.env.GROUP15_BLOCK_FILE;
+  if (groupBlock && fs.existsSync(groupBlock)) return { id, name, status:'SKIPPED', durationMs:0, reason:'HTTP403/CAPTCHA đã chặn lượt nhóm.' };
+  if (groupBlock) page.on('response', response => {
+    if (response.status() === 403 && response.request().isNavigationRequest() && new URL(response.url()).hostname === 'cellphones.com.vn')
+      fs.writeFileSync(groupBlock, JSON.stringify({reason:'HTTP403',url:response.url()}));
+  });
   const started = Date.now();
   console.log(`\n[${id}] ${name}`);
   try {
@@ -822,7 +828,9 @@ function writeExecutionReports(summary) {
   console.log(`CSV report  : ${csvPath}`);
   console.log(`JSON detail : ${jsonPath}`);
   console.log(`Screenshots : ${OUTPUT_DIR}`);
-  console.log(`Videos      : ${VIDEOS_DIR} (video toàn bộ phiên được lưu tại đây)`);
+  console.log(process.env.GROUP15_RUN_ID && process.env.GROUP15_VIDEO !== '1'
+    ? 'Videos      : Tắt trong lượt nhóm; đã lưu screenshot/log.'
+    : `Videos      : ${VIDEOS_DIR}`);
 }
 
 async function main() {
@@ -833,7 +841,8 @@ async function main() {
   const context = await browser.newContext({
     viewport: { width: 1440, height: 900 },
     locale: 'vi-VN',
-    recordVideo: { dir: VIDEOS_DIR, size: { width: 1440, height: 900 } }
+    recordVideo: process.env.GROUP15_RUN_ID && process.env.GROUP15_VIDEO !== '1'
+      ? undefined : { dir: VIDEOS_DIR, size: { width: 1440, height: 900 } }
   });
   const results = [];
 
@@ -1436,12 +1445,18 @@ async function main() {
   ];
 
   try {
-    for (const [id, name, fn] of cases) {
+    for (const [id, name, fn] of (process.env.GROUP15_CASE_LIMIT ? cases.slice(0, Number(process.env.GROUP15_CASE_LIMIT)) : cases)) {
       const page = await context.newPage();
       page.setDefaultTimeout(ACTION_TIMEOUT);
       page.setDefaultNavigationTimeout(60000);
       const result = await runCase(page, id, name, fn);
       results.push(result);
+      // Lưu ngay kết quả đã chạy, không chờ đóng browser/video.
+      if (process.env.GROUP15_RESULT_FILE) {
+        fs.writeFileSync(process.env.GROUP15_RESULT_FILE, JSON.stringify({
+          checkpoint: true, results, updatedAt: new Date().toISOString()
+        }, null, 2));
+      }
       await page.close().catch(() => {});
     }
   } finally {

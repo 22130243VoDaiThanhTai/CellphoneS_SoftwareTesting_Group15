@@ -2,6 +2,7 @@ const { test, expect } = require('@playwright/test');
 const cases = require('./data/cart.json');
 const { runGhostInspectorCase, saveVideoEvidence } = require('./support/ghost-runner');
 
+if (process.env.GROUP15_RESULT_FILE) require('../../../integration/preconditions.cjs').register(test, cases);
 test.describe('CellphoneS - Chức năng Giỏ hàng (Cart - 20 Test Cases)', () => {
   for (const testCase of cases) {
     test(`${testCase.name} @cart`, async ({ page }, testInfo) => {

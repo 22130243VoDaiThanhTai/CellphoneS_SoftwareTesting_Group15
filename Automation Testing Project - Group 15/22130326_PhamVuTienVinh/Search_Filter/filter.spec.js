@@ -7,6 +7,7 @@ async function clickSamsungBrand(page) {
   await samsungBtn.click({ force: true });
 }
 
+if (process.env.GROUP15_RESULT_FILE) require('../../../integration/preconditions.cjs').register(test, []);
 test.describe('Module Filter - CellphoneS Automation', () => {
 
   test('TC_Filter_12: Filter_ByBrand', async ({ page }) => {
