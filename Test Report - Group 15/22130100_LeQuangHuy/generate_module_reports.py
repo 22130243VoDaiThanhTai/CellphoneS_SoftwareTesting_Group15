@@ -634,13 +634,13 @@ generate_json_results(addr_data, os.path.join(addr_dir, "address_book_results.js
 generate_csv_report(addr_data, os.path.join(addr_dir, "AddressBook_Test_Report.csv"))
 generate_html_report(addr_data, "CellphoneS Address Book", os.path.join(addr_dir, "AddressBook_Test_Report.html"))
 
-# Store Locator (read real execution JSON)
-sl_dir = os.path.join(BASE_REPORT_DIR, "StoreLocator")
-sl_json_path = os.path.join(sl_dir, "store_locator_results.json")
-if os.path.exists(sl_json_path):
-    with open(sl_json_path, "r", encoding="utf-8") as f:
-        sl_data = json.load(f)
-    generate_csv_report(sl_data, os.path.join(sl_dir, "StoreLocator_Test_Report.csv"))
-    generate_html_report(sl_data, "CellphoneS Store Locator", os.path.join(sl_dir, "StoreLocator_Test_Report.html"))
+# Promotions (read real execution JSON)
+pr_dir = os.path.join(BASE_REPORT_DIR, "Promotions")
+pr_json_path = os.path.join(pr_dir, "promotions_results.json")
+if os.path.exists(pr_json_path):
+    with open(pr_json_path, "r", encoding="utf-8") as f:
+        pr_data = json.load(f)
+    generate_csv_report(pr_data, os.path.join(pr_dir, "Promotions_Test_Report.csv"))
+    generate_html_report(pr_data, "CellphoneS Promotions (Danh sách Khuyến mãi)", os.path.join(pr_dir, "Promotions_Test_Report.html"))
 
 print("All reports generated successfully!")

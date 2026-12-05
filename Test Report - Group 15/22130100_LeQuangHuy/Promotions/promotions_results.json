@@ -1,0 +1,322 @@
+{
+  "project": "CellphoneS Promotions",
+  "site": "https://cellphones.com.vn/danh-sach-khuyen-mai",
+  "runAt": "2026-12-05T07:39:42Z",
+  "durationMs": 215492,
+  "total": 31,
+  "passed": 29,
+  "failed": 2,
+  "skipped": 0,
+  "results": [
+    {
+      "id": "PROMO-01",
+      "name": "Mở trang Danh sách Khuyến mãi",
+      "status": "PASS",
+      "durationMs": 10302,
+      "actual": "HTTP 200, tiêu đề 'Danh Sách Khuyến Mãi', hiển thị 61 sản phẩm KM và 203 ảnh hợp lệ (broken=0).",
+      "reason": "",
+      "screenshot": "PROMOTIONS_OpenPage_01.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_OpenPage_01.png"
+    },
+    {
+      "id": "PROMO-02",
+      "name": "Chuyển tab nhóm ngành chính ở đầu trang",
+      "status": "PASS",
+      "durationMs": 6433,
+      "actual": "Đã chuyển qua 3 tab nhóm đầu trang: [('Phụ kiện, PC', True), ('Gia dụng, Điện máy', True), ('Điện thoại, Tablet', True)].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_FilterMainGroup_02.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterMainGroup_02.png"
+    },
+    {
+      "id": "PROMO-03",
+      "name": "Lọc khuyến mãi theo danh mục LAPTOP",
+      "status": "PASS",
+      "durationMs": 3010,
+      "actual": "Hiển thị 20 sản phẩm Laptop khuyến mãi (ví dụ: ['Laptop Lenovo LOQ 15IRH11E 83Y9003VVN', 'Laptop Acer Gaming Aspire 7 A715-59G-59RD']).",
+      "reason": "",
+      "screenshot": "PROMOTIONS_FilterLaptop_03.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterLaptop_03.png"
+    },
+    {
+      "id": "PROMO-04",
+      "name": "Lọc khuyến mãi theo danh mục ĐIỆN THOẠI",
+      "status": "PASS",
+      "durationMs": 2851,
+      "actual": "Danh sách cập nhật 20 điện thoại khuyến mãi (ví dụ: ['Samsung Galaxy Z Fold 6 12GB 256GB', 'OPPO Find N3 16GB 512GB']), không lẫn danh sách Laptop.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_FilterPhone_04.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterPhone_04.png"
+    },
+    {
+      "id": "PROMO-05",
+      "name": "Lọc khuyến mãi theo danh mục MÁY TÍNH BẢNG",
+      "status": "PASS",
+      "durationMs": 2781,
+      "actual": "Hiển thị 20 Tablet khuyến mãi (ví dụ: ['iPad Pro M4 13 inch 5G 2TB I Chính hãng Apple Việt Nam', 'iPad Pro M4 13 inch Wifi 2TB Nano I Chính hãng Apple Việt Nam']).",
+      "reason": "",
+      "screenshot": "PROMOTIONS_FilterTablet_05.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterTablet_05.png"
+    },
+    {
+      "id": "PROMO-06",
+      "name": "Khôi phục danh sách khi chọn lại TẤT CẢ",
+      "status": "PASS",
+      "durationMs": 2831,
+      "actual": "Bấm TẤT CẢ khôi phục đầy đủ 20 sản phẩm khuyến mãi nổi bật.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_FilterAllReset_06.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterAllReset_06.png"
+    },
+    {
+      "id": "PROMO-07",
+      "name": "Chuyển bộ sưu tập deal chủ đề (Góc học, Âm thanh, An ninh...)",
+      "status": "PASS",
+      "durationMs": 10918,
+      "actual": "Chuyển 4 bộ sưu tập trả về 3 nhóm sản phẩm riêng biệt: {'TRẠM ÂM THANH': ['Samsung Galaxy S25 Plus 256GB', 'Samsung Galaxy S25 Ultra 12GB 256GB'], 'QUÀ KHỎE XINH': ['Máy Massage cổ vai gáy Philips PPM3522', 'Mặt nạ ánh sáng sinh học Halio Pureglow Ultralite Silicone Led Face Mask'], 'AN NINH': ['Samsung Galaxy S25 Plus 256GB', 'Samsung Galaxy S25 Ultra 12GB 256GB'], 'NÂNG CẤP GÓC HỌC': ['Laptop Lenovo LOQ 15IRH11E 83Y9003VVN', 'Màn hình Gaming LG UltraGear 27G411A-B 27 inch']}.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_CollectionTabs_07.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_CollectionTabs_07.png"
+    },
+    {
+      "id": "PROMO-08",
+      "name": "Lọc theo nhóm ngành lớn (Điện thoại, Máy tính, Phụ kiện)",
+      "status": "PASS",
+      "durationMs": 9597,
+      "actual": "Danh sách cập nhật đúng theo từng nhóm ngành lớn: {'MÁY TÍNH - THIẾT BỊ VĂN PHÒNG': ['Apple MacBook Pro 14 M6 12 CPU 12 GPU 16GB 1TB 2026', 'Apple MacBook Pro PROLED XDR 14 M5 PRO 15CPU 16GPU 24GB 1TB 2026'], 'PHỤ KIỆN': ['Sạc Anker Nano A121D 1C 45W màn hình LED thông minh New OTA For iPhone 18', 'Pin sạc dự phòng Magsafe Belkin UltraCharge Slim 10000mAh Qi2 25W (CCC)'], 'ĐIỆN THOẠI - MÁY TÍNH BẢNG': ['OPPO Pad Mini Wifi 8GB 256GB', 'iPad mini (2026) Wifi 128GB']}.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_BigCategoryTabs_08.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_BigCategoryTabs_08.png"
+    },
+    {
+      "id": "PROMO-09",
+      "name": "Sắp xếp sản phẩm khuyến mãi Giá Thấp - Cao",
+      "status": "PASS",
+      "durationMs": 8971,
+      "actual": "Cả 2 khối đều sắp xếp giá tăng dần chính xác: Block1=[1690000, 4290000, 6690000, 7690000], Block2=[3490000, 3590000, 3790000, 5990000].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_SortPriceAsc_09.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_SortPriceAsc_09.png"
+    },
+    {
+      "id": "PROMO-10",
+      "name": "Sắp xếp sản phẩm khuyến mãi Giá Cao - Thấp",
+      "status": "PASS",
+      "durationMs": 9096,
+      "actual": "Cả 2 khối đều sắp xếp giá giảm dần chính xác: Block1=[45990000, 44490000, 43990000, 43490000], Block2=[71490000, 42390000, 38390000, 34490000].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_SortPriceDesc_10.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_SortPriceDesc_10.png"
+    },
+    {
+      "id": "PROMO-11",
+      "name": "Sắp xếp Khuyến mãi HOT và Phổ biến + trạng thái active",
+      "status": "PASS",
+      "durationMs": 5051,
+      "actual": "Các tab Khuyến mãi HOT / Phổ biến chuyển đổi mượt và đánh dấu viền active #141C8F chính xác.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_SortHotPopular_11.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_SortHotPopular_11.png"
+    },
+    {
+      "id": "PROMO-12",
+      "name": "Đối chiếu logic giá khuyến mãi và badge % giảm",
+      "status": "PASS",
+      "durationMs": 3435,
+      "actual": "Đã kiểm tra 50 sản phẩm: 100% giá mới < giá cũ và khớp badge giảm giá (sai số <= 1%).",
+      "reason": "",
+      "screenshot": "PROMOTIONS_PriceDiscountMath_12.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_PriceDiscountMath_12.png"
+    },
+    {
+      "id": "PROMO-13",
+      "name": "Chuyển tab Ưu đãi thanh toán (Thẻ NH, Trả sau, Ví điện tử)",
+      "status": "PASS",
+      "durationMs": 6143,
+      "actual": "Cả 4 tab ưu đãi thanh toán chuyển đổi và active đúng: ['MỞ THẺ NHẬN QUÀ', 'MUA TRƯỚC TRẢ SAU', 'ƯU ĐÃI VÍ ĐIỆN TỬ', 'ƯU ĐÃI THẺ NGÂN HÀNG'].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_PaymentPromoTabs_13.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_PaymentPromoTabs_13.png"
+    },
+    {
+      "id": "PROMO-14",
+      "name": "Điều hướng từ thẻ khuyến mãi sang trang chi tiết sản phẩm",
+      "status": "PASS",
+      "durationMs": 7158,
+      "actual": "Click 'Samsung Galaxy S25 Plus 256GB' mở đúng trang chi tiết https://cellphones.com.vn/dien-thoai-samsung-galaxy-s25-plus.html.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_ProductRedirect_14.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_ProductRedirect_14.png"
+    },
+    {
+      "id": "PROMO-15",
+      "name": "Form nhận tin KM: bỏ trống Email và SĐT rồi bấm Đăng ký",
+      "status": "PASS",
+      "durationMs": 4162,
+      "actual": "Hệ thống chặn gửi và hiển thị cảnh báo: ['Bạn chưa điền đúng email'].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_NewsletterEmpty_15.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterEmpty_15.png"
+    },
+    {
+      "id": "PROMO-16",
+      "name": "Form nhận tin KM: nhập Email sai định dạng",
+      "status": "PASS",
+      "durationMs": 2433,
+      "actual": "Hệ thống từ chối Email sai định dạng và báo rõ: ['Bạn chưa điền đúng email\\nBạn chưa điền đúng email'].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_NewsletterInvalidEmail_16.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterInvalidEmail_16.png"
+    },
+    {
+      "id": "PROMO-17",
+      "name": "Form nhận tin KM: nhập SĐT không hợp lệ",
+      "status": "PASS",
+      "durationMs": 2799,
+      "actual": "Hệ thống kiểm tra và báo lỗi SĐT: ['Bạn chưa điền đúng số điện thoại\\nBạn chưa điền đúng email'].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_NewsletterInvalidPhone_17.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterInvalidPhone_17.png"
+    },
+    {
+      "id": "PROMO-18",
+      "name": "Form nhận tin KM: nhập chuỗi chứa thẻ HTML <b>test</b>",
+      "status": "PASS",
+      "durationMs": 2641,
+      "actual": "Chuỗi '<b>test</b>' được xử lý an toàn dạng text thường và bị chặn validation: ['Bạn chưa điền đúng email\\nBạn chưa điền đúng số điện thoại'].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_NewsletterHtmlInput_18.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterHtmlInput_18.png"
+    },
+    {
+      "id": "PROMO-19",
+      "name": "Form nhận tin KM: kiểm tra biên Email dài 255 ký tự",
+      "status": "PASS",
+      "durationMs": 2465,
+      "actual": "Hệ thống nhận/kiểm tra chuỗi biên 255 ký tự không treo giao diện hay lỗi HTTP 500 (msgs=['Xin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.\\nBạn chưa điền đúng email']).",
+      "reason": "",
+      "screenshot": "PROMOTIONS_NewsletterBoundary_19.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterBoundary_19.png"
+    },
+    {
+      "id": "PROMO-20",
+      "name": "Form nhận tin KM: nhập Email có khoảng trắng thừa",
+      "status": "PASS",
+      "durationMs": 2468,
+      "actual": "Hệ thống kiểm tra Email có khoảng trắng và phản hồi đúng: ['Bạn chưa điền đúng email\\nXin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.'].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_NewsletterSpaces_20.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterSpaces_20.png"
+    },
+    {
+      "id": "PROMO-21",
+      "name": "Form nhận tin KM: chưa tick đồng ý Chính sách bảo mật",
+      "status": "FAIL",
+      "durationMs": 2993,
+      "actual": "Dù bỏ tick checkbox đồng ý Chính sách bảo mật, form ĐĂNG KÝ NGAY vẫn gửi request lên backend (phản hồi: ['Xin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.']) thay vì chặn bắt buộc đồng ý tại client.",
+      "reason": "Dù bỏ tick checkbox đồng ý Chính sách bảo mật, form ĐĂNG KÝ NGAY vẫn gửi request lên backend (phản hồi: ['Xin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.']) thay vì chặn bắt buộc đồng ý tại client.",
+      "screenshot": "PROMOTIONS_NewsletterUnchecked_21.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterUnchecked_21.png"
+    },
+    {
+      "id": "PROMO-22",
+      "name": "Khu vực Hỏi đáp khuyến mãi: bấm Gửi câu hỏi khi bỏ trống",
+      "status": "PASS",
+      "durationMs": 1575,
+      "actual": "Không gửi câu hỏi rỗng lên hệ thống; phản hồi UI: ['Giữ nguyên trang không gửi rỗng'].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_QaEmptySubmit_22.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_QaEmptySubmit_22.png"
+    },
+    {
+      "id": "PROMO-23",
+      "name": "Xem thêm bình luận và bấm nút Lên đầu trang",
+      "status": "PASS",
+      "durationMs": 4721,
+      "actual": "Đã mở thêm bình luận và nút 'Lên đầu' đưa trang về đỉnh (scrollY=0).",
+      "reason": "",
+      "screenshot": "PROMOTIONS_CommentsAndTop_23.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_CommentsAndTop_23.png"
+    },
+    {
+      "id": "PROMO-24",
+      "name": "Tải lại trang (F5) sau khi chọn bộ lọc khuyến mãi",
+      "status": "PASS",
+      "durationMs": 5938,
+      "actual": "Sau F5 trang tải sạch không lỗi trắng trang (hiển thị 61 thẻ sản phẩm).",
+      "reason": "",
+      "screenshot": "PROMOTIONS_RefreshState_24.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_RefreshState_24.png"
+    },
+    {
+      "id": "PROMO-25",
+      "name": "Điều hướng Back / Forward giữa trang KM và chi tiết SP",
+      "status": "PASS",
+      "durationMs": 13087,
+      "actual": "Điều hướng Back/Forward quay lại đúng URL https://cellphones.com.vn/danh-sach-khuyen-mai không lỗi.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_BackForward_25.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_BackForward_25.png"
+    },
+    {
+      "id": "PROMO-26",
+      "name": "Chuyển đổi bộ lọc danh mục liên tiếp nhanh (Race Condition)",
+      "status": "PASS",
+      "durationMs": 4241,
+      "actual": "Sau chuỗi click nhanh ĐIỆN THOẠI -> LAPTOP -> PHỤ KIỆN, kết quả cuối khớp tab PHỤ KIỆN: ['Ốp lưng Samsung Galaxy A33 Spring Seine Scene', 'Ốp lưng Samsung Galaxy A52 Silicone'].",
+      "reason": "",
+      "screenshot": "PROMOTIONS_RapidTabSwitch_26.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_RapidTabSwitch_26.png"
+    },
+    {
+      "id": "PROMO-27",
+      "name": "Mở 2 tab với 2 danh mục khuyến mãi khác nhau",
+      "status": "PASS",
+      "durationMs": 12601,
+      "actual": "Tab 1 (['Laptop Lenovo LOQ 15IRH11E 83Y9003VVN', 'Laptop Acer Gaming Aspire 7 A715-59G-59RD']) và Tab 2 (['Samsung Galaxy Z Fold 6 12GB 256GB', 'OPPO Find N3 16GB 512GB']) hoạt động độc lập, không ghi đè lẫn nhau.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_MultiTab_27.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_MultiTab_27.png"
+    },
+    {
+      "id": "PROMO-28",
+      "name": "Đồng nhất trang khuyến mãi trước và sau đăng nhập",
+      "status": "PASS",
+      "durationMs": 46614,
+      "actual": "Khách chưa đăng nhập (57 thẻ) và tài khoản đã đăng nhập (51 thẻ) đều xem được danh sách khuyến mãi ổn định.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_AuthConsistency_28.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_AuthConsistency_28.png"
+    },
+    {
+      "id": "PROMO-29",
+      "name": "Hiển thị trang khuyến mãi trên thiết bị di động (390x844)",
+      "status": "PASS",
+      "durationMs": 8632,
+      "actual": "Mobile hiển thị 61 sản phẩm, scrollWidth=390/clientWidth=390.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_MobileResponsive_29.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_MobileResponsive_29.png"
+    },
+    {
+      "id": "PROMO-30",
+      "name": "Không trùng lặp sản phẩm trong cùng danh mục khuyến mãi",
+      "status": "PASS",
+      "durationMs": 1705,
+      "actual": "Kiểm tra 20 sản phẩm mục LAPTOP: không có đường dẫn trùng lặp.",
+      "reason": "",
+      "screenshot": "PROMOTIONS_NoDuplicate_30.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NoDuplicate_30.png"
+    },
+    {
+      "id": "PROMO-31",
+      "name": "Kiểm tra Console JS và API Network khi duyệt trang",
+      "status": "FAIL",
+      "durationMs": 128,
+      "actual": "Phát hiện lỗi Console/API nền khi mở trang khách: console_errs=45 (CORS/401: [\"Access to fetch at 'https://api.smember.com.vn/sso/v1/auth/guest-token' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.\", '[Bootstrap] Create guest token failed: TypeError: Failed to fetch\\n    at B (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:148390)\\n    at Object.post (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:148967)\\n    at Object.createGuestToken (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:9144)\\n    at q (https://cellphones.com.vn/next/_next/static/chunks/app/layout-e0b530b9b6c32865.js:1:28993)\\n    at Y (https://cellphones.com.vn/next/_next/static/chunks/app/layout-e0b530b9b6c32865.js:1:29572)']), api_4xx_5xx=['401 https://api.cellphones.com.vn/session', '401 https://api.cellphones.com.vn/minigame-flip-card/vouchers/list', '401 https://api.cellphones.com.vn/v6/calculate-trade-in'].",
+      "reason": "Phát hiện lỗi Console/API nền khi mở trang khách: console_errs=45 (CORS/401: [\"Access to fetch at 'https://api.smember.com.vn/sso/v1/auth/guest-token' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.\", '[Bootstrap] Create guest token failed: TypeError: Failed to fetch\\n    at B (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:148390)\\n    at Object.post (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:148967)\\n    at Object.createGuestToken (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:9144)\\n    at q (https://cellphones.com.vn/next/_next/static/chunks/app/layout-e0b530b9b6c32865.js:1:28993)\\n    at Y (https://cellphones.com.vn/next/_next/static/chunks/app/layout-e0b530b9b6c32865.js:1:29572)']), api_4xx_5xx=['401 https://api.cellphones.com.vn/session', '401 https://api.cellphones.com.vn/minigame-flip-card/vouchers/list', '401 https://api.cellphones.com.vn/v6/calculate-trade-in'].",
+      "screenshot": "PROMOTIONS_ConsoleNetworkCheck_31.png",
+      "screenshot_rel": "../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_ConsoleNetworkCheck_31.png"
+    }
+  ]
+}

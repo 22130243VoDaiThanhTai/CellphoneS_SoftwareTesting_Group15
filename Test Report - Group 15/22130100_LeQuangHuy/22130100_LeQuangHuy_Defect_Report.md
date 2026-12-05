@@ -1,10 +1,10 @@
 # BÁO CÁO DEFECT KIỂM THỬ TỰ ĐỘNG – CELLPHONES
 
 **Sinh viên thực hiện:** Lê Quang Huy – 22130100  
-**Hệ thống kiểm thử:** Website CellphoneS / Smember (`https://smember.com.vn/user-info` & `https://cellphones.com.vn/dia-chi-cua-hang`)  
-**Phạm vi:** Account Management (7 Defect thật) + Address Book (3 Defect thật) + StoreLocator (1 Defect thật phát hiện ngày 02/12/2026 & 10 Kịch bản mô phỏng tách riêng)  
+**Hệ thống kiểm thử:** Website CellphoneS / Smember (`https://smember.com.vn/user-info` & `https://cellphones.com.vn/danh-sach-khuyen-mai`)  
+**Phạm vi:** Account Management (7 Defect thật) + Address Book (3 Defect thật) + Promotions (2 Defect thật phát hiện ngày 05/12/2026 & 8 Kịch bản mô phỏng tách riêng)  
 **Công cụ kiểm thử:** Python Playwright Automation Suite & OpenPyXL  
-**Trạng thái xác minh:** 11 Defect thật (**Verified**) có minh chứng thực tế; tách bạch hoàn toàn với 10 Kịch bản mô phỏng (`Pending Verification / Simulated` – chưa xác minh).
+**Trạng thái xác minh:** 12 Defect thật (**Verified**) có minh chứng thực tế; tách bạch hoàn toàn với 8 Kịch bản mô phỏng (`Pending Verification / Simulated` – chưa xác minh).
 
 ---
 
@@ -22,7 +22,8 @@
 | 8 | **DEF-08** | Cho phép thêm địa chỉ trùng với địa chỉ đã lưu | Address Book | High | P1 | Always (3/3) | **Verified** |
 | 9 | **DEF-09** | Chuyển địa chỉ mặc định có thể không cập nhật đúng trạng thái | Address Book | High | P1 | Always (3/3) | **Verified** |
 | 10 | **DEF-10** | Nhấn Lưu liên tiếp có thể tạo nhiều bản ghi địa chỉ giống nhau | Address Book | High | P1 | Always (3/3) | **Verified** |
-| 11 | **DEF-11** | Trang Hệ thống cửa hàng treo spinner và rỗng bộ lọc tỉnh khi SDK Map4D timeout | StoreLocator | High | P1 | Always (3/3) | **Verified** |
+| 11 | **DEF-11** | Form Đăng ký nhận tin khuyến mãi vẫn gửi request lên backend khi chưa đồng ý Chính sách bảo mật | Promotions | High | P1 | Always (3/3) | **Verified** |
+| 12 | **DEF-12** | Trang Danh sách Khuyến mãi phát sinh lỗi CORS guest-token và API 401 trên Console ở chế độ khách | Promotions | Medium | P2 | Always (3/3) | **Verified** |
 
 ---
 
@@ -98,29 +99,34 @@
 - **Tần suất tái hiện:** Always (3/3)
 - **Minh chứng:** `DEF-10_step1_ui.png`, `DEF-10_step2_ui.png`, `DEF-10_result_ui.png`, `DEF-10_log.png`, `DEF-10_log.txt`
 
-### DEF-11: Trang Hệ thống cửa hàng treo spinner và rỗng bộ lọc tỉnh khi SDK Map4D timeout
-- **Module:** StoreLocator – Tìm địa chỉ cửa hàng (`SL-01`..`SL-04`, `SL-16`..`SL-19`)
-- **Mô tả:** Khi truy cập `https://cellphones.com.vn/dia-chi-cua-hang`, API GraphQL (`LIST_PROVINCE`, `GetDataMap4d` trả 186 cửa hàng) phản hồi HTTP 200 OK. Tuy nhiên script `0ce44b1.js` gọi `initMap()` dùng `new map4d.Map(...)` không kiểm tra ngoại lệ. Khi `api.map4d.vn` timeout (`net::ERR_CONNECTION_TIMED_OUT`), `mounted()` ném `ReferenceError: map4d is not defined` và bị ngắt trước khi gọi `getNearStore()`, `getListProvince()` và đặt `isLoading = false`.
-- **Kết quả thực tế:** Danh sách `#boxMap-stores` kẹt vĩnh viễn ở spinner `.lds-ring` (0 thẻ cửa hàng), dropdown `#boxSearchProvince` chỉ có 1 option mặc định, vùng `#boxMap-map` trống.
-- **Tần suất tái hiện:** Always (3/3 lần kiểm tra ngày 02/12/2026)
-- **Minh chứng:** `DEF-11_step1_ui.png`, `DEF-11_step2_ui.png`, `DEF-11_result_ui.png`, `DEF-11_log.png`, `DEF-11_log.txt` (tại `Envidence - Group15/22130100_LeQuangHuy/StoreLocator/DEF/` — chụp từ `STORE_LOCATOR_OpenPage_01.png`, `STORE_LOCATOR_FilterProvince_02.png`, `STORE_LOCATOR_CountMatch_16.png`)
+### DEF-11: Form Đăng ký nhận tin khuyến mãi vẫn gửi request lên backend khi chưa đồng ý Chính sách bảo mật
+- **Module:** Promotions – Form nhận tin khuyến mãi (`PROMO-20`, `PROMO-21`)
+- **Mô tả:** Tại form `ĐĂNG KÝ NHẬN TIN KHUYẾN MÃI` trên `https://cellphones.com.vn/danh-sach-khuyen-mai`, checkbox đồng ý Chính sách bảo mật không chặn submit tại client khi bị bỏ chọn.
+- **Kết quả thực tế:** Khi bỏ chọn checkbox và nhập Email/SĐT rồi bấm `ĐĂNG KÝ NGAY`, hệ thống vẫn gửi API request lên backend (trả toast từ server `'Xin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.'`).
+- **Tần suất tái hiện:** Always (3/3 lần kiểm tra ngày 05/12/2026)
+- **Minh chứng:** `DEF-11_step1_ui.png`, `DEF-11_step2_ui.png`, `DEF-11_result_ui.png`, `DEF-11_log.png`, `DEF-11_log.txt` (tại `Envidence - Group15/22130100_LeQuangHuy/Promotions/DEF/`)
+
+### DEF-12: Trang Danh sách Khuyến mãi phát sinh lỗi CORS guest-token và API 401 trên Console ở chế độ khách
+- **Module:** Promotions – Tích hợp SSO / API nền (`PROMO-31`)
+- **Mô tả:** Khi người dùng chưa đăng nhập mở `https://cellphones.com.vn/danh-sach-khuyen-mai`, script bootstrap tự động gọi endpoint `https://api.smember.com.vn/sso/v1/auth/guest-token` và các API cá nhân hóa khi chưa có session.
+- **Kết quả thực tế:** Trình duyệt ghi nhận 45 console errors gồm CORS Policy chặn `api.smember.com.vn/sso/v1/auth/guest-token` (`[Bootstrap] Create guest token failed: TypeError: Failed to fetch`) và response `HTTP 401` tại `/session`, `/minigame-flip-card/vouchers/list`, `/v6/calculate-trade-in`.
+- **Tần suất tái hiện:** Always (3/3 lần kiểm tra ngày 05/12/2026)
+- **Minh chứng:** `DEF-12_step1_ui.png`, `DEF-12_step2_ui.png`, `DEF-12_result_ui.png`, `DEF-12_log.png`, `DEF-12_log.txt` (tại `Envidence - Group15/22130100_LeQuangHuy/Promotions/DEF/`)
 
 ---
 
-## 3. Kịch Bản Mô Phỏng Rủi Ro – StoreLocator (Simulated / Chưa Xác Minh)
+## 3. Kịch Bản Mô Phỏng Rủi Ro – Promotions (Simulated / Chưa Xác Minh)
 
 > [!WARNING]
-> **Tách bạch hoàn toàn với Defect thật:** 10 kịch bản dưới đây là **kịch bản giả lập (`Pending Verification - Simulated`)** xây dựng từ 31 test cases `SL-01` → `SL-31` để phục vụ phân tích rủi ro nghiệp vụ. **Không phải defect thật đã tái hiện** và **không cộng gộp** vào danh sách 11 Defect `Verified` ở Mục 1.
+> **Tách bạch hoàn toàn với Defect thật:** 8 kịch bản dưới đây là **kịch bản giả lập (`Pending Verification - Simulated`)** xây dựng từ 31 test cases `PROMO-01` → `PROMO-31` để phục vụ minh họa quy trình viết defect report. **Không phải defect thật đã tái hiện** và **không cộng gộp** vào danh sách 12 Defect `Verified` ở Mục 1.
 
 | Scenario ID | Tiêu đề kịch bản mô phỏng | Liên quan TC | Severity | Priority | Trạng thái |
 |:---:|---|:---:|:---:|:---:|:---:|
-| **SL-SIM-01** | Đổi Tỉnh/Thành không reset Quận/Huyện cũ | `SL-04` | High | P1 | **Pending Verification (Simulated)** |
-| **SL-SIM-02** | Tìm kiếm không dấu trả về kết quả khác tìm kiếm có dấu | `SL-06` | Medium | P2 | **Pending Verification (Simulated)** |
-| **SL-SIM-03** | Từ khóa trống / toàn khoảng trắng không reset danh sách cũ | `SL-08`, `SL-09` | Low | P3 | **Pending Verification (Simulated)** |
-| **SL-SIM-04** | Từ khóa chứa thẻ HTML `<b>test</b>` hiển thị sai khi echo lại | `SL-11` | Medium | P2 | **Pending Verification (Simulated)** |
-| **SL-SIM-05** | Kết hợp Tỉnh A + từ khóa đường ở Tỉnh B hiển thị sai tỉnh | `SL-15` | High | P1 | **Pending Verification (Simulated)** |
-| **SL-SIM-06** | Số đếm cửa hàng ở header không khớp số thẻ thực tế | `SL-16` | Medium | P2 | **Pending Verification (Simulated)** |
-| **SL-SIM-07** | Nút 'Chỉ đường' trỏ sai tọa độ/địa chỉ cửa hàng đang chọn | `SL-18`, `SL-19` | High | P1 | **Pending Verification (Simulated)** |
-| **SL-SIM-08** | Đổi bộ lọc Tỉnh nhanh liên tiếp gây Race Condition hiển thị sai | `SL-23` | High | P1 | **Pending Verification (Simulated)** |
-| **SL-SIM-09** | Danh sách cửa hàng chọn ở Giỏ hàng khác với trang Hệ thống cửa hàng | `SL-28` | Medium | P2 | **Pending Verification (Simulated)** |
-| **SL-SIM-10** | Trùng bản ghi cửa hàng hoặc trắng trang ở tỉnh 0 cửa hàng | `SL-30`, `SL-31` | Medium | P2 | **Pending Verification (Simulated)** |
+| **PROMO-SIM-01** | Lọc danh mục LAPTOP vẫn lẫn sản phẩm Điện thoại/Tablet | `PROMO-03` | High | P1 | **Pending Verification (Simulated)** |
+| **PROMO-SIM-02** | Sắp xếp Giá Thấp - Cao trả về thứ tự không tăng dần | `PROMO-09` | High | P1 | **Pending Verification (Simulated)** |
+| **PROMO-SIM-03** | Badge `Giảm X%` hiển thị lệch tỷ lệ % so với giá gốc | `PROMO-12` | Medium | P2 | **Pending Verification (Simulated)** |
+| **PROMO-SIM-04** | Chuyển nhanh tab danh mục gây Race Condition sai tab cuối | `PROMO-26` | High | P1 | **Pending Verification (Simulated)** |
+| **PROMO-SIM-05** | Thẻ HTML `<b>test</b>` nhập ở form nhận tin bị render thành HTML | `PROMO-18` | Medium | P2 | **Pending Verification (Simulated)** |
+| **PROMO-SIM-06** | Giá trên thẻ khuyến mãi khác giá trang chi tiết khi click vào | `PROMO-14` | High | P1 | **Pending Verification (Simulated)** |
+| **PROMO-SIM-07** | Giao diện trang khuyến mãi tràn ngang trên Mobile `390x844` | `PROMO-29` | Medium | P2 | **Pending Verification (Simulated)** |
+| **PROMO-SIM-08** | Sản phẩm xuất hiện trùng lặp 2 lần trong danh mục lọc | `PROMO-30` | Low | P3 | **Pending Verification (Simulated)** |

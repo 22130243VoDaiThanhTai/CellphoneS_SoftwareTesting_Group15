@@ -3,7 +3,7 @@
 **Phạm vi:** 03 chức năng cá nhân trên website CellphoneS & Smember:
 1. **AccountManagement (`ACC`)** – Quản lý thông tin cá nhân & Đổi mật khẩu (26 Test Cases)
 2. **AddressBook (`ADDR`)** – Sổ địa chỉ giao hàng (24 Test Cases)
-3. **StoreLocator (`SL`)** – Tìm địa chỉ cửa hàng (31 Test Cases)
+3. **Promotions (`PROMO`)** – Danh sách Khuyến mãi (31 Test Cases)
 
 Tổng cộng: **81 Test Cases**. Khi kiểm thử các chức năng có đăng nhập chỉ sử dụng tài khoản cá nhân lưu trong `.env`; không thao tác tài khoản khác, không đặt đơn hàng thật và không gửi payload tấn công chủ động.
 
@@ -65,31 +65,30 @@ Tổng cộng: **81 Test Cases**. Khi kiểm thử các chức năng có đăng 
 
 ---
 
-## 3. Tìm địa chỉ cửa hàng (`StoreLocator`)
+## 3. Danh sách Khuyến mãi (`Promotions`)
 
-**Mục đích:** Giúp khách hàng tra cứu hệ thống cửa hàng CellphoneS theo khu vực hành chính (Tỉnh/Thành phố, Quận/Huyện), tìm kiếm từ khóa đường/quận, xem thông tin liên hệ và định vị chỉ đường trên bản đồ.  
-**URL cơ sở:** `https://cellphones.com.vn/dia-chi-cua-hang` (và đối chiếu danh sách tại bước nhận hàng nếu có).
+**Mục đích:** Hỗ trợ khách hàng tra cứu các chương trình khuyến mãi, lọc theo danh mục/bộ sưu tập deal, sắp xếp theo mức giá/độ phổ biến, xem ưu đãi thanh toán đối tác và đăng ký nhận thông báo khuyến mãi.  
+**URL cơ sở:** `https://cellphones.com.vn/danh-sach-khuyen-mai`.
 
 **Luồng xử lý chính:**
-1. Truy cập `https://cellphones.com.vn/dia-chi-cua-hang` → tải danh sách cửa hàng và bản đồ/khung chỉ dẫn.
-2. Lọc theo Tỉnh/Thành phố, kết hợp Quận/Huyện; hoặc chuyển đổi sang Tỉnh khác để kiểm tra reset bộ lọc phụ.
-3. Nhập từ khóa vào ô tìm kiếm (tên đường, có dấu/không dấu, hoa/thường, biên 1/255/1000 ký tự, ký tự đặc biệt, thẻ `<b>test</b>`).
-4. Chọn một cửa hàng cụ thể để xem chi tiết (địa chỉ, giờ mở cửa, SĐT `tel:`, nút Chỉ đường/bản đồ), kiểm tra định vị gần tôi và kiểm tra trên giao diện di động.
+1. Truy cập `https://cellphones.com.vn/danh-sach-khuyen-mai` → hiển thị các khối deal khuyến mãi, banner, thanh lọc danh mục và danh sách sản phẩm.
+2. Lọc theo tab nhóm đầu trang (`Điện thoại, Tablet`, `Phụ kiện, PC`, `Gia dụng, Điện máy`), danh mục con (`LAPTOP`, `ĐIỆN THOẠI`, `MÁY TÍNH BẢNG`, `TẤT CẢ`), bộ sưu tập deal và nhóm ngành lớn.
+3. Sắp xếp danh sách theo `Giá Thấp - Cao`, `Giá Cao - Thấp`, `Khuyến mãi HOT`, `Phổ biến`; đối chiếu giá khuyến mãi và badge `%` giảm giá; click sang trang chi tiết sản phẩm.
+4. Chuyển tab Ưu đãi thanh toán (`Thẻ ngân hàng`, `Mở thẻ nhận quà`, `Mua trước trả sau`, `Ví điện tử`), thao tác form `ĐĂNG KÝ NGAY`, Hỏi đáp, trạng thái đa tab/F5 và giao diện Mobile.
 
 | Thành phần | Điều kiện đầu vào (Input) | Đầu ra / Trạng thái mong đợi (Output) |
 |---|---|---|
-| Bộ lọc địa lý | Tỉnh A / Tỉnh + Quận / Đổi Tỉnh A → Tỉnh B / Tỉnh ít hoặc 0 cửa hàng | Danh sách khớp chính xác Tỉnh/Quận; đổi Tỉnh phải reset Quận; số lượng hiển thị khớp danh sách, không trùng lặp |
-| Ô tìm kiếm từ khóa | Tên đường hợp lệ, có dấu vs không dấu, hoa vs thường, rỗng, `'     '`, `@#$%^&*()[]{}`, `<b>test</b>`, `'a'`, `'a' x255/1000`, `'zzzzqqq'` | Trả về kết quả khớp hoặc thông báo không tìm thấy; chuỗi HTML hiển thị dạng text thường (không thực thi HTML); từ khóa dài không gây treo/HTTP 500 |
-| Chi tiết & Tích hợp | Click cửa hàng, nút Chỉ đường, link SĐT, Geolocation (cho phép/từ chối), Giỏ hàng | Hiển thị đúng địa chỉ/giờ/SĐT; mở liên kết bản đồ đúng đích; danh sách cửa hàng ở giỏ đồng nhất với trang Hệ thống cửa hàng |
-| Quản lý trạng thái | F5 reload, Back/Forward, đổi tỉnh liên tiếp nhanh A→B→C, mở 2 tab khác nhau, chưa đăng nhập vs đã đăng nhập, đăng xuất tab khác | Không lẫn dữ liệu bộ lọc cũ (`A/B`); hai tab độc lập; vẫn tìm được cửa hàng bình thường khi chưa đăng nhập hoặc hết phiên |
-| Giao diện Mobile | Viewport mobile responsive (ví dụ `390x844`) | Bộ lọc, danh sách và thao tác xem chi tiết không bị che khuất hay tràn bố cục |
+| Bộ lọc danh mục & Chủ đề | Tab nhóm đầu trang, `LAPTOP`, `ĐIỆN THOẠI`, `MÁY TÍNH BẢNG`, `TẤT CẢ`, `TRẠM ÂM THANH`... | Danh sách sản phẩm cập nhật đúng ngành hàng/chủ đề, không trùng lặp; bấm `TẤT CẢ` khôi phục toàn bộ |
+| Sắp xếp & Logic giá | `Giá Thấp - Cao`, `Giá Cao - Thấp`, `Khuyến mãi HOT`, `Phổ biến`, giá cũ/mới & badge `Giảm X%` | Giá bán xếp tăng/giảm dần chính xác theo số nguyên; giá mới < giá cũ và khớp `%` giảm giá |
+| Form Nhận tin KM | Email/SĐT trống, sai định dạng, `<b>test</b>`, Email 255 ký tự, khoảng trắng thừa, bỏ tick checkbox điều khoản | Báo lỗi validation chính xác; chặn tại client nếu chưa tick đồng ý Chính sách bảo mật; không thực thi HTML |
+| Tích hợp & Trạng thái | Click sản phẩm, tab ưu đãi thanh toán, Hỏi đáp trống, F5, Back/Forward, click nhanh 3 tab, 2 tab, `.env` auth | Mở đúng trang chi tiết, 2 tab độc lập, không race condition, đồng bộ chế độ khách & đã đăng nhập |
+| Giao diện Mobile & Console | Viewport `390x844`; Console/Network ở phiên khách | Không tràn ngang (`scrollWidth <= clientWidth`); không phát sinh lỗi CORS/401 nền (`PROMO-31` phát hiện `DEF-12`) |
 
 **Quy tắc nghiệp vụ (Business Rules):**
-- Đổi Tỉnh/Thành phố bắt buộc phải reset lựa chọn Quận/Huyện cũ và làm mới danh sách cửa hàng để không hiển thị chéo tỉnh.
-- Kết hợp bộ lọc Tỉnh + từ khóa mâu thuẫn (ví dụ: Hà Nội + tên đường chỉ có ở TP.HCM) phải trả về kết quả giao nhau (rỗng), tuyệt đối không hiển thị cửa hàng sai tỉnh.
-- Tìm kiếm hoạt động bình thường với cả khách vãng lai (chưa đăng nhập) và thành viên đã đăng nhập; khi mất phiên ở tab khác không gây vòng lặp chuyển hướng.
+- Chuyển danh mục lọc phải làm mới danh sách tương ứng và giữ đúng tab cuối khi thao tác nhanh liên tiếp.
+- Giá khuyến mãi hiển thị phải nhỏ hơn giá niêm yết gốc và tính toán phần trăm giảm nhất quán.
+- Form `ĐĂNG KÝ NGAY` bắt buộc kiểm tra định dạng Email/SĐT và trạng thái đồng ý Chính sách bảo mật trước khi gọi API backend (`PROMO-21` phát hiện `DEF-11`).
 
 **Trường hợp ngoại lệ & Lưu ý an toàn:**
-- Không dùng payload tấn công (SQL injection/XSS chủ động); `SL-11` chỉ nhập văn bản HTML vô hại `<b>test</b>` để kiểm tra HTML escaping khi render.
-- Khi kiểm tra `SL-28` tại giỏ hàng, chỉ mở tới bước chọn "Nhận tại cửa hàng" để đối chiếu dữ liệu rồi xóa sản phẩm khỏi giỏ, **tuyệt đối không bấm đặt hàng**.
-- Trường hợp địa lý đặc biệt (tỉnh có 0 cửa hàng hoặc 1 cửa hàng, từ chối quyền vị trí trên `SL-27`) phải hiển thị thông báo rõ ràng, không trắng trang.
+- Không dùng payload tấn công XSS/SQLi thực thi; `PROMO-18` chỉ nhập chuỗi văn bản vô hại `<b>test</b>` để kiểm tra thoát thẻ HTML.
+- Không gửi spam đăng ký thật vào hệ thống; kiểm tra validation qua các trường hợp biên/thiếu điều kiện hoặc email test không gây ảnh hưởng dữ liệu người dùng khác.

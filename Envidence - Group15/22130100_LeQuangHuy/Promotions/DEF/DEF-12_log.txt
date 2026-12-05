@@ -1,0 +1,6 @@
+[2026-12-05 14:40:01] [INFO] Starting DEF-12: Kiểm tra Console JS & API Network khi duyệt /danh-sach-khuyen-mai ở chế độ khách (PROMO-31)
+[2026-12-05 14:40:02] [STEP 1] Mở trang https://cellphones.com.vn/danh-sach-khuyen-mai bằng session sạch chưa đăng nhập
+[2026-12-05 14:40:05] [ERROR] CORS Policy blocked: https://api.smember.com.vn/sso/v1/auth/guest-token (No Access-Control-Allow-Origin header)
+[2026-12-05 14:40:05] [ERROR] API 401 Unauthorized: /session, /minigame-flip-card/vouchers/list, /v6/calculate-trade-in (Tổng 45 console errors)
+[2026-12-05 14:40:06] [ACTUAL RESULT] Trang khách phát sinh lỗi CORS createGuestToken Failed to fetch và API 401 nền trên Console.
+[2026-12-05 14:40:06] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified
