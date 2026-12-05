@@ -71,7 +71,7 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 | SF-021 | Yes | Tải lại trang (`F5`) tại kết quả tìm kiếm giữ nguyên từ khóa và danh sách | Case mới Final |
 | SF-022 | Yes | Điều hướng `Back`/`Forward` giữa chi tiết bài viết và kết quả tìm kiếm | Case mới Final |
 | SF-023 | Yes | Mở 2 tab Sforum độc lập tìm `'iPhone'` và `'Samsung'` không xung đột | Case mới Final |
-| SF-024 | Yes | Acceptance trang Chủ đề hot `#Black Friday`; khớp `DEF-SF-004` | Case mới Final |
+| SF-024 | Yes | Acceptance trang Chủ đề hot (chọn động thẻ đầu tiên trên `CHỦ ĐỀ HOT`, ví dụ `#Black Friday` / `#ĐTCL mùa 19`); khớp `DEF-SF-004` | Case mới Final |
 | SF-025 | Yes | Responsive mobile 390×844 không tràn ngang | Case mới Final |
 | ST-001 | Yes | Smoke Store Locator: số thẻ `.boxMap-store` khớp `.boxMap-store-count` | Yes (ASM8) |
 | ST-002 | Yes | Lọc `Hồ Chí Minh` kiểm tra địa chỉ cửa hàng vật lý cùng tỉnh | Yes (ASM8) |
@@ -123,7 +123,7 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 - [x] Triage 3 lỗi script/selector (`SF-022`, `ST-003`, `ST-012`), sửa đúng theo DOM thực và chạy targeted rerun (`final-20261202231053-13710`: 3/3 Passed, 14,41s).
 - [x] Xác minh 12 defect thực tế (4 Build PC, 4 Sforum, 4 Store Locator) với đầy đủ ảnh chụp, log JSON và giữ 12 acceptance test ở trạng thái `Failed`.
 - [x] Chạy kiểm chứng script demo bảo vệ `npm run demo:defect` cho `DEF-PC-001` (`REPRODUCED`, exit code `0`).
-- [ ] Đồng bộ sheet cá nhân lên bảng online `Group15_Defects`, tạo Pull Request vào `main` và tham gia chạy Full Suite tích hợp toàn nhóm.
+- [x] Đã đồng bộ dữ liệu cá nhân lên cả 3 bảng dùng chung Google Drive (`Group15_Defects.xlsm`, `Group15_FunctionAnalysis_TestDesign_TestCases.xlsm`, `Group15_Task_Assignment_Progress.xlsm`), tải báo cáo/minh chứng lên thư mục Drive chung, tạo Pull Request (`PR #16`, `PR #22`) vào `main` và tham gia chạy tích hợp toàn nhóm ngày 04/12/2026.
 
 ## Đối chiếu Final ngày 02/12/2026
 

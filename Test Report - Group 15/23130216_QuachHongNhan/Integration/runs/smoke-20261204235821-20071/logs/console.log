@@ -1,0 +1,9 @@
+
+Running 4 tests using 1 worker
+
+  ✓  1 [pc] › Build PC/BuildPC.spec.mjs:10:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-001 PC-002 PC-023: trang và trạng thái rỗng (1.7s)
+  ✓  2 [sf] › Sforum/Sforum.spec.cjs:30:3 › Sforum — Trang tin tức công nghệ › SF-001: trang chủ có logo và danh sách bài viết (1.8s)
+  ✓  3 [sf] › Sforum/Sforum.spec.cjs:62:3 › Sforum — Trang tin tức công nghệ › SF-005: điều hướng danh mục chuyên mục (Đánh giá / Tư vấn) (1.0s)
+  ✓  4 [st] › Store Locator/StoreLocator.spec.cjs:23:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-001: mở trang và đối chiếu số cửa hàng hiển thị (5.7s)
+
+  4 passed (11.6s)

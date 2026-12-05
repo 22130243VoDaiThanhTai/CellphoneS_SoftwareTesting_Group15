@@ -174,14 +174,27 @@ Từ thư mục gốc repository:
 
 ```bash
 cd "Automation Testing Project - Group 15/23130216_QuachHongNhan"
-npm ci
-npx playwright install chromium
+npm run setup          # Tương đương: npm ci && npx playwright install chromium
 ```
 
-Kiểm tra cài đặt thành công và nhận diện đủ kịch bản (không truy cập mạng):
+Kiểm tra cài đặt thành công, tính đầy đủ tài liệu/minh chứng và nhận diện đủ kịch bản (không truy cập mạng):
 
 ```bash
+npm run doctor         # Kiểm tra Node.js, Playwright, Chromium, 14 tệp source, 9 báo cáo & 12/12 defect evidence
 npm run test:list
+```
+
+Chạy **1 lệnh kiểm chứng trọn gói Mục tiêu cuối cùng** (Doctor → Liệt kê 71 test → Smoke live 3 module + tự tạo báo cáo HTML/JSON/ảnh → Tái hiện live defect `DEF-PC-001`):
+
+```bash
+# Chạy có giao diện (phù hợp demo trực tiếp trước giảng viên)
+npm run verify:final
+
+# Hoặc chạy headless nhanh
+PW_HEADLESS=1 npm run verify:final
+
+# Hoặc chỉ chạy Smoke nhanh 3 module (PC-001, SF-001, SF-005, ST-001)
+PW_HEADLESS=1 npm run test:smoke
 ```
 
 Kết quả mong đợi: liệt kê đầy đủ **`Total: 71 tests in 3 files`** (`[pc]`: 21, `[sf]`: 25, `[st]`: 25).

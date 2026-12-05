@@ -17,7 +17,7 @@ const stamp = new Intl.DateTimeFormat('sv-SE', {
   .format(new Date())
   .replace(/[^0-9]/g, '');
 
-const runId = `final-${stamp}-${process.pid}`;
+const runId = process.env.GROUP15_RUN_ID || `final-${stamp}-${process.pid}`;
 const logs = path.resolve(
   root,
   '../../Test Report - Group 15/23130216_QuachHongNhan/Integration/runs',

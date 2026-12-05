@@ -4,7 +4,7 @@
 
 Tổng cộng **12 defect thực tế** đã được tái hiện trực tiếp trên website `https://cellphones.com.vn` ngày **02/12/2026**, phân bổ đều trên cả 3 chức năng cá nhân: **Build PC (4)**, **Sforum (4)** và **Store Locator (4)**. Toàn bộ 12 bản ghi đều có ảnh chụp màn hình trước/sau và log JSON quan sát thực tế, chưa có xác nhận duyệt từ chủ website hay giảng viên; đây là danh sách defect cá nhân (không phải tổng defect toàn nhóm).
 
-File [23130216_QuachHongNhan_Defects.xlsx](23130216_QuachHongNhan_Defects.xlsx) tuân thủ đúng mẫu **7 cột (`Defect ID`, `Defect Name`, `Description`, `Priority`, `Severity`, `Status`, `Testcase ID`)** và bố cục **2 dòng/defect** (dòng tiêu đề + dòng chi tiết `Description` / `Actual Result` / `Expected Result`) theo chuẩn nhóm. Mỗi defect đều được liên kết trực tiếp tới Test Case ID trong [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xlsx); 12 acceptance test tương ứng được giữ trạng thái `Failed` trung thực, không sửa `Expected Result` để ép `Pass`.
+File [23130216_QuachHongNhan_Defects.xlsx](23130216_QuachHongNhan_Defects.xlsx) tuân thủ đúng mẫu **7 cột (`Defect ID`, `Defect Description & Steps to reproduce`, `Actual Result`, `Expected Result`, `Priority`, `Serverity`, `Testcase ID`)** và bố cục **2 dòng/defect** (dòng tiêu đề chứa mã lỗi + tên lỗi, dòng kế tiếp chứa mô tả/bước tái hiện, `Actual Result`, `Expected Result`, `Priority`, `Serverity` và `Testcase ID`) theo chuẩn nhóm. Mỗi defect đều được liên kết trực tiếp tới Test Case ID trong [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xlsx); 12 acceptance test tương ứng được giữ trạng thái `Failed` trung thực, không sửa `Expected Result` để ép `Pass`.
 
 - **Phân loại theo Severity:** High `5`, Medium `5`, Low `2`.
 - **Phân loại theo Priority:** P1 `5`, P2 `5`, P3 `2`.
@@ -58,3 +58,7 @@ Lưu ý đối chứng loại bỏ: hai ứng viên lỗi ban đầu đã đư�
 ## Cấu trúc theo main ngày 02/12/2026
 
 Tài liệu defect và phân tích đặt tại `Test Report - Group 15/23130216_QuachHongNhan/` (`DefectAnalysis.md`, `23130216_QuachHongNhan_Defects.xlsx`). Toàn bộ ảnh và log tái hiện từng defect nằm trong `Envidence - Group15/23130216_QuachHongNhan/` theo đúng 3 thư mục chức năng `Build PC/defects/`, `Sforum/defects/`, `Store Locator/defects/`, cùng thư mục demo bảo vệ `Build PC/defect-demo/`.
+
+## Quy ước Defect ID
+
+Từ ngày 04/12/2026, mã hiển thị dùng `DEF-PC-nnn`, `DEF-SF-nnn` và `DEF-ST-nnn` theo mẫu `DEF-module-số` của nhóm (đồng bộ với `DEF-PD/CP/RV-nnn` và `DEF-CHK/INS/TRI-nnn`). MSSV `23130216` và người phát hiện `Quách Hồng Nhân` nằm trong thông tin thành viên và tiêu đề sheet `23130216_QuachHongNhan` trên file dùng chung `Group15_Defects.xlsm` (`https://docs.google.com/spreadsheets/d/1dIOwaKVRU26xVzoKEIkVsbcBFoH4Su5j/edit`). Tên thư mục minh chứng và log gốc (`G15_23130216_*`) giữ định danh lịch sử để bảo toàn đường dẫn, dấu thời gian và nội dung đã ghi nhận. Đối chiếu theo module và số thứ tự, không tính các tên lịch sử thành defect mới. Bản lưu Google Drive minh chứng đặt tại `https://drive.google.com/drive/folders/1p5FU-0mUDFVY5X3w3062FPIvfkfenEuy`.
