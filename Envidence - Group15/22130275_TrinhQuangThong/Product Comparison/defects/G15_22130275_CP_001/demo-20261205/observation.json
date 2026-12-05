@@ -1,0 +1,26 @@
+{
+  "defectId": "DEF-CP-001",
+  "runId": "demo-cp001-1796433922383",
+  "startedAt": "2026-12-05T01:25:22.384Z",
+  "mode": "Defect reproduction; not acceptance Passed",
+  "before": "iPhone 17 256GB | Chính hãng\n\niPhone 17 Pro 256GB | Chính hãng\n\nChọn sản phẩm so sánh\n\nĐã chọn 2 sản phẩm\n\nThu gọn\nSo sánh",
+  "afterRemove": {
+    "url": "https://cellphones.com.vn/so-sanh/iphone-17-256gb",
+    "count": 1,
+    "names": [
+      "iPhone 17 256GB | Chính hãng"
+    ]
+  },
+  "returnTray": "iPhone 17 256GB | Chính hãng\n\niPhone 17 Pro 256GB | Chính hãng\n\nChọn sản phẩm so sánh\n\nĐã chọn 2 sản phẩm\n\nThu gọn\nSo sánh",
+  "reopened": {
+    "url": "https://cellphones.com.vn/so-sanh/iphone-17-256gb-vs-iphone-17-pro",
+    "names": [
+      "iPhone 17 256GB | Chính hãng",
+      "iPhone 17 Pro 256GB | Chính hãng"
+    ]
+  },
+  "reproduced": true,
+  "status": "REPRODUCED",
+  "cleanup": "Đã dọn danh sách so sánh bằng UI và đóng context khách riêng.",
+  "finishedAt": "2026-12-05T01:25:59.176Z"
+}

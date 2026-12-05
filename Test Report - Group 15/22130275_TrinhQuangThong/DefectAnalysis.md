@@ -47,11 +47,21 @@ Nhóm lỗi chỉ phân loại theo hành vi. CP_002/RV_001 cần nhóm rà comp
 - Có các request gửi QA thật trong giai đoạn tìm lỗi được người dùng cho phép; chưa xác minh đã duyệt công khai hay dọn bản ghi. Không chạy lại gửi tự động trong suite final.
 - Chọn PD_001 làm demo an toàn đầu tiên: chỉ mở ảnh/nhấn Escape/đóng video, không cần login/giỏ. Đã chạy script `defects/reproduce-gallery.cjs` qua `npm run demo:defect` ngày16/11/2026, kết quả **REPRODUCED**, exit code0; JSON gốc ghi trước mở ảnh không có video, sau Escape có video, rồi cleanup bằng X. [Demo và3 ảnh](Product%20Detail/runs/verified-demo-gallery-1794800333488/report/index.html), [JSON quan sát](Product%20Detail/runs/verified-demo-gallery-1794800333488/attempt-gallery-1794800333488.json). Acceptance `PRODUCT_DETAIL_GALLERY_Open_01` vẫn Failed, không đổi thành Passed; demo này không làm tăng số defect.
 
-## Trình bày demo PD_001 khi bảo vệ
+## Demo chính khi bảo vệ — DEF-CP-001 (05/12/2026)
+
+Demo hiện tại dùng DEF-CP-001: thêm iPhone17 và Pro vào khay, mở bảng rồi xóa Pro, quay lại PDP và mở bảng lại. Expected là khay/bảng giữ danh sách đã xóa; biểu hiện đã kiểm tra lại là khay vẫn có2 sản phẩm và Pro xuất hiện lại trong bảng. Đây là kiểm tra tình trạng hiện tại của một defect đã có, không thêm defect mới và không cộng vào số acceptance Passed.
+
+Minh chứng lượt kiểm tra05/12/2026: [JSON](<../../Envidence - Group15/22130275_TrinhQuangThong/Product Comparison/defects/G15_22130275_CP_001/demo-20261205/observation.json>) và bốn ảnh cùng thư mục. Kết quả `REPRODUCED`; bảng sau xóa còn1 sản phẩm, sau mở lại có2, cleanup qua UI đã hoàn tất.
+
+Chạy `npm run demo:defect` trong thư mục script cá nhân. Mã nguồn nằm ở `defects/reproduce-compare.cjs`; ảnh và `observation.json` sinh tại `Envidence - Group15/22130275_TrinhQuangThong/Product Comparison/defect-demo/`. Script chỉ dùng UI, không cần đăng nhập/giỏ và dọn danh sách so sánh sau kiểm tra. Nếu website thay đổi phải đọc đúng `REPRODUCED`, `NOT_REPRODUCED` hoặc `ERROR` của lượt hiện tại.
+
+Demo Escape lịch sử giữ ở `npm run demo:gallery`. Lượt05/12/2026 không tái hiện video xuất hiện sau Escape; các kết quả và ảnh ngày07–16/11 vẫn là bằng chứng tại thời điểm ghi nhận, không suy website còn cùng biểu hiện.
+
+## Các bước demo PD_001 lịch sử
 
 1. Giải thích tiền đề: context khách sạch, mở đúng ảnh tĩnh JPG, chưa chọn Video.
 2. Nêu Expected: Escape đóng ảnh và trả về trang; không tự mở video.
-3. Chạy `npm run demo:defect` trong thư mục script cá nhân; chỉ thao tác UI, không cần tài khoản hoặc mua hàng.
+3. Chạy `npm run demo:gallery` trong thư mục script cá nhân; chỉ thao tác UI, không cần tài khoản hoặc mua hàng.
 4. Đối chiếu3 ảnh và JSON: trước mở ảnh không có video, sau Escape video xuất hiện; đóng X cleanup.
 5. Giải thích `REPRODUCED` là xác nhận biểu hiện defect, còn acceptance vẫn Failed. Nếu buổi bảo vệ không tái hiện, báo đúng quan sát/lỗi setup và dùng bằng chứng lịch sử để đối chiếu; không sửa assertion để ép tái hiện.
 - Khi bảo vệ: giải thích tiền đề, Expected, Actual, ảnh/log và mức ảnh hưởng; nếu không còn tái hiện phải ghi nhận thay đổi, không tạo bằng chứng giả.
