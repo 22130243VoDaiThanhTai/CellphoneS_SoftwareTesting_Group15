@@ -53,11 +53,11 @@ Workbook [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xl
 |---|---|---|---|---|
 | `PC-025` | Tìm `"CPU Intel Core i5 12400F"` nhưng kết quả đầu trả `"CPU Intel Core i9 14900KF (Tray)"` và các CPU AMD Ryzen | Lỗi website (tìm kiếm) | Giữ `Failed` | `DEF-PC-001` |
 | `PC-033` | Reset ở Tab A còn 0 linh kiện nhưng Tab B vẫn hiển thị `1` linh kiện (`.build-component-complete` count = `1`) | Lỗi website (đồng bộ đa tab) | Giữ `Failed` | `DEF-PC-002` |
-| `PC-034` | Nhấn `Escape` khi mở modal CPU nhưng ô tìm kiếm trong modal vẫn `visible` | Lỗi website (bàn phím/modal) | Giữ `Failed` | `DEF-PC-003` |
-| `PC-035` | Nhập 5 dấu cách `'     '` vào ô tìm kiếm CPU làm danh sách tụt về `0` sản phẩm | Lỗi website (không trim input) | Giữ `Failed` | `DEF-PC-004` |
+| `PC-034` | Ghép CPU AMD AM5 (`Ryzen 7 7800X3D`) + Mainboard Intel LGA1700 DDR4 (`Asus B760M-PLUS Wifi D4`) + RAM DDR5 (`Kingston Fury 32GB`) nhưng không có cảnh báo tương thích, tổng `27.430.000đ` vẫn bật `Mua ngay` | Lỗi website (nghiệp vụ tương thích phần cứng) | Giữ `Failed` | `DEF-PC-003` |
+| `PC-035` | 14/14 icon danh mục linh kiện trên Build PC có `naturalWidth = 0` (`ERR_BLOCKED_BY_ORB`) do gọi `dashboard.cellphones.com.vn` trả `HTTP 403` JSON Forbidden | Lỗi website (asset / IP whitelist 403) | Giữ `Failed` | `DEF-PC-004` |
 | `SF-014` | Tìm `"C++"` nhưng H1 hiển thị `"Bạn đang tìm kiếm: C"` (bị xóa dấu `+`) | Lỗi website (validation/strip ký tự) | Giữ `Failed` | `DEF-SF-002` |
 | `SF-017` | Tìm 300 ký tự `'a'` trả HTTP 403 `"Website đang bảo trì"`, mất toàn bộ H1 và giao diện Sforum | Lỗi website (biên độ dài / 403) | Giữ `Failed` | `DEF-SF-001` |
-| `SF-020` | Mở `/sforum/search?tim_kiem=` trả HTTP 200 với H1 cụt `"Bạn đang tìm kiếm:"` và treo skeleton vô hạn | Lỗi website (ngoại lệ tham số rỗng) | Giữ `Failed` | `DEF-SF-003` |
+| `SF-020` | Mở `/sforum` ghi nhận 12 lỗi CORS chặn `api.sforum.vn/graphql/query` và font `cdn-static.sforum.vn`; menu trái & banner treo skeleton, mục `TIN TỨC MỚI NHẤT` rỗng 0 bài | Lỗi website (cấu hình CORS API) | Giữ `Failed` | `DEF-SF-003` |
 | `SF-022` | `fill('iPhone')` + `Enter` chạy trước khi input kịp hydrate nên URL vẫn ở `/sforum` | Lỗi timing script | **Passed** tại rerun `final-20261202231053-13710` | Không phải defect |
 | `SF-024` | Mở Chủ đề hot `#Black Friday` (`/sforum/tag/black-friday`) hiển thị `"Không có bài viết nào."` dù có 4 bài `NỔI BẬT NHẤT` | Lỗi website (dữ liệu tag mâu thuẫn) | Giữ `Failed` | `DEF-SF-004` |
 | `ST-003` | Danh sách `HCM / Quận 1` lẫn thêm 1 kho `CellphoneS Kho tổng Hồ Chí Minh` không ghi Quận 1 | Khớp mẫu kho nội bộ (`ST_001`) + lọc kiểm chứng địa chỉ | **Passed** tại rerun `final-20261202231053-13710` | Ghi nhận bổ sung vào `DEF-ST-001` |
@@ -65,7 +65,7 @@ Workbook [Group15_23130216_QuachHongNhan.xlsx](Group15_23130216_QuachHongNhan.xl
 | `ST-012` | Script chọn `<option disabled>Chọn tỉnh/thành phố</option>` thay vì bấm nút `"Hiển thị thông tin tất cả cửa hàng"` | Lỗi selector script | **Passed** tại rerun `final-20261202231053-13710` | Không phải defect |
 | `ST-014` | Nhập `'zzzzqqq999'` + `Enter` tại `Hồ Chí Minh` vẫn giữ nguyên toàn bộ `51` cửa hàng | Lỗi website (ô tìm kiếm không lọc) | Giữ `Failed` | `DEF-ST-002` |
 | `ST-020` | Nhấn `F5` sau khi lọc `HCM/Quận 1` (5 cửa hàng) làm mất bộ lọc và quay về `186` cửa hàng | Lỗi website (không lưu state URL) | Giữ `Failed` | `DEF-ST-003` |
-| `ST-024` | Tải trang `/dia-chi-cua-hang` phát sinh 2 lỗi `Uncaught TypeError` (`clientWidth`, `unshift`) | Lỗi website (runtime JS) | Giữ `Failed` | `DEF-ST-004` |
+| `ST-024` | 183/183 link `"Xem đường đi"` Google Maps toàn quốc (39/39 tại Hà Nội) hardcode `saddr=10.7914334,106.687859` (Q.1, TP.HCM) và 36/183 link cắt cụt `daddr` (`...Vietn`, `...125`) | Lỗi website (chỉ đường Google Maps / dữ liệu) | Giữ `Failed` | `DEF-ST-004` |
 
 ## Lịch sử được giữ để đối chiếu
 
@@ -90,3 +90,8 @@ Mã nguồn lưu trong `Automation Testing Project - Group 15/23130216_QuachHong
 - **Thống nhất mã Defect ID theo quy ước nhóm:** chuẩn hóa 12 mã lỗi sang `DEF-PC-001..004`, `DEF-SF-001..004`, `DEF-ST-001..004` (đồng bộ với `DEF-PD/CP/RV-*` và `DEF-CHK/INS/TRI-*`); giữ nguyên tên thư mục minh chứng `G15_23130216_*` để không làm đứt liên kết lịch sử.
 - **Ổn định selector động trên Sforum sau lượt tích hợp ngày 04/12:** ở lượt chạy tích hợp toàn nhóm (`g261204084616-21328`, bộ cá nhân đạt `55 Passed / 13 Failed / 3 Skipped`), phát sinh 1 lỗi selector do bài đầu trang chủ Sforum đổi chuyên mục từ `Đánh giá` sang `Trên tay` (`SF-005`) và thẻ mùa `#Black Friday` hết đợt (`SF-024`). Đã cập nhật `SF-005` dùng selector chuyên mục `a[href="/sforum/danh-gia"], a[href="/sforum/tu-van"]` và `SF-024` chọn động thẻ đầu tiên `main a[href^="/sforum/tag/"]`. Kiểm chứng trực tiếp ngày 04/12: `SF-005` **Passed** (`1,5s`), `SF-024` tiếp tục **Failed** đúng lỗi thật `DEF-SF-004` (`"Không có bài viết nào."` trên `#ĐTCL mùa 19`).
 - **Đồng bộ Google Drive dùng chung của Group 15:** đã đồng bộ đủ dữ liệu cá nhân lên 3 bảng chính thức (`Group15_FunctionAnalysis_TestDesign_TestCases.xlsm`, `Group15_Task_Assignment_Progress.xlsm`, `Group15_Defects.xlsm`) và thư mục minh chứng `23130216_QuachHongNhan` tại `https://drive.google.com/drive/folders/1p5FU-0mUDFVY5X3w3062FPIvfkfenEuy`.
+
+## Nâng cấp 4 Defect High thông qua kiểm thử khám phá ngày 05/12/2026
+
+- Sau đợt kiểm thử khám phá chuyên sâu bằng `vercel-labs/agent-browser` (skill `dogfood`: accessibility snapshot, `storage local`, console/network) kết hợp Playwright, đã nâng cấp 4 trường hợp Medium/Low (`PC-034`/`DEF-PC-003`, `PC-035`/`DEF-PC-004`, `SF-020`/`DEF-SF-003`, `ST-024`/`DEF-ST-004`) sang 4 lỗi thực tế mức độ **High / P1** có tác động nghiệp vụ và bằng chứng trực quan vượt trội hơn (giữ nguyên tổng `86 TC`, `71` khai báo Playwright, `71 Passed / 12 Failed / 3 Skipped` — `85,54%`, và `12` defect thực tế gồm **9 High, 3 Medium, 0 Low**).
+- Lượt kiểm chứng trực tiếp **`verify-upgraded-4-20261205`** ngày 05/12/2026 xác nhận cả 4 acceptance test mới (`PC-034`, `PC-035`, `SF-020`, `ST-024`) đều thất bại chính xác tại assertion lỗi thật trên production (`cellphones.com.vn`).

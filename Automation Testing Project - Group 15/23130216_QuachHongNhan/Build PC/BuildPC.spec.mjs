@@ -198,21 +198,43 @@ test.describe('Build PC — Xây dựng và quản lý cấu hình PC', () => {
     }
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect DEF-PC-003 (Escape không đóng popup chọn linh kiện).
-  test('PC-034: nhấn phím Escape đóng popup chọn linh kiện', async ({ page }) => {
+  // Acceptance giữ đúng Expected: khớp Defect DEF-PC-003 (không kiểm tra tương thích phần cứng CPU AMD AM5 + Mainboard Intel LGA1700 DDR4 + RAM DDR5).
+  test('PC-034: ghép linh kiện không tương thích (CPU AMD AM5 + Mainboard Intel DDR4 + RAM DDR5) phải cảnh báo tương thích', async ({ page }) => {
     const pc = new BuildPcPage(page);
     await pc.openGroup('CPU');
-    await page.keyboard.press('Escape');
-    await expect(pc.search).toBeHidden({ timeout: 4000 });
+    const amdCpu = pc.cards.filter({ hasText: /Ryzen 7 7800X3D|AMD Ryzen/i }).first();
+    await expect(amdCpu).toBeVisible();
+    await amdCpu.locator('.button__select').click();
+    await expect(pc.search).toBeHidden();
+
+    await pc.openGroup('Mainboard');
+    const intelDdr4Mb = pc.cards.filter({ hasText: /B760M.*D4|H610M/i }).first();
+    await expect(intelDdr4Mb).toBeVisible();
+    await intelDdr4Mb.locator('.button__select').click();
+    await expect(pc.search).toBeHidden();
+
+    await pc.openGroup('RAM');
+    const ddr5Ram = pc.cards.filter({ hasText: /DDR5/i }).first();
+    await expect(ddr5Ram).toBeVisible();
+    await ddr5Ram.locator('.button__select').click();
+    await expect(pc.search).toBeHidden();
+
+    const workspaceText = await page.locator('.build-component-area').locator('..').innerText();
+    expect(workspaceText).toMatch(/không tương thích|cảnh báo tương thích|lệch socket|khác chuẩn RAM/i);
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect DEF-PC-004 (nhập khoảng trắng làm rỗng danh sách CPU).
-  test('PC-035: tìm kiếm chỉ chứa khoảng trắng trong popup vẫn giữ danh sách sản phẩm', async ({ page }) => {
-    const pc = new BuildPcPage(page);
-    await pc.openGroup('CPU');
-    await pc.search.fill('     ');
-    await page.waitForTimeout(1800);
-    expect(await pc.cards.count()).toBeGreaterThan(0);
+  // Acceptance giữ đúng Expected: khớp Defect DEF-PC-004 (14/14 icon danh mục linh kiện vỡ ảnh do dashboard.cellphones.com.vn trả HTTP 403 / ERR_BLOCKED_BY_ORB).
+  test('PC-035: toàn bộ 14 icon danh mục linh kiện trên trang Build PC phải tải thành công', async ({ page }) => {
+    await page.waitForTimeout(1500);
+    const icons = await page.evaluate(() =>
+      [...document.querySelectorAll('.build-component-area img')].map(img => ({
+        src: img.src,
+        naturalWidth: img.naturalWidth,
+      }))
+    );
+    expect(icons.length).toBeGreaterThanOrEqual(14);
+    const broken = icons.filter(i => i.naturalWidth === 0);
+    expect(broken).toEqual([]);
   });
 
   test('PC-036: giao diện Build PC trên màn hình mobile 390x844 không tràn ngang', async ({ browser }) => {

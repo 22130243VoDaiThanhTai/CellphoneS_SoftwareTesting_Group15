@@ -265,20 +265,18 @@ test.describe('Store Locator — Hệ thống cửa hàng CellphoneS', () => {
     }
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect DEF-ST-004 (lỗi JS runtime trên trang tải).
-  test('ST-024: tải trang Hệ thống cửa hàng không phát sinh lỗi runtime JavaScript chưa bắt', async ({ browser }) => {
-    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, locale: 'vi-VN' });
-    const p = await ctx.newPage();
-    const errors = [];
-    p.on('pageerror', err => errors.push(String(err)));
-    try {
-      await assertAvailable(p, await p.goto(STORE, { waitUntil: 'domcontentloaded' }));
-      await expect(p.locator('.boxMap-store').first()).toBeVisible({ timeout: 25000 });
-      await p.waitForTimeout(1000);
-      expect(errors).toEqual([]);
-    } finally {
-      await ctx.close();
-    }
+  // Acceptance giữ đúng Expected: khớp Defect DEF-ST-004 (183/183 link Google Maps hardcode saddr Quận 1 TP.HCM và cắt cụt daddr).
+  test('ST-024: liên kết Xem đường đi Google Maps tại Hà Nội không hardcode tọa độ TP.HCM và không cắt cụt địa chỉ đích', async ({ page }) => {
+    await selectProvince(page, 'Hà Nội');
+    await expect(page.locator('.boxMap-store-count')).toContainText('Hà Nội');
+    const mapLinks = await page.evaluate(() =>
+      [...document.querySelectorAll('.boxMap-store a[href*="google.com/maps"]')].map(a => a.href)
+    );
+    expect(mapLinks.length).toBeGreaterThan(0);
+    const hardcodedHcm = mapLinks.filter(h => h.includes('saddr=10.7914334,106.687859'));
+    const truncated = mapLinks.filter(h => /Vietn$|,\s*\d{2,4}$/.test(decodeURIComponent(h)));
+    expect(hardcodedHcm).toEqual([]);
+    expect(truncated).toEqual([]);
   });
 
   test('ST-025: giao diện Hệ thống cửa hàng trên màn hình mobile 390x844 không tràn ngang', async ({ browser }) => {

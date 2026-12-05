@@ -1,17 +1,96 @@
 {
   "id": "G15_23130216_PC_004",
+  "defectId": "DEF-PC-004",
   "moduleFolder": "Build PC",
-  "startedAt": "2026-12-02T15:15:38.757Z",
-  "finishedAt": "2026-12-02T15:15:44.054Z",
+  "startedAt": "2026-12-05T01:46:12.647Z",
+  "finishedAt": "2026-12-05T01:46:16.776Z",
   "reproduced": true,
   "url": "https://cellphones.com.vn/may-tinh-de-ban/build-pc.html",
-  "input": "     ",
-  "countBefore": 10,
-  "countAfter": 0,
-  "emptyMessageVisible": true,
-  "screenshots": [
-    "before_whitespace_search.png",
-    "after_whitespace_empty.png"
+  "totalCategoryIcons": 14,
+  "brokenIconsCount": 14,
+  "directHttpProbeCpuIcon": {
+    "status": 403,
+    "contentType": "application/json",
+    "body": "{\"error\": \"Forbidden\", \"ip\": \"42.119.87.126\"}"
+  },
+  "browserNetworkErrorsSample": [
+    {
+      "url": "https://dashboard.cellphones.com.vn/storage/vga-new.png",
+      "errorText": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://dashboard.cellphones.com.vn/storage/ram-new.png",
+      "errorText": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://dashboard.cellphones.com.vn/storage/mainboard-new.png",
+      "errorText": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://dashboard.cellphones.com.vn/storage/cpu-new.png",
+      "errorText": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://dashboard.cellphones.com.vn/storage/o-cung-ssd-new.png",
+      "errorText": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://dashboard.cellphones.com.vn/storage/o-cung-hhd-new.png",
+      "errorText": "net::ERR_BLOCKED_BY_ORB"
+    }
   ],
-  "summary": "Input 5 spaces -> cards dropped 10 -> 0, emptyMsg=true"
+  "iconsSample": [
+    {
+      "src": "https://dashboard.cellphones.com.vn/storage/cpu-new.png",
+      "alt": "Giảm đến 39%",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "src": "https://dashboard.cellphones.com.vn/storage/mainboard-new.png",
+      "alt": "Giảm đến 28%",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "src": "https://dashboard.cellphones.com.vn/storage/vga-new.png",
+      "alt": "Giảm đến 44%",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "src": "https://dashboard.cellphones.com.vn/storage/ram-new.png",
+      "alt": "Chỉ từ 650.000đ",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "src": "https://dashboard.cellphones.com.vn/storage/o-cung-ssd-new.png",
+      "alt": "",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "src": "https://dashboard.cellphones.com.vn/storage/o-cung-hhd-new.png",
+      "alt": "Dung lượng 1 TB chỉ 1.390.000đ",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "src": "https://dashboard.cellphones.com.vn/storage/vo-case-new.png",
+      "alt": "",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "src": "https://dashboard.cellphones.com.vn/storage/nguon-new.png",
+      "alt": "",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    }
+  ],
+  "screenshots": [
+    "broken_14_component_icons.png"
+  ],
+  "summary": "14/14 Build PC category icons broken (naturalWidth=0, ERR_BLOCKED_BY_ORB); dashboard.cellphones.com.vn returns HTTP 403 JSON Forbidden"
 }
