@@ -1,5 +1,7 @@
 # Kịch Bản Thuyết Trình Cá Nhân (~5–6 Phút) — Lê Quang Huy (22130100)
 
+> **Bản chi tiết đầy đủ để nhìn đọc & làm theo (10 TC chọn lọc + 4 Defect thật + Người trình bày cuối cùng):** xem [22130100_LeQuangHuy_BaoCao_ThuyetTrinh_CaNhan.md](22130100_LeQuangHuy_BaoCao_ThuyetTrinh_CaNhan.md).
+
 - **Chế độ quay:** Bật webcam suốt phần trình bày, share màn hình (Google Sheets / Excel + VS Code + HTML Report).
 - **Cảnh báo bảo mật:** **TUYỆT ĐỐI KHÔNG mở file `.env`** khi đang share màn hình.
 - **Định dạng sử dụng bên dưới:**
@@ -12,7 +14,7 @@
 
 - `[MÀN HÌNH]` Mở sẵn workbook `Group15_22130100_LeQuangHuy.xlsx` (hoặc Google Sheets nhóm) tại sheet **`Test case List`**.
 - **LỜI NÓI:**
-  > *"Em chào cô và các bạn, em là Lê Quang Huy, MSSV 22130100, thành viên Nhóm 15. Sau đây em xin trình bày phần kiểm thử 3 chức năng cá nhân của em trên hệ thống CellphoneS và Smember."*
+  > *"Em chào cô và các bạn, em là Lê Quang Huy, MSSV 22130100 — thành viên trình bày phần cuối cùng của Nhóm 15. Sau đây em xin trình bày phần kiểm thử 3 chức năng cá nhân của em trên hệ thống CellphoneS và Smember."*
 
 ---
 
@@ -75,14 +77,14 @@
   >
   > **Lưu ý phân biệt rõ:** Ngoài **12 Defect thực tế (`DEF-01` đến `DEF-12`)** đã xác minh, sheet **`Promotions_Simulated`** có 8 kịch bản `PROMO-SIM-01` đến `PROMO-SIM-08` — đây là **Defect giả định / Kịch bản mô phỏng** minh họa quy trình viết report và kiểm chứng, **không tính vào số lượng defect thật của bài**.
   >
-  > **Phần demo chạy test trực tiếp và toàn bộ Test Execution của cả 3 chức năng cùng tái hiện Defect sẽ được nhóm ghép ngay ở cuối phần trình bày của em sau đây ạ.** Em xin mời bạn tiếp theo của Nhóm 15 trình bày ạ."*
+  > **Và phần chạy Demo trực tiếp cùng toàn bộ Test Execution của 10 Test Cases tiêu biểu và tái hiện 4 Defect thật vừa trình bày sẽ được ghép ngay ở cuối video sau đây. Vì đây cũng là phần trình bày cuối cùng, em xin thay mặt Nhóm 15 cảm ơn Cô Trần Thị Thanh Nga và các bạn đã theo dõi ạ!**"
 
 ---
 
 ## 5. Source bạn gửi riêng cho người Edit ghép vào CUỐI phần trình bày của bạn
 
-1. **Video Test Execution & Defect tái hiện đủ 3 chức năng (đã ghép + tua 2x sẵn):**
-   - Gửi file **`Demo_Videos_22130100/All_3_Functions_TestExecution_2x.webm`** (hoặc gửi 3 file lẻ `01_AccountManagement_TestExecution_2x.webm`, `02_AddressBook_TestExecution_2x.webm`, `03_Promotions_TestExecution_2x.webm`).
+1. **Video Test Execution & 4 Defect thật dựng sẵn đúng theo 10 TC + 4 Defect chọn lọc:**
+   - Gửi file **`Demo_Videos_22130100/LeQuangHuy_10TC_4Defects_Demo.webm`** (và có thể gửi kèm bản full 81 TC **`Demo_Videos_22130100/All_3_Functions_TestExecution_2x.webm`** nếu cần).
 2. **Clip quay màn hình chạy Demo Live (~20–25 giây — bạn tự quay bằng OBS / `Win + G` rồi gửi kèm):**
    ```bash
    python "Automation Testing Project - Group 15/22130100_LeQuangHuy/Promotions/demo_live_test.py"
