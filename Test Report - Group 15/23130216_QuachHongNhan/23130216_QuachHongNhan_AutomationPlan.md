@@ -45,8 +45,8 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 | PC-031 | Yes | Tăng/giảm số lượng (+ / -) và hủy xác nhận xóa tại SL = 1 | Case mới Final |
 | PC-032 | Yes | F5 Reload vẫn giữ nguyên cấu hình từ `localStorage.buildPc` | Case mới Final |
 | PC-033 | Yes | Acceptance đồng bộ đa tab khi Reset; khớp `DEF-PC-002` | Case mới Final |
-| PC-034 | Yes | Acceptance nhấn phím Escape đóng popup; khớp `DEF-PC-003` | Case mới Final |
-| PC-035 | Yes | Acceptance tìm chuỗi 5 khoảng trắng; khớp `DEF-PC-004` | Case mới Final |
+| PC-034 | Yes | Acceptance tương thích phần cứng (CPU AMD AM5 + Mainboard Intel DDR4 + RAM DDR5); khớp `DEF-PC-003` | Nâng cấp Final (05/12) |
+| PC-035 | Yes | Acceptance tải đủ 14/14 icon danh mục linh kiện Build PC (`naturalWidth > 0`); khớp `DEF-PC-004` | Nâng cấp Final (05/12) |
 | PC-036 | Yes | Responsive mobile 390×844 không tràn ngang | Case mới Final |
 | SF-001 | Yes | Smoke trang chủ Sforum: logo `#logo-header` và danh sách bài viết | Yes (ASM8) |
 | SF-002 | Yes | Tìm kiếm `'iPhone'` bằng Enter, kiểm tra URL, H1 và bài liên quan | Yes (ASM8) |
@@ -67,7 +67,7 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 | SF-017 | Yes | Acceptance từ khóa biên 300 ký tự `'a'`; khớp `DEF-SF-001` | Case mới Final |
 | SF-018 | Yes | URL bài viết không tồn tại trả về HTTP 404 và trang thông báo rõ ràng | Case mới Final |
 | SF-019 | Yes | Truy cập trực tiếp `/sforum/search` thiếu tham số không lỗi 5xx | Case mới Final |
-| SF-020 | Yes | Acceptance `/sforum/search?tim_kiem=` rỗng; khớp `DEF-SF-003` | Case mới Final |
+| SF-020 | Yes | Acceptance trang chủ Sforum không lỗi CORS `api.sforum.vn` và mục `TIN TỨC MỚI NHẤT` hiển thị bài; khớp `DEF-SF-003` | Nâng cấp Final (05/12) |
 | SF-021 | Yes | Tải lại trang (`F5`) tại kết quả tìm kiếm giữ nguyên từ khóa và danh sách | Case mới Final |
 | SF-022 | Yes | Điều hướng `Back`/`Forward` giữa chi tiết bài viết và kết quả tìm kiếm | Case mới Final |
 | SF-023 | Yes | Mở 2 tab Sforum độc lập tìm `'iPhone'` và `'Samsung'` không xung đột | Case mới Final |
@@ -96,7 +96,7 @@ Quy ước: `Yes` = đã cài đặt tự động trong spec (không đồng ngh
 | ST-021 | Yes | Điều hướng sang trang chủ `/` rồi `Back` về `/dia-chi-cua-hang` | Case mới Final |
 | ST-022 | Yes | Đổi nhanh liên tiếp 3 tỉnh (`HCM -> Hà Nội -> Đà Nẵng`) đúng tỉnh cuối | Case mới Final |
 | ST-023 | Yes | Mở 2 tab Store Locator lọc 2 tỉnh khác nhau độc lập không xung đột | Case mới Final |
-| ST-024 | Yes | Acceptance không phát sinh `pageerror` JS khi tải trang; khớp `DEF-ST-004` | Case mới Final |
+| ST-024 | Yes | Acceptance link Google Maps Hà Nội không hardcode `saddr` TP.HCM và không cắt cụt `daddr`; khớp `DEF-ST-004` | Nâng cấp Final (05/12) |
 | ST-025 | Yes | Responsive mobile 390×844 không tràn ngang | Case mới Final |
 
 ## Tổ chức, thực thi và thu kết quả

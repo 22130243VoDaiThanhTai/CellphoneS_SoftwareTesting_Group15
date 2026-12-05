@@ -1,0 +1,322 @@
+
+Running 4 tests using 1 worker
+
+  ✘  1 [pc] › Build PC/BuildPC.spec.mjs:202:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-034: ghép linh kiện không tương thích (CPU AMD AM5 + Mainboard Intel DDR4 + RAM DDR5) phải cảnh báo tương thích (8.0s)
+  ✘  2 [pc] › Build PC/BuildPC.spec.mjs:227:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-035: toàn bộ 14 icon danh mục linh kiện trên trang Build PC phải tải thành công (3.3s)
+  ✘  3 [sf] › Sforum/Sforum.spec.cjs:190:3 › Sforum — Trang tin tức công nghệ › SF-020: trang chủ Sforum không bị lỗi CORS api.sforum.vn và mục TIN TỨC MỚI NHẤT hiển thị bài viết (4.6s)
+  ✘  4 [st] › Store Locator/StoreLocator.spec.cjs:269:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-024: liên kết Xem đường đi Google Maps tại Hà Nội không hardcode tọa độ TP.HCM và không cắt cụt địa chỉ đích (5.4s)
+
+
+  1) [pc] › Build PC/BuildPC.spec.mjs:202:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-034: ghép linh kiện không tương thích (CPU AMD AM5 + Mainboard Intel DDR4 + RAM DDR5) phải cảnh báo tương thích 
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /không tương thích|cảnh báo tương thích|lệch socket|khác chuẩn RAM/i
+    Received string:  "Chọn lại từ đầu
+    Tải file cấu hình
+    CPU AMD Ryzen 7 7800X3D (Tray)·
+    9.690.000đ·
+    Giảm 12%·
+    10.990.000đ·
+    -
+    1
+    +
+    Xóa
+    Thay đổi
+    Mainboard Asus TUF Gaming B760M-PLUS Wifi D4·
+    3.750.000đ·
+    Giảm 25%·
+    4.990.000đ·
+    -
+    1
+    +
+    Xóa
+    Thay đổi·
+    Card màn hình·
+    Chọn
+    Ram PC Kingston Fury DDR5 5600MHz 32GB (2*16) KF556C40BBK2-32WP·
+    13.990.000đ·
+    Giảm 26%·
+    18.990.000đ·
+    -
+    1
+    +
+    Xóa
+    Thay đổi·
+    Ổ cứng SSD·
+    Chọn·
+    Ổ cứng HDD·
+    Chọn·
+    Case máy tính·
+    Chọn·
+    Nguồn máy tính·
+    Chọn·
+    Tản nhiệt CPU·
+    Chọn·
+    Tản nhiệt Case·
+    Chọn·
+    Màn hình·
+    Chọn·
+    Chuột·
+    Chọn·
+    Bàn phím·
+    Chọn·
+    Tai nghe·
+    Chọn·
+    Tạm tính:·
+    27.430.000đ·
+    Giá chưa bao gồm Ưu đãi Build PC. Xem chi tiết
+    Thêm vào giỏ
+    Mua ngay
+    Bạn không chắc về cấu hình?
+    Nhận tư vấn từ chuyên gia·
+    Nội dung chương trình·
+    Đóng"
+
+      221 |
+      222 |     const workspaceText = await page.locator('.build-component-area').locator('..').innerText();
+    > 223 |     expect(workspaceText).toMatch(/không tương thích|cảnh báo tương thích|lệch socket|khác chuẩn RAM/i);
+          |                           ^
+      224 |   });
+      225 |
+      226 |   // Acceptance giữ đúng Expected: khớp Defect DEF-PC-004 (14/14 icon danh mục linh kiện vỡ ảnh do dashboard.cellphones.com.vn trả HTTP 403 / ERR_BLOCKED_BY_ORB).
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs:223:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--0e88b-5-phải-cảnh-báo-tương-thích-pc/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--0e88b-5-phải-cảnh-báo-tương-thích-pc/attachments/execution-screenshot-9f5f49943c4a4ab9870f16dfa54f85d0c5ead61c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--0e88b-5-phải-cảnh-báo-tương-thích-pc/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--0e88b-5-phải-cảnh-báo-tương-thích-pc/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--0e88b-5-phải-cảnh-báo-tương-thích-pc/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [pc] › Build PC/BuildPC.spec.mjs:227:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-035: toàn bộ 14 icon danh mục linh kiện trên trang Build PC phải tải thành công 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 58
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/cpu-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/mainboard-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/vga-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/ram-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/o-cung-ssd-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/o-cung-hhd-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/vo-case-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/nguon-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/tan-nhiet-cpu-neww.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/tan-nhiet-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/man-hinh-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/chuot-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/ban-phim-new.png",
+    +   },
+    +   Object {
+    +     "naturalWidth": 0,
+    +     "src": "https://dashboard.cellphones.com.vn/storage/tai-nghe-new.png",
+    +   },
+    + ]
+
+      235 |     expect(icons.length).toBeGreaterThanOrEqual(14);
+      236 |     const broken = icons.filter(i => i.naturalWidth === 0);
+    > 237 |     expect(broken).toEqual([]);
+          |                    ^
+      238 |   });
+      239 |
+      240 |   test('PC-036: giao diện Build PC trên màn hình mobile 390x844 không tràn ngang', async ({ browser }) => {
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Build PC/BuildPC.spec.mjs:237:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--fb13a-uild-PC-phải-tải-thành-công-pc/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--fb13a-uild-PC-phải-tải-thành-công-pc/attachments/execution-screenshot-7b922cfcd75be7f001ef9f8cbc67f9f18545b9ce.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--fb13a-uild-PC-phải-tải-thành-công-pc/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--fb13a-uild-PC-phải-tải-thành-công-pc/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Build PC-BuildPC-Build-PC--fb13a-uild-PC-phải-tải-thành-công-pc/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [sf] › Sforum/Sforum.spec.cjs:190:3 › Sforum — Trang tin tức công nghệ › SF-020: trang chủ Sforum không bị lỗi CORS api.sforum.vn và mục TIN TỨC MỚI NHẤT hiển thị bài viết 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   "Access to fetch at 'https://api.sforum.vn/graphql/query' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    +   "Access to fetch at 'https://api.sforum.vn/graphql/query' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    +   "Access to fetch at 'https://api.sforum.vn/graphql/query' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    +   "Access to fetch at 'https://api.sforum.vn/graphql/query' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    + ]
+
+      204 |         return sec ? sec.querySelectorAll('a[href*="/sforum/"] h3, a[href*="/sforum/"] h2').length : 0;
+      205 |       });
+    > 206 |       expect(corsErrors).toEqual([]);
+          |                          ^
+      207 |       expect(latestCount).toBeGreaterThan(0);
+      208 |     } finally {
+      209 |       await ctx.close();
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Sforum/Sforum.spec.cjs:206:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Sforum-Sforum-Sforum-—-Tra-a3e4d--MỚI-NHẤT-hiển-thị-bài-viết-sf/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Sforum-Sforum-Sforum-—-Tra-a3e4d--MỚI-NHẤT-hiển-thị-bài-viết-sf/attachments/execution-screenshot-ec0375165ef28adc82ea463df2d8035c7dea7438.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Sforum-Sforum-Sforum-—-Tra-a3e4d--MỚI-NHẤT-hiển-thị-bài-viết-sf/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Sforum-Sforum-Sforum-—-Tra-a3e4d--MỚI-NHẤT-hiển-thị-bài-viết-sf/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Sforum-Sforum-Sforum-—-Tra-a3e4d--MỚI-NHẤT-hiển-thị-bài-viết-sf/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Sforum-Sforum-Sforum-—-Tra-a3e4d--MỚI-NHẤT-hiển-thị-bài-viết-sf/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [st] › Store Locator/StoreLocator.spec.cjs:269:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-024: liên kết Xem đường đi Google Maps tại Hà Nội không hardcode tọa độ TP.HCM và không cắt cụt địa chỉ đích 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 39
+
+    - Array []
+    + Array [
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphones,%20Ph%E1%BB%91%20Ga,%20B%C3%ACnh%20V%E1%BB%8Dng,%20Th%C6%B0%E1%BB%9Dng%20T%C3%ADn,%20H%C3%A0%20N%E1%BB%99i%2013606,%20Vietn",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20361%20%C4%90.%20Ng%E1%BB%8Dc%20H%E1%BB%93i,%20V%C4%83n%20%C4%90i%E1%BB%83n,%20Thanh%20Tr%C3%AC,%20H%C3%A0%20N%E1%BB%99i%20125",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20770%20%C4%90.%20Quang%20Trung,%20La%20Kh%C3%AA,%20H%C3%A0%20%C4%90%C3%B4ng,%20H%C3%A0%20N%E1%BB%99i%20121",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20-%20C%E1%BB%ADa%20h%C3%A0ng%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20ch%C3%ADnh%20h%C3%A3ng%20gi%C3%A1%20r%E1%BA%BB,%20267%20%C4%90.%20Quang%20Trung,%20P.%20Quang%20Trung,%20H%C3%A0%20%C4%90%C3%B4ng,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphones%20Ph%C3%B9ng%20H%C6%B0ng,%2087%20%C4%90.%20Ph%C3%B9ng%20H%C6%B0ng,%20P.%20Ph%C3%BAc%20La,%20H%C3%A0%20%C4%90%C3%B4ng,%20H%C3%A0%20N%E1%BB%99i%202600",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20265%20L%C4%A9nh%20Nam,%20H%C3%A0%20N%E1%BB%99i,%20265%20%C4%90.%20L%C4%A9nh%20Nam,%20V%C4%A9nh%20H%C6%B0ng,%20Ho%C3%A0ng%20Mai,%20H%C3%A0%20N%E1%BB%99i%201700",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20-%20H%E1%BB%87%20th%E1%BB%91ng%20b%C3%A1n%20l%E1%BA%BB%20di%20%C4%91%E1%BB%99ng%20to%C3%A0n%20qu%E1%BB%91c,%20546%20Tr%C6%B0%C6%A1ng%20%C4%90%E1%BB%8Bnh,%20T%C3%A2n%20Mai,%20Ho%C3%A0ng%20Mai,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphone%20S,%20140%20%C4%90%C6%B0%E1%BB%9Dng%20V%E1%BA%A1n%20Ph%C3%BAc,%20P,%20H%C3%A0%20%C4%90%C3%B4ng,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone%20S,%20543%20%C4%90.%20Nguy%E1%BB%85n%20Tr%C3%A3i,%20P,%20Q.%20Thanh%20Xu%C3%A2n,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20282%20P.%20Minh%20Khai,%20Mai%20%C4%90%E1%BB%99ng,%20Hai%20B%C3%A0%20Tr%C6%B0ng,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone%20S,%20300%20%C4%90.%20Nguy%E1%BB%85n%20Tr%C3%A3i,%20Thanh%20Xu%C3%A2n%20Trung,%20Thanh%20Xu%C3%A2n,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone%20S,%2051%20%C4%90%E1%BA%A1i%20C%E1%BB%93%20Vi%E1%BB%87t,%20P,%20Hai%20B%C3%A0%20Tr%C6%B0ng,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20Th%C3%A1i%20H%C3%A0,%2021%20P.%20Th%C3%A1i%20H%C3%A0,%20Trung%20Li%E1%BB%87t,%20%C4%90%E1%BB%91ng%20%C4%90a,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=C%E1%BB%ADa%20h%C3%A0ng%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20CellphoneS%20-%20M%C3%A1y%20t%C3%ADnh,%20ph%E1%BB%A5%20ki%E1%BB%87n%20ch%C3%ADnh%20h%C3%A3ng%20gi%C3%A1%20t%E1%BB%91t,%2051%20Ng%C3%B4%20Xu%C3%A2n%20Qu%E1%BA%A3ng,%20Tr%C3%A2u%20Qu%E1%BB%B3,%20Gia%20L%C3%A2m,%20H%C3%A0%20N%E1%BB%99i%20124",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%2042%20A10%20%C4%90.%20L%C3%AA%20Tr%E1%BB%8Dng%20T%E1%BA%A5n,%20An%20Ph%C3%BA,%20H%C3%A0%20N%E1%BB%99i,%20160",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20Th%C3%A1i%20H%C3%A0,%20133%20P.%20Th%C3%A1i%20H%C3%A0,%20P,%20%C4%90%E1%BB%91ng%20%C4%90a,%20H%C3%A0%20N",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20Th%C3%A1i%20H%C3%A0,%20133%20P.%20Th%C3%A1i%20H%C3%A0,%20P,%20%C4%90%E1%BB%91ng%20%C4%90a,%20H%C3%A0%20N",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20360%20%C4%90%C6%B0%E1%BB%9Dng%20P.%20X%C3%A3%20%C4%90%C3%A0n,%20Ph%C6%B0%C6%A1ng%20Li%C3%AAn,%20%C4%90%E1%BB%91ng%20%C4%90a,%20H%C3%A0%20N",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%2048%20%C4%90.%20Tr%E1%BA%A7n%20Duy%20H%C6%B0ng,%20Trung%20Ho%C3%A0,%20C%E1%BA%A7u%20Gi%E1%BA%A5y,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%2055A%20P.%20H%C3%A0ng%20B%C3%A0i,%20H%C3%A0ng%20B%C3%A0i,%20Ho%C3%A0n%20Ki%E1%BA%BFm,%20H%C3%A0%20N%E1%BB%99i%20110",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20Nam%20T%E1%BB%AB%20Li%C3%AAm,%2050%20%C4%90.L%C3%AA%20Quang%20%C4%90%E1%BA%A1o,%20Ph%C3%BA%20%C4%90%C3%B4,%20Nam%20T%E1%BB%AB%20Li%C3%AAm,%20H%C3%A0%20N%E1%BB%99i%202200",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=C%E1%BB%ADa%20h%C3%A0ng%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20CellphoneS%20Ho%C3%A0n%20Ki%E1%BA%BFm%20-%20H%C3%A0ng%20B%C3%A0i,%2021A%20P.%20H%C3%A0ng%20B%C3%A0i,%20P,%20Ho%C3%A0n%20Ki%E1%BA%BFm,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone%20S,%20310%20%C4%90.%20C%E1%BA%A7u%20Gi%E1%BA%A5y,%20D%E1%BB%8Bch%20V%E1%BB%8Dng,%20C%E1%BA%A7u%20Gi%E1%BA%A5y,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone%20S,%20280%20%C4%90.%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB,%20Ng%E1%BB%8Dc%20L%C3%A2m,%20Long%20Bi%C3%AAn,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=C%E1%BB%ADa%20h%C3%A0ng%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i,%20laptop,%20ph%E1%BB%A5%20ki%E1%BB%87n%20|%20CellphoneS%20Qu%E1%BA%ADn%20C%E1%BA%A7u%20Gi%E1%BA%A5y%20-%20Nguy%E1%BB%85n%20Kh%C3%A1nh%20To%C3%A0n,%20160%20Nguy%E1%BB%85n%20Kh%C3%A1nh%20To%C3%A0n,%20P,%20C%E1%BA%A7u%20Gi%E1%BA%A5y,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20C%E1%BA%A7u%20Gi%E1%BA%A5y%20-%20Trung%20t%C3%A2m%20laptop,%20Smart%20Home,%20126%20%C4%90.%20H%E1%BB%93%20T%C3%B9ng%20M%E1%BA%ADu,%20Mai%20D%E1%BB%8Bch,%20C%E1%BA%A7u%20Gi%E1%BA%A5y,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20-%20C%E1%BB%ADa%20h%C3%A0ng%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i,%20laptop,%20ph%E1%BB%A5%20ki%E1%BB%87n%20ch%C3%ADnh%20h%C3%A3ng,%20345%20%C4%90.%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB,%20Ng%E1%BB%8Dc%20L%C3%A2m,%20Long%20Bi%C3%AAn,%20H%C3%A0%20N%E1%BB%99i%20100",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphones,%20248%20-%20250%20%C4%90.%20H%E1%BB%93%20T%C3%B9ng%20M%E1%BA%ADu,%20C%E1%BA%A7u%20Di%E1%BB%85n,%20B%E1%BA%AFc%20T%E1%BB%AB%20Li%C3%AAm,%20H%C3%A0%20N%E1%BB%99i%201220",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone%20S,%20283%20%C4%90.%20H%E1%BB%93%20T%C3%B9ng%20M%E1%BA%ADu,%20C%E1%BA%A7u%20Di%E1%BB%85n,%20Nam%20T%E1%BB%AB%20Li%C3%AAm,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%2042%20-%2044%20%C4%90.%20C%E1%BA%A7u%20Di%E1%BB%85n,%20Ph%C3%BA%20Di%E1%BB%85n,%20H%C3%A0%20N%E1%BB%99i%2011916,%20Vietn",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20143%20%C4%90.%20Nghi%20T%C3%A0m,%20Y%C3%AAn%20Ph%E1%BB%A5,%20T%C3%A2y%20H%E1%BB%93,%20H%C3%A0%20N%E1%BB%99i%20112",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20-%20C%E1%BB%ADa%20h%C3%A0ng%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20ch%C3%ADnh%20h%C3%A3ng%20gi%C3%A1%20t%E1%BB%91t,%20124,%20126-128%20%C4%90.%20L%E1%BA%A1c%20Long%20Qu%C3%A2n,%20T%C3%A2y%20H%E1%BB%93,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=cellphone%20S,%20252%20%C4%90.%20Ng.%20Gia%20T%E1%BB%B1,%20P,%20Long%20Bi%C3%AAn,%20H%C3%A0%20N%E1%BB%99i%201000",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20244%20Ph%E1%BA%A1m%20V%C4%83n%20%C4%90%E1%BB%93ng,%20C%E1%BB%95%20Nhu%E1%BA%BF,%20B%E1%BA%AFc%20T%E1%BB%AB%20Li%C3%AAm,%20H%C3%A0%20N%E1%BB%99i%20100",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%2089%20T%C3%A2y%20S%C6%A1n,%20%C4%90an%20Ph%C6%B0%E1%BB%A3ng,%20H%C3%A0%20N%E1%BB%99i%20100000,%20Vietn",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20679%20%C4%90.%20V%E1%BA%A1n%20Xu%C3%A2n,%20TT.%20Tr%E1%BA%A1m%20Tr%C3%B4i,%20Ho%C3%A0i%20%C4%90%E1%BB%A9c,%20H%C3%A0%20N%E1%BB%99i%20132",
+    +   "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%2021%20Cao%20L%E1%BB%97,%20Phan%20X%C3%A1,%20%C4%90%C3%B4ng%20Anh,%20H%C3%A0%20N%E1%BB%99i%20123",
+    + ]
+
+      276 |     const hardcodedHcm = mapLinks.filter(h => h.includes('saddr=10.7914334,106.687859'));
+      277 |     const truncated = mapLinks.filter(h => /Vietn$|,\s*\d{2,4}$/.test(decodeURIComponent(h)));
+    > 278 |     expect(hardcodedHcm).toEqual([]);
+          |                          ^
+      279 |     expect(truncated).toEqual([]);
+      280 |   });
+      281 |
+        at /Users/quachnhan/Downloads/test/Automation Testing Project - Group 15/23130216_QuachHongNhan/Store Locator/StoreLocator.spec.cjs:278:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Store Locator-StoreLocator-7fd37--không-cắt-cụt-địa-chỉ-đích-st/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: execution-screenshot (image/png) ────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Store Locator-StoreLocator-7fd37--không-cắt-cụt-địa-chỉ-đích-st/attachments/execution-screenshot-21288903a93d20e99e8633c7fd513da9e7ff6279.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Store Locator-StoreLocator-7fd37--không-cắt-cụt-địa-chỉ-đích-st/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Store Locator-StoreLocator-7fd37--không-cắt-cụt-địa-chỉ-đích-st/trace.zip
+    Usage:
+
+        npx playwright show-trace "../../Envidence - Group15/23130216_QuachHongNhan/Integration/runs/verify-upgraded-4-20261205/artifacts/Store Locator-StoreLocator-7fd37--không-cắt-cụt-địa-chỉ-đích-st/trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [pc] › Build PC/BuildPC.spec.mjs:202:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-034: ghép linh kiện không tương thích (CPU AMD AM5 + Mainboard Intel DDR4 + RAM DDR5) phải cảnh báo tương thích 
+    [pc] › Build PC/BuildPC.spec.mjs:227:3 › Build PC — Xây dựng và quản lý cấu hình PC › PC-035: toàn bộ 14 icon danh mục linh kiện trên trang Build PC phải tải thành công 
+    [sf] › Sforum/Sforum.spec.cjs:190:3 › Sforum — Trang tin tức công nghệ › SF-020: trang chủ Sforum không bị lỗi CORS api.sforum.vn và mục TIN TỨC MỚI NHẤT hiển thị bài viết 
+    [st] › Store Locator/StoreLocator.spec.cjs:269:3 › Store Locator — Hệ thống cửa hàng CellphoneS › ST-024: liên kết Xem đường đi Google Maps tại Hà Nội không hardcode tọa độ TP.HCM và không cắt cụt địa chỉ đích 

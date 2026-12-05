@@ -186,15 +186,28 @@ test.describe('Sforum — Trang tin tức công nghệ', () => {
     await expect(page.locator('body')).toBeVisible();
   });
 
-  // Acceptance giữ đúng Expected: khớp Defect DEF-SF-003 (tim_kiem= rỗng vẫn hiện H1 cụt và treo skeleton).
-  test('SF-020: truy cập /sforum/search?tim_kiem= rỗng phải hiển thị hướng dẫn nhập từ khóa hoặc không hiện tiêu đề cụt', async ({ page }) => {
-    const response = await page.goto('/sforum/search?tim_kiem=', { waitUntil: 'domcontentloaded' });
-    expect(response?.status()).toBe(200);
-    await page.waitForTimeout(1500);
-    const h1 = (await page.locator('h1').first().innerText()).trim();
-    const articleCount = await page.locator('main h3').count();
-    const promptCount = await page.getByText(/Không tìm thấy|Vui lòng nhập|nhập từ khóa/i).count();
-    expect(h1 === 'Bạn đang tìm kiếm:' && articleCount === 0 && promptCount === 0).toBe(false);
+  // Acceptance giữ đúng Expected: khớp Defect DEF-SF-003 (lỗi CORS chặn api.sforum.vn/graphql/query làm sập menu trái, banner và mục TIN TỨC MỚI NHẤT).
+  test('SF-020: trang chủ Sforum không bị lỗi CORS api.sforum.vn và mục TIN TỨC MỚI NHẤT hiển thị bài viết', async ({ browser }) => {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, locale: 'vi-VN' });
+    const p = await ctx.newPage();
+    const corsErrors = [];
+    p.on('console', msg => {
+      const text = msg.text();
+      if (/CORS/i.test(text) && /api\.sforum\.vn/i.test(text)) corsErrors.push(text);
+    });
+    try {
+      await assertAvailable(p, await p.goto('https://cellphones.com.vn' + HOME, { waitUntil: 'domcontentloaded' }));
+      await p.waitForTimeout(2500);
+      const latestCount = await p.evaluate(() => {
+        const h2 = [...document.querySelectorAll('h2')].find(el => /TIN TỨC MỚI NHẤT/i.test(el.innerText));
+        const sec = h2?.closest('section, div');
+        return sec ? sec.querySelectorAll('a[href*="/sforum/"] h3, a[href*="/sforum/"] h2').length : 0;
+      });
+      expect(corsErrors).toEqual([]);
+      expect(latestCount).toBeGreaterThan(0);
+    } finally {
+      await ctx.close();
+    }
   });
 
   test('SF-021: tải lại trang (F5) tại trang kết quả tìm kiếm vẫn giữ từ khóa và danh sách', async ({ page }) => {

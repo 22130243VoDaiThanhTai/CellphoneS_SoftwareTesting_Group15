@@ -1,0 +1,12 @@
+{
+  "command": [
+    "npx",
+    "playwright",
+    "test",
+    "-g",
+    "PC-034|PC-035|SF-020|ST-024"
+  ],
+  "runId": "verify-upgraded-4-20261205",
+  "startedAt": "2026-12-05T01:49:52.543Z",
+  "node": "v22.23.5"
+}

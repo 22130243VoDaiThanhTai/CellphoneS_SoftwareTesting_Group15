@@ -1,22 +1,41 @@
 {
   "id": "G15_23130216_ST_004",
+  "defectId": "DEF-ST-004",
   "moduleFolder": "Store Locator",
-  "startedAt": "2026-12-02T15:17:09.183Z",
-  "finishedAt": "2026-12-02T15:17:14.556Z",
+  "startedAt": "2026-12-05T01:46:42.783Z",
+  "finishedAt": "2026-12-05T01:46:49.620Z",
   "reproduced": true,
   "url": "https://cellphones.com.vn/dia-chi-cua-hang",
-  "pageErrors": [
-    "Uncaught TypeError: Cannot read properties of null (reading 'clientWidth')",
-    "Uncaught TypeError: Cannot read properties of undefined (reading 'unshift')"
-  ],
-  "cardA11y": {
-    "total": 186,
-    "nonFocusableCards": 186,
-    "sampleTag": "DIV",
-    "sampleTabIndex": -1
+  "hardcodedOriginCoords": "10.7914334,106.687859 (218-220 Trần Quang Khải, Quận 1, TP. Hồ Chí Minh)",
+  "nationwide": {
+    "totalMapLinks": 183,
+    "hardcodedHcmOriginCount": 183,
+    "truncatedDaddrCount": 36
   },
-  "screenshots": [
-    "store_locator_runtime_error.png"
+  "hanoiSampleLinks": [
+    {
+      "address": "CellphoneS 102 + 104 Phố Ga, thị trấn Thường Tín, H. Thường Tín, TP. Hà Nội",
+      "mapHref": "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphones,%20Ph%E1%BB%91%20Ga,%20B%C3%ACnh%20V%E1%BB%8Dng,%20Th%C6%B0%E1%BB%9Dng%20T%C3%ADn,%20H%C3%A0%20N%E1%BB%99i%2013606,%20Vietn"
+    },
+    {
+      "address": "CellphoneS 361 Ngọc Hồi, X. Văn Điển, H. Thanh Trì, Hà Nội",
+      "mapHref": "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20361%20%C4%90.%20Ng%E1%BB%8Dc%20H%E1%BB%93i,%20V%C4%83n%20%C4%90i%E1%BB%83n,%20Thanh%20Tr%C3%AC,%20H%C3%A0%20N%E1%BB%99i%20125"
+    },
+    {
+      "address": "CellphoneS 770 Quang Trung, P. Dương Nội, Q. Hà Đông, Hà Nội",
+      "mapHref": "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS,%20770%20%C4%90.%20Quang%20Trung,%20La%20Kh%C3%AA,%20H%C3%A0%20%C4%90%C3%B4ng,%20H%C3%A0%20N%E1%BB%99i%20121"
+    },
+    {
+      "address": "CellphoneS 267 Đường Quang Trung, P. Quang Trung, Q. Hà Đông, Hà Nội",
+      "mapHref": "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=CellphoneS%20-%20C%E1%BB%ADa%20h%C3%A0ng%20%C4%91i%E1%BB%87n%20tho%E1%BA%A1i%20ch%C3%ADnh%20h%C3%A3ng%20gi%C3%A1%20r%E1%BA%BB,%20267%20%C4%90.%20Quang%20Trung,%20P.%20Quang%20Trung,%20H%C3%A0%20%C4%90%C3%B4ng,%20H%C3%A0%20N%E1%BB%99i%201000"
+    },
+    {
+      "address": "CellphoneS 87 Phùng Hưng, P. Phúc La, Q. Hà Đông, Hà Nội",
+      "mapHref": "https://www.google.com/maps?saddr=10.7914334,106.687859&daddr=Cellphones%20Ph%C3%B9ng%20H%C6%B0ng,%2087%20%C4%90.%20Ph%C3%B9ng%20H%C6%B0ng,%20P.%20Ph%C3%BAc%20La,%20H%C3%A0%20%C4%90%C3%B4ng,%20H%C3%A0%20N%E1%BB%99i%202600"
+    }
   ],
-  "summary": "pageErrors=2 (Uncaught TypeError: Cannot read properties of null (reading 'clientWidth')), nonFocusableCards=186/186"
+  "screenshots": [
+    "hanoi_maps_hardcoded_hcm_saddr.png"
+  ],
+  "summary": "183/183 Google Maps direction links nationwide (including Hà Nội & Đà Nẵng) hardcode saddr=10.7914334,106.687859 (District 1, HCMC) and 36 truncate daddr"
 }

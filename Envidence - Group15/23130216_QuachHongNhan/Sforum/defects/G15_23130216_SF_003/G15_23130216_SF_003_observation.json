@@ -1,15 +1,38 @@
 {
   "id": "G15_23130216_SF_003",
+  "defectId": "DEF-SF-003",
   "moduleFolder": "Sforum",
-  "startedAt": "2026-12-02T15:16:33.587Z",
-  "finishedAt": "2026-12-02T15:16:35.864Z",
+  "startedAt": "2026-12-05T01:46:16.789Z",
+  "finishedAt": "2026-12-05T01:46:42.777Z",
   "reproduced": true,
-  "url": "https://cellphones.com.vn/sforum/search?tim_kiem=",
-  "httpStatus": 200,
-  "h1": "Bạn đang tìm kiếm:",
-  "mainTextPreview": "",
-  "screenshots": [
-    "empty_tim_kiem_page.png"
+  "url": "https://cellphones.com.vn/sforum",
+  "corsBlockedCount": 7,
+  "corsErrorsSample": [
+    "Access to font at 'https://cdn-static.sforum.vn/sforum/_next/static/media/8934b430a4adeb19-s.woff2' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is pres",
+    "Access to fetch at 'https://api.sforum.vn/graphql/query' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-",
+    "\u001b[31m%s\u001b[0m Error: POST path: \"https://api.sforum.vn/graphql/query\" - {\"message\":\"Failed to fetch\",\"name\":\"TypeError\",\"stack\":\"TypeError: Failed to fetch\\n    at g (https://cdn-static.sforum.vn/sforum/_next/static/chunks",
+    "Access to fetch at 'https://api.smember.com.vn/sso/v1/auth/guest-token' from origin 'https://cellphones.com.vn' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access"
   ],
-  "summary": "HTTP 200, H1=\"Bạn đang tìm kiếm:\", preview=\"\""
+  "pageErrorsSample": [
+    "Cannot read properties of undefined (reading 'unshift')"
+  ],
+  "domAudit": {
+    "sectionsSeen": [
+      "CHỦ ĐỀ HOT",
+      "NỔI BẬT NHẤT",
+      "XEM NHIỀU TUẦN QUA",
+      "TIN TỨC MỚI NHẤT",
+      "Góc Chọn & Mua",
+      "Xu hướng AI",
+      "S-GAMES",
+      "THỦ THUẬT - MẸO HAY",
+      "SỰ KIỆN"
+    ],
+    "latestNewsArticlesRendered": 0,
+    "sidebarMenuLinksRendered": 0
+  },
+  "screenshots": [
+    "sforum_cors_skeleton_outage.png"
+  ],
+  "summary": "CORS blocks api.sforum.vn/graphql/query & cdn-static.sforum.vn font (12 errors); left sidebar menu frozen as skeletons, TIN TỨC MỚI NHẤT has 0 articles"
 }
