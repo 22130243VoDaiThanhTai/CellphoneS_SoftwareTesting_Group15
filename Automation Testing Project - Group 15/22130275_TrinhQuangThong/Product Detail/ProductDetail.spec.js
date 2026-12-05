@@ -90,9 +90,10 @@ test.describe('Trang chi tiết sản phẩm', () => {
     await waitForRegionalProductData(page);
     await chooseColor(page, 'Xanh Lá Xô Thơm');
     await expect(page).toHaveURL(/product_id=112602/);
-    const image = page.locator('.gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img');
+    const image = page.locator('.swiper-product-gallery .swiper-slide-active img:visible, .gallery-product-detail .gallery-top .swiper-slide-active a.spotlight img:visible');
     await expect(image).toBeVisible({ timeout: 15_000 });
-    await expect(image).toHaveAttribute('alt', 'Xanh Lá Xô Thơm');
+    // PDP mới dùng alt chung cho ảnh; product_id và ảnh CDN mới là tín hiệu màu được chọn.
+    await expect(image).toHaveAttribute('alt', /iPhone 17 256GB \| Chính hãng/);
     await expect(image).toHaveAttribute('src', /sage/);
   });
 
@@ -177,7 +178,7 @@ test.describe('Trang chi tiết sản phẩm', () => {
     test.setTimeout(60_000);
     await openProduct(page);
     await waitForRegionalProductData(page);
-    const promotion = page.locator('.box-product-promotion-header').filter({ hasText: 'Khuyến mãi đi kèm' });
+    const promotion = page.getByText('Khuyến mãi đi kèm', { exact: true }).filter({visible:true}).locator('..');
     await expect(promotion).toBeVisible({ timeout: 15_000 });
     await expect(promotion.getByText('Khuyến mãi đi kèm', { exact: true })).toBeVisible();
   });
