@@ -4,18 +4,18 @@
 Kế hoạch Automation Testing cho **03 chức năng cá nhân (81 Test Cases)** trên hệ thống CellphoneS & Smember (`https://cellphones.com.vn`):
 1. **`AccountManagement` (`ACC`)**: 26 Test Cases (`PI-01`..`PI-15`, `CP-01`..`CP-11`) — kiểm thử tại `https://smember.com.vn/user-info`.
 2. **`AddressBook` (`ADDR`)**: 24 Test Cases (`ADDR-1`..`ADDR-24`) — kiểm thử tại Sổ địa chỉ `https://smember.com.vn/user-info`.
-3. **`StoreLocator` (`SL`)**: 31 Test Cases (`SL-01`..`SL-31`) — kiểm thử tại `https://cellphones.com.vn/dia-chi-cua-hang`.
+3. **`Promotions` (`PROMO`)**: 31 Test Cases (`PROMO-01`..`PROMO-31`) — kiểm thử tại `https://cellphones.com.vn/danh-sach-khuyen-mai`.
 
 ---
 
 ## 2. Công cụ, Chiến lược Triển khai (Ghost Inspector → Playwright) & Thư mục
 - **Giai đoạn 1 (`AccountManagement` & `AddressBook`):**
-  - Thiết kế và chạy bộ Test Case bằng **Ghost Inspector** (xuất 17 kịch bản `.json` ở `AccountManagement_Json/` và 20 kịch bản `.json` ở `AddressBook_Json/`, đã thay thế thông tin tài khoản bằng placeholder `${CELLPHONES_PHONE}`, `${CELLPHONES_PASSWORD}`).
+  - Thiết kế và chạy bộ Test Case bằng **Ghost Inspector** (xuất 17 kịch bản `.json`/`.mp4` ở `AccountManagement` và 20 kịch bản `.json`/`.mp4` ở `AddressBook`, đã thay thế thông tin tài khoản bằng placeholder `${CELLPHONES_PHONE}`, `${CELLPHONES_PASSWORD}`).
   - Xây dựng thêm script **Python + Playwright** (`test_account_management.py`, `test_address_book.py`) để tự động tái hiện chuyên sâu 10 Defect (`DEF-01`..`DEF-10`), chụp ảnh bước thực thi và sinh log ảnh.
-- **Giai đoạn 2 (`StoreLocator` – Chức năng thứ 3):**
-  - Do **Ghost Inspector hết hạn dùng thử (trial expired)**, toàn bộ 31 Test Cases `SL-01`..`SL-31` được triển khai trực tiếp bằng **Python 3.13 + Playwright (`playwright.sync_api`)** trong `StoreLocator/test_store_locator.py`.
+- **Giai đoạn 2 (`Promotions` – Chức năng thứ 3):**
+  - Do **Ghost Inspector hết hạn dùng thử (trial expired)**, toàn bộ 31 Test Cases `PROMO-01`..`PROMO-31` được triển khai trực tiếp bằng **Python 3.13 + Playwright (`playwright.sync_api`)** trong `Promotions/test_promotions.py` (kèm script demo nhanh `Promotions/demo_live_test.py`).
 - **Công cụ hỗ trợ báo cáo:** `openpyxl`, `Pillow` (sinh báo cáo HTML/CSV/JSON, cập nhật Excel 81 cases, nhúng ảnh preview minh chứng).
-- **Trình duyệt:** Chromium (viewport mặc định `1280x800`; riêng các case responsive/mobile như `SL-29` chạy trên `390x844`).
+- **Trình duyệt:** Chromium (viewport mặc định `1280x800`; riêng case responsive/mobile `PROMO-29` chạy trên `390x844`).
 - **Tổ chức Test Scripts & Output (tuân thủ cấu trúc Group 15):**
   - Scripts chạy tự động: `Automation Testing Project - Group 15/22130100_LeQuangHuy/<ChucNang>/`
   - Minh chứng ảnh & log: `Envidence - Group15/22130100_LeQuangHuy/<ChucNang>/Screenshot/` và `DEF/`
@@ -26,9 +26,9 @@ Kế hoạch Automation Testing cho **03 chức năng cá nhân (81 Test Cases)*
 ## 3. Quản lý Test Data & Quy tắc An toàn
 - **Bảo mật tài khoản:** Thông tin đăng nhập cá nhân (`CELLPHONES_PHONE`, `CELLPHONES_PASSWORD`) lưu riêng trong file `.env` cục bộ, được `.gitignore` loại trừ hoàn toàn trước khi commit/push. Các file `.json` xuất bản chỉ dùng placeholder `${CELLPHONES_PHONE}` / `${CELLPHONES_PASSWORD}`.
 - **Dữ liệu an toàn trên web thật:**
-  - Chỉ sử dụng duy nhất 01 tài khoản test cá nhân cho `ACC`, `ADDR`, và `SL-25`/`SL-26`.
+  - Chỉ sử dụng duy nhất 01 tài khoản test cá nhân cho `ACC`, `ADDR`, và `PROMO-28`.
   - Mật khẩu trong kịch bản đổi mật khẩu chỉ hoán đổi qua lại giữa 2 mật khẩu quen thuộc, luôn khôi phục về trạng thái ban đầu.
-  - Không đặt đơn hàng thật trong `SL-28` (sau khi đối chiếu danh sách cửa hàng ở bước giỏ hàng, thực hiện xóa sản phẩm thử nghiệm khỏi giỏ).
+  - Ở `PROMO-15..21`, không gửi spam đăng ký thật hay tạo đơn hàng thật trên hệ thống.
   - Không thực hiện brute-force hoặc tấn công chủ động (SQL injection/XSS thực thi).
 
 ---
@@ -61,14 +61,11 @@ Kế hoạch Automation Testing cho **03 chức năng cá nhân (81 Test Cases)*
 | `ADDR-8`, `ADDR-9`, `ADDR-11`..`ADDR-14` | Yes | Kiểm tra bỏ trống, cascading dropdown, số nhà, khoảng trắng và địa chỉ trùng (`ADDR-14` → `DEF-08`) |
 | `ADDR-16`..`ADDR-24` | Yes | Sửa, hủy sửa, đặt mặc định (`ADDR-20` → `DEF-09`), xóa/hủy xóa, chặn xóa mặc định, đồng bộ phiên |
 
-### 5.3. Module `StoreLocator` (31 Test Cases)
+### 5.3. Module `Promotions` (31 Test Cases)
 | TC ID | Automation | Ghi chú thực thi / Điều kiện |
 |---|---|---|
-| `SL-01`..`SL-04` | Yes | Mở trang `/dia-chi-cua-hang`, lọc tỉnh, lọc quận/huyện, kiểm tra reset khi đổi tỉnh |
-| `SL-05`..`SL-16` | Yes | Tìm tên đường, dấu/không dấu, hoa/thường, rỗng, khoảng trắng, ký tự đặc biệt, `<b>test</b>`, biên 1/255/1000, không khớp, kết hợp mâu thuẫn, đếm số lượng |
-| `SL-17`..`SL-20` | Yes | Xem chi tiết cửa hàng, đối chiếu địa chỉ/bản đồ/link chỉ đường, kiểm tra định dạng/liên kết `tel:` cho SĐT |
-| `SL-21`..`SL-24` | Yes | Kiểm tra State Management: F5 reload, Back/Forward, đổi lọc nhanh A→B→C, 2 tab độc lập |
-| `SL-25`, `SL-26` | Yes (có điều kiện) | Sử dụng tài khoản test `.env` kiểm tra trước/sau đăng nhập và sau khi đăng xuất ở tab khác |
-| `SL-27` | Yes (giả lập vị trí) | Dùng Playwright Geolocation context (tọa độ TP.HCM) và context từ chối quyền vị trí |
-| `SL-28` | Yes (có điều kiện) | Thêm 1 sản phẩm thử vào giỏ, mở bước chọn nhận tại cửa hàng để đối chiếu rồi dọn giỏ, **không đặt đơn thật** |
-| `SL-29`, `SL-30`, `SL-31` | Yes | Responsive viewport `390x844`, tỉnh ít/0 cửa hàng, kiểm tra trùng lặp danh sách cửa hàng |
+| `PROMO-01`..`PROMO-08` | Yes | Mở trang `/danh-sach-khuyen-mai`, chuyển 3 nhóm đầu trang, lọc `LAPTOP`/`ĐIỆN THOẠI`/`MÁY TÍNH BẢNG`/`TẤT CẢ`, 4 bộ sưu tập và 3 ngành lớn |
+| `PROMO-09`..`PROMO-14` | Yes | Sắp xếp `Giá Thấp - Cao`, `Giá Cao - Thấp`, `Khuyến mãi HOT`, `Phổ biến`, đối chiếu logic `% giảm`, 4 tab thanh toán và điều hướng chi tiết SP |
+| `PROMO-15`..`PROMO-23` | Yes | Validation form nhận tin KM (trống, Email sai, SĐT sai, `<b>test</b>`, biên 255 ký tự, khoảng trắng, bỏ tick điều khoản `PROMO-21` → `DEF-11`), Hỏi đáp & Lên đầu |
+| `PROMO-24`..`PROMO-27` | Yes | Kiểm tra State Management: F5 reload, Back/Forward, click chuyển tab nhanh 200ms (Race Condition), 2 tab độc lập |
+| `PROMO-28`..`PROMO-31` | Yes | Auth trước/sau đăng nhập bằng `.env`, Mobile `390x844`, chống trùng sản phẩm và audit Console/Network (`PROMO-31` → `DEF-12`) |

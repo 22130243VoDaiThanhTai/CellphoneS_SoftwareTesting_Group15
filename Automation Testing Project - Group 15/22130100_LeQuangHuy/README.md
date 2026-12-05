@@ -5,7 +5,7 @@ Thư mục này chứa toàn bộ Automation Test Scripts và công cụ xuất 
 ## 1. Cấu Trúc Thư Mục
 - `AccountManagement/` — Kịch bản Python Playwright kiểm thử Thông tin cá nhân & Đổi mật khẩu (`DEF-01`..`DEF-07`, `PI-01..15`, `CP-01..11`).
 - `AddressBook/` — Kịch bản Python Playwright kiểm thử Sổ địa chỉ giao hàng (`DEF-08`..`DEF-10`, `ADDR-1..24`).
-- `StoreLocator/` — Kịch bản Python Playwright kiểm thử Tìm địa chỉ cửa hàng (`SL-01..31` tại `https://cellphones.com.vn/dia-chi-cua-hang`).
+- `Promotions/` — Kịch bản Python Playwright kiểm thử Danh sách Khuyến mãi (`PROMO-01..31` tại `https://cellphones.com.vn/danh-sach-khuyen-mai` + `demo_live_test.py`).
 - `Defects/` — File tổng hợp Defect Excel (`22130100_LeQuangHuy_Defects.xlsx`) & Markdown (`22130100_LeQuangHuy_Defect_Report.md`).
 - `Evidence/` — Ảnh UI & log terminal sinh tự động từ bộ chạy Defect.
 - `run_defects_and_report.py`, `excel_reporter.py`, `log_image_generator.py` — Script tổng hợp chạy Defect và nhúng ảnh preview vào Excel.
@@ -38,8 +38,11 @@ Từ thư mục gốc của repository:
 # 1. Chạy bộ Defect AccountManagement & AddressBook (DEF-01..DEF-10) và tự động cập nhật Excel/ảnh:
 python "Automation Testing Project - Group 15/22130100_LeQuangHuy/run_defects_and_report.py"
 
-# 2. Chạy bộ 31 Test Cases chức năng StoreLocator (SL-01..SL-31) và chụp ảnh minh chứng:
-python "Automation Testing Project - Group 15/22130100_LeQuangHuy/StoreLocator/test_store_locator.py"
+# 2. Chạy bộ 31 Test Cases chức năng Promotions (PROMO-01..PROMO-31) và chụp ảnh minh chứng:
+python "Automation Testing Project - Group 15/22130100_LeQuangHuy/Promotions/test_promotions.py"
+
+# 2b. Chạy demo trực tiếp nhanh (~25s, bật trình duyệt thấy rõ PROMO-03, PROMO-21, PROMO-31):
+python "Automation Testing Project - Group 15/22130100_LeQuangHuy/Promotions/demo_live_test.py"
 
 # 3. Xuất lại toàn bộ HTML/CSV Test Report:
 python "Test Report - Group 15/22130100_LeQuangHuy/generate_module_reports.py"
@@ -47,7 +50,7 @@ python "Test Report - Group 15/22130100_LeQuangHuy/generate_module_reports.py"
 
 ### Quy tắc an toàn khi chạy trên website thực tế
 - Chỉ dùng tài khoản cá nhân khai báo trong `.env`, tuyệt đối không thao tác trên tài khoản người khác.
-- Không đặt đơn hàng thật (ở `SL-28` chỉ vào kiểm tra bước giỏ hàng và tự dọn sạch sản phẩm thử).
+- Ở `PROMO-19..21`, chỉ dùng dữ liệu kiểm thử vô hại để xác minh validation phía client, không gửi spam đăng ký thật hay tạo đơn hàng thật.
 - Không chạy brute-force hay chèn payload tấn công chủ động (SQL injection / XSS thực thi).
 
 ---
@@ -62,7 +65,7 @@ python "Test Report - Group 15/22130100_LeQuangHuy/generate_module_reports.py"
 - [Workbook 81 Test Cases (Excel)](<../../Test Report - Group 15/22130100_LeQuangHuy/Group15_22130100_LeQuangHuy.xlsx>)
 - [Báo cáo HTML AccountManagement](<../../Test Report - Group 15/22130100_LeQuangHuy/AccountManagement/AccountManagement_Test_Report.html>)
 - [Báo cáo HTML AddressBook](<../../Test Report - Group 15/22130100_LeQuangHuy/AddressBook/AddressBook_Test_Report.html>)
-- [Báo cáo HTML StoreLocator](<../../Test Report - Group 15/22130100_LeQuangHuy/StoreLocator/StoreLocator_Test_Report.html>)
+- [Báo cáo HTML Promotions](<../../Test Report - Group 15/22130100_LeQuangHuy/Promotions/Promotions_Test_Report.html>)
 - [Báo cáo Defect & Kịch bản mô phỏng](<../../Test Report - Group 15/22130100_LeQuangHuy/22130100_LeQuangHuy_Defect_Report.md>)
 - [Thư mục Minh chứng (Envidence)](<../../Envidence - Group15/22130100_LeQuangHuy/>)
 

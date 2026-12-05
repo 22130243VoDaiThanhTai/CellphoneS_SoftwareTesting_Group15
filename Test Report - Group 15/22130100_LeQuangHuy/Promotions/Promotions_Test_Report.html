@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CellphoneS Promotions (Danh sách Khuyến mãi) - Test Execution Report</title>
+<style>
+  :root { color-scheme: light; --ink:#172033; --muted:#657087; --line:#e5e9f0; --bg:#f5f7fb; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px; background:var(--bg); color:var(--ink); font:14px/1.5 Arial, sans-serif; }
+  .wrap { max-width:1500px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:26px; }
+  .sub { margin:0 0 24px; color:var(--muted); }
+  .cards { display:grid; grid-template-columns:repeat(5,minmax(130px,1fr)); gap:12px; margin-bottom:22px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card .label { color:var(--muted); font-size:12px; }
+  .card .value { margin-top:4px; font-size:25px; font-weight:700; }
+  .pass-text { color:#16834a; } .fail-text { color:#c33131; } .skip-text { color:#a66a00; }
+  .panel { background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .panel-head { padding:16px 18px; border-bottom:1px solid var(--line); font-weight:700; }
+  .table-wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; min-width:980px; }
+  th,td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { background:#fafbfe; color:#566176; font-size:12px; white-space:nowrap; position:sticky; top:0; }
+  tr:last-child td { border-bottom:0; }
+  tbody tr:hover { background:#fafcff; }
+  td.num { white-space:nowrap; font-variant-numeric:tabular-nums; }
+  td.mono { font-family:Consolas,monospace; font-size:12px; white-space:nowrap; }
+  td.reason { min-width:220px; max-width:420px; overflow-wrap:anywhere; }
+  td.reason details { margin-top:6px; color:#315fb5; font-size:12px; }
+  td.reason summary { cursor:pointer; user-select:none; }
+  td.reason pre { max-width:560px; max-height:240px; overflow:auto; padding:10px; background:#f4f6fa; color:#3f4b5f; border-radius:8px; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .badge { display:inline-block; border-radius:999px; padding:3px 9px; font-size:11px; font-weight:700; }
+  .badge.pass { background:#e7f7ee; color:#16834a; } .badge.failed { background:#fdecec; color:#c33131; }
+  .badge.skipped { background:#fff4db; color:#956000; }
+  a { color:#245ec7; text-decoration:none; } a:hover { text-decoration:underline; }
+  .foot { color:var(--muted); font-size:12px; margin-top:14px; }
+  @media(max-width:800px) { body { padding:14px; } .cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+</style>
+</head>
+<body><main class="wrap">
+  <h1>CellphoneS Promotions (Danh sách Khuyến mãi) – Test Execution Report</h1>
+  <p class="sub">Website: <a href="https://cellphones.com.vn/danh-sach-khuyen-mai">https://cellphones.com.vn/danh-sach-khuyen-mai</a> · Thời điểm chạy: 2026-12-05T07:39:42Z · Tổng thời gian: 215.5 giây</p>
+  <section class="cards">
+    <div class="card"><div class="label">Tổng test case</div><div class="value">31</div></div>
+    <div class="card"><div class="label">PASS</div><div class="value pass-text">29</div></div>
+    <div class="card"><div class="label">FAIL</div><div class="value fail-text">2</div></div>
+    <div class="card"><div class="label">SKIP</div><div class="value skip-text">0</div></div>
+    <div class="card"><div class="label">Tỷ lệ PASS (không tính SKIP)</div><div class="value">93.55%</div></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head">Chi tiết kết quả từng test case</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>No.</th><th>Test Case ID</th><th>Test Case</th><th>Status</th><th>Duration</th><th>Reason / Error</th><th>Screenshot</th></tr></thead>
+      <tbody>
+<tr class="pass">
+  <td>1</td>
+  <td class="mono">PROMO-01</td>
+  <td>Mở trang Danh sách Khuyến mãi</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">10.30s</td>
+  <td class="reason"><div>HTTP 200, tiêu đề &#x27;Danh Sách Khuyến Mãi&#x27;, hiển thị 61 sản phẩm KM và 203 ảnh hợp lệ (broken=0).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_OpenPage_01.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>2</td>
+  <td class="mono">PROMO-02</td>
+  <td>Chuyển tab nhóm ngành chính ở đầu trang</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">6.43s</td>
+  <td class="reason"><div>Đã chuyển qua 3 tab nhóm đầu trang: [(&#x27;Phụ kiện, PC&#x27;, True), (&#x27;Gia dụng, Điện máy&#x27;, True), (&#x27;Điện thoại, Tablet&#x27;, True)].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterMainGroup_02.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>3</td>
+  <td class="mono">PROMO-03</td>
+  <td>Lọc khuyến mãi theo danh mục LAPTOP</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.01s</td>
+  <td class="reason"><div>Hiển thị 20 sản phẩm Laptop khuyến mãi (ví dụ: [&#x27;Laptop Lenovo LOQ 15IRH11E 83Y9003VVN&#x27;, &#x27;Laptop Acer Gaming Aspire 7 A715-59G-59RD&#x27;]).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterLaptop_03.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>4</td>
+  <td class="mono">PROMO-04</td>
+  <td>Lọc khuyến mãi theo danh mục ĐIỆN THOẠI</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.85s</td>
+  <td class="reason"><div>Danh sách cập nhật 20 điện thoại khuyến mãi (ví dụ: [&#x27;Samsung Galaxy Z Fold 6 12GB 256GB&#x27;, &#x27;OPPO Find N3 16GB 512GB&#x27;]), không lẫn danh sách Laptop.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterPhone_04.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>5</td>
+  <td class="mono">PROMO-05</td>
+  <td>Lọc khuyến mãi theo danh mục MÁY TÍNH BẢNG</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.78s</td>
+  <td class="reason"><div>Hiển thị 20 Tablet khuyến mãi (ví dụ: [&#x27;iPad Pro M4 13 inch 5G 2TB I Chính hãng Apple Việt Nam&#x27;, &#x27;iPad Pro M4 13 inch Wifi 2TB Nano I Chính hãng Apple Việt Nam&#x27;]).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterTablet_05.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>6</td>
+  <td class="mono">PROMO-06</td>
+  <td>Khôi phục danh sách khi chọn lại TẤT CẢ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.83s</td>
+  <td class="reason"><div>Bấm TẤT CẢ khôi phục đầy đủ 20 sản phẩm khuyến mãi nổi bật.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_FilterAllReset_06.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>7</td>
+  <td class="mono">PROMO-07</td>
+  <td>Chuyển bộ sưu tập deal chủ đề (Góc học, Âm thanh, An ninh...)</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">10.92s</td>
+  <td class="reason"><div>Chuyển 4 bộ sưu tập trả về 3 nhóm sản phẩm riêng biệt: {&#x27;TRẠM ÂM THANH&#x27;: [&#x27;Samsung Galaxy S25 Plus 256GB&#x27;, &#x27;Samsung Galaxy S25 Ultra 12GB 256GB&#x27;], &#x27;QUÀ KHỎE XINH&#x27;: [&#x27;Máy Massage cổ vai gáy Philips PPM3522&#x27;, &#x27;Mặt nạ ánh sáng sinh học Halio Pureglow Ultralite Silicone Led Face Mask&#x27;], &#x27;AN NINH&#x27;: [&#x27;Samsung Galaxy S25 Plus 256GB&#x27;, &#x27;Samsung Galaxy S25 Ultra 12GB 256GB&#x27;], &#x27;NÂNG CẤP GÓC HỌC&#x27;: [&#x27;Laptop Lenovo LOQ 15IRH11E 83Y9003VVN&#x27;, &#x27;Màn hình Gaming LG UltraGear 27G411A-B 27 inch&#x27;]}.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_CollectionTabs_07.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>8</td>
+  <td class="mono">PROMO-08</td>
+  <td>Lọc theo nhóm ngành lớn (Điện thoại, Máy tính, Phụ kiện)</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">9.60s</td>
+  <td class="reason"><div>Danh sách cập nhật đúng theo từng nhóm ngành lớn: {&#x27;MÁY TÍNH - THIẾT BỊ VĂN PHÒNG&#x27;: [&#x27;Apple MacBook Pro 14 M6 12 CPU 12 GPU 16GB 1TB 2026&#x27;, &#x27;Apple MacBook Pro PROLED XDR 14 M5 PRO 15CPU 16GPU 24GB 1TB 2026&#x27;], &#x27;PHỤ KIỆN&#x27;: [&#x27;Sạc Anker Nano A121D 1C 45W màn hình LED thông minh New OTA For iPhone 18&#x27;, &#x27;Pin sạc dự phòng Magsafe Belkin UltraCharge Slim 10000mAh Qi2 25W (CCC)&#x27;], &#x27;ĐIỆN THOẠI - MÁY TÍNH BẢNG&#x27;: [&#x27;OPPO Pad Mini Wifi 8GB 256GB&#x27;, &#x27;iPad mini (2026) Wifi 128GB&#x27;]}.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_BigCategoryTabs_08.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>9</td>
+  <td class="mono">PROMO-09</td>
+  <td>Sắp xếp sản phẩm khuyến mãi Giá Thấp - Cao</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">8.97s</td>
+  <td class="reason"><div>Cả 2 khối đều sắp xếp giá tăng dần chính xác: Block1=[1690000, 4290000, 6690000, 7690000], Block2=[3490000, 3590000, 3790000, 5990000].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_SortPriceAsc_09.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>10</td>
+  <td class="mono">PROMO-10</td>
+  <td>Sắp xếp sản phẩm khuyến mãi Giá Cao - Thấp</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">9.10s</td>
+  <td class="reason"><div>Cả 2 khối đều sắp xếp giá giảm dần chính xác: Block1=[45990000, 44490000, 43990000, 43490000], Block2=[71490000, 42390000, 38390000, 34490000].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_SortPriceDesc_10.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>11</td>
+  <td class="mono">PROMO-11</td>
+  <td>Sắp xếp Khuyến mãi HOT và Phổ biến + trạng thái active</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">5.05s</td>
+  <td class="reason"><div>Các tab Khuyến mãi HOT / Phổ biến chuyển đổi mượt và đánh dấu viền active #141C8F chính xác.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_SortHotPopular_11.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>12</td>
+  <td class="mono">PROMO-12</td>
+  <td>Đối chiếu logic giá khuyến mãi và badge % giảm</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">3.44s</td>
+  <td class="reason"><div>Đã kiểm tra 50 sản phẩm: 100% giá mới &lt; giá cũ và khớp badge giảm giá (sai số &lt;= 1%).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_PriceDiscountMath_12.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>13</td>
+  <td class="mono">PROMO-13</td>
+  <td>Chuyển tab Ưu đãi thanh toán (Thẻ NH, Trả sau, Ví điện tử)</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">6.14s</td>
+  <td class="reason"><div>Cả 4 tab ưu đãi thanh toán chuyển đổi và active đúng: [&#x27;MỞ THẺ NHẬN QUÀ&#x27;, &#x27;MUA TRƯỚC TRẢ SAU&#x27;, &#x27;ƯU ĐÃI VÍ ĐIỆN TỬ&#x27;, &#x27;ƯU ĐÃI THẺ NGÂN HÀNG&#x27;].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_PaymentPromoTabs_13.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>14</td>
+  <td class="mono">PROMO-14</td>
+  <td>Điều hướng từ thẻ khuyến mãi sang trang chi tiết sản phẩm</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">7.16s</td>
+  <td class="reason"><div>Click &#x27;Samsung Galaxy S25 Plus 256GB&#x27; mở đúng trang chi tiết https://cellphones.com.vn/dien-thoai-samsung-galaxy-s25-plus.html.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_ProductRedirect_14.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>15</td>
+  <td class="mono">PROMO-15</td>
+  <td>Form nhận tin KM: bỏ trống Email và SĐT rồi bấm Đăng ký</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.16s</td>
+  <td class="reason"><div>Hệ thống chặn gửi và hiển thị cảnh báo: [&#x27;Bạn chưa điền đúng email&#x27;].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterEmpty_15.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>16</td>
+  <td class="mono">PROMO-16</td>
+  <td>Form nhận tin KM: nhập Email sai định dạng</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.43s</td>
+  <td class="reason"><div>Hệ thống từ chối Email sai định dạng và báo rõ: [&#x27;Bạn chưa điền đúng email\nBạn chưa điền đúng email&#x27;].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterInvalidEmail_16.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>17</td>
+  <td class="mono">PROMO-17</td>
+  <td>Form nhận tin KM: nhập SĐT không hợp lệ</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.80s</td>
+  <td class="reason"><div>Hệ thống kiểm tra và báo lỗi SĐT: [&#x27;Bạn chưa điền đúng số điện thoại\nBạn chưa điền đúng email&#x27;].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterInvalidPhone_17.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>18</td>
+  <td class="mono">PROMO-18</td>
+  <td>Form nhận tin KM: nhập chuỗi chứa thẻ HTML &lt;b&gt;test&lt;/b&gt;</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.64s</td>
+  <td class="reason"><div>Chuỗi &#x27;&lt;b&gt;test&lt;/b&gt;&#x27; được xử lý an toàn dạng text thường và bị chặn validation: [&#x27;Bạn chưa điền đúng email\nBạn chưa điền đúng số điện thoại&#x27;].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterHtmlInput_18.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>19</td>
+  <td class="mono">PROMO-19</td>
+  <td>Form nhận tin KM: kiểm tra biên Email dài 255 ký tự</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.46s</td>
+  <td class="reason"><div>Hệ thống nhận/kiểm tra chuỗi biên 255 ký tự không treo giao diện hay lỗi HTTP 500 (msgs=[&#x27;Xin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.\nBạn chưa điền đúng email&#x27;]).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterBoundary_19.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>20</td>
+  <td class="mono">PROMO-20</td>
+  <td>Form nhận tin KM: nhập Email có khoảng trắng thừa</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">2.47s</td>
+  <td class="reason"><div>Hệ thống kiểm tra Email có khoảng trắng và phản hồi đúng: [&#x27;Bạn chưa điền đúng email\nXin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.&#x27;].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterSpaces_20.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>21</td>
+  <td class="mono">PROMO-21</td>
+  <td>Form nhận tin KM: chưa tick đồng ý Chính sách bảo mật</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">2.99s</td>
+  <td class="reason"><div>Dù bỏ tick checkbox đồng ý Chính sách bảo mật, form ĐĂNG KÝ NGAY vẫn gửi request lên backend (phản hồi: [&#x27;Xin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.&#x27;]) thay vì chặn bắt buộc đồng ý tại client.</div><details><summary>Xem chi tiết lỗi</summary><pre>Dù bỏ tick checkbox đồng ý Chính sách bảo mật, form ĐĂNG KÝ NGAY vẫn gửi request lên backend (phản hồi: [&#x27;Xin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.&#x27;]) thay vì chặn bắt buộc đồng ý tại client.</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NewsletterUnchecked_21.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>22</td>
+  <td class="mono">PROMO-22</td>
+  <td>Khu vực Hỏi đáp khuyến mãi: bấm Gửi câu hỏi khi bỏ trống</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">1.57s</td>
+  <td class="reason"><div>Không gửi câu hỏi rỗng lên hệ thống; phản hồi UI: [&#x27;Giữ nguyên trang không gửi rỗng&#x27;].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_QaEmptySubmit_22.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>23</td>
+  <td class="mono">PROMO-23</td>
+  <td>Xem thêm bình luận và bấm nút Lên đầu trang</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.72s</td>
+  <td class="reason"><div>Đã mở thêm bình luận và nút &#x27;Lên đầu&#x27; đưa trang về đỉnh (scrollY=0).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_CommentsAndTop_23.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>24</td>
+  <td class="mono">PROMO-24</td>
+  <td>Tải lại trang (F5) sau khi chọn bộ lọc khuyến mãi</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">5.94s</td>
+  <td class="reason"><div>Sau F5 trang tải sạch không lỗi trắng trang (hiển thị 61 thẻ sản phẩm).</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_RefreshState_24.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>25</td>
+  <td class="mono">PROMO-25</td>
+  <td>Điều hướng Back / Forward giữa trang KM và chi tiết SP</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">13.09s</td>
+  <td class="reason"><div>Điều hướng Back/Forward quay lại đúng URL https://cellphones.com.vn/danh-sach-khuyen-mai không lỗi.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_BackForward_25.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>26</td>
+  <td class="mono">PROMO-26</td>
+  <td>Chuyển đổi bộ lọc danh mục liên tiếp nhanh (Race Condition)</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">4.24s</td>
+  <td class="reason"><div>Sau chuỗi click nhanh ĐIỆN THOẠI -&gt; LAPTOP -&gt; PHỤ KIỆN, kết quả cuối khớp tab PHỤ KIỆN: [&#x27;Ốp lưng Samsung Galaxy A33 Spring Seine Scene&#x27;, &#x27;Ốp lưng Samsung Galaxy A52 Silicone&#x27;].</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_RapidTabSwitch_26.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>27</td>
+  <td class="mono">PROMO-27</td>
+  <td>Mở 2 tab với 2 danh mục khuyến mãi khác nhau</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">12.60s</td>
+  <td class="reason"><div>Tab 1 ([&#x27;Laptop Lenovo LOQ 15IRH11E 83Y9003VVN&#x27;, &#x27;Laptop Acer Gaming Aspire 7 A715-59G-59RD&#x27;]) và Tab 2 ([&#x27;Samsung Galaxy Z Fold 6 12GB 256GB&#x27;, &#x27;OPPO Find N3 16GB 512GB&#x27;]) hoạt động độc lập, không ghi đè lẫn nhau.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_MultiTab_27.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>28</td>
+  <td class="mono">PROMO-28</td>
+  <td>Đồng nhất trang khuyến mãi trước và sau đăng nhập</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">46.61s</td>
+  <td class="reason"><div>Khách chưa đăng nhập (57 thẻ) và tài khoản đã đăng nhập (51 thẻ) đều xem được danh sách khuyến mãi ổn định.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_AuthConsistency_28.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>29</td>
+  <td class="mono">PROMO-29</td>
+  <td>Hiển thị trang khuyến mãi trên thiết bị di động (390x844)</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">8.63s</td>
+  <td class="reason"><div>Mobile hiển thị 61 sản phẩm, scrollWidth=390/clientWidth=390.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_MobileResponsive_29.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="pass">
+  <td>30</td>
+  <td class="mono">PROMO-30</td>
+  <td>Không trùng lặp sản phẩm trong cùng danh mục khuyến mãi</td>
+  <td><span class="badge pass">PASS</span></td>
+  <td class="num">1.71s</td>
+  <td class="reason"><div>Kiểm tra 20 sản phẩm mục LAPTOP: không có đường dẫn trùng lặp.</div></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_NoDuplicate_30.png" target="_blank">Xem ảnh</a></td>
+</tr>
+<tr class="failed">
+  <td>31</td>
+  <td class="mono">PROMO-31</td>
+  <td>Kiểm tra Console JS và API Network khi duyệt trang</td>
+  <td><span class="badge failed">FAIL</span></td>
+  <td class="num">0.13s</td>
+  <td class="reason"><div>Phát hiện lỗi Console/API nền khi mở trang khách: console_errs=45 (CORS/401: [&quot;Access to fetch at &#x27;https://api.smember.com.vn/sso/v1/auth/guest-token&#x27; from origin &#x27;https://cellphones.com.vn&#x27; has been blocked by CORS policy: Response to preflight request doesn&#x27;t pass access control check: No &#x27;Access-Control-Allow-Origin&#x27; header is present on the requested resource.&quot;, &#x27;[Bootstrap] Create guest token failed: TypeError: Failed to fetch\n    at B (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:148390)\n    at Object.post (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:148967)\n    at Object.createGuestToken (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:9144)\n    at q (https://cellphones.com.vn/next/_next/static/chunks/app/layout-e0b530b9b6c32865.js:1:28993)\n    at Y (https://cellphones.com.vn/next/_next/static/chunks/app/layout-e0b530b9b6c32865.js:1:29572)&#x27;]), api_4xx_5xx=[&#x27;401 https://api.cellphones.com.vn/session&#x27;, &#x27;401 https://api.cellphones.com.vn/minigame-flip-card/vouchers/list&#x27;, &#x27;401 https://api.cellphones.com.vn/v6/calculate-trade-in&#x27;].</div><details><summary>Xem chi tiết lỗi</summary><pre>Phát hiện lỗi Console/API nền khi mở trang khách: console_errs=45 (CORS/401: [&quot;Access to fetch at &#x27;https://api.smember.com.vn/sso/v1/auth/guest-token&#x27; from origin &#x27;https://cellphones.com.vn&#x27; has been blocked by CORS policy: Response to preflight request doesn&#x27;t pass access control check: No &#x27;Access-Control-Allow-Origin&#x27; header is present on the requested resource.&quot;, &#x27;[Bootstrap] Create guest token failed: TypeError: Failed to fetch\n    at B (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:148390)\n    at Object.post (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:148967)\n    at Object.createGuestToken (https://cellphones.com.vn/next/_next/static/chunks/6085-c3711869af4ad003.js:1:9144)\n    at q (https://cellphones.com.vn/next/_next/static/chunks/app/layout-e0b530b9b6c32865.js:1:28993)\n    at Y (https://cellphones.com.vn/next/_next/static/chunks/app/layout-e0b530b9b6c32865.js:1:29572)&#x27;]), api_4xx_5xx=[&#x27;401 https://api.cellphones.com.vn/session&#x27;, &#x27;401 https://api.cellphones.com.vn/minigame-flip-card/vouchers/list&#x27;, &#x27;401 https://api.cellphones.com.vn/v6/calculate-trade-in&#x27;].</pre></details></td>
+  <td><a href="../../../Envidence%20-%20Group15/22130100_LeQuangHuy/Promotions/Screenshot/PROMOTIONS_ConsoleNetworkCheck_31.png" target="_blank">Xem ảnh</a></td>
+</tr></tbody>
+    </table></div>
+  </section>
+  <p class="foot">Tỷ lệ PASS = PASS / (Tổng test case − SKIP). FAIL được tính là test đã thực thi nhưng không thành công. Ảnh bằng chứng được liên kết trực tiếp đến thư mục minh chứng Envidence.</p>
+</main></body></html>

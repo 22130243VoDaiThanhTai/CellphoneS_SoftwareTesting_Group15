@@ -1,0 +1,5 @@
+[2026-12-05 14:39:10] [INFO] Starting DEF-11: Kiểm tra validation checkbox Chính sách bảo mật form ĐĂNG KÝ NHẬN TIN KHUYẾN MÃI (PROMO-21)
+[2026-12-05 14:39:11] [STEP 1] Cuộn tới form ĐĂNG KÝ NHẬN TIN KHUYẾN MÃI trên https://cellphones.com.vn/danh-sach-khuyen-mai
+[2026-12-05 14:39:12] [STEP 2] Bỏ tick checkbox đồng ý Chính sách bảo mật, nhập Email & SĐT và bấm 'ĐĂNG KÝ NGAY'
+[2026-12-05 14:39:13] [ACTUAL RESULT] Form không chặn submit tại client mà vẫn gửi request lên backend, trả toast: 'Xin lỗi! Số điện thoại hoặc email của quý khách đã từng đăng ký chương trình này.'
+[2026-12-05 14:39:13] [STATUS] DEFECT REPRODUCED: ALWAYS (3/3) | Status: Verified
